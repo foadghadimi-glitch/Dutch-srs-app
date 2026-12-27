@@ -1,0 +1,1 @@
+Place approved card batches here as strict JSON arrays. Keep each batch small enough to review, use stable IDs and targetKey values, and include valid moduleRefs from ../course-map.json. Run the validator before accepting a batch. Do not place textbook scans or copied exercises here.

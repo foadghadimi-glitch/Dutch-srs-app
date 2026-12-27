@@ -1,0 +1,26 @@
+[
+  {
+    "id": "zg-1-1-a1-vocab-paraplu-001",
+    "level": "A1",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Staying dry in the rain",
+    "objective": "Recognize and use a common word for rain protection.",
+    "moduleRefs": ["zg-1.1"],
+    "targetKey": "noun.paraplu.umbrella",
+    "prompt": "Als het regent, neem ik mijn ___ mee.",
+    "targetDutch": "paraplu",
+    "hint": "You hold it over your head to stay dry.",
+    "answer": "umbrella",
+    "options": ["paraplu", "regenjas", "laarzen", "sjaal"],
+    "exampleSentence": "Als het regent, neem ik mijn paraplu mee.",
+    "exampleTranslation": "When it rains, I take my umbrella with me.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Original example for this app; broad A1 functional practice.",
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2026-12-28"
+  }
+]

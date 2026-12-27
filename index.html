@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="nl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <title>Dutch SRS – Belgian Dutch</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+  <div class="app">
+    <!-- Top bar + filters -->
+    <header class="toolbar">
+      <h1>🇧🇪 Dutch SRS</h1>
+      <div class="filters">
+        <label>Level:
+          <select id="levelFilter"><option value="All">All</option><option value="A1">A1</option><option value="A2">A2</option><option value="B1">B1</option><option value="B2">B2</option></select>
+        </label>
+        <label>Type:
+          <select id="typeFilter"><option value="All">All</option><option value="vocab">Vocab</option><option value="grammar">Grammar</option></select>
+        </label>
+        <label>Category:
+          <select id="categoryFilter">
+            <option value="All">All</option><option value="work">Work</option><option value="grocery">Grocery</option>
+            <option value="food">Food</option><option value="transport">Transport</option>
+            <option value="daily routine">Daily routine</option><option value="social">Social</option>
+            <option value="healthcare">Healthcare</option><option value="housing">Housing</option>
+            <option value="public services">Public services</option>
+          </select>
+        </label>
+      </div>
+      <div class="stats">
+        <span class="due-summary"><span id="dueToday">0</span> due today</span>
+        <progress id="progressBar" max="10" value="0" aria-label="Daily review goal progress"></progress>
+        <span id="streak">Streak: 0</span>
+      </div>
+    </header>
+
+    <nav class="view-nav" aria-label="Main navigation">
+      <button type="button" data-panel="review" aria-pressed="true">Review</button>
+      <button type="button" data-panel="manage" aria-pressed="false">Manage</button>
+    </nav>
+
+    <main class="panels">
+      <section id="review" class="panel">
+        <h2 id="reviewTitle">Review</h2>
+        <div id="cardContainer"></div>
+        <div id="buttons"></div>
+      </section>
+
+      <section id="manage" class="panel" hidden>
+        <h2>Add or import cards</h2>
+        <form id="addCardForm">
+          <label>Level: <select id="newLevel"><option value="A1">A1</option><option value="A2">A2</option><option value="B1">B1</option><option value="B2">B2</option></select></label>
+          <label>Type: <select id="newType"><option value="vocab">Vocab</option><option value="grammar">Grammar</option></select></label>
+          <label>Category:
+            <select id="newCategory"><option value="work">Work</option><option value="grocery">Grocery</option><option value="food">Food</option><option value="transport">Transport</option><option value="daily routine">Daily routine</option><option value="social">Social</option><option value="healthcare">Healthcare</option><option value="housing">Housing</option><option value="public services">Public services</option></select>
+          </label>
+          <label>Prompt: <input type="text" id="newPrompt" required></label>
+          <label>Answer: <input type="text" id="newAnswer" required></label>
+          <label>Option 1: <input type="text" id="opt1"></label>
+          <label>Option 2: <input type="text" id="opt2"></label>
+          <label>Option 3: <input type="text" id="opt3"></label>
+          <label>Option 4: <input type="text" id="opt4"></label>
+          <label>Example sentence: <input type="text" id="example"></label>
+          <label>Grammar note: <input type="text" id="grammarNote"></label>
+          <label>Belgian Dutch tip: <input type="text" id="belgTip"></label>
+          <button type="submit">Save card</button>
+        </form>
+
+        <h3>Import / export</h3>
+        <input type="file" id="importFile" accept=".json">
+        <button id="exportBtn">Backup JSON</button>
+        <pre id="exportOutput"></pre>
+      </section>
+    </main>
+    <p id="appNotice" class="notice" role="status" aria-live="polite" hidden></p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
