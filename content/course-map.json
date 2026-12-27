@@ -1,0 +1,38 @@
+{
+  "series": "Zo gezegd",
+  "publisher": "Pelckmans",
+  "targetCardCount": 2000,
+  "alignmentBasis": {
+    "publisherOverview": "The publisher describes Zo gezegd as CEFR-aligned adult NT2 material, with functional roles and oral/written routes from Waystage.",
+    "moduleOutline": "The module-to-level outline below was supplied by the learner. Verify it against the exact edition and table of contents before claiming unit-level alignment.",
+    "publicOverviewUrl": "https://www.pelckmans.be/onderwijsniveaus/volwassenenonderwijs/nederlands-2de-taal/zo-gezegd.html",
+    "unitMaterialStatus": "Detailed teacher materials are login-protected; no lesson text or exercises are included here."
+  },
+  "categories": [
+    "work",
+    "grocery",
+    "food",
+    "transport",
+    "daily routine",
+    "social",
+    "healthcare",
+    "housing",
+    "public services"
+  ],
+  "modules": [
+    {"id":"zg-1.1","title":"Breakthrough","level":"A1","tracks":["integrated"],"outlineStatus":"user-provided; verify edition/unit outcomes"},
+    {"id":"zg-1.2","title":"Waystage","level":"A2","tracks":["oral","written"],"outlineStatus":"user-provided; publisher confirms separate oral/written routes from Waystage"},
+    {"id":"zg-2.1","title":"Threshold","level":"B1","tracks":["oral","written"],"outlineStatus":"user-provided; verify edition/unit outcomes"},
+    {"id":"zg-2.2","title":"Threshold","level":"B1","tracks":["oral","written"],"outlineStatus":"user-provided; verify edition/unit outcomes"},
+    {"id":"zg-2.3","title":"Threshold","level":"B1","tracks":["oral","written"],"outlineStatus":"user-provided; verify edition/unit outcomes"},
+    {"id":"zg-2.4","title":"Threshold","level":"B1","tracks":["oral","written"],"outlineStatus":"user-provided; verify edition/unit outcomes"},
+    {"id":"zg-3.1","title":"Vantage","level":"B2","tracks":["oral","written"],"outlineStatus":"user-provided; verify edition/unit outcomes"},
+    {"id":"zg-3.2","title":"Vantage","level":"B2","tracks":["oral","written"],"outlineStatus":"user-provided; verify edition/unit outcomes"},
+    {"id":"zg-4.1","title":"Effectiveness (verify title)","level":"B2","tracks":["oral","written"],"outlineStatus":"user-provided; verify edition/unit outcomes"},
+    {"id":"zg-4.2","title":"Effectiveness (verify title)","level":"B2","tracks":["oral","written"],"outlineStatus":"user-provided; verify edition/unit outcomes"}
+  ],
+  "allocation": {
+    "status": "not set",
+    "note": "Choose per-level, per-skill, and per-category targets after importing the exact module learning outcomes. Do not infer unit topics from module titles alone."
+  }
+}
