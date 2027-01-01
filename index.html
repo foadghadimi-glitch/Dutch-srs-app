@@ -5,7 +5,7 @@
   <title>Dutch SRS — Belgian Dutch</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#172d4a">
-  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
   <div class="app">
@@ -18,6 +18,10 @@
         <span class="due-summary"><strong id="dueToday">0</strong><span>due today</span></span>
         <div class="goal-progress"><progress id="progressBar" max="10" value="0" aria-label="Daily review goal progress"></progress><span>Daily goal</span></div>
         <span id="streak">0 day streak</span>
+      </div>
+      <div class="account-controls">
+        <span id="accountStatus" role="status">Progress saved in this browser</span>
+        <button id="accountButton" type="button" class="button-secondary" disabled>Continue with Google</button>
       </div>
     </header>
 
@@ -39,10 +43,10 @@
               <button type="button" class="button-secondary" data-panel="manage">Add or import cards</button>
             </div>
           </div>
-          <div class="welcome-aside" aria-label="Deck at a glance">
+          <div class="welcome-aside" aria-label="Published collection at a glance">
             <span class="aside-icon" aria-hidden="true">Aa</span>
             <strong id="overviewTotal">0</strong>
-            <span>cards in your deck</span>
+            <span>cards in the published collection</span>
             <span class="aside-divider"></span>
             <span><strong id="overviewDue">0</strong> ready to review today</span>
           </div>
@@ -50,16 +54,16 @@
 
         <section class="coverage-section" aria-labelledby="coverageTitle">
           <div class="section-heading">
-            <div><p class="eyebrow">Your collection</p><h2 id="coverageTitle">Explore your deck</h2></div>
-            <p>Choose any group to review just those cards.</p>
+            <div><p class="eyebrow">Published collection</p><h2 id="coverageTitle">Explore the collection</h2></div>
+            <p>See how published cards are distributed across levels, skills, and topics.</p>
           </div>
           <div class="coverage-grid">
             <section class="coverage-card" aria-labelledby="levelCoverageTitle">
-              <div class="coverage-card-heading"><span class="coverage-icon level-icon" aria-hidden="true">A</span><div><h3 id="levelCoverageTitle">By level</h3><p>CEFR levels in your deck</p></div></div>
+              <div class="coverage-card-heading"><span class="coverage-icon level-icon" aria-hidden="true">A</span><div><h3 id="levelCoverageTitle">By level</h3><p>CEFR levels assigned to cards</p></div></div>
               <div id="levelCoverage" class="coverage-list"></div>
             </section>
             <section class="coverage-card" aria-labelledby="typeCoverageTitle">
-              <div class="coverage-card-heading"><span class="coverage-icon type-icon" aria-hidden="true">✦</span><div><h3 id="typeCoverageTitle">By skill</h3><p>Card types in your deck</p></div></div>
+              <div class="coverage-card-heading"><span class="coverage-icon type-icon" aria-hidden="true">✦</span><div><h3 id="typeCoverageTitle">By skill</h3><p>Published card types</p></div></div>
               <div id="typeCoverage" class="coverage-list"></div>
             </section>
             <section class="coverage-card category-coverage" aria-labelledby="categoryCoverageTitle">
@@ -67,7 +71,7 @@
               <div id="categoryCoverage" class="coverage-list"></div>
             </section>
           </div>
-          <p class="coverage-note">Counts reflect the cards currently in your saved deck. They update when you add or import cards.</p>
+          <p class="coverage-note">Collection totals include reviewed source batches. Category totals can overlap when a card has related topics, and inferred CEFR labels are estimates. Your saved deck and review progress remain in this browser.</p>
         </section>
       </section>
 
@@ -118,7 +122,7 @@
     </main>
     <p id="appNotice" class="notice" role="status" aria-live="polite" hidden></p>
   </div>
-
-  <script src="app.js"></script>
+  <script src="supabase-config.js"></script>
+  <script type="module" src="app.js?v=7"></script>
 </body>
 </html>

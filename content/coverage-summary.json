@@ -1,0 +1,29 @@
+{
+  "cardCount": 4355,
+  "levels": {
+    "A1": 98,
+    "A2": 1929,
+    "B1": 2307,
+    "B2": 21
+  },
+  "types": {
+    "vocab": 4322,
+    "grammar": 33
+  },
+  "categories": {
+    "animals": 161,
+    "clothing": 18,
+    "daily routine": 336,
+    "education": 25,
+    "food": 132,
+    "general vocabulary": 2479,
+    "grocery": 113,
+    "healthcare": 92,
+    "housing": 194,
+    "nature": 267,
+    "public services": 95,
+    "social": 129,
+    "transport": 214,
+    "work": 105
+  }
+}

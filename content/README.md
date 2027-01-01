@@ -28,13 +28,13 @@ For the Nederlanki English-Dutch APKG, cards are grouped by normalized Dutch hea
 2. Write an original 25–50-card JSON array in `content/batches/`, with stable IDs and `targetKey` values. Prefer filenames in the form `batch-<sequence>-<YYYY-MM-DD>-<source>.json`.
 3. Run `node scripts/validate-content.mjs content/batches/<batch-file>.json`. Fix all errors and review warnings before accepting the batch.
 4. Review the Dutch, translations, distractors, CEFR level, and regional notes. The validator catches structural and duplicate-key problems; it is not a language expert.
-5. After enough approved batches exist, run `node scripts/build-candidate.mjs`. It writes `data/starter-deck-2000-candidate.json` only if the combined deck has exactly 2,000 cards and passes validation. It never overwrites `starter-deck.json`.
+5. After approved batches change, run `node scripts/build-candidate.mjs`. It writes a validated candidate for the current combined deck and refreshes `content/coverage-summary.json`, which drives the published collection counts on the landing page. Pass `--target <count>` only when you need to assert an exact candidate size. It never overwrites `starter-deck.json`.
 6. Import/merge an approved candidate only after backing up browser data. The app adds new IDs and merges source media/examples onto matching IDs while preserving their existing SRS scheduling data.
 
-For a small builder smoke test before the 2,000 cards exist, pass a temporary target and output, for example:
+To smoke-test the builder against the current deck with a temporary output path, run:
 
 ```sh
-node scripts/build-candidate.mjs --target 72 --output /tmp/dutch-srs-smoke-test.json
+node scripts/build-candidate.mjs --output /tmp/dutch-srs-smoke-test.json
 ```
 
-A successful smoke test only verifies the build path and current base deck; it does not mean the 2,000-card content exists.
+A successful build validates the current base deck and all approved batches.

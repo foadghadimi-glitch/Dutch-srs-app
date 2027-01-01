@@ -1,8 +1,15 @@
+import {createAccountSync} from "./account-sync.mjs";
+
 const LS_DECK = "dutch-srs-deck";
 const LS_REVIEW_LOG = "dutch-srs-review-log";
+const LS_ACCOUNT_ID = "dutch-srs-account-id";
 const DAILY_GOAL = 10;
 
 let deck = [];
+let publishedCoverage = null;
+let supabaseClient = null;
+let accountSync = null;
+let accountUser = null;
 
 const elements = {
   levelFilter: document.getElementById("levelFilter"),
@@ -22,6 +29,8 @@ const elements = {
   reviewTitle: document.getElementById("reviewTitle"),
   cardContainer: document.getElementById("cardContainer"),
   buttons: document.getElementById("buttons"),
+  accountStatus: document.getElementById("accountStatus"),
+  accountButton: document.getElementById("accountButton"),
   addCardForm: document.getElementById("addCardForm"),
   importFile: document.getElementById("importFile"),
   exportBtn: document.getElementById("exportBtn"),
@@ -376,10 +385,10 @@ function countBy(cards, getKey) {
 function appendCoverageRows(container, entries, filterName) {
   container.replaceChildren();
   entries.forEach(([key, count, label = key]) => {
-    const row = document.createElement("button");
-    row.type = "button";
-    row.className = "coverage-row";
-    row.setAttribute("aria-label", `Review ${label} cards (${count})`);
+    const row = document.createElement(filterName ? "button" : "div");
+    if (filterName) row.type = "button";
+    row.className = filterName ? "coverage-row" : "coverage-row coverage-summary";
+    if (filterName) row.setAttribute("aria-label", `Review ${label} cards (${count})`);
 
     appendText(row, "span", label, "coverage-label");
     const number = appendText(row, "span", String(count), "coverage-count");
@@ -387,10 +396,11 @@ function appendCoverageRows(container, entries, filterName) {
     track.className = "coverage-track";
     track.setAttribute("aria-hidden", "true");
     const fill = document.createElement("span");
-    fill.style.width = `${count === 0 ? 0 : Math.max(8, Math.round(count / Math.max(1, deck.length) * 100))}%`;
+    const total = publishedCoverage?.cardCount || deck.length;
+    fill.style.width = `${count === 0 ? 0 : Math.max(8, Math.round(count / Math.max(1, total) * 100))}%`;
     track.append(fill);
-    row.append(label, number, track);
-    row.addEventListener("click", () => {
+    row.append(number, track);
+    if (filterName) row.addEventListener("click", () => {
       elements.levelFilter.value = "All";
       elements.typeFilter.value = "All";
       elements.categoryFilter.value = "All";
@@ -426,26 +436,41 @@ function syncCategoryOptions() {
 }
 
 function renderOverview() {
-  const levels = countBy(deck, card => card.level);
-  const types = countBy(deck, card => card.type);
+  const levels = publishedCoverage?.levels || countBy(deck, card => card.level);
+  const types = publishedCoverage?.types || countBy(deck, card => card.type);
   const categories = new Map();
-  deck.forEach(card => {
-    const tags = [card.category || "Uncategorized", ...(Array.isArray(card.relatedCategories) ? card.relatedCategories : [])];
-    [...new Set(tags)].forEach(category => categories.set(category, (categories.get(category) || 0) + 1));
-  });
+  if (publishedCoverage) {
+    Object.entries(publishedCoverage.categories).forEach(([category, count]) => categories.set(category, count));
+  } else {
+    deck.forEach(card => {
+      const tags = [card.category || "Uncategorized", ...(Array.isArray(card.relatedCategories) ? card.relatedCategories : [])];
+      [...new Set(tags)].forEach(category => categories.set(category, (categories.get(category) || 0) + 1));
+    });
+  }
   const levelOrder = ["A1", "A2", "B1", "B2", ...Object.keys(levels).filter(level => !["A1", "A2", "B1", "B2"].includes(level)).sort()];
   const typeOrder = ["vocab", "grammar", ...Object.keys(types).filter(type => !["vocab", "grammar"].includes(type)).sort()];
   const categoryOrder = [...categories.keys()].sort((a, b) => categories.get(b) - categories.get(a) || a.localeCompare(b));
 
-  elements.overviewTotal.textContent = String(deck.length);
+  elements.overviewTotal.textContent = String(publishedCoverage?.cardCount || deck.length);
   elements.overviewDue.textContent = String(getDueCount());
-  appendCoverageRows(elements.levelCoverage, levelOrder.map(level => [level, levels[level] || 0]), "level");
+  appendCoverageRows(elements.levelCoverage, levelOrder.map(level => [level, levels[level] || 0]), publishedCoverage ? null : "level");
   appendCoverageRows(elements.typeCoverage, typeOrder.map(type => [
     type,
     types[type] || 0,
     type === "vocab" ? "Vocabulary" : type === "grammar" ? "Grammar" : type
-  ]), "type");
-  appendCoverageRows(elements.categoryCoverage, categoryOrder.map(category => [category, categories.get(category)]), "category");
+  ]), publishedCoverage ? null : "type");
+  appendCoverageRows(elements.categoryCoverage, categoryOrder.map(category => [category, categories.get(category)]), publishedCoverage ? null : "category");
+}
+
+async function loadPublishedCoverage() {
+  const response = await fetch("content/coverage-summary.json");
+  if (!response.ok) throw new Error("Published collection coverage request failed");
+  const coverage = await response.json();
+  if (!coverage || !Number.isInteger(coverage.cardCount) ||
+      !coverage.levels || !coverage.types || !coverage.categories) {
+    throw new Error("Published collection coverage has an invalid format");
+  }
+  return coverage;
 }
 
 function appendText(parent, tag, text, className = "") {
@@ -615,9 +640,162 @@ function rateCard(card, quality) {
   localStorage.setItem(LS_REVIEW_LOG, JSON.stringify(dates));
   const countKey = `dutch-srs-count-${today}`;
   localStorage.setItem(countKey, String(Number(localStorage.getItem(countKey) || 0) + 1));
+  if (accountUser && supabaseClient) {
+    void accountSync.queueReview(accountUser, deck[index]).catch(error => {
+      elements.accountStatus.textContent = "Account sync pending";
+      showNotice(`Review saved on this device, but account sync failed: ${error.message}`, true);
+    });
+  }
   renderOverview();
   renderStats();
   renderReview();
+}
+
+function getLocalProgress() {
+  return deck.filter(card => card.repetitions > 0 || card.interval > 0 || card.dueDate > localDate())
+    .map(card => ({
+      user_id: accountUser.id,
+      card_id: card.id,
+      repetitions: Number(card.repetitions || 0),
+      interval_days: Number(card.interval || 0),
+      ease_factor: Number(card.easeFactor || 2.5),
+      due_date: card.dueDate || localDate()
+    }));
+}
+
+function getLocalReviewActivity() {
+  return getReviewDates().map(reviewDate => ({
+    user_id: accountUser.id,
+    review_date: reviewDate,
+    review_count: Number(localStorage.getItem(`dutch-srs-count-${reviewDate}`) || 0)
+  })).filter(item => item.review_count > 0);
+}
+
+async function loadRemoteProgress(user, shouldMigrateLocal) {
+  await accountSync.loadProgress(user, shouldMigrateLocal);
+  const name = user.user_metadata?.full_name || user.email || "your account";
+  elements.accountStatus.textContent = `Synced to ${name}`;
+  renderStats();
+  renderReview();
+}
+
+function resetLocalProgress() {
+  deck = deck.map(card => ({
+    ...card,
+    interval: 0,
+    easeFactor: 2.5,
+    repetitions: 0,
+    dueDate: localDate()
+  }));
+  localStorage.removeItem(LS_REVIEW_LOG);
+  for (const key of Object.keys(localStorage)) {
+    if (key.startsWith("dutch-srs-count-")) localStorage.removeItem(key);
+  }
+  saveDeck();
+  renderStats();
+  renderReview();
+}
+
+function loadSupabaseLibrary() {
+  return new Promise((resolve, reject) => {
+    const script = document.createElement("script");
+    script.src = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2";
+    script.onload = () => window.supabase?.createClient
+      ? resolve()
+      : reject(new Error("Supabase SDK loaded without its client API"));
+    script.onerror = () => reject(new Error("Supabase SDK could not be loaded"));
+    document.head.append(script);
+  });
+}
+
+function updateAccountUI(user) {
+  accountUser = user;
+  if (!supabaseClient) {
+    elements.accountStatus.textContent = "Progress saved in this browser";
+    elements.accountButton.textContent = "Google sync not configured";
+    elements.accountButton.disabled = true;
+    return;
+  }
+  elements.accountButton.disabled = false;
+  if (user) {
+    const name = user.user_metadata?.full_name || user.email || "Signed in";
+    elements.accountStatus.textContent = `Signed in as ${name}`;
+    elements.accountButton.textContent = "Sign out";
+  } else {
+    elements.accountStatus.textContent = "Progress saved in this browser";
+    elements.accountButton.textContent = "Continue with Google";
+  }
+}
+
+async function connectAccount() {
+  if (!supabaseClient) return;
+  elements.accountButton.disabled = true;
+  try {
+    if (accountUser) {
+      const {error} = await supabaseClient.auth.signOut();
+      if (error) throw error;
+      updateAccountUI(null);
+      showNotice("Signed out. Your account progress remains saved in Supabase.");
+      return;
+    }
+    const redirectTo = `${window.location.origin}${window.location.pathname}`;
+    const {error} = await supabaseClient.auth.signInWithOAuth({
+      provider: "google",
+      options: {redirectTo}
+    });
+    if (error) throw error;
+  } catch (error) {
+    showNotice(`Account action failed: ${error.message}`, true);
+  } finally {
+    elements.accountButton.disabled = false;
+  }
+}
+
+async function initializeAccounts() {
+  const config = window.DUTCH_SRS_SUPABASE_CONFIG || {};
+  if (!config.url || !config.anonKey) {
+    updateAccountUI(null);
+    return;
+  }
+  await loadSupabaseLibrary();
+
+  supabaseClient = window.supabase.createClient(config.url, config.anonKey);
+  accountSync = createAccountSync({
+    client: supabaseClient,
+    storage: localStorage,
+    getDeck: () => deck,
+    setDeck: value => { deck = value; },
+    getToday: localDate,
+    getReviewDates,
+    saveDeck,
+    createReviewId: () => crypto.randomUUID()
+  });
+  elements.accountButton.disabled = false;
+
+  const {data, error} = await supabaseClient.auth.getSession();
+  if (error) throw error;
+  updateAccountUI(data.session?.user || null);
+  if (accountUser) {
+    const firstAccountLogin = localStorage.getItem(LS_ACCOUNT_ID) === null;
+    await loadRemoteProgress(accountUser, firstAccountLogin);
+  }
+
+  supabaseClient.auth.onAuthStateChange((_event, session) => {
+    const user = session?.user || null;
+    const changedUser = user?.id !== accountUser?.id;
+    updateAccountUI(user);
+    if (user && changedUser) {
+      window.setTimeout(() => {
+        const shouldMigrateLocal = localStorage.getItem(LS_ACCOUNT_ID) === null;
+        void loadRemoteProgress(user, shouldMigrateLocal).catch(error => {
+          elements.accountStatus.textContent = "Account sync failed; local progress retained";
+          showNotice(`Could not load account progress: ${error.message}`, true);
+        });
+      }, 0);
+    } else if (!user && changedUser) {
+      resetLocalProgress();
+    }
+  });
 }
 
 function setActivePanel(panel) {
@@ -665,11 +843,6 @@ function addCard(event) {
   renderStats();
   renderReview();
   showNotice("Card added.");
-}
-
-function isNederlankiAsset(path, kind) {
-  const extension = kind === "image" ? "(?:png|jpe?g)" : "mp3";
-  return typeof path === "string" && new RegExp(`^assets/nederlanki/[a-zA-Z0-9._-]+\\.${extension}$`).test(path);
 }
 
 function importDeck(file) {
@@ -726,10 +899,24 @@ function exportDeck() {
 
 async function init() {
   deck = await loadDeck();
+  try {
+    publishedCoverage = await loadPublishedCoverage();
+  } catch {
+    showNotice("Published collection totals could not be loaded. The overview is showing only cards saved in this browser.", true);
+  }
   syncCategoryOptions();
   renderOverview();
   renderStats();
   renderReview();
+  elements.accountButton.addEventListener("click", connectAccount);
+  try {
+    await initializeAccounts();
+  } catch (error) {
+    elements.accountStatus.textContent = "Account service unavailable";
+    elements.accountButton.textContent = "Account service unavailable";
+    elements.accountButton.disabled = true;
+    showNotice(`Account sync could not start: ${error.message}`, true);
+  }
 
   [elements.levelFilter, elements.typeFilter, elements.categoryFilter].forEach(filter => {
     filter.addEventListener("change", () => {
