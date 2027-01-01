@@ -1,0 +1,2824 @@
+[
+  {
+    "id": "nederlanki-39eacc169aab",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijvoeglijk naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Ik oefen vandaag het woord ‘___’.",
+    "targetDutch": "triest",
+    "answer": "causing sadness",
+    "options": [
+      "triest",
+      "voorwaarts",
+      "kwade",
+      "zekerheid"
+    ],
+    "exampleSentence": "De trieste film liet het publiek in tranen achter.",
+    "exampleTranslation": "The sad movie left the audience in tears.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "triest",
+    "targetKey": "a2.vocab.nederlanki.39eacc169aab",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795369401.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795369401.mp3",
+    "sourceNoteIds": [
+      "1722795369401"
+    ],
+    "promptKind": "meaning",
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-8f755fa9fd74",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Hij begint altijd te ___ wanneer hij zijn favoriete muziek hoort.",
+    "targetDutch": "trippen",
+    "answer": "intrinsically be fond of",
+    "options": [
+      "trippen",
+      "wat",
+      "liefde",
+      "zwarte"
+    ],
+    "exampleSentence": "Hij begint altijd te trippen wanneer hij zijn favoriete muziek hoort.",
+    "exampleTranslation": "He always starts tripping when he hears his favorite music.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "trippen",
+    "targetKey": "b1.vocab.nederlanki.8f755fa9fd74",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795218253.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795218253.mp3",
+    "sourceNoteIds": [
+      "1722795218253",
+      "1722795218279",
+      "1722795218305"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "De kinderen begonnen vrolijk te trippen toen ze het speelplein zagen.",
+        "translation": "The children started to skip happily when they saw the playground.",
+        "imageUrl": "assets/nederlanki/note-1722795218279.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795218279.mp3",
+        "sourceNoteId": "1722795218279",
+        "meaning": "to walk with little quick steps or skips in an energetic manner"
+      },
+      {
+        "sentence": "Tijdens het concert begon hij te trippen door de sterke effecten van de LSD.",
+        "translation": "During the concert, he started tripping due to the strong effects of the LSD.",
+        "imageUrl": "assets/nederlanki/note-1722795218305.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795218305.mp3",
+        "sourceNoteId": "1722795218305",
+        "meaning": "intransitively hallucinating due to drug use"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "to walk with little quick steps or skips in an energetic manner",
+      "intransitively hallucinating due to drug use"
+    ]
+  },
+  {
+    "id": "nederlanki-13c55171a015",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De zolder lag vol met oude ___ die we al jaren niet meer hadden gezien.",
+    "targetDutch": "troep",
+    "answer": "mess, junk",
+    "options": [
+      "troep",
+      "geen",
+      "tiener",
+      "heden"
+    ],
+    "exampleSentence": "De zolder lag vol met oude troep die we al jaren niet meer hadden gezien.",
+    "exampleTranslation": "The attic was full of old junk that we had not seen for years.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "troep",
+    "targetKey": "a2.vocab.nederlanki.13c55171a015",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795228604.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795228604.mp3",
+    "sourceNoteIds": [
+      "1722795228604",
+      "1722795228631"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Een troep olifanten marcheerde langzaam door de savanne.",
+        "translation": "A troop of elephants marched slowly through the savannah.",
+        "imageUrl": "assets/nederlanki/note-1722795228631.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795228631.mp3",
+        "sourceNoteId": "1722795228631",
+        "meaning": "group of living beings"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "group of living beings"
+    ]
+  },
+  {
+    "id": "nederlanki-807f5146b20e",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Tijdens het kerstdiner ___ mijn ooms altijd op de grote fauteuils alsof het hun troon is.",
+    "targetDutch": "tronen",
+    "answer": "(jokingly) to sit spread out as if on a throne",
+    "options": [
+      "tronen",
+      "vaderen",
+      "iemand",
+      "virus"
+    ],
+    "exampleSentence": "Tijdens het kerstdiner tronen mijn ooms altijd op de grote fauteuils alsof het hun troon is.",
+    "exampleTranslation": "During Christmas dinner, my uncles always lounge in the large armchairs as if they were their thrones.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "tronen",
+    "targetKey": "b1.vocab.nederlanki.807f5146b20e",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795356356.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795356356.mp3",
+    "sourceNoteIds": [
+      "1722795356356",
+      "1722795356373"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Hij probeerde haar te tronen tot het bijwonen van het evenement door haar vaardigheden uitgebreid te prijzen.",
+        "translation": "He tried to urge her to attend the event by extensively praising her skills.",
+        "imageUrl": "assets/nederlanki/note-1722795356373.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795356373.mp3",
+        "sourceNoteId": "1722795356373",
+        "meaning": "to urge someone to do something through flattery"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "to urge someone to do something through flattery"
+    ]
+  },
+  {
+    "id": "nederlanki-2d5a2aedc738",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Ze probeerde haar vriendin te ___ nadat ze het slechte nieuws had gehoord.",
+    "targetDutch": "troosten",
+    "answer": "transitive verb, to give emotional support to someone who is sad or in pain",
+    "options": [
+      "troosten",
+      "nieuws",
+      "beurs",
+      "overkant"
+    ],
+    "exampleSentence": "Ze probeerde haar vriendin te troosten nadat ze het slechte nieuws had gehoord.",
+    "exampleTranslation": "She tried to console her friend after she heard the bad news.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "troosten",
+    "targetKey": "b1.vocab.nederlanki.2d5a2aedc738",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795212056.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795212056.mp3",
+    "sourceNoteIds": [
+      "1722795212056"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-a3fa5da0e97c",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijvoeglijk naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Hij was erg ___ op zijn dochter nadat ze haar diploma had behaald.",
+    "targetDutch": "trots",
+    "answer": "very happy with what one (has achieved)",
+    "options": [
+      "trots",
+      "belangrijke",
+      "opdracht",
+      "broodje"
+    ],
+    "exampleSentence": "Hij was erg trots op zijn dochter nadat ze haar diploma had behaald.",
+    "exampleTranslation": "He was very proud of his daughter after she had received her diploma.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "trots",
+    "targetKey": "b1.vocab.nederlanki.a3fa5da0e97c",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795230728.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795230728.mp3",
+    "sourceNoteIds": [
+      "1722795230728",
+      "1722795230755",
+      "1722795230782",
+      "1722795230804",
+      "1722795230827"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Hij voelde zich trots toen hij zijn diploma ontving.",
+        "translation": "He felt proud when he received his diploma.",
+        "imageUrl": "assets/nederlanki/note-1722795230755.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795230755.mp3",
+        "sourceNoteId": "1722795230755",
+        "meaning": "filled with own greatness or pride"
+      },
+      {
+        "sentence": "Hij sprak op een trots en neerbuigende toon tegen de groep.",
+        "translation": "He spoke to the group in a proud and condescending tone.",
+        "imageUrl": "assets/nederlanki/note-1722795230782.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795230782.mp3",
+        "sourceNoteId": "1722795230782",
+        "meaning": "(Pejorative) conceited, arrogant, haughty, high-handed"
+      },
+      {
+        "sentence": "Trots de regen gingen ze toch wandelen.",
+        "translation": "Despite the rain, they went for a walk.",
+        "imageUrl": "assets/nederlanki/note-1722795230804.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795230804.mp3",
+        "sourceNoteId": "1722795230804",
+        "meaning": "despite"
+      },
+      {
+        "sentence": "Zijn trots op zijn prestaties maakte hem soms onuitstaanbaar.",
+        "translation": "His pride in his achievements sometimes made him unbearable.",
+        "imageUrl": "assets/nederlanki/note-1722795230827.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795230827.mp3",
+        "sourceNoteId": "1722795230827",
+        "meaning": "thinking that one is better than others"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "filled with own greatness or pride",
+      "(Pejorative) conceited, arrogant, haughty, high-handed",
+      "despite",
+      "thinking that one is better than others"
+    ]
+  },
+  {
+    "id": "nederlanki-040c748b7f4d",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Zij hebben besloten om in de lente te ___, omdat ze geloven dat het een nieuw begin symboliseert.",
+    "targetDutch": "trouwen",
+    "answer": "ergative: entering into an official obligation between two people to take care of each other",
+    "options": [
+      "trouwen",
+      "ik",
+      "vlakken",
+      "kofferbak"
+    ],
+    "exampleSentence": "Zij hebben besloten om in de lente te trouwen, omdat ze geloven dat het een nieuw begin symboliseert.",
+    "exampleTranslation": "They have decided to get married in the spring because they believe it symbolizes a new beginning.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "trouwen",
+    "targetKey": "b1.vocab.nederlanki.040c748b7f4d",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795302160.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795302160.mp3",
+    "sourceNoteIds": [
+      "1722795302160",
+      "1722795302179"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Ze besloten na vijf jaar samen te zijn eindelijk te trouwen.",
+        "translation": "They decided to finally get married after being together for five years.",
+        "imageUrl": "assets/nederlanki/note-1722795302179.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795302179.mp3",
+        "sourceNoteId": "1722795302179",
+        "meaning": "transitive to join two people in matrimony"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "transitive to join two people in matrimony"
+    ]
+  },
+  {
+    "id": "nederlanki-b96a11683f75",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "___, ik moet je nog iets belangrijks vertellen voordat je vertrekt.",
+    "targetDutch": "trouwens",
+    "answer": "by the way, in fact, in truth, for sure",
+    "options": [
+      "trouwens",
+      "voetballen",
+      "koninkrijk",
+      "wiskunde"
+    ],
+    "exampleSentence": "Trouwens, ik moet je nog iets belangrijks vertellen voordat je vertrekt.",
+    "exampleTranslation": "By the way, I still need to tell you something important before you leave.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "trouwens",
+    "targetKey": "b1.vocab.nederlanki.b96a11683f75",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795293977.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795293977.mp3",
+    "sourceNoteIds": [
+      "1722795293977"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-fe6b57e537d2",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Hij gebruikte een slimme ___ om de puzzel sneller op te lossen.",
+    "targetDutch": "truc",
+    "answer": "an action to achieve a goal in a clever way",
+    "options": [
+      "truc",
+      "FBI",
+      "taxiën",
+      "grappen"
+    ],
+    "exampleSentence": "Hij gebruikte een slimme truc om de puzzel sneller op te lossen.",
+    "exampleTranslation": "He used a clever trick to solve the puzzle faster.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "truc",
+    "targetKey": "b1.vocab.nederlanki.fe6b57e537d2",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795227431.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795227431.mp3",
+    "sourceNoteIds": [
+      "1722795227431"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-994e8543e569",
+    "level": "B1",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "transport · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De bemanning moest het schip snel ___ voordat de storm begon.",
+    "targetDutch": "tuigen",
+    "answer": "transitive (nautical) to equip a sailing ship with a specific rigging",
+    "options": [
+      "tuigen",
+      "glimlachen",
+      "uiteraard",
+      "hoofdstuk"
+    ],
+    "exampleSentence": "De bemanning moest het schip snel tuigen voordat de storm begon.",
+    "exampleTranslation": "The crew had to rig the ship quickly before the storm began.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "tuigen",
+    "targetKey": "b1.vocab.nederlanki.994e8543e569",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795309576.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795309576.mp3",
+    "sourceNoteIds": [
+      "1722795309576",
+      "1722795309608",
+      "1722795309627",
+      "1722795309658"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "De dichter gebruikte zijn woorden om het wonderbaarlijke schouwspel van de natuur te tuigen.",
+        "translation": "The poet used his words to witness the wondrous spectacle of nature.",
+        "imageUrl": "assets/nederlanki/note-1722795309608.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795309608.mp3",
+        "sourceNoteId": "1722795309608",
+        "meaning": "(poetically) to witness"
+      },
+      {
+        "sentence": "Het paard wordt getraind om te tuigen zodat het kan helpen op de boerderij.",
+        "translation": "The horse is being trained to be harnessed so that it can help on the farm.",
+        "imageUrl": "assets/nederlanki/note-1722795309627.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795309627.mp3",
+        "sourceNoteId": "1722795309627",
+        "meaning": "intransitive (animal husbandry) to be suitable for work in a harness of a horse"
+      },
+      {
+        "sentence": "De boer moest het paard tuigen voordat hij het veld kon ploegen.",
+        "translation": "The farmer had to harness the horse before he could plow the field.",
+        "imageUrl": "assets/nederlanki/note-1722795309658.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795309658.mp3",
+        "sourceNoteId": "1722795309658",
+        "meaning": "transitive (animal husbandry) to harness an animal in a harness"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "medium",
+    "additionalMeanings": [
+      "(poetically) to witness",
+      "intransitive (animal husbandry) to be suitable for work in a harness of a horse",
+      "transitive (animal husbandry) to harness an animal in a harness"
+    ]
+  },
+  {
+    "id": "nederlanki-ee03fb050595",
+    "level": "A2",
+    "type": "vocab",
+    "category": "healthcare",
+    "topic": "healthcare · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De arts legde uit dat de aard van de ___ bepalend is voor de behandelmethode.",
+    "targetDutch": "tumor",
+    "answer": "(medical) a tumor",
+    "options": [
+      "tumor",
+      "hoogste",
+      "vertellen",
+      "kilometer"
+    ],
+    "exampleSentence": "De arts legde uit dat de aard van de tumor bepalend is voor de behandelmethode.",
+    "exampleTranslation": "The doctor explained that the nature of the tumor determines the treatment method.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "tumor",
+    "targetKey": "a2.vocab.nederlanki.ee03fb050595",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795373723.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795373723.mp3",
+    "sourceNoteIds": [
+      "1722795373723"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "medium"
+  },
+  {
+    "id": "nederlanki-33e00ed44222",
+    "level": "B1",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "transport · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Tijdens de spitsuren is het vaak sneller om te ___ in plaats van de drukke straten te nemen.",
+    "targetDutch": "tunnelen",
+    "answer": "intransitive (traffic) to make use of a tunnel",
+    "options": [
+      "tunnelen",
+      "bijzonders",
+      "Pentagon",
+      "daaraan"
+    ],
+    "exampleSentence": "Tijdens de spitsuren is het vaak sneller om te tunnelen in plaats van de drukke straten te nemen.",
+    "exampleTranslation": "During rush hours, it is often faster to use the tunnel instead of taking the busy streets.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "tunnelen",
+    "targetKey": "b1.vocab.nederlanki.33e00ed44222",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795262010.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795262010.mp3",
+    "sourceNoteIds": [
+      "1722795262010",
+      "1722795262027",
+      "1722795262059"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Tijdens de wedstrijd wist de aanvaller zijn tegenstander te tunnelen en een doelpunt te maken.",
+        "translation": "During the match, the forward managed to tunnel his opponent and score a goal.",
+        "imageUrl": "assets/nederlanki/note-1722795262027.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795262027.mp3",
+        "sourceNoteId": "1722795262027",
+        "meaning": "Transitive (figurative) (sports) (soccer) to play the ball between the legs of an opponent"
+      },
+      {
+        "sentence": "In de kwantummechanica kunnen elektronen tunnelen door een barrière die ze volgens klassieke fysica niet zouden kunnen passeren.",
+        "translation": "In quantum mechanics, electrons can tunnel through a barrier that they would not be able to cross according to classical physics.",
+        "imageUrl": "assets/nederlanki/note-1722795262059.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795262059.mp3",
+        "sourceNoteId": "1722795262059",
+        "meaning": "intransitive (physics) (of particles in quantum mechanics) to move past a potential barrier despite having insufficient energy"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "medium",
+    "additionalMeanings": [
+      "Transitive (figurative) (sports) (soccer) to play the ball between the legs of an opponent",
+      "intransitive (physics) (of particles in quantum mechanics) to move past a potential barrier despite having insufficient energy"
+    ]
+  },
+  {
+    "id": "nederlanki-31f6410360d7",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De ___ voerde een perfecte oefening uit op de rekstok.",
+    "targetDutch": "turner",
+    "answer": "someone who practices the sport of gymnastics",
+    "options": [
+      "turner",
+      "wiskunde",
+      "macht",
+      "admiraal"
+    ],
+    "exampleSentence": "De turner voerde een perfecte oefening uit op de rekstok.",
+    "exampleTranslation": "The gymnast performed a perfect routine on the horizontal bar.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "turner",
+    "targetKey": "b1.vocab.nederlanki.31f6410360d7",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795302659.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795302659.mp3",
+    "sourceNoteIds": [
+      "1722795302659"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-bf3a26c04bc6",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Voorzetsel",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De kat liep ___ de stoelen door om een muis te vangen.",
+    "targetDutch": "tussen",
+    "answer": "between with something on at least two sides the child stands between her parents",
+    "options": [
+      "tussen",
+      "bruine",
+      "procedure",
+      "diepe"
+    ],
+    "exampleSentence": "De kat liep tussen de stoelen door om een muis te vangen.",
+    "exampleTranslation": "The cat walked between the chairs to catch a mouse.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "tussen",
+    "targetKey": "b1.vocab.nederlanki.bf3a26c04bc6",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795229331.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795229331.mp3",
+    "sourceNoteIds": [
+      "1722795229331",
+      "1722795229356",
+      "1722795229380",
+      "1722795229406",
+      "1722795229430",
+      "1722795229455"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "De temperatuur ligt tussen 15 en 20 graden Celsius vandaag.",
+        "translation": "The temperature is between 15 and 20 degrees Celsius today.",
+        "imageUrl": "assets/nederlanki/note-1722795229356.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795229356.mp3",
+        "sourceNoteId": "1722795229356",
+        "meaning": "above the first-mentioned value, but below the larger last-mentioned one"
+      },
+      {
+        "sentence": "Tussen 3 uur en 5 uur zullen we een vergadering hebben.",
+        "translation": "Between 3 o\"clock and 5 o\"clock we will have a meeting.",
+        "imageUrl": "assets/nederlanki/note-1722795229380.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795229380.mp3",
+        "sourceNoteId": "1722795229380",
+        "meaning": "after the first-mentioned time/event, but before the later last-mentioned one"
+      },
+      {
+        "sentence": "De temperatuur ligt tussen 15 en 20 graden Celsius.",
+        "translation": "The temperature is between 15 and 20 degrees Celsius.",
+        "imageUrl": "assets/nederlanki/note-1722795229406.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795229406.mp3",
+        "sourceNoteId": "1722795229406",
+        "meaning": "at least the first mentioned value, but at most the larger last mentioned"
+      },
+      {
+        "sentence": "Hij schoof de stoel tussen de tafel en de muur.",
+        "translation": "He moved the chair between the table and the wall.",
+        "imageUrl": "assets/nederlanki/note-1722795229430.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795229430.mp3",
+        "sourceNoteId": "1722795229430",
+        "meaning": "adverbial part of a separable verb"
+      },
+      {
+        "sentence": "Hij voelde zich gevangen tussen twee keuzes en wist niet welke beslissing hij moest nemen.",
+        "translation": "He felt caught between two choices and did not know which decision to make.",
+        "imageUrl": "assets/nederlanki/note-1722795229455.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795229455.mp3",
+        "sourceNoteId": "1722795229455",
+        "meaning": "prepositional part of a pronominal adverb"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "above the first-mentioned value, but below the larger last-mentioned one",
+      "after the first-mentioned time/event, but before the later last-mentioned one",
+      "at least the first mentioned value, but at most the larger last mentioned",
+      "adverbial part of a separable verb",
+      "prepositional part of a pronominal adverb"
+    ]
+  },
+  {
+    "id": "nederlanki-3596d4629cbe",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Tussenwerpsel",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "___ ga ik mee naar de film, samen wordt het leuker!",
+    "targetDutch": "tuurlijk",
+    "answer": "(informal) shortened form of \"natuurlijk\"; denotes an obviousness or something taken for granted",
+    "options": [
+      "tuurlijk",
+      "ophangen",
+      "bureau",
+      "professor"
+    ],
+    "exampleSentence": "Tuurlijk ga ik mee naar de film, samen wordt het leuker!",
+    "exampleTranslation": "Of course I will join you for the movie, together it will be more fun!",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "tuurlijk",
+    "targetKey": "b1.vocab.nederlanki.3596d4629cbe",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795281828.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795281828.mp3",
+    "sourceNoteIds": [
+      "1722795281828"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-a46e5d2bbe2d",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "We keken gisteren een spannende film op de ___.",
+    "targetDutch": "tv",
+    "answer": "(initialism), (abbreviation) the abbreviation for television",
+    "options": [
+      "tv",
+      "daarbij",
+      "romantisch",
+      "edelachtbare"
+    ],
+    "exampleSentence": "We keken gisteren een spannende film op de tv.",
+    "exampleTranslation": "We watched an exciting movie on the TV yesterday.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "tv",
+    "targetKey": "b1.vocab.nederlanki.a46e5d2bbe2d",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795353376.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795353376.mp3",
+    "sourceNoteIds": [
+      "1722795353376",
+      "1722795353406",
+      "1722795353423",
+      "1722795353456"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Elke avond kijk ik naar mijn favoriete series op de tv.",
+        "translation": "Every evening, I watch my favorite series on the TV.",
+        "imageUrl": "assets/nederlanki/note-1722795353406.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795353406.mp3",
+        "sourceNoteId": "1722795353406",
+        "meaning": "(technology) an electrical device to receive moving images and sound"
+      },
+      {
+        "sentence": "Gisteravond hebben we een spannend tv-programma over de geschiedenis van oude beschavingen gekeken.",
+        "translation": "Last night, we watched an exciting TV program about the history of ancient civilizations.",
+        "imageUrl": "assets/nederlanki/note-1722795353423.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795353423.mp3",
+        "sourceNoteId": "1722795353423",
+        "meaning": "a program that is shown on this device"
+      },
+      {
+        "sentence": "Veel mensen volgen het nieuws dagelijks via de tv.",
+        "translation": "Many people follow the news daily through the TV.",
+        "imageUrl": "assets/nederlanki/note-1722795353456.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795353456.mp3",
+        "sourceNoteId": "1722795353456",
+        "meaning": "the communication medium"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "(technology) an electrical device to receive moving images and sound",
+      "a program that is shown on this device",
+      "the communication medium"
+    ]
+  },
+  {
+    "id": "nederlanki-5373cf1e30e5",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Hoofdtelwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Op mijn twaalfde verjaardag ontving ik ___ boeken.",
+    "targetDutch": "twaalf",
+    "answer": "\"12\", the number between eleven and thirteen, twice six or three times four",
+    "options": [
+      "twaalf",
+      "misselijk",
+      "balans",
+      "onderzijde"
+    ],
+    "exampleSentence": "Op mijn twaalfde verjaardag ontving ik twaalf boeken.",
+    "exampleTranslation": "On my twelfth birthday, I received twelve books.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "twaalf",
+    "targetKey": "b1.vocab.nederlanki.5373cf1e30e5",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795319583.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795319583.mp3",
+    "sourceNoteIds": [
+      "1722795319583",
+      "1722795319601"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "In de wedstrijd was de twaalf de positie die zij behaalde.",
+        "translation": "In the competition, twelve was the position she achieved.",
+        "imageUrl": "assets/nederlanki/note-1722795319601.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795319601.mp3",
+        "sourceNoteId": "1722795319601",
+        "meaning": "that which is denoted with 12 in a (ranking) order"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "that which is denoted with 12 in a (ranking) order"
+    ]
+  },
+  {
+    "id": "nederlanki-7501757e7abe",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Rangtelwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Hij werd ___ in de race, net achter de kampioen.",
+    "targetDutch": "tweede",
+    "answer": "number two in a row",
+    "options": [
+      "tweede",
+      "kerstfeest",
+      "wateren",
+      "liefje"
+    ],
+    "exampleSentence": "Hij werd tweede in de race, net achter de kampioen.",
+    "exampleTranslation": "He came in second in the race, just behind the champion.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "tweede",
+    "targetKey": "a2.vocab.nederlanki.7501757e7abe",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795270481.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795270481.mp3",
+    "sourceNoteIds": [
+      "1722795270481"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-6a6c279e5f33",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Bij de echo ontdekten zij tot hun grote verrassing dat ze een ___ verwachtten.",
+    "targetDutch": "tweeling",
+    "answer": "two beings who are developed together simultaneously in one womb",
+    "options": [
+      "tweeling",
+      "mislukken",
+      "bagage",
+      "onderweg"
+    ],
+    "exampleSentence": "Bij de echo ontdekten zij tot hun grote verrassing dat ze een tweeling verwachtten.",
+    "exampleTranslation": "During the ultrasound, they discovered to their great surprise that they were expecting twins.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "tweeling",
+    "targetKey": "b1.vocab.nederlanki.6a6c279e5f33",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795353756.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795353756.mp3",
+    "sourceNoteIds": [
+      "1722795353756"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-51d198390745",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "We hebben afgesproken om om half ___ te lunchen.",
+    "targetDutch": "tweeën",
+    "answer": "dative of two: in time indications after prepositions",
+    "options": [
+      "tweeën",
+      "tegemoet",
+      "groeten",
+      "vallei"
+    ],
+    "exampleSentence": "We hebben afgesproken om om half tweeën te lunchen.",
+    "exampleTranslation": "We agreed to have lunch at half past two.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "tweeën",
+    "targetKey": "b1.vocab.nederlanki.51d198390745",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795302707.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795302707.mp3",
+    "sourceNoteIds": [
+      "1722795302707"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-321aece83969",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Hij bleef ___ tussen het kopen van een nieuw huis of het renoveren van het oude.",
+    "targetDutch": "twijfelen",
+    "answer": "intransitive ~ between: to be undecided or to waver between two thoughts",
+    "options": [
+      "twijfelen",
+      "bewegen",
+      "paard",
+      "commissie"
+    ],
+    "exampleSentence": "Hij bleef twijfelen tussen het kopen van een nieuw huis of het renoveren van het oude.",
+    "exampleTranslation": "He kept wavering between buying a new house or renovating the old one.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "twijfelen",
+    "targetKey": "b1.vocab.nederlanki.321aece83969",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795331903.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795331903.mp3",
+    "sourceNoteIds": [
+      "1722795331903",
+      "1722795331931",
+      "1722795331950"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Ik twijfel aan de betrouwbaarheid van deze bron.",
+        "translation": "I doubt the reliability of this source.",
+        "imageUrl": "assets/nederlanki/note-1722795331931.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795331931.mp3",
+        "sourceNoteId": "1722795331931",
+        "meaning": "intransitive ~ to: to suspect that something is not true"
+      },
+      {
+        "sentence": "Hij stond voor de boekenkast te twijfelen welk boek hij zou kiezen.",
+        "translation": "He stood in front of the bookshelf, hesitating over which book to choose.",
+        "imageUrl": "assets/nederlanki/note-1722795331950.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795331950.mp3",
+        "sourceNoteId": "1722795331950",
+        "meaning": "unable to make a choice"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "intransitive ~ to: to suspect that something is not true",
+      "unable to make a choice"
+    ]
+  },
+  {
+    "id": "nederlanki-b89da7340a50",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Ik oefen vandaag het woord ‘___’.",
+    "targetDutch": "twintig",
+    "answer": "that which is indicated with 20 in an (rank) order",
+    "options": [
+      "twintig",
+      "massa",
+      "ai",
+      "niemand"
+    ],
+    "exampleSentence": "De twintigste leerling in de rij kreeg een prijs voor zijn geduld.",
+    "exampleTranslation": "The twentieth student in the line received a prize for his patience.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "twintig",
+    "targetKey": "b1.vocab.nederlanki.b89da7340a50",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795214034.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795214034.mp3",
+    "sourceNoteIds": [
+      "1722795214034"
+    ],
+    "promptKind": "meaning",
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-23f91cabb981",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Hij moest snel ___ om het verslag op tijd af te krijgen.",
+    "targetDutch": "typen",
+    "answer": "to enter data using a keyboard",
+    "options": [
+      "typen",
+      "sterke",
+      "gespan",
+      "tragedie"
+    ],
+    "exampleSentence": "Hij moest snel typen om het verslag op tijd af te krijgen.",
+    "exampleTranslation": "He had to type quickly to finish the report on time.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "typen",
+    "targetKey": "a2.vocab.nederlanki.23f91cabb981",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795366478.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795366478.mp3",
+    "sourceNoteIds": [
+      "1722795366478"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-4aecd0315aa7",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijvoeglijk naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Het is ___ voor Jan om ineens zonder reden te vertrekken.",
+    "targetDutch": "typisch",
+    "answer": "strange, peculiar",
+    "options": [
+      "typisch",
+      "delict",
+      "schelen",
+      "eng"
+    ],
+    "exampleSentence": "Het is typisch voor Jan om ineens zonder reden te vertrekken.",
+    "exampleTranslation": "It is peculiar for Jan to leave suddenly without any reason.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "typisch",
+    "targetKey": "a2.vocab.nederlanki.4aecd0315aa7",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795229629.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795229629.mp3",
+    "sourceNoteIds": [
+      "1722795229629",
+      "1722795229656"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Het is typisch voor deze regio om veel windmolens te zien.",
+        "translation": "It is characteristic of this region to see many windmills.",
+        "imageUrl": "assets/nederlanki/note-1722795229656.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795229656.mp3",
+        "sourceNoteId": "1722795229656",
+        "meaning": "characteristic"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "characteristic"
+    ]
+  },
+  {
+    "id": "nederlanki-dfce950c7f34",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De beklimming van de berg was een echte ___ voor de hele groep.",
+    "targetDutch": "uitdaging",
+    "answer": "task that is difficult to accomplish",
+    "options": [
+      "uitdaging",
+      "zoeken",
+      "Miami",
+      "anti"
+    ],
+    "exampleSentence": "De beklimming van de berg was een echte uitdaging voor de hele groep.",
+    "exampleTranslation": "The climb of the mountain was a real challenge for the whole group.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "uitdaging",
+    "targetKey": "b1.vocab.nederlanki.dfce950c7f34",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795289358.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795289358.mp3",
+    "sourceNoteIds": [
+      "1722795289358",
+      "1722795289384"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Het vinden van oplossingen voor klimaatverandering is een enorme uitdaging voor wetenschappers wereldwijd.",
+        "translation": "Finding solutions for climate change is a huge challenge for scientists worldwide.",
+        "imageUrl": "assets/nederlanki/note-1722795289384.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795289384.mp3",
+        "sourceNoteId": "1722795289384",
+        "meaning": "an act aimed at eliciting a (specific) reaction"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "an act aimed at eliciting a (specific) reaction"
+    ]
+  },
+  {
+    "id": "nederlanki-26334f64edbb",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijvoeglijk naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "___ besloot ze om haar dromen na te jagen en naar het buitenland te verhuizen.",
+    "targetDutch": "uiteindelijk",
+    "answer": "final, not intermittent but coming at the end",
+    "options": [
+      "uiteindelijk",
+      "uniek",
+      "huwelijksreis",
+      "Victor"
+    ],
+    "exampleSentence": "Uiteindelijk besloot ze om haar dromen na te jagen en naar het buitenland te verhuizen.",
+    "exampleTranslation": "Ultimately, she decided to pursue her dreams and move abroad.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "uiteindelijk",
+    "targetKey": "b1.vocab.nederlanki.26334f64edbb",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795286579.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795286579.mp3",
+    "sourceNoteIds": [
+      "1722795286579",
+      "1722795286602"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Uiteindelijk vonden ze na uren zoeken de vermiste hond.",
+        "translation": "Eventually, after hours of searching, they found the missing dog.",
+        "imageUrl": "assets/nederlanki/note-1722795286602.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795286602.mp3",
+        "sourceNoteId": "1722795286602",
+        "meaning": "after a long time"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "after a long time"
+    ]
+  },
+  {
+    "id": "nederlanki-9f20d6a1d375",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Hij moet zich echt ___ over zijn vrees, anders blijft hij er alleen mee zitten.",
+    "targetDutch": "uiten",
+    "answer": "self-reflexive form - to express feelings",
+    "options": [
+      "uiten",
+      "stout",
+      "gezelschap",
+      "tuurlijk"
+    ],
+    "exampleSentence": "Hij moet zich echt uiten over zijn vrees, anders blijft hij er alleen mee zitten.",
+    "exampleTranslation": "He really needs to express his fears, otherwise he will be left to deal with them alone.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "uiten",
+    "targetKey": "b1.vocab.nederlanki.9f20d6a1d375",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795352000.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795352000.mp3",
+    "sourceNoteIds": [
+      "1722795352000",
+      "1722795352034"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Hij wilde zijn mening duidelijk uiten tijdens de vergadering.",
+        "translation": "He wanted to clearly express his opinion during the meeting.",
+        "imageUrl": "assets/nederlanki/note-1722795352034.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795352034.mp3",
+        "sourceNoteId": "1722795352034",
+        "meaning": "transitive to say"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "transitive to say"
+    ]
+  },
+  {
+    "id": "nederlanki-232a6c963900",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "___ waren ze te laat, aangezien het verkeer altijd druk is tijdens de spits.",
+    "targetDutch": "uiteraard",
+    "answer": "arising naturally from the nature of things",
+    "options": [
+      "uiteraard",
+      "ontbreken",
+      "bouwen",
+      "politiek"
+    ],
+    "exampleSentence": "Uiteraard waren ze te laat, aangezien het verkeer altijd druk is tijdens de spits.",
+    "exampleTranslation": "Naturally, they were late, since traffic is always busy during rush hour.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "uiteraard",
+    "targetKey": "b1.vocab.nederlanki.232a6c963900",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795342356.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795342356.mp3",
+    "sourceNoteIds": [
+      "1722795342356"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-d0ae021e7544",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Ik oefen vandaag het woord ‘___’.",
+    "targetDutch": "uiterlijk",
+    "answer": "how something or someone looks from the outside",
+    "options": [
+      "uiterlijk",
+      "bieden",
+      "parkeerplaats",
+      "cool"
+    ],
+    "exampleSentence": "Haar uiterlijke verschijning was elegant en verzorgd, wat veel bewondering opriep.",
+    "exampleTranslation": "Her outward appearance was elegant and well-groomed, which garnered much admiration.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "uiterlijk",
+    "targetKey": "b1.vocab.nederlanki.d0ae021e7544",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795237754.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795237754.mp3",
+    "sourceNoteIds": [
+      "1722795237754",
+      "1722795237778",
+      "1722795237803",
+      "1722795237829"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Het uiterlijk van het gebouw is indrukwekkend, met zijn kleurrijke gevel en moderne architectuur.",
+        "translation": "The exterior of the building is impressive, with its colorful facade and modern architecture.",
+        "imageUrl": "assets/nederlanki/note-1722795237778.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795237778.mp3",
+        "sourceNoteId": "1722795237778",
+        "meaning": "relating to the exterior or appearance of something or someone"
+      },
+      {
+        "sentence": "De uiterlijk inleverdatum voor het rapport is vrijdag aan het einde van de dag.",
+        "translation": "The final acceptable submission date for the report is Friday by the end of the day.",
+        "imageUrl": "assets/nederlanki/note-1722795237803.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795237803.mp3",
+        "sourceNoteId": "1722795237803",
+        "meaning": "the latest acceptable date or time"
+      },
+      {
+        "sentence": "Je moet je huiswerk uiterlijk om 9 uur inleveren.",
+        "translation": "You must submit your homework by 9 o'clock at the latest.",
+        "imageUrl": "assets/nederlanki/note-1722795237829.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795237829.mp3",
+        "sourceNoteId": "1722795237829",
+        "meaning": "the latest acceptable time or deadline"
+      }
+    ],
+    "promptKind": "meaning",
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "relating to the exterior or appearance of something or someone",
+      "the latest acceptable date or time",
+      "the latest acceptable time or deadline"
+    ]
+  },
+  {
+    "id": "nederlanki-5e8eaab21beb",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijvoeglijk naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Hij bereikte het ___ punt van de berg na een lange wandeling.",
+    "targetDutch": "uiterste",
+    "answer": "inflected form of the positive degree of utmost",
+    "options": [
+      "uiterste",
+      "cadeau",
+      "proosten",
+      "discussie"
+    ],
+    "exampleSentence": "Hij bereikte het uiterste punt van de berg na een lange wandeling.",
+    "exampleTranslation": "He reached the utmost point of the mountain after a long hike.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "uiterste",
+    "targetKey": "b1.vocab.nederlanki.5e8eaab21beb",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795212753.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795212753.mp3",
+    "sourceNoteIds": [
+      "1722795212753",
+      "1722795212781"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Het uiterste puntje van Peninsular Holland is een populaire bestemming voor toeristen.",
+        "translation": "The furthest point of the Dutch Peninsula is a popular destination for tourists.",
+        "imageUrl": "assets/nederlanki/note-1722795212781.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795212781.mp3",
+        "sourceNoteId": "1722795212781",
+        "meaning": "that which goes the furthest"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "that which goes the furthest"
+    ]
+  },
+  {
+    "id": "nederlanki-13051828a177",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De kaars zal binnenkort ___, dus laten we een nieuwe aansteken.",
+    "targetDutch": "uitgaan",
+    "answer": "ergative to stop burning",
+    "options": [
+      "uitgaan",
+      "biertje",
+      "paspoort",
+      "cowboy"
+    ],
+    "exampleSentence": "De kaars zal binnenkort uitgaan, dus laten we een nieuwe aansteken.",
+    "exampleTranslation": "The candle will go out soon, so let's light a new one.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "uitgaan",
+    "targetKey": "b1.vocab.nederlanki.13051828a177",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795313901.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795313901.mp3",
+    "sourceNoteIds": [
+      "1722795313901",
+      "1722795313934",
+      "1722795313953",
+      "1722795313982",
+      "1722795314007",
+      "1722795314028",
+      "1722795314057",
+      "1722795314075",
+      "1722795314111"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Na een lange dag op school kan ik eindelijk uitgaan en mijn vrienden ontmoeten.",
+        "translation": "After a long day at school, I can finally leave and meet my friends.",
+        "imageUrl": "assets/nederlanki/note-1722795313934.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795313934.mp3",
+        "sourceNoteId": "1722795313934",
+        "meaning": "ergative being done with school and being allowed to leave"
+      },
+      {
+        "sentence": "Wij gaan vanavond uitgaan naar een nieuwe club in de stad.",
+        "translation": "We are going out tonight to a new club in the city.",
+        "imageUrl": "assets/nederlanki/note-1722795313953.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795313953.mp3",
+        "sourceNoteId": "1722795313953",
+        "meaning": "to go to the bar, disco, or restaurant"
+      },
+      {
+        "sentence": "Op zaterdagavond gaan ze meestal uit naar de stad om te dansen.",
+        "translation": "On Saturday night, they usually go out to the city to dance.",
+        "imageUrl": "assets/nederlanki/note-1722795313982.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795313982.mp3",
+        "sourceNoteId": "1722795313982",
+        "meaning": "ergative verb meaning to go outside"
+      },
+      {
+        "sentence": "Bij het plannen van hun reis, gingen ze ervan uit dat alle musea open zouden zijn.",
+        "translation": "When planning their trip, they took it as a starting point that all museums would be open.",
+        "imageUrl": "assets/nederlanki/note-1722795314007.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795314007.mp3",
+        "sourceNoteId": "1722795314007",
+        "meaning": "ergative ~ from: to take as the starting point of an argument"
+      },
+      {
+        "sentence": "Het idee voor het nieuwe project ging uit van een oude traditie.",
+        "translation": "The idea for the new project originated from an old tradition.",
+        "imageUrl": "assets/nederlanki/note-1722795314028.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795314028.mp3",
+        "sourceNoteId": "1722795314028",
+        "meaning": "ergative ~ from: to find its origin"
+      },
+      {
+        "sentence": "Tijdens het uitgaan met vrienden, vergat hij even zijn zorgen en diende het plezier als focus van zijn gedachten.",
+        "translation": "While going out with friends, he momentarily forgot his worries and the fun served as the focus of his thoughts.",
+        "imageUrl": "assets/nederlanki/note-1722795314057.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795314057.mp3",
+        "sourceNoteId": "1722795314057",
+        "meaning": "ergative ~ to serve as a focus of thoughts"
+      },
+      {
+        "sentence": "We moeten ervan uitgaan dat iedereen op de hoogte is van de nieuwe regels.",
+        "translation": "We must assume that everyone is aware of the new rules.",
+        "imageUrl": "assets/nederlanki/note-1722795314075.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795314075.mp3",
+        "sourceNoteId": "1722795314075",
+        "meaning": "to assume that something is true"
+      },
+      {
+        "sentence": "Na een lange discussie besloten ze om uit te gaan met elkaar.",
+        "translation": "After a long discussion, they decided to break up with each other.",
+        "imageUrl": "assets/nederlanki/note-1722795314111.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795314111.mp3",
+        "sourceNoteId": "1722795314111",
+        "meaning": "to break up with: the ending of a romantic relationship"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "ergative being done with school and being allowed to leave",
+      "to go to the bar, disco, or restaurant",
+      "ergative verb meaning to go outside",
+      "ergative ~ from: to take as the starting point of an argument",
+      "ergative ~ from: to find its origin",
+      "ergative ~ to serve as a focus of thoughts",
+      "to assume that something is true",
+      "to break up with: the ending of a romantic relationship"
+    ]
+  },
+  {
+    "id": "nederlanki-fa373d4462d9",
+    "level": "B1",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "transport · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Zorg ervoor dat de ___ vrij is in geval van nood.",
+    "targetDutch": "uitgang",
+    "answer": "a route by which one can leave a space",
+    "options": [
+      "uitgang",
+      "banken",
+      "ongelofelijk",
+      "boekje"
+    ],
+    "exampleSentence": "Zorg ervoor dat de uitgang vrij is in geval van nood.",
+    "exampleTranslation": "Make sure the exit is clear in case of an emergency.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "uitgang",
+    "targetKey": "b1.vocab.nederlanki.fa373d4462d9",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795320525.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795320525.mp3",
+    "sourceNoteIds": [
+      "1722795320525",
+      "1722795320557",
+      "1722795320579"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "In het Nederlandse woord 'lopende' is 'ende' de uitgang die aangeeft dat het om een tegenwoordige tijd meervoud gaat.",
+        "translation": "In the Dutch word 'lopende','ende' is the suffix indicating that it is the present tense plural form.",
+        "imageUrl": "assets/nederlanki/note-1722795320557.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795320557.mp3",
+        "sourceNoteId": "1722795320557",
+        "meaning": "(linguistics) the number of letters following the stem of a word as an inflectional or conjugational element"
+      },
+      {
+        "sentence": "De uitgang van de versterker zorgt ervoor dat het geluid naar de luidsprekers wordt gestuurd.",
+        "translation": "The output of the amplifier ensures that the sound is sent to the speakers.",
+        "imageUrl": "assets/nederlanki/note-1722795320579.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795320579.mp3",
+        "sourceNoteId": "1722795320579",
+        "meaning": "(technology) connection of an electrical device where a signal is led out"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "medium",
+    "additionalMeanings": [
+      "(linguistics) the number of letters following the stem of a word as an inflectional or conjugational element",
+      "(technology) connection of an electrical device where a signal is led out"
+    ]
+  },
+  {
+    "id": "nederlanki-728298e575a6",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Bij de bakker kun je zelf een taart ___ voor het speciale evenement.",
+    "targetDutch": "uitkiezen",
+    "answer": "transitive: to select one or more from a number of options",
+    "options": [
+      "uitkiezen",
+      "tuigen",
+      "hof",
+      "verrotten"
+    ],
+    "exampleSentence": "Bij de bakker kun je zelf een taart uitkiezen voor het speciale evenement.",
+    "exampleTranslation": "At the bakery, you can choose a cake for the special event.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "uitkiezen",
+    "targetKey": "b1.vocab.nederlanki.728298e575a6",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795289801.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795289801.mp3",
+    "sourceNoteIds": [
+      "1722795289801"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-916860b303d6",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Wanneer je de straat oversteekt, moet je altijd goed ___ voor auto\"s.",
+    "targetDutch": "uitkijken",
+    "answer": "to be cautiously attentive",
+    "options": [
+      "uitkijken",
+      "cool",
+      "rijten",
+      "dumpen"
+    ],
+    "exampleSentence": "Wanneer je de straat oversteekt, moet je altijd goed uitkijken voor auto\"s.",
+    "exampleTranslation": "When you cross the street, you must always be cautious of cars.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "uitkijken",
+    "targetKey": "b1.vocab.nederlanki.916860b303d6",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795236282.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795236282.mp3",
+    "sourceNoteIds": [
+      "1722795236282",
+      "1722795236308",
+      "1722795236329"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Ik kan niet wachten tot de vakantie; ik kijk er echt naar uit!",
+        "translation": "I can’t wait for the holiday; I’m really looking forward to it!",
+        "imageUrl": "assets/nederlanki/note-1722795236308.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795236308.mp3",
+        "sourceNoteId": "1722795236308",
+        "meaning": "to look forward to something with anticipation"
+      },
+      {
+        "sentence": "Vanaf het balkon kunnen we uitkijken op de prachtige stad en de omliggende heuvels.",
+        "translation": "From the balcony, we can look out on the beautiful city and the surrounding hills.",
+        "imageUrl": "assets/nederlanki/note-1722795236329.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795236329.mp3",
+        "sourceNoteId": "1722795236329",
+        "meaning": "to look out on / to provide a view on"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "to look forward to something with anticipation",
+      "to look out on / to provide a view on"
+    ]
+  },
+  {
+    "id": "nederlanki-34fed023cc60",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Ik oefen vandaag het woord ‘___’.",
+    "targetDutch": "uitkomen",
+    "answer": "to emerge or come out",
+    "options": [
+      "uitkomen",
+      "kaar",
+      "waardeloos",
+      "leiding"
+    ],
+    "exampleSentence": "De bloemen beginnen in het voorjaar uit te komen.",
+    "exampleTranslation": "The flowers are starting to emerge in the spring.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "uitkomen",
+    "targetKey": "b1.vocab.nederlanki.34fed023cc60",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795259709.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795259709.mp3",
+    "sourceNoteIds": [
+      "1722795259709",
+      "1722795259728",
+      "1722795259760",
+      "1722795259779",
+      "1722795259808",
+      "1722795259829",
+      "1722795259861"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Het nieuwste nummer van het tijdschrift zal volgende week uitkomen.",
+        "translation": "The latest issue of the magazine will be published next week.",
+        "imageUrl": "assets/nederlanki/note-1722795259728.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795259728.mp3",
+        "sourceNoteId": "1722795259728",
+        "meaning": "to be published or come out (for example, of magazines)"
+      },
+      {
+        "sentence": "In de lente zie je de knoppen van de bomen uitkomen en veranderen in bladeren.",
+        "translation": "In the spring, you see the buds of the trees emerge and turn into leaves.",
+        "imageUrl": "assets/nederlanki/note-1722795259760.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795259760.mp3",
+        "sourceNoteId": "1722795259760",
+        "meaning": "ergative to emerge, sprout (for example, from plant buds)"
+      },
+      {
+        "sentence": "De kuikens beginnen na drie weken uit hun eitjes uit te komen.",
+        "translation": "The chicks begin to hatch from their eggs after three weeks.",
+        "imageUrl": "assets/nederlanki/note-1722795259779.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795259779.mp3",
+        "sourceNoteId": "1722795259779",
+        "meaning": "ergative (with eggs) to open, to be broken open by the young"
+      },
+      {
+        "sentence": "Het is moeilijk om elke maand uit te komen met een laag inkomen.",
+        "translation": "It is difficult to make ends meet every month with a low income.",
+        "imageUrl": "assets/nederlanki/note-1722795259808.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795259808.mp3",
+        "sourceNoteId": "1722795259808",
+        "meaning": "to make ends meet"
+      },
+      {
+        "sentence": "Het boek zal volgende maand uitkomen.",
+        "translation": "The book will come out next month.",
+        "imageUrl": "assets/nederlanki/note-1722795259829.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795259829.mp3",
+        "sourceNoteId": "1722795259829",
+        "meaning": "to come out or to emerge in a convenient or suitable manner"
+      },
+      {
+        "sentence": "Zij wil graag uitkomen voor het nationale volleybalteam.",
+        "translation": "She wants to participate for the national volleyball team.",
+        "imageUrl": "assets/nederlanki/note-1722795259861.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795259861.mp3",
+        "sourceNoteId": "1722795259861",
+        "meaning": "to participate in something"
+      }
+    ],
+    "promptKind": "meaning",
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "to be published or come out (for example, of magazines)",
+      "ergative to emerge, sprout (for example, from plant buds)",
+      "ergative (with eggs) to open, to be broken open by the young",
+      "to make ends meet",
+      "to come out or to emerge in a convenient or suitable manner",
+      "to participate in something"
+    ]
+  },
+  {
+    "id": "nederlanki-2a1c699da38b",
+    "level": "B1",
+    "type": "vocab",
+    "category": "social",
+    "topic": "social · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Ik oefen vandaag het woord ‘___’.",
+    "targetDutch": "uitmaken",
+    "answer": "transitive to end something, for example a relationship",
+    "options": [
+      "uitmaken",
+      "oudste",
+      "cheque",
+      "Rebecca"
+    ],
+    "exampleSentence": "Ze besloot om na vijf jaar de relatie uit te maken.",
+    "exampleTranslation": "She decided to end the relationship after five years.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "uitmaken",
+    "targetKey": "b1.vocab.nederlanki.2a1c699da38b",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795215104.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795215104.mp3",
+    "sourceNoteIds": [
+      "1722795215104",
+      "1722795215131",
+      "1722795215155",
+      "1722795215182",
+      "1722795215204"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "De brandweerman moest het kampvuur snel uitmaken om de verspreiding van het vuur te voorkomen.",
+        "translation": "The firefighter had to quickly extinguish the campfire to prevent the spread of the fire.",
+        "imageUrl": "assets/nederlanki/note-1722795215131.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795215131.mp3",
+        "sourceNoteId": "1722795215131",
+        "meaning": "to extinguish (fire) in a transitive manner"
+      },
+      {
+        "sentence": "Het maakt niet uit welke kleur je kiest, ze zijn allemaal mooi.",
+        "translation": "It does not matter which color you choose, they are all beautiful.",
+        "imageUrl": "assets/nederlanki/note-1722795215155.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795215155.mp3",
+        "sourceNoteId": "1722795215155",
+        "meaning": "to decisively decide, to make a difference, to be of importance"
+      },
+      {
+        "sentence": "Hij begon zijn collega uit te maken na de verhitte discussie.",
+        "translation": "He started swearing at his colleague after the heated discussion.",
+        "imageUrl": "assets/nederlanki/note-1722795215182.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795215182.mp3",
+        "sourceNoteId": "1722795215182",
+        "meaning": "transitive swearing"
+      },
+      {
+        "sentence": "Hij wilde altijd weten of hij onderdeel uitmaakte van het team.",
+        "translation": "He always wanted to know if he was part of the team.",
+        "imageUrl": "assets/nederlanki/note-1722795215204.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795215204.mp3",
+        "sourceNoteId": "1722795215204",
+        "meaning": "intransitive part ~ of: to be a part of something"
+      }
+    ],
+    "promptKind": "meaning",
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "medium",
+    "additionalMeanings": [
+      "to extinguish (fire) in a transitive manner",
+      "to decisively decide, to make a difference, to be of importance",
+      "transitive swearing",
+      "intransitive part ~ of: to be a part of something"
+    ]
+  },
+  {
+    "id": "nederlanki-19d51a310e44",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Ik ga mijn vrienden ___ voor mijn verjaardagsfeestje.",
+    "targetDutch": "uitnodigen",
+    "answer": "to invite someone to attend something",
+    "options": [
+      "uitnodigen",
+      "daarop",
+      "rotzooien",
+      "eerder"
+    ],
+    "exampleSentence": "Ik ga mijn vrienden uitnodigen voor mijn verjaardagsfeestje.",
+    "exampleTranslation": "I am going to invite my friends to my birthday party.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "uitnodigen",
+    "targetKey": "a2.vocab.nederlanki.19d51a310e44",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795325602.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795325602.mp3",
+    "sourceNoteIds": [
+      "1722795325602"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-39b803a0e4f8",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Ik heb een ___ ontvangen voor het verjaardagsfeest van mijn beste vriend.",
+    "targetDutch": "uitnodiging",
+    "answer": "a request to attend something",
+    "options": [
+      "uitnodiging",
+      "secretaresse",
+      "euro",
+      "studeren"
+    ],
+    "exampleSentence": "Ik heb een uitnodiging ontvangen voor het verjaardagsfeest van mijn beste vriend.",
+    "exampleTranslation": "I received an invitation for my best friend's birthday party.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "uitnodiging",
+    "targetKey": "a2.vocab.nederlanki.39b803a0e4f8",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795290828.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795290828.mp3",
+    "sourceNoteIds": [
+      "1722795290828"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-74cc61caa3fb",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Ik oefen vandaag het woord ‘___’.",
+    "targetDutch": "uitputten",
+    "answer": "transitively completely empty",
+    "options": [
+      "uitputten",
+      "hout",
+      "verwarren",
+      "klaren"
+    ],
+    "exampleSentence": "De marathonloper moest stoppen omdat hij zich volledig had uitgeput.",
+    "exampleTranslation": "The marathon runner had to stop because he had completely exhausted himself.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "uitputten",
+    "targetKey": "a2.vocab.nederlanki.74cc61caa3fb",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795262829.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795262829.mp3",
+    "sourceNoteIds": [
+      "1722795262829",
+      "1722795262860"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Na urenlang hard werken in de tuin, voelde hij zich volledig uitgeput.",
+        "translation": "After hours of hard work in the garden, he felt completely exhausted.",
+        "imageUrl": "assets/nederlanki/note-1722795262860.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795262860.mp3",
+        "sourceNoteId": "1722795262860",
+        "meaning": "exhaust all energy"
+      }
+    ],
+    "promptKind": "meaning",
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "exhaust all energy"
+    ]
+  },
+  {
+    "id": "nederlanki-d8606d17720a",
+    "level": "B1",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "transport · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De militaire ___ omvat moderne tanks, geavanceerde gevechtsvliegtuigen en diverse handwapens.",
+    "targetDutch": "uitrusting",
+    "answer": "(military), (shipping) the provided vehicles, aircraft, or vessels, armament, tools, and equipment, to carry out a task",
+    "options": [
+      "uitrusting",
+      "paspoort",
+      "cowboy",
+      "riskant"
+    ],
+    "exampleSentence": "De militaire uitrusting omvat moderne tanks, geavanceerde gevechtsvliegtuigen en diverse handwapens.",
+    "exampleTranslation": "The military equipment includes modern tanks, advanced fighter aircraft, and various small arms.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "uitrusting",
+    "targetKey": "b1.vocab.nederlanki.d8606d17720a",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795270386.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795270386.mp3",
+    "sourceNoteIds": [
+      "1722795270386",
+      "1722795270405",
+      "1722795270431",
+      "1722795270459"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "De ijshockeyspeler trok zijn volledige uitrusting aan voordat hij het ijs op ging voor de belangrijke wedstrijd.",
+        "translation": "The ice hockey player put on his full equipment before he went on the ice for the important game.",
+        "imageUrl": "assets/nederlanki/note-1722795270405.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795270405.mp3",
+        "sourceNoteId": "1722795270405",
+        "meaning": "A specialized sports or work clothing set with protective pieces for body parts, such as a helmet, mask, vest, or shin guard. Used in sports by, for example, a goalkeeper (in soccer there are goalkeeper gloves), every ice hockey player (see ice hockey equipment), or in law enforcement like the riot police (who might use a baton or riot shield)"
+      },
+      {
+        "sentence": "Voor onze kampeervakantie in de bergen hebben we alle uitrusting zorgvuldig ingepakt, van tenten tot slaapzakken.",
+        "translation": "For our camping holiday in the mountains, we carefully packed all the equipment, from tents to sleeping bags.",
+        "imageUrl": "assets/nederlanki/note-1722795270431.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795270431.mp3",
+        "sourceNoteId": "1722795270431",
+        "meaning": "everything needed for a trip or stay elsewhere, such as diving equipment or camping gear"
+      },
+      {
+        "sentence": "De technicus zorgde ervoor dat alle uitrusting gereed was voor de reparatie.",
+        "translation": "The technician ensured that all the equipment was ready for the repair.",
+        "imageUrl": "assets/nederlanki/note-1722795270459.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795270459.mp3",
+        "sourceNoteId": "1722795270459",
+        "meaning": "equipment, tools"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "medium",
+    "additionalMeanings": [
+      "A specialized sports or work clothing set with protective pieces for body parts, such as a helmet, mask, vest, or shin guard. Used in sports by, for example, a goalkeeper (in soccer there are goalkeeper gloves), every ice hockey player (see ice hockey equipment), or in law enforcement like the riot police (who might use a baton or riot shield)",
+      "everything needed for a trip or stay elsewhere, such as diving equipment or camping gear",
+      "equipment, tools"
+    ]
+  },
+  {
+    "id": "nederlanki-ee5a2944caf5",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Ik oefen vandaag het woord ‘___’.",
+    "targetDutch": "uitschakelen",
+    "answer": "transitive to eliminate from competition",
+    "options": [
+      "uitschakelen",
+      "sneller",
+      "frisse",
+      "tent"
+    ],
+    "exampleSentence": "De coach besloot de geblesseerde speler uit te schakelen om verdere schade te voorkomen.",
+    "exampleTranslation": "The coach decided to eliminate the injured player from the competition to prevent further damage.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "uitschakelen",
+    "targetKey": "b1.vocab.nederlanki.ee5a2944caf5",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795219207.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795219207.mp3",
+    "sourceNoteIds": [
+      "1722795219207",
+      "1722795219232",
+      "1722795219257"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Hij moest het alarm uitschakelen voordat hij naar binnen kon gaan.",
+        "translation": "He had to deactivate the alarm before he could go inside.",
+        "imageUrl": "assets/nederlanki/note-1722795219232.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795219232.mp3",
+        "sourceNoteId": "1722795219232",
+        "meaning": "transitive deactivate"
+      },
+      {
+        "sentence": "De agenten moesten de bom snel uitschakelen om de stad te beschermen.",
+        "translation": "The officers had to quickly disable the bomb to protect the city.",
+        "imageUrl": "assets/nederlanki/note-1722795219257.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795219257.mp3",
+        "sourceNoteId": "1722795219257",
+        "meaning": "to neutralize or to disable"
+      }
+    ],
+    "promptKind": "meaning",
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "transitive deactivate",
+      "to neutralize or to disable"
+    ]
+  },
+  {
+    "id": "nederlanki-3abfeb94be1d",
+    "level": "B1",
+    "type": "vocab",
+    "category": "education",
+    "topic": "education · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De ___ van de wedstrijd werd met spanning afgewacht door de supporters.",
+    "targetDutch": "uitslag",
+    "answer": "(sport) (game) outcome (of a match), result (of a research, an exam, or a consultation)",
+    "options": [
+      "uitslag",
+      "betrappen",
+      "overeind",
+      "CIA"
+    ],
+    "exampleSentence": "De uitslag van de wedstrijd werd met spanning afgewacht door de supporters.",
+    "exampleTranslation": "The outcome of the match was eagerly awaited by the supporters.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "uitslag",
+    "targetKey": "b1.vocab.nederlanki.3abfeb94be1d",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795270129.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795270129.mp3",
+    "sourceNoteIds": [
+      "1722795270129",
+      "1722795270159",
+      "1722795270177",
+      "1722795270209"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "De uitslag op de muur was een duidelijk teken van vochtproblemen in het huis.",
+        "translation": "The deposit on the wall was a clear sign of moisture problems in the house.",
+        "imageUrl": "assets/nederlanki/note-1722795270159.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795270159.mp3",
+        "sourceNoteId": "1722795270159",
+        "meaning": "(architecture) deposit (as a result of moisture on or in a wall) that comes from the inside."
+      },
+      {
+        "sentence": "Na het gebruik van de nieuwe lotion kreeg hij plotseling een uitslag op zijn armen.",
+        "translation": "After using the new lotion, he suddenly developed a rash on his arms.",
+        "imageUrl": "assets/nederlanki/note-1722795270177.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795270177.mp3",
+        "sourceNoteId": "1722795270177",
+        "meaning": "medically visible symptoms of the skin"
+      },
+      {
+        "sentence": "Na de zware storm bleef er een uitslag achter, die pas jaren later opnieuw werd bedijkt.",
+        "translation": "After the heavy storm, a land area remained undiked, which was only re-diked many years later.",
+        "imageUrl": "assets/nederlanki/note-1722795270209.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795270209.mp3",
+        "sourceNoteId": "1722795270209",
+        "meaning": "(water management) land that is no longer diked after a flood, or a polder that is re-diked much later"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "medium",
+    "additionalMeanings": [
+      "(architecture) deposit (as a result of moisture on or in a wall) that comes from the inside.",
+      "medically visible symptoms of the skin",
+      "(water management) land that is no longer diked after a flood, or a polder that is re-diked much later"
+    ]
+  },
+  {
+    "id": "nederlanki-b52496ea43ce",
+    "level": "B1",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "transport · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Ik oefen vandaag het woord ‘___’.",
+    "targetDutch": "uitstappen",
+    "answer": "ergative to step out of a vehicle",
+    "options": [
+      "uitstappen",
+      "koelkast",
+      "wijn",
+      "lusten"
+    ],
+    "exampleSentence": "Toen de trein stopte, besloot hij als eerste uit te stappen.",
+    "exampleTranslation": "When the train stopped, he decided to get off first.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "uitstappen",
+    "targetKey": "b1.vocab.nederlanki.b52496ea43ce",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795237329.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795237329.mp3",
+    "sourceNoteIds": [
+      "1722795237329",
+      "1722795237354"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Na jaren van samenwerking besloot hij eindelijk uit het project uit te stappen.",
+        "translation": "After years of collaboration, he finally decided to withdraw from the project.",
+        "imageUrl": "assets/nederlanki/note-1722795237354.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795237354.mp3",
+        "sourceNoteId": "1722795237354",
+        "meaning": "ergative to withdraw oneself from a context or situation"
+      }
+    ],
+    "promptKind": "meaning",
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "medium",
+    "additionalMeanings": [
+      "ergative to withdraw oneself from a context or situation"
+    ]
+  },
+  {
+    "id": "nederlanki-c668353b3448",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De toren zal ver boven de andere gebouwen ___.",
+    "targetDutch": "uitsteken",
+    "answer": "inherently surpass the others in size",
+    "options": [
+      "uitsteken",
+      "tunnelen",
+      "hogen",
+      "verschijnen"
+    ],
+    "exampleSentence": "De toren zal ver boven de andere gebouwen uitsteken.",
+    "exampleTranslation": "The tower will stand out far above the other buildings.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "uitsteken",
+    "targetKey": "b1.vocab.nederlanki.c668353b3448",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795302835.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795302835.mp3",
+    "sourceNoteIds": [
+      "1722795302835",
+      "1722795302850",
+      "1722795302880"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "De chirurg moest uiterst zorgvuldig te werk gaan om de ogen van het slachtoffer uit te steken zonder verdere schade aan te richten.",
+        "translation": "The surgeon had to proceed extremely carefully to remove the victim's eyes without causing further damage.",
+        "imageUrl": "assets/nederlanki/note-1722795302850.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795302850.mp3",
+        "sourceNoteId": "1722795302850",
+        "meaning": "to remove (the eyes) by stabbing with a sharp object"
+      },
+      {
+        "sentence": "Hij moest zijn arm uitsteken om het boek van de hoge plank te pakken.",
+        "translation": "He had to stretch out his arm to grab the book from the high shelf.",
+        "imageUrl": "assets/nederlanki/note-1722795302880.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795302880.mp3",
+        "sourceNoteId": "1722795302880",
+        "meaning": "transitive to stretch out, for example, a limb"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "to remove (the eyes) by stabbing with a sharp object",
+      "transitive to stretch out, for example, a limb"
+    ]
+  },
+  {
+    "id": "nederlanki-85cf5b789f1a",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Elke ochtend ziet de havenmeester de vissersboten ___ om te pogen een goede vangst binnen te halen.",
+    "targetDutch": "uitvaren",
+    "answer": "ergative with a vessel, to leave a narrow waterway, such as a harbor",
+    "options": [
+      "uitvaren",
+      "hoever",
+      "verrassen",
+      "kassen"
+    ],
+    "exampleSentence": "Elke ochtend ziet de havenmeester de vissersboten uitvaren om te pogen een goede vangst binnen te halen.",
+    "exampleTranslation": "Every morning, the harbor master watches the fishing boats set out to try to catch a good haul.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "uitvaren",
+    "targetKey": "b1.vocab.nederlanki.85cf5b789f1a",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795286431.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795286431.mp3",
+    "sourceNoteIds": [
+      "1722795286431",
+      "1722795286455",
+      "1722795286476"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Tijdens de vergadering kon hij zijn frustratie niet langer beheersen en begon hij uit te varen tegen zijn collega's.",
+        "translation": "During the meeting, he could no longer control his frustration and started to lash out at his colleagues.",
+        "imageUrl": "assets/nederlanki/note-1722795286455.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795286455.mp3",
+        "sourceNoteId": "1722795286455",
+        "meaning": "to lose one's self-control and say more than is wise"
+      },
+      {
+        "sentence": "De familie kwam bijeen om de overledene met een plechtige ceremonie uit te varen.",
+        "translation": "The family gathered to hold a solemn ceremony for the deceased.",
+        "imageUrl": "assets/nederlanki/note-1722795286476.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795286476.mp3",
+        "sourceNoteId": "1722795286476",
+        "meaning": "arch. to hold a funeral, to be transported to the grave"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "to lose one's self-control and say more than is wise",
+      "arch. to hold a funeral, to be transported to the grave"
+    ]
+  },
+  {
+    "id": "nederlanki-9abd4657fffc",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Ik oefen vandaag het woord ‘___’.",
+    "targetDutch": "uitvinden",
+    "answer": "Invent or devise useful methods, devices, or instruments that were previously unknown",
+    "options": [
+      "uitvinden",
+      "nationale",
+      "beschikbaar",
+      "opvoeden"
+    ],
+    "exampleSentence": "De wetenschapper wist een revolutionaire energiebron uit te vinden, die de hele industrie veranderde.",
+    "exampleTranslation": "The scientist managed to invent a revolutionary energy source that changed the entire industry.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "uitvinden",
+    "targetKey": "b1.vocab.nederlanki.9abd4657fffc",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795319031.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795319031.mp3",
+    "sourceNoteIds": [
+      "1722795319031"
+    ],
+    "promptKind": "meaning",
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-13631690906e",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "In geval van nood, volg de aanwijzingen naar de dichtstbijzijnde ___.",
+    "targetDutch": "uitweg",
+    "answer": "a way that leads out of an enclosed space",
+    "options": [
+      "uitweg",
+      "anders",
+      "oceaan",
+      "bieden"
+    ],
+    "exampleSentence": "In geval van nood, volg de aanwijzingen naar de dichtstbijzijnde uitweg.",
+    "exampleTranslation": "In case of an emergency, follow the signs to the nearest exit.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "uitweg",
+    "targetKey": "b1.vocab.nederlanki.13631690906e",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795302082.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795302082.mp3",
+    "sourceNoteIds": [
+      "1722795302082",
+      "1722795302112"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "In tijden van grote stress kan meditatie een uitweg bieden uit negatieve gedachten.",
+        "translation": "In times of great stress, meditation can offer a way out of negative thoughts.",
+        "imageUrl": "assets/nederlanki/note-1722795302112.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795302112.mp3",
+        "sourceNoteId": "1722795302112",
+        "meaning": "figuratively a way to get out of a difficult situation"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "figuratively a way to get out of a difficult situation"
+    ]
+  },
+  {
+    "id": "nederlanki-3091a170649f",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De ___ van het nieuwe televisieprogramma trok miljoenen kijkers.",
+    "targetDutch": "uitzending",
+    "answer": "(media) the broadcasting of a radio or television program",
+    "options": [
+      "uitzending",
+      "sms'en",
+      "Frans",
+      "tempelen"
+    ],
+    "exampleSentence": "De uitzending van het nieuwe televisieprogramma trok miljoenen kijkers.",
+    "exampleTranslation": "The broadcast of the new television show attracted millions of viewers.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "uitzending",
+    "targetKey": "b1.vocab.nederlanki.3091a170649f",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795281152.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795281152.mp3",
+    "sourceNoteIds": [
+      "1722795281152",
+      "1722795281186"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "De uitzending van de diplomaat naar het afgelegen eiland werd met zorg voorbereid.",
+        "translation": "The deployment of the diplomat to the remote island was carefully prepared.",
+        "imageUrl": "assets/nederlanki/note-1722795281186.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795281186.mp3",
+        "sourceNoteId": "1722795281186",
+        "meaning": "the sending of a person to a distant post"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "the sending of a person to a distant post"
+    ]
+  },
+  {
+    "id": "nederlanki-0e5c6b16f996",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Vanaf de top van de heuvel was het ___ adembenemend over de groene vallei.",
+    "targetDutch": "uitzicht",
+    "answer": "what one can see of the surroundings from a certain spot",
+    "options": [
+      "uitzicht",
+      "over",
+      "chinezen",
+      "rechercheur"
+    ],
+    "exampleSentence": "Vanaf de top van de heuvel was het uitzicht adembenemend over de groene vallei.",
+    "exampleTranslation": "From the top of the hill, the view over the green valley was breathtaking.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "uitzicht",
+    "targetKey": "b1.vocab.nederlanki.0e5c6b16f996",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795317579.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795317579.mp3",
+    "sourceNoteIds": [
+      "1722795317579",
+      "1722795317602"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Het uitzicht op een promotie motiveerde hem om harder te werken.",
+        "translation": "The prospect of a promotion motivated him to work harder.",
+        "imageUrl": "assets/nederlanki/note-1722795317602.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795317602.mp3",
+        "sourceNoteId": "1722795317602",
+        "meaning": "expectation, something to look forward to"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "expectation, something to look forward to"
+    ]
+  },
+  {
+    "id": "nederlanki-9d502bc3eb42",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Ik oefen vandaag het woord ‘___’.",
+    "targetDutch": "uitzien",
+    "answer": "to have a certain appearance: see eruitzien",
+    "options": [
+      "uitzien",
+      "lichten",
+      "zwak",
+      "misschien"
+    ],
+    "exampleSentence": "Hij ziet er altijd zo netjes uit als hij naar het werk gaat.",
+    "exampleTranslation": "He always looks so neat when he goes to work.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "uitzien",
+    "targetKey": "b1.vocab.nederlanki.9d502bc3eb42",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795210881.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795210881.mp3",
+    "sourceNoteIds": [
+      "1722795210881",
+      "1722795210909"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Na een lange werkdag ziet hij ernaar uit om thuis te ontspannen.",
+        "translation": "After a long day at work, he looks forward to relaxing at home.",
+        "imageUrl": "assets/nederlanki/note-1722795210909.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795210909.mp3",
+        "sourceNoteId": "1722795210909",
+        "meaning": "intransitive ~ to cherish an anticipation or longing"
+      }
+    ],
+    "promptKind": "meaning",
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "intransitive ~ to cherish an anticipation or longing"
+    ]
+  }
+]

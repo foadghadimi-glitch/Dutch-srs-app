@@ -1,0 +1,729 @@
+[
+  {
+    "id": "dutchpod-hotel-brochure-360500",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Hotel",
+    "objective": "Recognize and use a Dutch term related to hotel.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "brochure",
+    "answer": "brochure",
+    "options": [
+      "brochure",
+      "wekker",
+      "fauteuil",
+      "kast"
+    ],
+    "exampleSentence": "Kun je het woord ‘brochure’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘brochure’?",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_hotel.pdf, page 1; original example written for this app.",
+    "sourceTerm": "brochure",
+    "sourceLocations": [
+      "Dutch_hotel.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.brochure",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-hotel-bagagetrolley-8697a3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Hotel",
+    "objective": "Recognize and use a Dutch term related to hotel.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "bagagetrolley",
+    "answer": "baggage cart",
+    "options": [
+      "bagagetrolley",
+      "wekker",
+      "brochure",
+      "fauteuil"
+    ],
+    "exampleSentence": "Kun je het woord ‘bagagetrolley’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘baggage cart’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_hotel.pdf, page 1; original example written for this app.",
+    "sourceTerm": "bagagetrolley",
+    "sourceLocations": [
+      "Dutch_hotel.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bagagetrolley",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-hotel-koffietafel-6c187a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Hotel",
+    "objective": "Recognize and use a Dutch term related to hotel.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "koﬃetafel",
+    "answer": "coﬀee table",
+    "options": [
+      "koﬃetafel",
+      "wekker",
+      "brochure",
+      "fauteuil"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘koﬃetafel’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘coﬀee table’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_hotel.pdf, page 1; original example written for this app.",
+    "sourceTerm": "koﬃetafel",
+    "sourceLocations": [
+      "Dutch_hotel.pdf, page 1",
+      "Dutch_livingroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.koffietafel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-hotel-balie-dd40b9",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Hotel",
+    "objective": "Recognize and use a Dutch term related to hotel.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "balie",
+    "answer": "counter",
+    "options": [
+      "balie",
+      "wekker",
+      "brochure",
+      "fauteuil"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘balie’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘counter’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_hotel.pdf, page 3; original example written for this app.",
+    "sourceTerm": "balie",
+    "sourceLocations": [
+      "Dutch_hotel.pdf, page 3",
+      "Dutch_hotel.pdf, page 3",
+      "Dutch_kitchen.pdf, page 1",
+      "Dutch_petstore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.balie",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-hotel-lift-d9090b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Hotel",
+    "objective": "Recognize and use a Dutch term related to hotel.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "lift",
+    "answer": "elevator",
+    "options": [
+      "lift",
+      "wekker",
+      "brochure",
+      "fauteuil"
+    ],
+    "exampleSentence": "De docent legt het woord ‘lift’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘elevator’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_hotel.pdf, page 3; original example written for this app.",
+    "sourceTerm": "lift",
+    "sourceLocations": [
+      "Dutch_hotel.pdf, page 3",
+      "Dutch_mall.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.lift",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-hotel-gordijnen-1954d3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Hotel",
+    "objective": "Recognize and use a Dutch term related to hotel.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "gordijnen",
+    "answer": "curtains",
+    "options": [
+      "gordijnen",
+      "wekker",
+      "brochure",
+      "fauteuil"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘gordijnen’.",
+    "exampleTranslation": "Today I practise the word ‘curtains’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_hotel.pdf, page 3; original example written for this app.",
+    "sourceTerm": "gordijnen",
+    "sourceLocations": [
+      "Dutch_hotel.pdf, page 3",
+      "Dutch_livingroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.gordijnen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-hotel-handtas-51316f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Hotel",
+    "objective": "Recognize and use a Dutch term related to hotel.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "handtas",
+    "answer": "handbag",
+    "options": [
+      "handtas",
+      "wekker",
+      "brochure",
+      "fauteuil"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘handtas’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘handbag’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_hotel.pdf, page 3; original example written for this app.",
+    "sourceTerm": "handtas",
+    "sourceLocations": [
+      "Dutch_hotel.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.handtas",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-hotel-tweepersoonsbed-a6822b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Hotel",
+    "objective": "Recognize and use a Dutch term related to hotel.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "tweepersoonsbed",
+    "answer": "double-sized bed",
+    "options": [
+      "tweepersoonsbed",
+      "wekker",
+      "brochure",
+      "fauteuil"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘tweepersoonsbed’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘double-sized bed’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_hotel.pdf, page 3; original example written for this app.",
+    "sourceTerm": "tweepersoonsbed",
+    "sourceLocations": [
+      "Dutch_hotel.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.tweepersoonsbed",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-hotel-hotelgids-4eee0c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Hotel",
+    "objective": "Recognize and use a Dutch term related to hotel.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "hotelgids",
+    "answer": "hotel guide",
+    "options": [
+      "hotelgids",
+      "wekker",
+      "brochure",
+      "fauteuil"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘hotelgids’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘hotel guide’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_hotel.pdf, page 3; original example written for this app.",
+    "sourceTerm": "hotelgids",
+    "sourceLocations": [
+      "Dutch_hotel.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.hotelgids",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-hotel-huishoudwagen-412e62",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Hotel",
+    "objective": "Recognize and use a Dutch term related to hotel.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "huishoudwagen",
+    "answer": "housekeeping cart",
+    "options": [
+      "huishoudwagen",
+      "wekker",
+      "brochure",
+      "fauteuil"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘huishoudwagen’.",
+    "exampleTranslation": "Today I practise the word ‘housekeeping cart’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_hotel.pdf, page 5; original example written for this app.",
+    "sourceTerm": "huishoudwagen",
+    "sourceLocations": [
+      "Dutch_hotel.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.huishoudwagen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-hotel-ijsmachine-b91a47",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Hotel",
+    "objective": "Recognize and use a Dutch term related to hotel.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "ijsmachine",
+    "answer": "ice machine",
+    "options": [
+      "ijsmachine",
+      "wekker",
+      "brochure",
+      "fauteuil"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘ijsmachine’.",
+    "exampleTranslation": "Today I practise the word ‘ice machine’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_hotel.pdf, page 5; original example written for this app.",
+    "sourceTerm": "ijsmachine",
+    "sourceLocations": [
+      "Dutch_hotel.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.ijsmachine",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-hotel-sleutel-3738f4",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Hotel",
+    "objective": "Recognize and use a Dutch term related to hotel.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "sleutel",
+    "answer": "key",
+    "options": [
+      "sleutel",
+      "wekker",
+      "brochure",
+      "fauteuil"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘sleutel’.",
+    "exampleTranslation": "Today I practise the word ‘key’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_hotel.pdf, page 5; original example written for this app.",
+    "sourceTerm": "sleutel",
+    "sourceLocations": [
+      "Dutch_hotel.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.sleutel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-hotel-king-size-bed-b6df1d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Hotel",
+    "objective": "Recognize and use a Dutch term related to hotel.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "king-size bed",
+    "answer": "king-sized bed",
+    "options": [
+      "king-size bed",
+      "wekker",
+      "brochure",
+      "fauteuil"
+    ],
+    "exampleSentence": "De docent legt het woord ‘king-size bed’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘king-sized bed’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_hotel.pdf, page 5; original example written for this app.",
+    "sourceTerm": "king-size bed",
+    "sourceLocations": [
+      "Dutch_hotel.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.king-size-bed",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-hotel-railing-971572",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Hotel",
+    "objective": "Recognize and use a Dutch term related to hotel.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "railing",
+    "answer": "railing",
+    "options": [
+      "railing",
+      "wekker",
+      "brochure",
+      "fauteuil"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘railing’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘railing’ in my notebook.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_hotel.pdf, page 7; original example written for this app.",
+    "sourceTerm": "railing",
+    "sourceLocations": [
+      "Dutch_hotel.pdf, page 7",
+      "Dutch_mall.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.railing",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-hotel-roomservice-trolley-1ae7c9",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Hotel",
+    "objective": "Recognize and use a Dutch term related to hotel.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "roomservice trolley",
+    "answer": "room service cart",
+    "options": [
+      "roomservice trolley",
+      "wekker",
+      "brochure",
+      "fauteuil"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘roomservice trolley’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘room service cart’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_hotel.pdf, page 7; original example written for this app.",
+    "sourceTerm": "roomservice trolley",
+    "sourceLocations": [
+      "Dutch_hotel.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.roomservice-trolley",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-hotel-salontafel-4d35b4",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Hotel",
+    "objective": "Recognize and use a Dutch term related to hotel.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "salontafel",
+    "answer": "side table",
+    "options": [
+      "salontafel",
+      "wekker",
+      "brochure",
+      "fauteuil"
+    ],
+    "exampleSentence": "De docent legt het woord ‘salontafel’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘side table’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_hotel.pdf, page 7; original example written for this app.",
+    "sourceTerm": "salontafel",
+    "sourceLocations": [
+      "Dutch_hotel.pdf, page 7",
+      "Dutch_livingroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.salontafel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-hotel-service-bel-a72b7a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Hotel",
+    "objective": "Recognize and use a Dutch term related to hotel.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "service bel",
+    "answer": "service bell",
+    "options": [
+      "service bel",
+      "wekker",
+      "brochure",
+      "fauteuil"
+    ],
+    "exampleSentence": "De docent legt het woord ‘service bel’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘service bell’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_hotel.pdf, page 7; original example written for this app.",
+    "sourceTerm": "service bel",
+    "sourceLocations": [
+      "Dutch_hotel.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.service-bel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-hotel-tv-meubel-1bba71",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Hotel",
+    "objective": "Recognize and use a Dutch term related to hotel.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "tv meubel",
+    "answer": "TV stand",
+    "options": [
+      "tv meubel",
+      "wekker",
+      "brochure",
+      "fauteuil"
+    ],
+    "exampleSentence": "De docent legt het woord ‘tv meubel’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘TV stand’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_hotel.pdf, page 9; original example written for this app.",
+    "sourceTerm": "tv meubel",
+    "sourceLocations": [
+      "Dutch_hotel.pdf, page 9"
+    ],
+    "targetKey": "a2.vocab.source.tv-meubel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-hotel-eenpersoonsbed-ceb42c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Hotel",
+    "objective": "Recognize and use a Dutch term related to hotel.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "eenpersoonsbed",
+    "answer": "twin-sized bed",
+    "options": [
+      "eenpersoonsbed",
+      "wekker",
+      "brochure",
+      "fauteuil"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘eenpersoonsbed’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘twin-sized bed’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_hotel.pdf, page 9; original example written for this app.",
+    "sourceTerm": "eenpersoonsbed",
+    "sourceLocations": [
+      "Dutch_hotel.pdf, page 9"
+    ],
+    "targetKey": "a2.vocab.source.eenpersoonsbed",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-hotel-televisie-fd7bfc",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Hotel",
+    "objective": "Recognize and use a Dutch term related to hotel.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "televisie",
+    "answer": "TV",
+    "options": [
+      "televisie",
+      "wekker",
+      "brochure",
+      "fauteuil"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘televisie’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘TV’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_hotel.pdf, page 9; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "televisie",
+    "sourceLocations": [
+      "Dutch_hotel.pdf, page 9",
+      "Dutch_livingroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.televisie",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795226081.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795226081.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "S avonds kijken we vaak televisie om te ontspannen na een lange dag werken.",
+        "translation": "In the evenings, we often watch television to relax after a long day of work.",
+        "sourceNoteId": "1722795226081",
+        "meaning": "(electronics) electronic device to display moving images and sound",
+        "imageUrl": "assets/nederlanki/note-1722795226081.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795226081.mp3"
+      },
+      {
+        "sentence": "Elke avond kijken we samen naar een televisieprogramma om te ontspannen.",
+        "translation": "Every evening we watch a television program together to relax.",
+        "sourceNoteId": "1722795226104",
+        "imageUrl": "assets/nederlanki/note-1722795226104.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795226104.mp3",
+        "meaning": "A communication medium that enables the transmission of images and sounds"
+      },
+      {
+        "sentence": "Hij zette de televisie uit voordat hij ging slapen.",
+        "translation": "He turned off the television before going to sleep.",
+        "sourceNoteId": "1722795226129",
+        "imageUrl": "assets/nederlanki/note-1722795226129.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795226129.mp3",
+        "meaning": "adverbial part of a separable verb"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795226081",
+      "1722795226104",
+      "1722795226129"
+    ],
+    "additionalMeanings": [
+      "(electronics) electronic device to display moving images and sound",
+      "A communication medium that enables the transmission of images and sounds",
+      "adverbial part of a separable verb"
+    ]
+  }
+]

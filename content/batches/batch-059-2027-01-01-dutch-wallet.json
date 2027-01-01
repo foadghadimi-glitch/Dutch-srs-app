@@ -1,0 +1,378 @@
+[
+  {
+    "id": "dutchpod-wallet-visitekaartje-c6228f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Wallet",
+    "objective": "Recognize and use a Dutch term related to wallet.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "visitekaartje",
+    "answer": "business card",
+    "options": [
+      "visitekaartje",
+      "rijbewijs",
+      "contanten",
+      "zorgpas"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘visitekaartje’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘business card’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_wallet.pdf, page 1; original example written for this app.",
+    "sourceTerm": "visitekaartje",
+    "sourceLocations": [
+      "Dutch_wallet.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.visitekaartje",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-wallet-rijbewijs-2798b8",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Wallet",
+    "objective": "Recognize and use a Dutch term related to wallet.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "rijbewijs",
+    "answer": "driver's license",
+    "options": [
+      "rijbewijs",
+      "visitekaartje",
+      "contanten",
+      "zorgpas"
+    ],
+    "exampleSentence": "Kun je het woord ‘rijbewijs’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘driver's license’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_wallet.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "rijbewijs",
+    "sourceLocations": [
+      "Dutch_wallet.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.rijbewijs",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795314125.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795314125.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Hij slaagde voor zijn examen en kreeg eindelijk zijn rijbewijs.",
+        "translation": "He passed his exam and finally received his driver’s license.",
+        "sourceNoteId": "1722795314125",
+        "meaning": "(traffic) an official document that authorizes the holder to drive a motor vehicle",
+        "imageUrl": "assets/nederlanki/note-1722795314125.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795314125.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795314125"
+    ],
+    "additionalMeanings": [
+      "(traffic) an official document that authorizes the holder to drive a motor vehicle"
+    ]
+  },
+  {
+    "id": "dutchpod-wallet-contanten-b20956",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Wallet",
+    "objective": "Recognize and use a Dutch term related to wallet.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "contanten",
+    "answer": "cash",
+    "options": [
+      "contanten",
+      "visitekaartje",
+      "rijbewijs",
+      "zorgpas"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘contanten’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘cash’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_wallet.pdf, page 1; original example written for this app.",
+    "sourceTerm": "contanten",
+    "sourceLocations": [
+      "Dutch_wallet.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.contanten",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-wallet-zorgpas-161a95",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Wallet",
+    "objective": "Recognize and use a Dutch term related to wallet.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "zorgpas",
+    "answer": "health insurance card",
+    "options": [
+      "zorgpas",
+      "visitekaartje",
+      "rijbewijs",
+      "contanten"
+    ],
+    "exampleSentence": "De docent legt het woord ‘zorgpas’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘health insurance card’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_wallet.pdf, page 1; original example written for this app.",
+    "sourceTerm": "zorgpas",
+    "sourceLocations": [
+      "Dutch_wallet.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.zorgpas",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-wallet-coupon-f3c867",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Wallet",
+    "objective": "Recognize and use a Dutch term related to wallet.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "coupon",
+    "answer": "coupon",
+    "options": [
+      "coupon",
+      "visitekaartje",
+      "rijbewijs",
+      "contanten"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘coupon’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘coupon’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_wallet.pdf, page 1; original example written for this app.",
+    "sourceTerm": "coupon",
+    "sourceLocations": [
+      "Dutch_wallet.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.coupon",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-wallet-bibliotheekkaart-d7b4aa",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Wallet",
+    "objective": "Recognize and use a Dutch term related to wallet.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "bibliotheekkaart",
+    "answer": "library card",
+    "options": [
+      "bibliotheekkaart",
+      "visitekaartje",
+      "rijbewijs",
+      "contanten"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘bibliotheekkaart’.",
+    "exampleTranslation": "Today I practise the word ‘library card’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_wallet.pdf, page 1; original example written for this app.",
+    "sourceTerm": "bibliotheekkaart",
+    "sourceLocations": [
+      "Dutch_wallet.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bibliotheekkaart",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-wallet-creditcard-5e667e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Wallet",
+    "objective": "Recognize and use a Dutch term related to wallet.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "creditcard",
+    "answer": "credit card",
+    "options": [
+      "creditcard",
+      "visitekaartje",
+      "rijbewijs",
+      "contanten"
+    ],
+    "exampleSentence": "Kun je het woord ‘creditcard’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘credit card’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_wallet.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "creditcard",
+    "sourceLocations": [
+      "Dutch_wallet.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.creditcard",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795336275.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795336275.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Hij betaalde de rekening in het restaurant moeiteloos met zijn creditcard.",
+        "translation": "He effortlessly paid the bill at the restaurant with his creditcard.",
+        "sourceNoteId": "1722795336275",
+        "meaning": "(financial), (economy) a card with which one can make a payment in advance",
+        "imageUrl": "assets/nederlanki/note-1722795336275.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795336275.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795336275"
+    ],
+    "additionalMeanings": [
+      "(financial), (economy) a card with which one can make a payment in advance"
+    ]
+  },
+  {
+    "id": "dutchpod-wallet-ledenpas-9a5f21",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Wallet",
+    "objective": "Recognize and use a Dutch term related to wallet.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "ledenpas",
+    "answer": "membership card",
+    "options": [
+      "ledenpas",
+      "visitekaartje",
+      "rijbewijs",
+      "contanten"
+    ],
+    "exampleSentence": "Kun je het woord ‘ledenpas’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘membership card’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_wallet.pdf, page 1; original example written for this app.",
+    "sourceTerm": "ledenpas",
+    "sourceLocations": [
+      "Dutch_wallet.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.ledenpas",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-wallet-bankpas-4de5b2",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Wallet",
+    "objective": "Recognize and use a Dutch term related to wallet.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "bankpas",
+    "answer": "debit card",
+    "options": [
+      "bankpas",
+      "visitekaartje",
+      "rijbewijs",
+      "contanten"
+    ],
+    "exampleSentence": "De docent legt het woord ‘bankpas’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘debit card’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_wallet.pdf, page 1; original example written for this app.",
+    "sourceTerm": "bankpas",
+    "sourceLocations": [
+      "Dutch_wallet.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bankpas",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-wallet-stempelkaart-8176ce",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Wallet",
+    "objective": "Recognize and use a Dutch term related to wallet.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "stempelkaart",
+    "answer": "stamp card",
+    "options": [
+      "stempelkaart",
+      "visitekaartje",
+      "rijbewijs",
+      "contanten"
+    ],
+    "exampleSentence": "Kun je het woord ‘stempelkaart’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘stamp card’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_wallet.pdf, page 1; original example written for this app.",
+    "sourceTerm": "stempelkaart",
+    "sourceLocations": [
+      "Dutch_wallet.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.stempelkaart",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

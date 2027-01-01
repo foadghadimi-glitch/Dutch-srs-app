@@ -1,0 +1,807 @@
+[
+  {
+    "id": "dutchpod-bedroom-wekker-d5a163",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bedroom",
+    "objective": "Recognize and use a Dutch term related to bedroom.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "wekker",
+    "answer": "alarm clock",
+    "options": [
+      "wekker",
+      "deur",
+      "bed",
+      "la"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘wekker’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘alarm clock’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bedroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "wekker",
+    "sourceLocations": [
+      "Dutch_bedroom.pdf, page 1",
+      "Dutch_electronicsstore.pdf, page 1",
+      "Dutch_hotel.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.wekker",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bedroom-bed-fefe23",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bedroom",
+    "objective": "Recognize and use a Dutch term related to bedroom.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "bed",
+    "answer": "bed",
+    "options": [
+      "bed",
+      "wekker",
+      "deur",
+      "la"
+    ],
+    "exampleSentence": "Kun je het woord ‘bed’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘bed’?",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_bedroom.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "bed",
+    "sourceLocations": [
+      "Dutch_bedroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bed",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795287679.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795287679.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Elke avond lees ik een boek voordat ik in mijn bed ga slapen.",
+        "translation": "Every evening I read a book before I go to sleep in my bed.",
+        "sourceNoteId": "1722795287679",
+        "meaning": "A piece of furniture made to sleep in",
+        "imageUrl": "assets/nederlanki/note-1722795287679.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795287679.mp3"
+      },
+      {
+        "sentence": "In ons tuinbed kweken we verschillende soorten kruiden en groenten.",
+        "translation": "In our garden bed, we cultivate various types of herbs and vegetables.",
+        "sourceNoteId": "1722795287704",
+        "imageUrl": "assets/nederlanki/note-1722795287704.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795287704.mp3",
+        "meaning": "(gardening) a designated and/or raised area in a garden, where flowers or crops are cultivated"
+      },
+      {
+        "sentence": "Het bed van de rivier was zanderig en vol met stenen.",
+        "translation": "The bed of the river was sandy and filled with stones.",
+        "sourceNoteId": "1722795287728",
+        "imageUrl": "assets/nederlanki/note-1722795287728.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795287728.mp3",
+        "meaning": "(water management) bed of a river / sublayer of a road"
+      },
+      {
+        "sentence": "De verpleegster controleerde het bed om ervoor te zorgen dat het klaar was voor de nieuwe patiënt.",
+        "translation": "The nurse checked the bed to ensure it was ready for the new patient.",
+        "sourceNoteId": "1722795287754",
+        "imageUrl": "assets/nederlanki/note-1722795287754.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795287754.mp3",
+        "meaning": "(medical) place in a care facility"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795287679",
+      "1722795287704",
+      "1722795287728",
+      "1722795287754"
+    ],
+    "additionalMeanings": [
+      "A piece of furniture made to sleep in",
+      "(gardening) a designated and/or raised area in a garden, where flowers or crops are cultivated",
+      "(water management) bed of a river / sublayer of a road",
+      "(medical) place in a care facility"
+    ]
+  },
+  {
+    "id": "dutchpod-bedroom-la-3efd4c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bedroom",
+    "objective": "Recognize and use a Dutch term related to bedroom.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "la",
+    "answer": "drawer",
+    "options": [
+      "la",
+      "wekker",
+      "deur",
+      "bed"
+    ],
+    "exampleSentence": "De docent legt het woord ‘la’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘drawer’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bedroom.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "la",
+    "sourceLocations": [
+      "Dutch_bedroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.la",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795338083.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795338083.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Hij trok de la open om zijn sleutels te vinden.",
+        "translation": "He pulled open the drawer to find his keys.",
+        "sourceNoteId": "1722795338083",
+        "meaning": "a flat retractable tray in a piece of furniture, intended as storage for loose objects",
+        "imageUrl": "assets/nederlanki/note-1722795338083.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795338083.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795338083"
+    ],
+    "additionalMeanings": [
+      "a flat retractable tray in a piece of furniture, intended as storage for loose objects"
+    ]
+  },
+  {
+    "id": "dutchpod-bedroom-kaars-56d894",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bedroom",
+    "objective": "Recognize and use a Dutch term related to bedroom.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "kaars",
+    "answer": "candle",
+    "options": [
+      "kaars",
+      "wekker",
+      "deur",
+      "bed"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘kaars’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘candle’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bedroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kaars",
+    "sourceLocations": [
+      "Dutch_bedroom.pdf, page 1",
+      "Dutch_livingroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kaars",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bedroom-dressoir-bc3a36",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bedroom",
+    "objective": "Recognize and use a Dutch term related to bedroom.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "dressoir",
+    "answer": "dresser",
+    "options": [
+      "dressoir",
+      "wekker",
+      "deur",
+      "bed"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘dressoir’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘dresser’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bedroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "dressoir",
+    "sourceLocations": [
+      "Dutch_bedroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.dressoir",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bedroom-mobiele-telefoon-19fa4b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bedroom",
+    "objective": "Recognize and use a Dutch term related to bedroom.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "mobiele telefoon",
+    "answer": "cellular phone",
+    "options": [
+      "mobiele telefoon",
+      "wekker",
+      "deur",
+      "bed"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘mobiele telefoon’.",
+    "exampleTranslation": "Today I practise the word ‘cellular phone’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bedroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "mobiele telefoon",
+    "sourceLocations": [
+      "Dutch_bedroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.mobiele-telefoon",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bedroom-kast-611070",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bedroom",
+    "objective": "Recognize and use a Dutch term related to bedroom.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "kast",
+    "answer": "closet",
+    "options": [
+      "kast",
+      "wekker",
+      "deur",
+      "bed"
+    ],
+    "exampleSentence": "De docent legt het woord ‘kast’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘closet’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bedroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kast",
+    "sourceLocations": [
+      "Dutch_bedroom.pdf, page 1",
+      "Dutch_hotel.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kast",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bedroom-lamp-bc4edc",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bedroom",
+    "objective": "Recognize and use a Dutch term related to bedroom.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "lamp",
+    "answer": "lamp",
+    "options": [
+      "lamp",
+      "wekker",
+      "deur",
+      "bed"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘lamp’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘lamp’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_bedroom.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "lamp",
+    "sourceLocations": [
+      "Dutch_bedroom.pdf, page 3",
+      "Dutch_hotel.pdf, page 5",
+      "Dutch_library.pdf, page 3",
+      "Dutch_livingroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.lamp",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795275428.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795275428.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De nieuwe lamp in de woonkamer geeft een warm en helder licht.",
+        "translation": "The new lamp in the living room gives off a warm and bright light.",
+        "sourceNoteId": "1722795275428",
+        "meaning": "(technology) an object made to provide light, usually consisting of a light source and a fixture",
+        "imageUrl": "assets/nederlanki/note-1722795275428.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795275428.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795275428"
+    ],
+    "additionalMeanings": [
+      "(technology) an object made to provide light, usually consisting of a light source and a fixture"
+    ]
+  },
+  {
+    "id": "dutchpod-bedroom-kussen-1d086b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bedroom",
+    "objective": "Recognize and use a Dutch term related to bedroom.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "kussen",
+    "answer": "pillow",
+    "options": [
+      "kussen",
+      "wekker",
+      "deur",
+      "bed"
+    ],
+    "exampleSentence": "Kun je het woord ‘kussen’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘pillow’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bedroom.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "kussen",
+    "sourceLocations": [
+      "Dutch_bedroom.pdf, page 3",
+      "Dutch_livingroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.kussen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795221708.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795221708.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Hij wilde haar kussen onder de mistletoe.",
+        "translation": "He wanted to kiss her under the mistletoe.",
+        "sourceNoteId": "1722795221708",
+        "meaning": "transitive: to give a kiss or peck",
+        "imageUrl": "assets/nederlanki/note-1722795221708.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795221708.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795221708"
+    ],
+    "additionalMeanings": [
+      "transitive: to give a kiss or peck"
+    ]
+  },
+  {
+    "id": "dutchpod-bedroom-stekkerdoos-04f9dc",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bedroom",
+    "objective": "Recognize and use a Dutch term related to bedroom.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "stekkerdoos",
+    "answer": "power outlet",
+    "options": [
+      "stekkerdoos",
+      "wekker",
+      "deur",
+      "bed"
+    ],
+    "exampleSentence": "Kun je het woord ‘stekkerdoos’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘power outlet’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bedroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "stekkerdoos",
+    "sourceLocations": [
+      "Dutch_bedroom.pdf, page 3",
+      "Dutch_kitchen.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.stekkerdoos",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bedroom-nachtkast-afafaa",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bedroom",
+    "objective": "Recognize and use a Dutch term related to bedroom.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "nachtkast",
+    "answer": "nightstand",
+    "options": [
+      "nachtkast",
+      "wekker",
+      "deur",
+      "bed"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘nachtkast’.",
+    "exampleTranslation": "Today I practise the word ‘nightstand’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bedroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "nachtkast",
+    "sourceLocations": [
+      "Dutch_bedroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.nachtkast",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bedroom-relaxstoel-036ac3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bedroom",
+    "objective": "Recognize and use a Dutch term related to bedroom.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "relaxstoel",
+    "answer": "recliner",
+    "options": [
+      "relaxstoel",
+      "wekker",
+      "deur",
+      "bed"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘relaxstoel’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘recliner’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bedroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "relaxstoel",
+    "sourceLocations": [
+      "Dutch_bedroom.pdf, page 3",
+      "Dutch_hotel.pdf, page 7",
+      "Dutch_livingroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.relaxstoel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bedroom-schilderij-cc3eb2",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bedroom",
+    "objective": "Recognize and use a Dutch term related to bedroom.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "schilderij",
+    "answer": "painting",
+    "options": [
+      "schilderij",
+      "wekker",
+      "deur",
+      "bed"
+    ],
+    "exampleSentence": "Kun je het woord ‘schilderij’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘painting’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bedroom.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "schilderij",
+    "sourceLocations": [
+      "Dutch_bedroom.pdf, page 3",
+      "Dutch_hotel.pdf, page 5",
+      "Dutch_house.pdf, page 3",
+      "Dutch_livingroom.pdf, page 3",
+      "Dutch_museum.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.schilderij",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795292856.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795292856.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Het beroemde schilderij van Vincent van Gogh hangt in het museum.",
+        "translation": "The famous painting by Vincent van Gogh hangs in the museum.",
+        "sourceNoteId": "1722795292856",
+        "meaning": "(art) an image made with paint on canvas or another background",
+        "imageUrl": "assets/nederlanki/note-1722795292856.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795292856.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795292856"
+    ],
+    "additionalMeanings": [
+      "(art) an image made with paint on canvas or another background"
+    ]
+  },
+  {
+    "id": "dutchpod-bedroom-kleed-d4d532",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bedroom",
+    "objective": "Recognize and use a Dutch term related to bedroom.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "kleed",
+    "answer": "rug",
+    "options": [
+      "kleed",
+      "wekker",
+      "deur",
+      "bed"
+    ],
+    "exampleSentence": "De docent legt het woord ‘kleed’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘rug’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bedroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "kleed",
+    "sourceLocations": [
+      "Dutch_bedroom.pdf, page 3",
+      "Dutch_hotel.pdf, page 7",
+      "Dutch_kidsroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.kleed",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bedroom-fotolijst-3e6e1b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bedroom",
+    "objective": "Recognize and use a Dutch term related to bedroom.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "fotolijst",
+    "answer": "picture frame",
+    "options": [
+      "fotolijst",
+      "wekker",
+      "deur",
+      "bed"
+    ],
+    "exampleSentence": "De docent legt het woord ‘fotolijst’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘picture frame’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bedroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "fotolijst",
+    "sourceLocations": [
+      "Dutch_bedroom.pdf, page 3",
+      "Dutch_hotel.pdf, page 5",
+      "Dutch_livingroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.fotolijst",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bedroom-smartphone-b520df",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bedroom",
+    "objective": "Recognize and use a Dutch term related to bedroom.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "smartphone",
+    "answer": "smartphone",
+    "options": [
+      "smartphone",
+      "wekker",
+      "deur",
+      "bed"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘smartphone’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘smartphone’ in my notebook.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_bedroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "smartphone",
+    "sourceLocations": [
+      "Dutch_bedroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.smartphone",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bedroom-thermostaat-8db773",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bedroom",
+    "objective": "Recognize and use a Dutch term related to bedroom.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "thermostaat",
+    "answer": "thermostat",
+    "options": [
+      "thermostaat",
+      "wekker",
+      "deur",
+      "bed"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘thermostaat’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘thermostat’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bedroom.pdf, page 5; original example written for this app.",
+    "sourceTerm": "thermostaat",
+    "sourceLocations": [
+      "Dutch_bedroom.pdf, page 5",
+      "Dutch_livingroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.thermostaat",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bedroom-vaas-742ac1",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bedroom",
+    "objective": "Recognize and use a Dutch term related to bedroom.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "vaas",
+    "answer": "vase",
+    "options": [
+      "vaas",
+      "wekker",
+      "deur",
+      "bed"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘vaas’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘vase’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bedroom.pdf, page 5; original example written for this app.",
+    "sourceTerm": "vaas",
+    "sourceLocations": [
+      "Dutch_bedroom.pdf, page 5",
+      "Dutch_livingroom.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.vaas",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bedroom-portemonnee-8270da",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bedroom",
+    "objective": "Recognize and use a Dutch term related to bedroom.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "portemonnee",
+    "answer": "wallet",
+    "options": [
+      "portemonnee",
+      "wekker",
+      "deur",
+      "bed"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘portemonnee’.",
+    "exampleTranslation": "Today I practise the word ‘wallet’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bedroom.pdf, page 5; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "portemonnee",
+    "sourceLocations": [
+      "Dutch_bedroom.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.portemonnee",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795336108.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795336108.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Zij opende haar portemonnee om te controleren of ze genoeg geld had om de koffie te betalen.",
+        "translation": "She opened her wallet to check if she had enough money to pay for the coffee.",
+        "sourceNoteId": "1722795336108",
+        "meaning": "usually a small pouch made of leather used to store coins, paper money, and other small items",
+        "imageUrl": "assets/nederlanki/note-1722795336108.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795336108.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795336108"
+    ],
+    "additionalMeanings": [
+      "usually a small pouch made of leather used to store coins, paper money, and other small items"
+    ]
+  }
+]

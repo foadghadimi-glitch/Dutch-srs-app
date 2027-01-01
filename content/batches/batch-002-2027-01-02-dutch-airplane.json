@@ -1,0 +1,826 @@
+[
+  {
+    "id": "dutch-airplane-001-airconditioning",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Air travel",
+    "objective": "Name the system that controls the air inside an airplane.",
+    "prompt": "Tijdens de vlucht kan de bemanning de ___ aanpassen.",
+    "targetDutch": "airconditioning",
+    "answer": "air conditioning",
+    "options": [
+      "airconditioning",
+      "bagagevak",
+      "nooduitgang",
+      "veiligheidsgordel"
+    ],
+    "exampleSentence": "Tijdens de vlucht kan de bemanning de airconditioning aanpassen.",
+    "exampleTranslation": "During the flight, the crew can adjust the air conditioning.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airplane.pdf, page 1; original example written for this app.",
+    "sourceTerm": "airconditioning",
+    "targetKey": "a2.vocab.air.travel.airconditioning",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutch-airplane-002-handbagage",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Air travel",
+    "objective": "Talk about luggage that a passenger takes into the airplane cabin.",
+    "prompt": "Mijn ___ moet in het bagagevak boven mijn stoel passen.",
+    "targetDutch": "handbagage",
+    "answer": "carry-on luggage",
+    "options": [
+      "handbagage",
+      "reddingsvest",
+      "tijdschrift",
+      "raamplaats"
+    ],
+    "exampleSentence": "Mijn handbagage moet in het bagagevak boven mijn stoel passen.",
+    "exampleTranslation": "My carry-on luggage has to fit in the compartment above my seat.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airplane.pdf, page 1; original example written for this app.",
+    "sourceTerm": "handbagage",
+    "targetKey": "a2.vocab.air.travel.handbagage",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutch-airplane-003-gangpad",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Air travel",
+    "objective": "Identify the passage between rows of seats on an airplane.",
+    "prompt": "Ik loop voorzichtig door het ___ naar mijn stoel.",
+    "targetDutch": "gangpad",
+    "answer": "aisle",
+    "options": [
+      "gangpad",
+      "cockpit",
+      "romp",
+      "vleugel"
+    ],
+    "exampleSentence": "Ik loop voorzichtig door het gangpad naar mijn stoel.",
+    "exampleTranslation": "I walk carefully down the aisle to my seat.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airplane.pdf, page 1; original example written for this app.",
+    "sourceTerm": "gangpad",
+    "targetKey": "a2.vocab.air.travel.gangpad",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutch-airplane-004-cockpit",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Air travel",
+    "objective": "Name the part of an airplane where the pilots work.",
+    "prompt": "Alleen de piloten mogen de ___ betreden.",
+    "targetDutch": "cockpit",
+    "answer": "cockpit",
+    "options": [
+      "cockpit",
+      "cabine",
+      "bagagevak",
+      "nooduitgang"
+    ],
+    "exampleSentence": "Alleen de piloten mogen de cockpit betreden.",
+    "exampleTranslation": "Only the pilots may enter the cockpit.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airplane.pdf, page 1; original example written for this app.",
+    "sourceTerm": "cockpit",
+    "targetKey": "a2.vocab.air.travel.cockpit",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutch-airplane-005-gangpadstoel",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Air travel",
+    "objective": "Refer to an airplane seat next to the aisle.",
+    "prompt": "Ik heb een ___ gekozen zodat ik gemakkelijk kan opstaan.",
+    "targetDutch": "gangpadstoel",
+    "answer": "aisle seat",
+    "options": [
+      "gangpadstoel",
+      "raamplaats",
+      "cockpit",
+      "klaptafeltje"
+    ],
+    "exampleSentence": "Ik heb een gangpadstoel gekozen zodat ik gemakkelijk kan opstaan.",
+    "exampleTranslation": "I chose an aisle seat so I can get up easily.",
+    "grammarNote": "",
+    "note": "The PDF lists gangstoel; gangpadstoel is the clearer standard term for an aisle seat.",
+    "sourceReference": "Dutch_airplane.pdf, page 1; original example written for this app.",
+    "sourceTerm": "gangstoel",
+    "targetKey": "a2.vocab.air.travel.gangpadstoel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutch-airplane-006-economyclass",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Air travel",
+    "objective": "Recognize the name for the standard, lower-cost airplane cabin class.",
+    "prompt": "We reizen in de ___ omdat dat goedkoper is.",
+    "targetDutch": "economyclass",
+    "answer": "economy class",
+    "options": [
+      "economyclass",
+      "businessclass",
+      "eerste klas",
+      "cockpit"
+    ],
+    "exampleSentence": "We reizen in de economyclass omdat dat goedkoper is.",
+    "exampleTranslation": "We are travelling in economy class because it is cheaper.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airplane.pdf, page 1; original example written for this app.",
+    "sourceTerm": "economy class",
+    "targetKey": "a2.vocab.air.travel.economyclass",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutch-airplane-007-businessclass",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Air travel",
+    "objective": "Recognize the name for a more spacious airplane cabin class.",
+    "prompt": "Voor meer comfort boekte ze een stoel in de ___.",
+    "targetDutch": "businessclass",
+    "answer": "business class",
+    "options": [
+      "businessclass",
+      "economyclass",
+      "eerste klas",
+      "gangpadstoel"
+    ],
+    "exampleSentence": "Voor meer comfort boekte ze een stoel in de businessclass.",
+    "exampleTranslation": "She booked a seat in business class for more comfort.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airplane.pdf, page 1; original example written for this app.",
+    "sourceTerm": "business class",
+    "targetKey": "a2.vocab.air.travel.businessclass",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutch-airplane-008-nooduitgang",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Air travel",
+    "objective": "Identify the exit used in an emergency.",
+    "prompt": "De verlichte pijl wijst naar de ___.",
+    "targetDutch": "nooduitgang",
+    "answer": "emergency exit",
+    "options": [
+      "nooduitgang",
+      "cockpit",
+      "bagagevak",
+      "gangpad"
+    ],
+    "exampleSentence": "De verlichte pijl wijst naar de nooduitgang.",
+    "exampleTranslation": "The illuminated arrow points to the emergency exit.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airplane.pdf, page 1; original example written for this app.",
+    "sourceTerm": "nooduitgang",
+    "targetKey": "a2.vocab.air.travel.nooduitgang",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutch-airplane-009-oproepknop",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Air travel",
+    "objective": "Ask for assistance from a flight attendant using the cabin call button.",
+    "prompt": "Druk op de ___ als je de stewardess nodig hebt.",
+    "targetDutch": "oproepknop",
+    "answer": "call button",
+    "options": [
+      "oproepknop",
+      "lichtknop",
+      "nooduitgang",
+      "veiligheidsgordel"
+    ],
+    "exampleSentence": "Druk op de oproepknop als je de stewardess nodig hebt.",
+    "exampleTranslation": "Press the call button if you need the flight attendant.",
+    "grammarNote": "",
+    "note": "The PDF gives the English label call button; this card supplies the Dutch term.",
+    "sourceReference": "Dutch_airplane.pdf, page 1; original example written for this app.",
+    "sourceTerm": "call button",
+    "targetKey": "a2.vocab.air.travel.oproepknop",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutch-airplane-010-eerste-klas",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Air travel",
+    "objective": "Name the highest service class on a passenger flight.",
+    "prompt": "Voor deze vlucht heeft hij een kaartje in de ___.",
+    "targetDutch": "eerste klas",
+    "answer": "first class",
+    "options": [
+      "eerste klas",
+      "economyclass",
+      "businessclass",
+      "gangpad"
+    ],
+    "exampleSentence": "Voor deze vlucht heeft hij een kaartje in de eerste klas.",
+    "exampleTranslation": "For this flight, he has a first-class ticket.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airplane.pdf, page 1; original example written for this app.",
+    "sourceTerm": "eerste klas",
+    "targetKey": "a2.vocab.air.travel.eerste.klas",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutch-airplane-011-romp",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Air travel",
+    "objective": "Name the main body of an airplane.",
+    "prompt": "De ___ van het vliegtuig beschermt de passagiers en de lading.",
+    "targetDutch": "romp",
+    "answer": "fuselage",
+    "options": [
+      "romp",
+      "vleugel",
+      "staart",
+      "straalmotor"
+    ],
+    "exampleSentence": "De romp van het vliegtuig beschermt de passagiers en de lading.",
+    "exampleTranslation": "The fuselage of the airplane protects the passengers and cargo.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airplane.pdf, page 3; original example written for this app.",
+    "sourceTerm": "romp",
+    "targetKey": "a2.vocab.air.travel.romp",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutch-airplane-012-tijdschrift",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Air travel",
+    "objective": "Talk about something to read during a flight.",
+    "prompt": "Ik lees een ___ terwijl we wachten op de landing.",
+    "targetDutch": "tijdschrift",
+    "answer": "magazine",
+    "options": [
+      "tijdschrift",
+      "reisdocument",
+      "koptelefoon",
+      "kaartje"
+    ],
+    "exampleSentence": "Ik lees een tijdschrift terwijl we wachten op de landing.",
+    "exampleTranslation": "I read a magazine while we wait to land.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airplane.pdf, page 3; original example written for this app.",
+    "sourceTerm": "tijdschrift",
+    "targetKey": "a2.vocab.air.travel.tijdschrift",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutch-airplane-013-ginger-ale",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Air travel",
+    "objective": "Recognize the name of a soft drink that may be served on a flight.",
+    "prompt": "Bij de maaltijd vroeg hij om een glas ___.",
+    "targetDutch": "ginger ale",
+    "answer": "ginger ale",
+    "options": [
+      "ginger ale",
+      "koffie",
+      "water",
+      "sinaasappelsap"
+    ],
+    "exampleSentence": "Bij de maaltijd vroeg hij om een glas ginger ale.",
+    "exampleTranslation": "He asked for a glass of ginger ale with his meal.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airplane.pdf, page 3; original example written for this app.",
+    "sourceTerm": "ginger ale",
+    "targetKey": "a2.vocab.air.travel.ginger.ale",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutch-airplane-014-bagagevak",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Air travel",
+    "objective": "Name the overhead space where passengers place their bags.",
+    "prompt": "De kleine koffer past in het ___ boven de stoelen.",
+    "targetDutch": "bagagevak",
+    "answer": "overhead compartment",
+    "options": [
+      "bagagevak",
+      "gangpad",
+      "cockpit",
+      "romp"
+    ],
+    "exampleSentence": "De kleine koffer past in het bagagevak boven de stoelen.",
+    "exampleTranslation": "The small suitcase fits in the overhead compartment above the seats.",
+    "grammarNote": "",
+    "note": "The PDF lists bagagecompartiment; bagagevak is the more usual cabin term.",
+    "sourceReference": "Dutch_airplane.pdf, page 3; original example written for this app.",
+    "sourceTerm": "bagagecompartiment",
+    "targetKey": "a2.vocab.air.travel.bagagevak",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutch-airplane-015-koptelefoon",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Air travel",
+    "objective": "Name a device used to listen privately to audio during a flight.",
+    "prompt": "Ik gebruik een ___ om de film te horen zonder anderen te storen.",
+    "targetDutch": "koptelefoon",
+    "answer": "headphones",
+    "options": [
+      "koptelefoon",
+      "tijdschrift",
+      "veiligheidsgordel",
+      "reddingsvest"
+    ],
+    "exampleSentence": "Ik gebruik een koptelefoon om de film te horen zonder anderen te storen.",
+    "exampleTranslation": "I use headphones to hear the film without disturbing other people.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airplane.pdf, page 3; original example written for this app.",
+    "sourceTerm": "koptelefoon",
+    "targetKey": "a2.vocab.air.travel.koptelefoon",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutch-airplane-016-zuurstofmasker",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Air travel",
+    "objective": "Identify the safety mask used to provide oxygen during an emergency.",
+    "prompt": "Zodra het ___ naar beneden valt, zet je het op.",
+    "targetDutch": "zuurstofmasker",
+    "answer": "oxygen mask",
+    "options": [
+      "zuurstofmasker",
+      "reddingsvest",
+      "koptelefoon",
+      "veiligheidsgordel"
+    ],
+    "exampleSentence": "Zodra het zuurstofmasker naar beneden valt, zet je het op.",
+    "exampleTranslation": "As soon as the oxygen mask drops down, put it on.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airplane.pdf, page 3; original example written for this app.",
+    "sourceTerm": "zuurstofmasker",
+    "targetKey": "a2.vocab.air.travel.zuurstofmasker",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutch-airplane-017-straalmotor",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Air travel",
+    "objective": "Name the engine type used by a jet airplane.",
+    "prompt": "De ___ maakt veel lawaai wanneer het vliegtuig opstijgt.",
+    "targetDutch": "straalmotor",
+    "answer": "jet engine",
+    "options": [
+      "straalmotor",
+      "vleugel",
+      "romp",
+      "staart"
+    ],
+    "exampleSentence": "De straalmotor maakt veel lawaai wanneer het vliegtuig opstijgt.",
+    "exampleTranslation": "The jet engine makes a lot of noise when the airplane takes off.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airplane.pdf, page 3; original example written for this app.",
+    "sourceTerm": "straalmotor",
+    "targetKey": "a2.vocab.air.travel.straalmotor",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutch-airplane-018-zakje-krakelingen",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Air travel",
+    "objective": "Name a small bag of pretzels served as a snack.",
+    "prompt": "De steward serveert een ___ bij de drankjes.",
+    "targetDutch": "zakje krakelingen",
+    "answer": "bag of pretzels",
+    "options": [
+      "zakje krakelingen",
+      "zakje suiker",
+      "tijdschrift",
+      "broodje kaas"
+    ],
+    "exampleSentence": "De steward serveert een zakje krakelingen bij de drankjes.",
+    "exampleTranslation": "The flight attendant serves a bag of pretzels with the drinks.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airplane.pdf, page 3; original example written for this app.",
+    "sourceTerm": "zakje krakelingen",
+    "targetKey": "a2.vocab.air.travel.zakje.krakelingen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutch-airplane-019-reddingsvest",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Air travel",
+    "objective": "Name a flotation device kept for emergencies on an airplane.",
+    "prompt": "Onder iedere stoel ligt een ___ voor noodgevallen.",
+    "targetDutch": "reddingsvest",
+    "answer": "life vest",
+    "options": [
+      "reddingsvest",
+      "zuurstofmasker",
+      "veiligheidsgordel",
+      "koptelefoon"
+    ],
+    "exampleSentence": "Onder iedere stoel ligt een reddingsvest voor noodgevallen.",
+    "exampleTranslation": "There is a life vest under each seat for emergencies.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airplane.pdf, page 3; original example written for this app.",
+    "sourceTerm": "reddingsvest",
+    "targetKey": "a2.vocab.air.travel.reddingsvest",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutch-airplane-020-toilet",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Air travel",
+    "objective": "Ask about the location of the airplane restroom.",
+    "prompt": "Het ___ bevindt zich achter in de cabine.",
+    "targetDutch": "toilet",
+    "answer": "restroom",
+    "options": [
+      "toilet",
+      "cockpit",
+      "bagagevak",
+      "gangpad"
+    ],
+    "exampleSentence": "Het toilet bevindt zich achter in de cabine.",
+    "exampleTranslation": "The restroom is at the back of the cabin.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airplane.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "toilet",
+    "targetKey": "a2.vocab.air.travel.toilet",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795256381.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795256381.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Elke ochtend besteedt zij minstens een half uur aan haar toilet voordat ze haar dag begint.",
+        "translation": "Every morning, she spends at least half an hour on her toilet before starting her day.",
+        "sourceNoteId": "1722795256381",
+        "meaning": "(household) personal care such as dressing neatly and putting on makeup, usually said of women",
+        "imageUrl": "assets/nederlanki/note-1722795256381.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795256381.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795256381"
+    ],
+    "additionalMeanings": [
+      "(household) personal care such as dressing neatly and putting on makeup, usually said of women"
+    ]
+  },
+  {
+    "id": "dutch-airplane-021-veiligheidsgordel",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Air travel",
+    "objective": "Name the belt that keeps a passenger safely in their seat.",
+    "prompt": "Doe je ___ om voordat het vliegtuig vertrekt.",
+    "targetDutch": "veiligheidsgordel",
+    "answer": "seat belt",
+    "options": [
+      "veiligheidsgordel",
+      "reddingsvest",
+      "koptelefoon",
+      "handbagage"
+    ],
+    "exampleSentence": "Doe je veiligheidsgordel om voordat het vliegtuig vertrekt.",
+    "exampleTranslation": "Fasten your seat belt before the airplane departs.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airplane.pdf, page 5; original example written for this app.",
+    "sourceTerm": "veiligheidsgordel",
+    "targetKey": "a2.vocab.air.travel.veiligheidsgordel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutch-airplane-022-afvalzak",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Air travel",
+    "objective": "Name a bag used to collect rubbish in the airplane cabin.",
+    "prompt": "Gooi het lege bekertje in de ___.",
+    "targetDutch": "afvalzak",
+    "answer": "rubbish bag",
+    "options": [
+      "afvalzak",
+      "handbagage",
+      "zakje krakelingen",
+      "reddingsvest"
+    ],
+    "exampleSentence": "Gooi het lege bekertje in de afvalzak.",
+    "exampleTranslation": "Put the empty cup in the rubbish bag.",
+    "grammarNote": "",
+    "note": "The PDF pairs afvalzak with 'sick bag'; afvalzak means a rubbish bag. A bag for motion sickness is usually called a braakzak.",
+    "sourceReference": "Dutch_airplane.pdf, page 5; original example written for this app.",
+    "sourceTerm": "afvalzak",
+    "targetKey": "a2.vocab.air.travel.afvalzak",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutch-airplane-023-staart",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Air travel",
+    "objective": "Name the rear part of an airplane that includes the tail assembly.",
+    "prompt": "De ___ van het vliegtuig is van achteren goed zichtbaar.",
+    "targetDutch": "staart",
+    "answer": "tail",
+    "options": [
+      "staart",
+      "romp",
+      "vleugel",
+      "straalmotor"
+    ],
+    "exampleSentence": "De staart van het vliegtuig is van achteren goed zichtbaar.",
+    "exampleTranslation": "The tail of the airplane is clearly visible from behind.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airplane.pdf, page 5; original example written for this app.",
+    "sourceTerm": "staart",
+    "targetKey": "a2.vocab.air.travel.staart",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutch-airplane-024-klaptafeltje",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Air travel",
+    "objective": "Name the small table attached to the seat in front of a passenger.",
+    "prompt": "Na de maaltijd klap ik het ___ omhoog.",
+    "targetDutch": "klaptafeltje",
+    "answer": "tray table",
+    "options": [
+      "klaptafeltje",
+      "tijdschrift",
+      "bagagevak",
+      "gangpadstoel"
+    ],
+    "exampleSentence": "Na de maaltijd klap ik het klaptafeltje omhoog.",
+    "exampleTranslation": "After the meal, I fold the tray table up.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airplane.pdf, page 5; original example written for this app.",
+    "sourceTerm": "klaptafeltje",
+    "targetKey": "a2.vocab.air.travel.klaptafeltje",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutch-airplane-025-raamplaats",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Air travel",
+    "objective": "Refer to a seat next to an airplane window.",
+    "prompt": "Ik kies graag een ___ om tijdens de vlucht naar buiten te kijken.",
+    "targetDutch": "raamplaats",
+    "answer": "window seat",
+    "options": [
+      "raamplaats",
+      "gangpadstoel",
+      "eerste klas",
+      "reddingsvest"
+    ],
+    "exampleSentence": "Ik kies graag een raamplaats om tijdens de vlucht naar buiten te kijken.",
+    "exampleTranslation": "I like to choose a window seat so I can look outside during the flight.",
+    "grammarNote": "",
+    "note": "The PDF lists raamstoel; raamplaats is the more usual Dutch term for a window seat.",
+    "sourceReference": "Dutch_airplane.pdf, page 5; original example written for this app.",
+    "sourceTerm": "raamstoel",
+    "targetKey": "a2.vocab.air.travel.raamplaats",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutch-airplane-026-vleugel",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Air travel",
+    "objective": "Name the airplane part that extends from each side of the fuselage.",
+    "prompt": "De ___ van het vliegtuig glinstert in de zon.",
+    "targetDutch": "vleugel",
+    "answer": "wing",
+    "options": [
+      "vleugel",
+      "staart",
+      "romp",
+      "straalmotor"
+    ],
+    "exampleSentence": "De vleugel van het vliegtuig glinstert in de zon.",
+    "exampleTranslation": "The airplane wing glistens in the sun.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airplane.pdf, page 5; original example written for this app.",
+    "sourceTerm": "vleugel",
+    "targetKey": "a2.vocab.air.travel.vleugel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

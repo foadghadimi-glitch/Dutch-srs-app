@@ -1,0 +1,1396 @@
+[
+  {
+    "id": "dutchpod-homeimprovementcenter-2x4-expression-ketting-d5f4a3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "2x4 expression ketting",
+    "answer": "2x4 expression chain",
+    "options": [
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag",
+      "bout"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘2x4 expression ketting’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘2x4 expression chain’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 1; original example written for this app.",
+    "sourceTerm": "2x4 expression ketting",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.2x4-expression-ketting",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-bijl-ed32ff",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "bijl",
+    "answer": "ax",
+    "options": [
+      "bijl",
+      "2x4 expression ketting",
+      "cirkelzaag",
+      "bout"
+    ],
+    "exampleSentence": "De docent legt het woord ‘bijl’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘ax’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 1; original example written for this app.",
+    "sourceTerm": "bijl",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bijl",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-cirkelzaag-fd26c6",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "cirkelzaag",
+    "answer": "circular saw",
+    "options": [
+      "cirkelzaag",
+      "2x4 expression ketting",
+      "bijl",
+      "bout"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘cirkelzaag’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘circular saw’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 1; original example written for this app.",
+    "sourceTerm": "cirkelzaag",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.cirkelzaag",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-bout-89f2b4",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "bout",
+    "answer": "bolt",
+    "options": [
+      "bout",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "De docent legt het woord ‘bout’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘bolt’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 1; original example written for this app.",
+    "sourceTerm": "bout",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bout",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-plug-685601",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "plug",
+    "answer": "dowel",
+    "options": [
+      "plug",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "Kun je het woord ‘plug’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘dowel’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 1; original example written for this app.",
+    "sourceTerm": "plug",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.plug",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-klembeugel-310ae8",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "klembeugel",
+    "answer": "C-clamp",
+    "options": [
+      "klembeugel",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "Kun je het woord ‘klembeugel’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘C-clamp’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 1; original example written for this app.",
+    "sourceTerm": "klembeugel",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.klembeugel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-plafondventilator-6dbe9c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "plafondventilator",
+    "answer": "ceiling fan",
+    "options": [
+      "plafondventilator",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "Kun je het woord ‘plafondventilator’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘ceiling fan’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 1; original example written for this app.",
+    "sourceTerm": "plafondventilator",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.plafondventilator",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-druppeldoek-2151ed",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "druppeldoek",
+    "answer": "drop cloth",
+    "options": [
+      "druppeldoek",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘druppeldoek’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘drop cloth’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 1; original example written for this app.",
+    "sourceTerm": "druppeldoek",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.druppeldoek",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-duct-tape-b4527c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "ducttape",
+    "answer": "duct tape",
+    "options": [
+      "ducttape",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘ducttape’.",
+    "exampleTranslation": "Today I practise the word ‘duct tape’.",
+    "grammarNote": "",
+    "note": "The source gives the English term on both sides; ducttape is used in Dutch.",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 3; original example written for this app.",
+    "sourceTerm": "duct tape",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.ducttape",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-ijzerzaag-0665fb",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "ijzerzaag",
+    "answer": "hacksaw",
+    "options": [
+      "ijzerzaag",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘ijzerzaag’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘hacksaw’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 3; original example written for this app.",
+    "sourceTerm": "ijzerzaag",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.ijzerzaag",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-elektrische-boor-91585c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "elektrische boor",
+    "answer": "electric drill",
+    "options": [
+      "elektrische boor",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘elektrische boor’.",
+    "exampleTranslation": "Today I practise the word ‘electric drill’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 3; original example written for this app.",
+    "sourceTerm": "elektrische boor",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.elektrische-boor",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-figuurzaag-2665a7",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "figuurzaag",
+    "answer": "jigsaw",
+    "options": [
+      "figuurzaag",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘figuurzaag’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘jigsaw’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 3; original example written for this app.",
+    "sourceTerm": "figuurzaag",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.figuurzaag",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-isoleertape-a2d35a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "isoleertape",
+    "answer": "electrical tape",
+    "options": [
+      "isoleertape",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "De docent legt het woord ‘isoleertape’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘electrical tape’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 3; original example written for this app.",
+    "sourceTerm": "isoleertape",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.isoleertape",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-waterpas-8a9dcf",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "waterpas",
+    "answer": "level",
+    "options": [
+      "waterpas",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘waterpas’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘level’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 3; original example written for this app.",
+    "sourceTerm": "waterpas",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.waterpas",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-verlengsnoer-383966",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "verlengsnoer",
+    "answer": "extension cord",
+    "options": [
+      "verlengsnoer",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘verlengsnoer’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘extension cord’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 3; original example written for this app.",
+    "sourceTerm": "verlengsnoer",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.verlengsnoer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-gloeilamp-9749f1",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "gloeilamp",
+    "answer": "lightbulb",
+    "options": [
+      "gloeilamp",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘gloeilamp’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘lightbulb’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 3; original example written for this app.",
+    "sourceTerm": "gloeilamp",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.gloeilamp",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-tuincentrum-918bbb",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "tuincentrum",
+    "answer": "garden center",
+    "options": [
+      "tuincentrum",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘tuincentrum’.",
+    "exampleTranslation": "Today I practise the word ‘garden center’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 3; original example written for this app.",
+    "sourceTerm": "tuincentrum",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.tuincentrum",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-masking-tape-ac9826",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "afplaktape",
+    "answer": "masking tape",
+    "options": [
+      "afplaktape",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "De docent legt het woord ‘afplaktape’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘masking tape’.",
+    "grammarNote": "",
+    "note": "The source gives the English term on both sides; afplaktape is the Dutch equivalent.",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 5; original example written for this app.",
+    "sourceTerm": "masking tape",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.afplaktape",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-verfmonsters-c76247",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "verfmonsters",
+    "answer": "paint samples",
+    "options": [
+      "verfmonsters",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "Kun je het woord ‘verfmonsters’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘paint samples’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 5; original example written for this app.",
+    "sourceTerm": "verfmonsters",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.verfmonsters",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-spijker-2e8b3e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "spijker",
+    "answer": "nail",
+    "options": [
+      "spijker",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘spijker’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘nail’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 5; original example written for this app.",
+    "sourceTerm": "spijker",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.spijker",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-spaanplaat-91ef6f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "spaanplaat",
+    "answer": "particle board",
+    "options": [
+      "spaanplaat",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘spaanplaat’.",
+    "exampleTranslation": "Today I practise the word ‘particle board’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 5; original example written for this app.",
+    "sourceTerm": "spaanplaat",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.spaanplaat",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-moer-0b7db7",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "moer",
+    "answer": "nut",
+    "options": [
+      "moer",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘moer’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘nut’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 5; original example written for this app.",
+    "sourceTerm": "moer",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.moer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-pijp-25794a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "pijp",
+    "answer": "pipe",
+    "options": [
+      "pijp",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "De docent legt het woord ‘pijp’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘pipe’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 5; original example written for this app.",
+    "sourceTerm": "pijp",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.pijp",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-verfbak-c9bd7e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "verfbak",
+    "answer": "paint pan",
+    "options": [
+      "verfbak",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘verfbak’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘paint pan’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 5; original example written for this app.",
+    "sourceTerm": "verfbak",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.verfbak",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-waterpomptang-eb0051",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "waterpomptang",
+    "answer": "pipe wrench",
+    "options": [
+      "waterpomptang",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘waterpomptang’.",
+    "exampleTranslation": "Today I practise the word ‘pipe wrench’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 5; original example written for this app.",
+    "sourceTerm": "waterpomptang",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.waterpomptang",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-verfroller-ec6ee6",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "verfroller",
+    "answer": "paint roller",
+    "options": [
+      "verfroller",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘verfroller’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘paint roller’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 5; original example written for this app.",
+    "sourceTerm": "verfroller",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.verfroller",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-tang-fed8e0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "tang",
+    "answer": "pliers",
+    "options": [
+      "tang",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "Kun je het woord ‘tang’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘pliers’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 5; original example written for this app.",
+    "sourceTerm": "tang",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.tang",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-schuurmachine-9e2a6f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "schuurmachine",
+    "answer": "power sander",
+    "options": [
+      "schuurmachine",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘schuurmachine’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘power sander’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 7; original example written for this app.",
+    "sourceTerm": "schuurmachine",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.schuurmachine",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-meetlint-53b5b0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "meetlint",
+    "answer": "tape measure",
+    "options": [
+      "meetlint",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘meetlint’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘tape measure’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 7; original example written for this app.",
+    "sourceTerm": "meetlint",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.meetlint",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-frees-5b0649",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "frees",
+    "answer": "router",
+    "options": [
+      "frees",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘frees’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘router’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 7; original example written for this app.",
+    "sourceTerm": "frees",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.frees",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-bankschroef-fff0fb",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "bankschroef",
+    "answer": "vise",
+    "options": [
+      "bankschroef",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘bankschroef’.",
+    "exampleTranslation": "Today I practise the word ‘vise’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 7; original example written for this app.",
+    "sourceTerm": "bankschroef",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.bankschroef",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-schuurpapier-f9f4b8",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "schuurpapier",
+    "answer": "sandpaper",
+    "options": [
+      "schuurpapier",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "Kun je het woord ‘schuurpapier’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘sandpaper’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 7; original example written for this app.",
+    "sourceTerm": "schuurpapier",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.schuurpapier",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-sluitring-40b3ff",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "sluitring",
+    "answer": "washer",
+    "options": [
+      "sluitring",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "Kun je het woord ‘sluitring’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘washer’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 7; original example written for this app.",
+    "sourceTerm": "sluitring",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.sluitring",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-zaag-8733a4",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "zaag",
+    "answer": "saw",
+    "options": [
+      "zaag",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘zaag’.",
+    "exampleTranslation": "Today I practise the word ‘saw’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 7; original example written for this app.",
+    "sourceTerm": "zaag",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.zaag",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-draad-cccb5d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "draad",
+    "answer": "wire",
+    "options": [
+      "draad",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "Kun je het woord ‘draad’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘wire’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 7; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "draad",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.draad",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795245154.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795245154.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De draad in deze trui is van uitstekende kwaliteit, wat zorgt voor een duurzaam en comfortabel kledingstuk.",
+        "translation": "The thread in this sweater is of excellent quality, making it a durable and comfortable piece of clothing.",
+        "sourceNoteId": "1722795245154",
+        "meaning": "(textile industry) spun-together fibers",
+        "imageUrl": "assets/nederlanki/note-1722795245154.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795245154.mp3"
+      },
+      {
+        "sentence": "Het is belangrijk om de draad niet kwijt te raken tijdens het schrijven van een ingewikkeld essay.",
+        "translation": "It is important not to lose the thread while writing a complex essay.",
+        "sourceNoteId": "1722795245179",
+        "imageUrl": "assets/nederlanki/note-1722795245179.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795245179.mp3",
+        "meaning": "(linguistics) the natural sequence of text components necessary to ensure the understandability of a text"
+      },
+      {
+        "sentence": "De draad in het elektrische snoer was beschadigd, waardoor het apparaat niet meer werkte.",
+        "translation": "The wire in the electrical cord was damaged, causing the device to stop working.",
+        "sourceNoteId": "1722795245204",
+        "imageUrl": "assets/nederlanki/note-1722795245204.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795245204.mp3",
+        "meaning": "(physics), (electronics) usually insulated, relatively thin electrical conductor in connecting materials such as cords and cables"
+      },
+      {
+        "sentence": "Bij het installeren van het nieuwe apparaat merkte hij dat de draad van de schroeven beschadigd was.",
+        "translation": "When installing the new device, he noticed that the thread of the screws was damaged.",
+        "sourceNoteId": "1722795245232",
+        "imageUrl": "assets/nederlanki/note-1722795245232.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795245232.mp3",
+        "meaning": "(technology), (abbreviation) a shortened expression for \"screw thread\""
+      },
+      {
+        "sentence": "De draad van het hout was zo sterk en flexibel dat het perfect was voor de meubels.",
+        "translation": "The fiber of the wood was so strong and flexible that it was perfect for the furniture.",
+        "sourceNoteId": "1722795245253",
+        "imageUrl": "assets/nederlanki/note-1722795245253.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795245253.mp3",
+        "meaning": "fiber of meat, wood, and other materials"
+      },
+      {
+        "sentence": "De elektricien gebruikte een dunne draad om de lamp aan te sluiten.",
+        "translation": "The electrician used a thin wire to connect the lamp.",
+        "sourceNoteId": "1722795245281",
+        "imageUrl": "assets/nederlanki/note-1722795245281.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795245281.mp3",
+        "meaning": "long, thin, and flexible piece of metal"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795245154",
+      "1722795245179",
+      "1722795245204",
+      "1722795245232",
+      "1722795245253",
+      "1722795245281"
+    ],
+    "additionalMeanings": [
+      "(textile industry) spun-together fibers",
+      "(linguistics) the natural sequence of text components necessary to ensure the understandability of a text",
+      "(physics), (electronics) usually insulated, relatively thin electrical conductor in connecting materials such as cords and cables",
+      "(technology), (abbreviation) a shortened expression for \"screw thread\"",
+      "fiber of meat, wood, and other materials",
+      "long, thin, and flexible piece of metal"
+    ]
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-trapladder-bc0f18",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "trapladder",
+    "answer": "stepladder",
+    "options": [
+      "trapladder",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘trapladder’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘stepladder’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 7; original example written for this app.",
+    "sourceTerm": "trapladder",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.trapladder",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-striptang-8cf5af",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "striptang",
+    "answer": "wire stripper",
+    "options": [
+      "striptang",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘striptang’.",
+    "exampleTranslation": "Today I practise the word ‘wire stripper’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 7; original example written for this app.",
+    "sourceTerm": "striptang",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.striptang",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-houtbeits-f4f1d0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "houtbeits",
+    "answer": "wood stain",
+    "options": [
+      "houtbeits",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "Kun je het woord ‘houtbeits’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘wood stain’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 9; original example written for this app.",
+    "sourceTerm": "houtbeits",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 9"
+    ],
+    "targetKey": "a2.vocab.source.houtbeits",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-homeimprovementcenter-meetlat-81be12",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Home improvement centre",
+    "objective": "Recognize and use a Dutch term related to home improvement centre.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "meetlat",
+    "answer": "yardstick",
+    "options": [
+      "meetlat",
+      "2x4 expression ketting",
+      "bijl",
+      "cirkelzaag"
+    ],
+    "exampleSentence": "Kun je het woord ‘meetlat’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘yardstick’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_homeimprovementcenter.pdf, page 9; original example written for this app.",
+    "sourceTerm": "meetlat",
+    "sourceLocations": [
+      "Dutch_homeimprovementcenter.pdf, page 9"
+    ],
+    "targetKey": "a2.vocab.source.meetlat",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

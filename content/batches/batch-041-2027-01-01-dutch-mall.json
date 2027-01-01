@@ -1,0 +1,478 @@
+[
+  {
+    "id": "dutchpod-mall-snoepwinkel-ba5d2d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Mall",
+    "objective": "Recognize and use a Dutch term related to mall.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "snoepwinkel",
+    "answer": "candy store",
+    "options": [
+      "snoepwinkel",
+      "bank",
+      "lift",
+      "boekwinkel"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘snoepwinkel’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘candy store’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_mall.pdf, page 1; original example written for this app.",
+    "sourceTerm": "snoepwinkel",
+    "sourceLocations": [
+      "Dutch_mall.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.snoepwinkel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-mall-bloemist-e580a0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Mall",
+    "objective": "Recognize and use a Dutch term related to mall.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "bloemist",
+    "answer": "florist",
+    "options": [
+      "bloemist",
+      "bank",
+      "lift",
+      "boekwinkel"
+    ],
+    "exampleSentence": "Kun je het woord ‘bloemist’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘florist’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_mall.pdf, page 1; original example written for this app.",
+    "sourceTerm": "bloemist",
+    "sourceLocations": [
+      "Dutch_mall.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bloemist",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-mall-kledingwinkel-98821d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Mall",
+    "objective": "Recognize and use a Dutch term related to mall.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "kledingwinkel",
+    "answer": "clothing store",
+    "options": [
+      "kledingwinkel",
+      "bank",
+      "lift",
+      "boekwinkel"
+    ],
+    "exampleSentence": "De docent legt het woord ‘kledingwinkel’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘clothing store’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_mall.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kledingwinkel",
+    "sourceLocations": [
+      "Dutch_mall.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kledingwinkel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-mall-elektronicawinkel-ff19bb",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Mall",
+    "objective": "Recognize and use a Dutch term related to mall.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "elektronicawinkel",
+    "answer": "electronics store",
+    "options": [
+      "elektronicawinkel",
+      "bank",
+      "lift",
+      "boekwinkel"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘elektronicawinkel’.",
+    "exampleTranslation": "Today I practise the word ‘electronics store’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_mall.pdf, page 1; original example written for this app.",
+    "sourceTerm": "elektronicawinkel",
+    "sourceLocations": [
+      "Dutch_mall.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.elektronicawinkel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-mall-meubelzaak-242021",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Mall",
+    "objective": "Recognize and use a Dutch term related to mall.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "meubelzaak",
+    "answer": "furniture store",
+    "options": [
+      "meubelzaak",
+      "bank",
+      "lift",
+      "boekwinkel"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘meubelzaak’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘furniture store’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_mall.pdf, page 1; original example written for this app.",
+    "sourceTerm": "meubelzaak",
+    "sourceLocations": [
+      "Dutch_mall.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.meubelzaak",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-mall-juwelierswinkel-92e984",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Mall",
+    "objective": "Recognize and use a Dutch term related to mall.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "juwelierswinkel",
+    "answer": "jewelry store",
+    "options": [
+      "juwelierswinkel",
+      "bank",
+      "lift",
+      "boekwinkel"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘juwelierswinkel’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘jewelry store’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_mall.pdf, page 3; original example written for this app.",
+    "sourceTerm": "juwelierswinkel",
+    "sourceLocations": [
+      "Dutch_mall.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.juwelierswinkel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-mall-dierenwinkel-aa673e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Mall",
+    "objective": "Recognize and use a Dutch term related to mall.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "dierenwinkel",
+    "answer": "pet store",
+    "options": [
+      "dierenwinkel",
+      "bank",
+      "lift",
+      "boekwinkel"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘dierenwinkel’.",
+    "exampleTranslation": "Today I practise the word ‘pet store’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_mall.pdf, page 3; original example written for this app.",
+    "sourceTerm": "dierenwinkel",
+    "sourceLocations": [
+      "Dutch_mall.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.dierenwinkel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-mall-winkelplattegrond-3fafe8",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Mall",
+    "objective": "Recognize and use a Dutch term related to mall.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "winkelplattegrond",
+    "answer": "mall directory",
+    "options": [
+      "winkelplattegrond",
+      "bank",
+      "lift",
+      "boekwinkel"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘winkelplattegrond’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘mall directory’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_mall.pdf, page 3; original example written for this app.",
+    "sourceTerm": "winkelplattegrond",
+    "sourceLocations": [
+      "Dutch_mall.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.winkelplattegrond",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-mall-salon-a00d35",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Mall",
+    "objective": "Recognize and use a Dutch term related to mall.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "salon",
+    "answer": "salon",
+    "options": [
+      "salon",
+      "bank",
+      "lift",
+      "boekwinkel"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘salon’.",
+    "exampleTranslation": "Today I practise the word ‘salon’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_mall.pdf, page 3; original example written for this app.",
+    "sourceTerm": "salon",
+    "sourceLocations": [
+      "Dutch_mall.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.salon",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-mall-muziekwinkel-371490",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Mall",
+    "objective": "Recognize and use a Dutch term related to mall.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "muziekwinkel",
+    "answer": "music store",
+    "options": [
+      "muziekwinkel",
+      "bank",
+      "lift",
+      "boekwinkel"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘muziekwinkel’.",
+    "exampleTranslation": "Today I practise the word ‘music store’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_mall.pdf, page 3; original example written for this app.",
+    "sourceTerm": "muziekwinkel",
+    "sourceLocations": [
+      "Dutch_mall.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.muziekwinkel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-mall-schoenenwinkel-867d35",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Mall",
+    "objective": "Recognize and use a Dutch term related to mall.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "schoenenwinkel",
+    "answer": "shoe store",
+    "options": [
+      "schoenenwinkel",
+      "bank",
+      "lift",
+      "boekwinkel"
+    ],
+    "exampleSentence": "Kun je het woord ‘schoenenwinkel’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘shoe store’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_mall.pdf, page 3; original example written for this app.",
+    "sourceTerm": "schoenenwinkel",
+    "sourceLocations": [
+      "Dutch_mall.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.schoenenwinkel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-mall-opticien-8b5fa9",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Mall",
+    "objective": "Recognize and use a Dutch term related to mall.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "opticien",
+    "answer": "optician",
+    "options": [
+      "opticien",
+      "bank",
+      "lift",
+      "boekwinkel"
+    ],
+    "exampleSentence": "Kun je het woord ‘opticien’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘optician’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_mall.pdf, page 3; original example written for this app.",
+    "sourceTerm": "opticien",
+    "sourceLocations": [
+      "Dutch_mall.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.opticien",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-mall-speelgoedwinkel-fa1e29",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Mall",
+    "objective": "Recognize and use a Dutch term related to mall.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "speelgoedwinkel",
+    "answer": "toy store",
+    "options": [
+      "speelgoedwinkel",
+      "bank",
+      "lift",
+      "boekwinkel"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘speelgoedwinkel’.",
+    "exampleTranslation": "Today I practise the word ‘toy store’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_mall.pdf, page 3; original example written for this app.",
+    "sourceTerm": "speelgoedwinkel",
+    "sourceLocations": [
+      "Dutch_mall.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.speelgoedwinkel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-mall-reisbureau-9a5eec",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Mall",
+    "objective": "Recognize and use a Dutch term related to mall.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "reisbureau",
+    "answer": "travel agency",
+    "options": [
+      "reisbureau",
+      "bank",
+      "lift",
+      "boekwinkel"
+    ],
+    "exampleSentence": "Kun je het woord ‘reisbureau’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘travel agency’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_mall.pdf, page 5; original example written for this app.",
+    "sourceTerm": "reisbureau",
+    "sourceLocations": [
+      "Dutch_mall.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.reisbureau",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

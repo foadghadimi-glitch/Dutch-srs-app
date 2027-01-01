@@ -1,0 +1,729 @@
+[
+  {
+    "id": "dutchpod-kitchen-barkruk-45ca22",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Kitchen",
+    "objective": "Recognize and use a Dutch term related to kitchen.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "barkruk",
+    "answer": "barstool",
+    "options": [
+      "barkruk",
+      "koffieautomaat",
+      "mixer",
+      "balie"
+    ],
+    "exampleSentence": "Kun je het woord ‘barkruk’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘barstool’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_kitchen.pdf, page 1; original example written for this app.",
+    "sourceTerm": "barkruk",
+    "sourceLocations": [
+      "Dutch_kitchen.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.barkruk",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-kitchen-mixer-ae0647",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Kitchen",
+    "objective": "Recognize and use a Dutch term related to kitchen.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "mixer",
+    "answer": "blender",
+    "options": [
+      "mixer",
+      "barkruk",
+      "koffieautomaat",
+      "balie"
+    ],
+    "exampleSentence": "Kun je het woord ‘mixer’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘blender’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_kitchen.pdf, page 1; original example written for this app.",
+    "sourceTerm": "mixer",
+    "sourceLocations": [
+      "Dutch_kitchen.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.mixer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-kitchen-kom-85864f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Kitchen",
+    "objective": "Recognize and use a Dutch term related to kitchen.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "kom",
+    "answer": "bowl",
+    "options": [
+      "kom",
+      "barkruk",
+      "koffieautomaat",
+      "mixer"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘kom’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘bowl’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_kitchen.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kom",
+    "sourceLocations": [
+      "Dutch_kitchen.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kom",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-kitchen-snijplank-e75e78",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Kitchen",
+    "objective": "Recognize and use a Dutch term related to kitchen.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "snijplank",
+    "answer": "cutting board",
+    "options": [
+      "snijplank",
+      "barkruk",
+      "koffieautomaat",
+      "mixer"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘snijplank’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘cutting board’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_kitchen.pdf, page 1; original example written for this app.",
+    "sourceTerm": "snijplank",
+    "sourceLocations": [
+      "Dutch_kitchen.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.snijplank",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-kitchen-kastje-8336e6",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Kitchen",
+    "objective": "Recognize and use a Dutch term related to kitchen.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "kastje",
+    "answer": "cabinet",
+    "options": [
+      "kastje",
+      "barkruk",
+      "koffieautomaat",
+      "mixer"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘kastje’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘cabinet’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_kitchen.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kastje",
+    "sourceLocations": [
+      "Dutch_kitchen.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kastje",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-kitchen-vaatwasser-46150c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Kitchen",
+    "objective": "Recognize and use a Dutch term related to kitchen.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "vaatwasser",
+    "answer": "dishwasher",
+    "options": [
+      "vaatwasser",
+      "barkruk",
+      "koffieautomaat",
+      "mixer"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘vaatwasser’.",
+    "exampleTranslation": "Today I practise the word ‘dishwasher’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_kitchen.pdf, page 1; original example written for this app.",
+    "sourceTerm": "vaatwasser",
+    "sourceLocations": [
+      "Dutch_kitchen.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.vaatwasser",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-kitchen-blikopener-510a9a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Kitchen",
+    "objective": "Recognize and use a Dutch term related to kitchen.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "blikopener",
+    "answer": "can opener",
+    "options": [
+      "blikopener",
+      "barkruk",
+      "koffieautomaat",
+      "mixer"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘blikopener’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘can opener’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_kitchen.pdf, page 1; original example written for this app.",
+    "sourceTerm": "blikopener",
+    "sourceLocations": [
+      "Dutch_kitchen.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.blikopener",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-kitchen-electronische-mixer-97dbef",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Kitchen",
+    "objective": "Recognize and use a Dutch term related to kitchen.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "electronische mixer",
+    "answer": "electric mixer",
+    "options": [
+      "electronische mixer",
+      "barkruk",
+      "koffieautomaat",
+      "mixer"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘electronische mixer’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘electric mixer’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_kitchen.pdf, page 1; original example written for this app.",
+    "sourceTerm": "electronische mixer",
+    "sourceLocations": [
+      "Dutch_kitchen.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.electronische-mixer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-kitchen-kraan-2c9212",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Kitchen",
+    "objective": "Recognize and use a Dutch term related to kitchen.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "kraan",
+    "answer": "faucet",
+    "options": [
+      "kraan",
+      "barkruk",
+      "koffieautomaat",
+      "mixer"
+    ],
+    "exampleSentence": "Kun je het woord ‘kraan’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘faucet’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_kitchen.pdf, page 3; original example written for this app.",
+    "sourceTerm": "kraan",
+    "sourceLocations": [
+      "Dutch_kitchen.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.kraan",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-kitchen-koekenpan-c58972",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Kitchen",
+    "objective": "Recognize and use a Dutch term related to kitchen.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "koekenpan",
+    "answer": "frying pan",
+    "options": [
+      "koekenpan",
+      "barkruk",
+      "koffieautomaat",
+      "mixer"
+    ],
+    "exampleSentence": "De docent legt het woord ‘koekenpan’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘frying pan’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_kitchen.pdf, page 3; original example written for this app.",
+    "sourceTerm": "koekenpan",
+    "sourceLocations": [
+      "Dutch_kitchen.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.koekenpan",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-kitchen-oven-c534ed",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Kitchen",
+    "objective": "Recognize and use a Dutch term related to kitchen.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "oven",
+    "answer": "oven",
+    "options": [
+      "oven",
+      "barkruk",
+      "koffieautomaat",
+      "mixer"
+    ],
+    "exampleSentence": "De docent legt het woord ‘oven’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘oven’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_kitchen.pdf, page 3; original example written for this app.",
+    "sourceTerm": "oven",
+    "sourceLocations": [
+      "Dutch_kitchen.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.oven",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-kitchen-ketel-2a5c36",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Kitchen",
+    "objective": "Recognize and use a Dutch term related to kitchen.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "ketel",
+    "answer": "kettle",
+    "options": [
+      "ketel",
+      "barkruk",
+      "koffieautomaat",
+      "mixer"
+    ],
+    "exampleSentence": "De docent legt het woord ‘ketel’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘kettle’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_kitchen.pdf, page 3; original example written for this app.",
+    "sourceTerm": "ketel",
+    "sourceLocations": [
+      "Dutch_kitchen.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.ketel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-kitchen-voorraadkamer-53424a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Kitchen",
+    "objective": "Recognize and use a Dutch term related to kitchen.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "voorraadkamer",
+    "answer": "pantry",
+    "options": [
+      "voorraadkamer",
+      "barkruk",
+      "koffieautomaat",
+      "mixer"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘voorraadkamer’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘pantry’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_kitchen.pdf, page 3; original example written for this app.",
+    "sourceTerm": "voorraadkamer",
+    "sourceLocations": [
+      "Dutch_kitchen.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.voorraadkamer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-kitchen-keukenpapier-25950d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Kitchen",
+    "objective": "Recognize and use a Dutch term related to kitchen.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "keukenpapier",
+    "answer": "paper towel",
+    "options": [
+      "keukenpapier",
+      "barkruk",
+      "koffieautomaat",
+      "mixer"
+    ],
+    "exampleSentence": "De docent legt het woord ‘keukenpapier’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘paper towel’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_kitchen.pdf, page 3; original example written for this app.",
+    "sourceTerm": "keukenpapier",
+    "sourceLocations": [
+      "Dutch_kitchen.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.keukenpapier",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-kitchen-pan-bd2bd8",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Kitchen",
+    "objective": "Recognize and use a Dutch term related to kitchen.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "pan",
+    "answer": "pot",
+    "options": [
+      "pan",
+      "barkruk",
+      "koffieautomaat",
+      "mixer"
+    ],
+    "exampleSentence": "Kun je het woord ‘pan’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘pot’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_kitchen.pdf, page 5; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "pan",
+    "sourceLocations": [
+      "Dutch_kitchen.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.pan",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795336501.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795336501.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Ik gebruikte de grote pan om een heerlijke stoofpot te bereiden.",
+        "translation": "I used the large pan to prepare a delicious stew.",
+        "sourceNoteId": "1722795336501",
+        "meaning": "(cooking) kitchen utensil for cooking or frying",
+        "imageUrl": "assets/nederlanki/note-1722795336501.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795336501.mp3"
+      },
+      {
+        "sentence": "Na de storm waren enkele dakpannen van het dak gevallen.",
+        "translation": "After the storm, some roof tiles had fallen off the roof.",
+        "sourceNoteId": "1722795336536",
+        "imageUrl": "assets/nederlanki/note-1722795336536.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795336536.mp3",
+        "meaning": "roof tile"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795336501",
+      "1722795336536"
+    ],
+    "additionalMeanings": [
+      "(cooking) kitchen utensil for cooking or frying",
+      "roof tile"
+    ]
+  },
+  {
+    "id": "dutchpod-kitchen-fornuis-79178d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Kitchen",
+    "objective": "Recognize and use a Dutch term related to kitchen.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "fornuis",
+    "answer": "stove",
+    "options": [
+      "fornuis",
+      "barkruk",
+      "koffieautomaat",
+      "mixer"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘fornuis’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘stove’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_kitchen.pdf, page 5; original example written for this app.",
+    "sourceTerm": "fornuis",
+    "sourceLocations": [
+      "Dutch_kitchen.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.fornuis",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-kitchen-broodrooster-f8aa2f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Kitchen",
+    "objective": "Recognize and use a Dutch term related to kitchen.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "broodrooster",
+    "answer": "toaster",
+    "options": [
+      "broodrooster",
+      "barkruk",
+      "koffieautomaat",
+      "mixer"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘broodrooster’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘toaster’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_kitchen.pdf, page 5; original example written for this app.",
+    "sourceTerm": "broodrooster",
+    "sourceLocations": [
+      "Dutch_kitchen.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.broodrooster",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-kitchen-koelkast-5244e5",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Kitchen",
+    "objective": "Recognize and use a Dutch term related to kitchen.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "koelkast",
+    "answer": "refrigerator",
+    "options": [
+      "koelkast",
+      "barkruk",
+      "koffieautomaat",
+      "mixer"
+    ],
+    "exampleSentence": "De docent legt het woord ‘koelkast’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘refrigerator’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_kitchen.pdf, page 5; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "koelkast",
+    "sourceLocations": [
+      "Dutch_kitchen.pdf, page 5",
+      "Dutch_office.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.koelkast",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795333802.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795333802.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Nadat ik boodschappen had gedaan, heb ik alle bederfelijke waren direct in de koelkast gezet.",
+        "translation": "After doing the groceries, I immediately put all perishable goods in the refrigerator.",
+        "sourceNoteId": "1722795333802",
+        "meaning": "(electronics) (household) a household appliance equipped with a cooling system, in which one can place consumables that need to be kept cool",
+        "imageUrl": "assets/nederlanki/note-1722795333802.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795333802.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795333802"
+    ],
+    "additionalMeanings": [
+      "(electronics) (household) a household appliance equipped with a cooling system, in which one can place consumables that need to be kept cool"
+    ]
+  },
+  {
+    "id": "dutchpod-kitchen-spons-c869ad",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Kitchen",
+    "objective": "Recognize and use a Dutch term related to kitchen.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "spons",
+    "answer": "sponge",
+    "options": [
+      "spons",
+      "barkruk",
+      "koffieautomaat",
+      "mixer"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘spons’.",
+    "exampleTranslation": "Today I practise the word ‘sponge’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_kitchen.pdf, page 5; original example written for this app.",
+    "sourceTerm": "spons",
+    "sourceLocations": [
+      "Dutch_kitchen.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.spons",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-kitchen-vleesmes-763ef0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Kitchen",
+    "objective": "Recognize and use a Dutch term related to kitchen.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "vleesmes",
+    "answer": "steak knife",
+    "options": [
+      "vleesmes",
+      "barkruk",
+      "koffieautomaat",
+      "mixer"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘vleesmes’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘steak knife’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_kitchen.pdf, page 5; original example written for this app.",
+    "sourceTerm": "vleesmes",
+    "sourceLocations": [
+      "Dutch_kitchen.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.vleesmes",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

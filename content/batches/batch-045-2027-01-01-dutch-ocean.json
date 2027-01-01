@@ -1,0 +1,410 @@
+[
+  {
+    "id": "dutchpod-ocean-zeekoe-c9807f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Ocean",
+    "objective": "Recognize and use a Dutch term related to ocean.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "zeekoe",
+    "answer": "manatee",
+    "options": [
+      "zeekoe",
+      "koraal",
+      "cruiseschip",
+      "oceanische loopgraaf"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘zeekoe’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘manatee’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_ocean.pdf, page 1; original example written for this app.",
+    "sourceTerm": "zeekoe",
+    "sourceLocations": [
+      "Dutch_ocean.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.zeekoe",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-ocean-oceanische-loopgraaf-bcf8cf",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Ocean",
+    "objective": "Recognize and use a Dutch term related to ocean.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "oceanische loopgraaf",
+    "answer": "ocean trench",
+    "options": [
+      "oceanische loopgraaf",
+      "koraal",
+      "zeekoe",
+      "cruiseschip"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘oceanische loopgraaf’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘ocean trench’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_ocean.pdf, page 1; original example written for this app.",
+    "sourceTerm": "oceanische loopgraaf",
+    "sourceLocations": [
+      "Dutch_ocean.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.oceanische-loopgraaf",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-ocean-reuzeninktvis-5dd57b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Ocean",
+    "objective": "Recognize and use a Dutch term related to ocean.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "reuzeninktvis",
+    "answer": "giant squid",
+    "options": [
+      "reuzeninktvis",
+      "koraal",
+      "zeekoe",
+      "cruiseschip"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘reuzeninktvis’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘giant squid’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_ocean.pdf, page 1; original example written for this app.",
+    "sourceTerm": "reuzeninktvis",
+    "sourceLocations": [
+      "Dutch_ocean.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.reuzeninktvis",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-ocean-orka-a19e68",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Ocean",
+    "objective": "Recognize and use a Dutch term related to ocean.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "orka",
+    "answer": "orca",
+    "options": [
+      "orka",
+      "koraal",
+      "zeekoe",
+      "cruiseschip"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘orka’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘orca’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_ocean.pdf, page 1; original example written for this app.",
+    "sourceTerm": "orka",
+    "sourceLocations": [
+      "Dutch_ocean.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.orka",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-ocean-kelp-70b6a0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Ocean",
+    "objective": "Recognize and use a Dutch term related to ocean.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "kelp",
+    "answer": "kelp",
+    "options": [
+      "kelp",
+      "koraal",
+      "zeekoe",
+      "cruiseschip"
+    ],
+    "exampleSentence": "De docent legt het woord ‘kelp’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘kelp’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_ocean.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kelp",
+    "sourceLocations": [
+      "Dutch_ocean.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kelp",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-ocean-zeeanemoon-a7e36a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Ocean",
+    "objective": "Recognize and use a Dutch term related to ocean.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "zeeanemoon",
+    "answer": "sea anemone",
+    "options": [
+      "zeeanemoon",
+      "koraal",
+      "zeekoe",
+      "cruiseschip"
+    ],
+    "exampleSentence": "De docent legt het woord ‘zeeanemoon’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘sea anemone’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_ocean.pdf, page 1; original example written for this app.",
+    "sourceTerm": "zeeanemoon",
+    "sourceLocations": [
+      "Dutch_ocean.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.zeeanemoon",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-ocean-zeeschildpad-9f7163",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Ocean",
+    "objective": "Recognize and use a Dutch term related to ocean.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "zeeschildpad",
+    "answer": "sea turtle",
+    "options": [
+      "zeeschildpad",
+      "koraal",
+      "zeekoe",
+      "cruiseschip"
+    ],
+    "exampleSentence": "Kun je het woord ‘zeeschildpad’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘sea turtle’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_ocean.pdf, page 3; original example written for this app.",
+    "sourceTerm": "zeeschildpad",
+    "sourceLocations": [
+      "Dutch_ocean.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.zeeschildpad",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-ocean-onderzeeer-1ab3bd",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Ocean",
+    "objective": "Recognize and use a Dutch term related to ocean.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "onderzeeër",
+    "answer": "submarine",
+    "options": [
+      "onderzeeër",
+      "koraal",
+      "zeekoe",
+      "cruiseschip"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘onderzeeër’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘submarine’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_ocean.pdf, page 3; original example written for this app.",
+    "sourceTerm": "onderzeeër",
+    "sourceLocations": [
+      "Dutch_ocean.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.onderzeeër",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-ocean-zeeegel-811db4",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Ocean",
+    "objective": "Recognize and use a Dutch term related to ocean.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "zeeëgel",
+    "answer": "sea urchin",
+    "options": [
+      "zeeëgel",
+      "koraal",
+      "zeekoe",
+      "cruiseschip"
+    ],
+    "exampleSentence": "Kun je het woord ‘zeeëgel’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘sea urchin’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_ocean.pdf, page 3; original example written for this app.",
+    "sourceTerm": "zeeëgel",
+    "sourceLocations": [
+      "Dutch_ocean.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.zeeëgel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-ocean-walvis-4f498e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Ocean",
+    "objective": "Recognize and use a Dutch term related to ocean.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "walvis",
+    "answer": "whale",
+    "options": [
+      "walvis",
+      "koraal",
+      "zeekoe",
+      "cruiseschip"
+    ],
+    "exampleSentence": "Kun je het woord ‘walvis’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘whale’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_ocean.pdf, page 3; original example written for this app.",
+    "sourceTerm": "walvis",
+    "sourceLocations": [
+      "Dutch_ocean.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.walvis",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-ocean-jacht-277382",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Ocean",
+    "objective": "Recognize and use a Dutch term related to ocean.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "jacht",
+    "answer": "yacht",
+    "options": [
+      "jacht",
+      "koraal",
+      "zeekoe",
+      "cruiseschip"
+    ],
+    "exampleSentence": "Kun je het woord ‘jacht’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘yacht’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_ocean.pdf, page 3; original example written for this app.",
+    "sourceTerm": "jacht",
+    "sourceLocations": [
+      "Dutch_ocean.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.jacht",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-ocean-scheepswrak-27534e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Ocean",
+    "objective": "Recognize and use a Dutch term related to ocean.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "scheepswrak",
+    "answer": "shipwreck",
+    "options": [
+      "scheepswrak",
+      "koraal",
+      "zeekoe",
+      "cruiseschip"
+    ],
+    "exampleSentence": "Kun je het woord ‘scheepswrak’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘shipwreck’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_ocean.pdf, page 3; original example written for this app.",
+    "sourceTerm": "scheepswrak",
+    "sourceLocations": [
+      "Dutch_ocean.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.scheepswrak",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

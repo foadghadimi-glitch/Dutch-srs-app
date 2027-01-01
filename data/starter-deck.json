@@ -8,16 +8,77 @@
     "objective": "Understand and use a common word when arranging healthcare.",
     "prompt": "afspraak",
     "answer": "appointment",
-    "options": ["afspraak", "boodschap", "rekening", "uitnodiging"],
+    "options": [
+      "afspraak",
+      "boodschap",
+      "rekening",
+      "uitnodiging"
+    ],
     "exampleSentence": "Ik wil graag een afspraak maken bij de huisarts.",
     "exampleTranslation": "I would like to make an appointment with the GP.",
     "grammarNote": "",
     "note": "",
-    "sourceReference": "Original example written for this app.",
+    "sourceReference": "Original example written for this app.; broad A2 functional practice.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
     "interval": 0,
     "easeFactor": 2.5,
     "repetitions": 0,
-    "dueDate": "2026-12-27"
+    "dueDate": "2026-12-27",
+    "sourceNoteIds": [
+      "1722795221730",
+      "1722795221758",
+      "1722795221779",
+      "1722795221809"
+    ],
+    "imageUrl": "assets/nederlanki/note-1722795221730.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795221730.mp3",
+    "additionalMeanings": [
+      "an agreement or promise made with one another",
+      "an agreement to meet each other",
+      "Date (a scheduled meeting or appointment)",
+      "An afspraak is a mutual agreement where two or more parties agree to meet at a specific time or place."
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Ik maak volgende week een afspraak bij de huisarts.",
+        "translation": "I am making an appointment with the GP for next week.",
+        "meaning": "an agreement or promise made with one another"
+      },
+      {
+        "sentence": "We hebben een afspraak gemaakt om morgen om 10 uur koffie te drinken.",
+        "translation": "We have made an appointment to have coffee at 10 o'clock tomorrow.",
+        "sourceNoteId": "1722795221758",
+        "meaning": "an agreement to meet each other",
+        "imageUrl": "assets/nederlanki/note-1722795221758.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795221758.mp3"
+      },
+      {
+        "sentence": "Ik heb een afspraak met mijn vriend morgenavond.",
+        "translation": "I have a date with my boyfriend tomorrow evening.",
+        "sourceNoteId": "1722795221779",
+        "meaning": "Date (a scheduled meeting or appointment)",
+        "imageUrl": "assets/nederlanki/note-1722795221779.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795221779.mp3"
+      },
+      {
+        "sentence": "We hebben een afspraak gemaakt om volgende week dinsdag te vergaderen in het kantoor.",
+        "translation": "We made an appointment to meet next Tuesday at the office.",
+        "sourceNoteId": "1722795221809",
+        "meaning": "An afspraak is a mutual agreement where two or more parties agree to meet at a specific time or place.",
+        "imageUrl": "assets/nederlanki/note-1722795221809.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795221809.mp3"
+      },
+      {
+        "sentence": "We hebben een afspraak gemaakt om elkaar volgende week te ontmoeten.",
+        "translation": "We made an appointment to meet each other next week.",
+        "meaning": "an agreement or promise made with one another",
+        "imageUrl": "assets/nederlanki/note-1722795221730.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795221730.mp3",
+        "sourceNoteId": "1722795221730"
+      }
+    ],
+    "moduleRefs": [
+      "zg-1.2"
+    ]
   },
   {
     "id": "a2-vocab-002",
@@ -28,7 +89,12 @@
     "objective": "Recognize a frequent word for shopping for food and household items.",
     "prompt": "boodschappen",
     "answer": "groceries; shopping",
-    "options": ["boodschappen", "korting", "kassa", "verpakking"],
+    "options": [
+      "boodschappen",
+      "korting",
+      "kassa",
+      "verpakking"
+    ],
     "exampleSentence": "Ik doe na mijn werk boodschappen.",
     "exampleTranslation": "I do the grocery shopping after work.",
     "grammarNote": "The common expression is boodschappen doen.",
@@ -37,7 +103,12 @@
     "interval": 0,
     "easeFactor": 2.5,
     "repetitions": 0,
-    "dueDate": "2026-12-27"
+    "dueDate": "2026-12-27",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "imageUrl": null,
+    "audioUrl": null
   },
   {
     "id": "a2-vocab-003",
@@ -48,7 +119,12 @@
     "objective": "Identify the place where passengers wait for a train.",
     "prompt": "perron",
     "answer": "platform (at a station)",
-    "options": ["perron", "halte", "spoorweg", "kruispunt"],
+    "options": [
+      "perron",
+      "halte",
+      "spoorweg",
+      "kruispunt"
+    ],
     "exampleSentence": "De trein naar Gent vertrekt van perron drie.",
     "exampleTranslation": "The train to Ghent leaves from platform three.",
     "grammarNote": "",
@@ -57,7 +133,12 @@
     "interval": 0,
     "easeFactor": 2.5,
     "repetitions": 0,
-    "dueDate": "2026-12-27"
+    "dueDate": "2026-12-27",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "imageUrl": null,
+    "audioUrl": null
   },
   {
     "id": "a2-vocab-004",
@@ -68,7 +149,12 @@
     "objective": "Recognize a common Belgian Dutch word for a till receipt.",
     "prompt": "kassaticket",
     "answer": "receipt (from a shop)",
-    "options": ["kassaticket", "boodschappenlijst", "betaalkaart", "prijskaartje"],
+    "options": [
+      "kassaticket",
+      "boodschappenlijst",
+      "betaalkaart",
+      "prijskaartje"
+    ],
     "exampleSentence": "Wil je het kassaticket bij de boodschappen bewaren?",
     "exampleTranslation": "Would you keep the receipt with the groceries?",
     "grammarNote": "",
@@ -88,7 +174,12 @@
     "objective": "Talk about the area where you live.",
     "prompt": "buurt",
     "answer": "neighborhood",
-    "options": ["buurt", "gebouw", "verdieping", "straat"],
+    "options": [
+      "buurt",
+      "gebouw",
+      "verdieping",
+      "straat"
+    ],
     "exampleSentence": "Er is een goede bakker in mijn buurt.",
     "exampleTranslation": "There is a good bakery in my neighborhood.",
     "grammarNote": "",
@@ -97,7 +188,16 @@
     "interval": 0,
     "easeFactor": 2.5,
     "repetitions": 0,
-    "dueDate": "2026-12-27"
+    "dueDate": "2026-12-27",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "In mijn woonbuurt is een goede bakker.",
+        "translation": "In my neighbourhood there is a good bakery."
+      }
+    ]
   },
   {
     "id": "a2-vocab-006",
@@ -108,7 +208,12 @@
     "objective": "Understand an instruction about completing a form.",
     "prompt": "invullen",
     "answer": "to fill in (a form)",
-    "options": ["invullen", "ophalen", "uitstellen", "opsturen"],
+    "options": [
+      "invullen",
+      "ophalen",
+      "uitstellen",
+      "opsturen"
+    ],
     "exampleSentence": "Je kunt dit formulier online invullen.",
     "exampleTranslation": "You can fill in this form online.",
     "grammarNote": "Invullen is separable: Ik vul het formulier in.",
@@ -117,7 +222,12 @@
     "interval": 0,
     "easeFactor": 2.5,
     "repetitions": 0,
-    "dueDate": "2026-12-27"
+    "dueDate": "2026-12-27",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "imageUrl": null,
+    "audioUrl": null
   },
   {
     "id": "a2-grammar-001",
@@ -248,31 +358,16 @@
     "objective": "Understand the word for a doctor's prescription.",
     "prompt": "voorschrift",
     "answer": "prescription (from a doctor)",
-    "options": ["voorschrift", "bijsluiter", "verzekering", "behandeling"],
+    "options": [
+      "voorschrift",
+      "bijsluiter",
+      "verzekering",
+      "behandeling"
+    ],
     "exampleSentence": "De apotheker heeft het voorschrift nodig.",
     "exampleTranslation": "The pharmacist needs the prescription.",
     "grammarNote": "",
     "note": "Voorschrift is commonly used in Belgium for a doctor's prescription.",
-    "sourceReference": "Original example written for this app.",
-    "interval": 0,
-    "easeFactor": 2.5,
-    "repetitions": 0,
-    "dueDate": "2026-12-27"
-  },
-  {
-    "id": "b1-vocab-002",
-    "level": "B1",
-    "type": "vocab",
-    "category": "housing",
-    "topic": "Renting a home",
-    "objective": "Understand a common document used when renting a home.",
-    "prompt": "huurcontract",
-    "answer": "rental agreement; lease",
-    "options": ["huurcontract", "arbeidscontract", "verzekering", "aanvraag"],
-    "exampleSentence": "Lees het huurcontract aandachtig door voordat je tekent.",
-    "exampleTranslation": "Read the rental agreement carefully before you sign.",
-    "grammarNote": "",
-    "note": "",
     "sourceReference": "Original example written for this app.",
     "interval": 0,
     "easeFactor": 2.5,
@@ -288,7 +383,12 @@
     "objective": "Understand an announcement or message about late public transport.",
     "prompt": "vertraging",
     "answer": "delay",
-    "options": ["vertraging", "overstap", "vertrek", "omleiding"],
+    "options": [
+      "vertraging",
+      "overstap",
+      "vertrek",
+      "omleiding"
+    ],
     "exampleSentence": "Door een technisch probleem heeft de trein twintig minuten vertraging.",
     "exampleTranslation": "Because of a technical problem, the train is delayed by twenty minutes.",
     "grammarNote": "",
@@ -308,16 +408,45 @@
     "objective": "Use a separable verb to pass information to another person.",
     "prompt": "doorgeven",
     "answer": "to pass on; to let someone know",
-    "options": ["doorgeven", "uitnodigen", "uitstellen", "afspreken"],
+    "options": [
+      "doorgeven",
+      "uitnodigen",
+      "uitstellen",
+      "afspreken"
+    ],
     "exampleSentence": "Kun je de wijziging aan je collega doorgeven?",
     "exampleTranslation": "Can you pass the change on to your colleague?",
     "grammarNote": "Separable verb: Kun je de wijziging doorgeven?",
-    "note": "",
-    "sourceReference": "Original example written for this app.",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Original example written for this app.; Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
     "interval": 0,
     "easeFactor": 2.5,
     "repetitions": 0,
-    "dueDate": "2026-12-27"
+    "dueDate": "2026-12-27",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "sourceNoteIds": [
+      "1722795326304"
+    ],
+    "sourceTerms": [
+      "doorgeven"
+    ],
+    "imageUrl": "assets/nederlanki/note-1722795326304.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795326304.mp3",
+    "additionalMeanings": [
+      "to pass on something that one has received to the next person"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Tijdens het diner gaf hij het brood door aan de volgende gast.",
+        "translation": "During dinner, he passed the bread on to the next guest.",
+        "sourceNoteId": "1722795326304",
+        "imageUrl": "assets/nederlanki/note-1722795326304.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795326304.mp3",
+        "meaning": "to pass on something that one has received to the next person"
+      }
+    ]
   },
   {
     "id": "b1-vocab-005",
@@ -328,7 +457,12 @@
     "objective": "Understand a word used when registering for a course or service.",
     "prompt": "zich inschrijven",
     "answer": "to register; to sign up",
-    "options": ["zich inschrijven", "zich vergissen", "zich verplaatsen", "zich herinneren"],
+    "options": [
+      "zich inschrijven",
+      "zich vergissen",
+      "zich verplaatsen",
+      "zich herinneren"
+    ],
     "exampleSentence": "Je kunt je online inschrijven voor de cursus.",
     "exampleTranslation": "You can register for the course online.",
     "grammarNote": "",
@@ -348,16 +482,45 @@
     "objective": "Ask whether a service or place can be used at a certain time.",
     "prompt": "beschikbaar",
     "answer": "available",
-    "options": ["beschikbaar", "verplicht", "vertrouwd", "tevreden"],
+    "options": [
+      "beschikbaar",
+      "verplicht",
+      "vertrouwd",
+      "tevreden"
+    ],
     "exampleSentence": "Is er volgende week nog een plaats beschikbaar?",
     "exampleTranslation": "Is there still a place available next week?",
     "grammarNote": "",
-    "note": "",
-    "sourceReference": "Original example written for this app.",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Original example written for this app.; Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
     "interval": 0,
     "easeFactor": 2.5,
     "repetitions": 0,
-    "dueDate": "2026-12-27"
+    "dueDate": "2026-12-27",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "sourceNoteIds": [
+      "1722795233329"
+    ],
+    "sourceTerms": [
+      "beschikbaar"
+    ],
+    "imageUrl": "assets/nederlanki/note-1722795233329.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795233329.mp3",
+    "additionalMeanings": [
+      "something that can be used or is available"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Het hotel heeft nog enkele kamers beschikbaar voor het weekend.",
+        "translation": "The hotel still has a few rooms available for the weekend.",
+        "sourceNoteId": "1722795233329",
+        "imageUrl": "assets/nederlanki/note-1722795233329.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795233329.mp3",
+        "meaning": "something that can be used or is available"
+      }
+    ]
   },
   {
     "id": "b1-grammar-001",
@@ -488,7 +651,12 @@
     "objective": "Understand a common term for the rental security deposit.",
     "prompt": "huurwaarborg",
     "answer": "rental deposit; security deposit",
-    "options": ["huurwaarborg", "huurcontract", "huurprijs", "opzegtermijn"],
+    "options": [
+      "huurwaarborg",
+      "huurcontract",
+      "huurprijs",
+      "opzegtermijn"
+    ],
     "exampleSentence": "De verhuurder vraagt een huurwaarborg voordat je de sleutels krijgt.",
     "exampleTranslation": "The landlord asks for a rental deposit before you get the keys.",
     "grammarNote": "",
@@ -508,7 +676,12 @@
     "objective": "Talk about money returned after a payment or claim.",
     "prompt": "terugbetaling",
     "answer": "reimbursement; refund",
-    "options": ["terugbetaling", "betalingstermijn", "rekening", "bijdrage"],
+    "options": [
+      "terugbetaling",
+      "betalingstermijn",
+      "rekening",
+      "bijdrage"
+    ],
     "exampleSentence": "Ik heb de terugbetaling van mijn medische kosten nog niet ontvangen.",
     "exampleTranslation": "I have not received the reimbursement for my medical costs yet.",
     "grammarNote": "",
@@ -528,30 +701,15 @@
     "objective": "Ask whether you meet the conditions for a benefit or service.",
     "prompt": "in aanmerking komen voor",
     "answer": "to be eligible for; to qualify for",
-    "options": ["in aanmerking komen voor", "rekening houden met", "op de hoogte zijn van", "een beroep doen op"],
+    "options": [
+      "in aanmerking komen voor",
+      "rekening houden met",
+      "op de hoogte zijn van",
+      "een beroep doen op"
+    ],
     "exampleSentence": "Weet u of ik in aanmerking kom voor een tegemoetkoming?",
     "exampleTranslation": "Do you know whether I am eligible for a financial allowance?",
     "grammarNote": "The verb changes with the subject: ik kom in aanmerking; hij komt in aanmerking.",
-    "note": "",
-    "sourceReference": "Original example written for this app.",
-    "interval": 0,
-    "easeFactor": 2.5,
-    "repetitions": 0,
-    "dueDate": "2026-12-27"
-  },
-  {
-    "id": "b2-vocab-004",
-    "level": "B2",
-    "type": "vocab",
-    "category": "public services",
-    "topic": "Supporting documents",
-    "objective": "Understand a formal word for a document that supports an application.",
-    "prompt": "bewijsstuk",
-    "answer": "supporting document; proof",
-    "options": ["bewijsstuk", "aanvraagformulier", "handleiding", "identiteitskaart"],
-    "exampleSentence": "Voeg een bewijsstuk toe waaruit je adres blijkt.",
-    "exampleTranslation": "Add a supporting document that shows your address.",
-    "grammarNote": "",
     "note": "",
     "sourceReference": "Original example written for this app.",
     "interval": 0,
@@ -568,7 +726,12 @@
     "objective": "Understand how a letter was sent when proof of posting matters.",
     "prompt": "aangetekend",
     "answer": "by registered mail; registered",
-    "options": ["aangetekend", "digitaal", "persoonlijk", "onmiddellijk"],
+    "options": [
+      "aangetekend",
+      "digitaal",
+      "persoonlijk",
+      "onmiddellijk"
+    ],
     "exampleSentence": "Ik heb de brief aangetekend verstuurd.",
     "exampleTranslation": "I sent the letter by registered mail.",
     "grammarNote": "",
@@ -588,7 +751,12 @@
     "objective": "Politely describe moving an appointment or deadline to a later time.",
     "prompt": "uitstellen",
     "answer": "to postpone; to put off",
-    "options": ["uitstellen", "afhandelen", "aanvragen", "doorgeven"],
+    "options": [
+      "uitstellen",
+      "afhandelen",
+      "aanvragen",
+      "doorgeven"
+    ],
     "exampleSentence": "Door een onverwachte vergadering moeten we het overleg uitstellen.",
     "exampleTranslation": "Because of an unexpected meeting, we have to postpone the discussion.",
     "grammarNote": "Separable verb: We stellen het overleg uit.",
@@ -728,16 +896,55 @@
     "objective": "Talk about a person you work with.",
     "prompt": "collega",
     "answer": "colleague",
-    "options": ["collega", "klant", "chef", "buur"],
+    "options": [
+      "collega",
+      "klant",
+      "chef",
+      "buur"
+    ],
     "exampleSentence": "Mijn collega komt vandaag niet naar het werk.",
     "exampleTranslation": "My colleague is not coming to work today.",
     "grammarNote": "",
-    "note": "",
-    "sourceReference": "Original example written for this app.",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Original example written for this app.; Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
     "interval": 0,
     "easeFactor": 2.5,
     "repetitions": 0,
-    "dueDate": "2026-12-28"
+    "dueDate": "2026-12-28",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "sourceNoteIds": [
+      "1722795263414",
+      "1722795263431"
+    ],
+    "sourceTerms": [
+      "collega"
+    ],
+    "imageUrl": "assets/nederlanki/note-1722795263414.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795263414.mp3",
+    "additionalMeanings": [
+      "a work- or professional peer",
+      "a person who works for the same company"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Mijn collega en ik werken samen aan een belangrijk project.",
+        "translation": "My colleague and I are working together on an important project.",
+        "sourceNoteId": "1722795263414",
+        "imageUrl": "assets/nederlanki/note-1722795263414.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795263414.mp3",
+        "meaning": "a person who works for the same company"
+      },
+      {
+        "sentence": "Mijn collega en ik werken samen aan dit project.",
+        "translation": "My colleague and I are working together on this project.",
+        "sourceNoteId": "1722795263431",
+        "meaning": "a work- or professional peer",
+        "imageUrl": "assets/nederlanki/note-1722795263431.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795263431.mp3"
+      }
+    ]
   },
   {
     "id": "contrib-a2-vocab-003",
@@ -748,29 +955,14 @@
     "objective": "Recognize and use the word for price while shopping.",
     "prompt": "prijs",
     "answer": "price",
-    "options": ["prijs", "kwaliteit", "korting", "betaalwijze"],
+    "options": [
+      "prijs",
+      "kwaliteit",
+      "korting",
+      "betaalwijze"
+    ],
     "exampleSentence": "Wat is de prijs van deze appels?",
     "exampleTranslation": "What is the price of these apples?",
-    "grammarNote": "",
-    "note": "",
-    "sourceReference": "Original example written for this app.",
-    "interval": 0,
-    "easeFactor": 2.5,
-    "repetitions": 0,
-    "dueDate": "2026-12-28"
-  },
-  {
-    "id": "contrib-a2-vocab-004",
-    "level": "A2",
-    "type": "vocab",
-    "category": "food",
-    "topic": "Bread",
-    "objective": "Identify the Dutch word for bread.",
-    "prompt": "brood",
-    "answer": "bread",
-    "options": ["brood", "broodje", "toast", "koek"],
-    "exampleSentence": "Ik eet elke dag brood bij het ontbijt.",
-    "exampleTranslation": "I eat bread every day for breakfast.",
     "grammarNote": "",
     "note": "",
     "sourceReference": "Original example written for this app.",
@@ -788,7 +980,12 @@
     "objective": "Talk about using a tram in town.",
     "prompt": "tram",
     "answer": "tram",
-    "options": ["tram", "bus", "fiets", "auto"],
+    "options": [
+      "tram",
+      "bus",
+      "fiets",
+      "auto"
+    ],
     "exampleSentence": "Ik neem de tram naar het centrum.",
     "exampleTranslation": "I take the tram to the city centre.",
     "grammarNote": "",
@@ -808,16 +1005,75 @@
     "objective": "Use a common verb for getting out of bed.",
     "prompt": "opstaan",
     "answer": "to get up",
-    "options": ["opstaan", "liggen", "zitten", "lopen"],
+    "options": [
+      "opstaan",
+      "liggen",
+      "zitten",
+      "lopen"
+    ],
     "exampleSentence": "Ik sta vroeg op.",
     "exampleTranslation": "I get up early.",
     "grammarNote": "Opstaan is separable: Ik sta op.",
-    "note": "",
-    "sourceReference": "Original example written for this app.",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Original example written for this app.; Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
     "interval": 0,
     "easeFactor": 2.5,
     "repetitions": 0,
-    "dueDate": "2026-12-28"
+    "dueDate": "2026-12-28",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "sourceNoteIds": [
+      "1722795371851",
+      "1722795371875",
+      "1722795371901",
+      "1722795371927"
+    ],
+    "sourceTerms": [
+      "opstaan"
+    ],
+    "imageUrl": "assets/nederlanki/note-1722795371851.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795371851.mp3",
+    "additionalMeanings": [
+      "to wake up and get out of bed",
+      "ergative to leave the bed",
+      "intransitive (cooking) to be on the stove",
+      "to stand up in an ergative manner"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Na de lange film konden we eindelijk opstaan uit onze stoelen.",
+        "translation": "After the long movie, we could finally stand up from our seats.",
+        "sourceNoteId": "1722795371851",
+        "imageUrl": "assets/nederlanki/note-1722795371851.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795371851.mp3",
+        "meaning": "to stand up in an ergative manner"
+      },
+      {
+        "sentence": "Elke ochtend vind ik het moeilijk om op te staan voor mijn wekker.",
+        "translation": "Every morning I find it hard to get up before my alarm goes off.",
+        "sourceNoteId": "1722795371875",
+        "meaning": "to wake up and get out of bed",
+        "imageUrl": "assets/nederlanki/note-1722795371875.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795371875.mp3"
+      },
+      {
+        "sentence": "Na een lange nacht rust, besloot hij om vroeg op te staan om de zonsopgang te kijken.",
+        "translation": "After a long night of rest, he decided to get up early to watch the sunrise.",
+        "sourceNoteId": "1722795371901",
+        "meaning": "ergative to leave the bed",
+        "imageUrl": "assets/nederlanki/note-1722795371901.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795371901.mp3"
+      },
+      {
+        "sentence": "De pannen met soep moeten nog een uur opstaan om goed door te koken.",
+        "translation": "The pots of soup need to be on the stove for another hour to cook thoroughly.",
+        "sourceNoteId": "1722795371927",
+        "meaning": "intransitive (cooking) to be on the stove",
+        "imageUrl": "assets/nederlanki/note-1722795371927.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795371927.mp3"
+      }
+    ]
   },
   {
     "id": "contrib-a2-vocab-007",
@@ -828,16 +1084,88 @@
     "objective": "Recognize and use gezellig in a simple sentence.",
     "prompt": "gezellig",
     "answer": "pleasant; convivial; cozy",
-    "options": ["gezellig", "ongemakkelijk", "stil", "streng"],
+    "options": [
+      "gezellig",
+      "ongemakkelijk",
+      "stil",
+      "streng"
+    ],
     "exampleSentence": "We hadden een gezellige avond bij vrienden.",
     "exampleTranslation": "We had a pleasant, convivial evening at friends' place.",
     "grammarNote": "",
     "note": "Gezellig has several meanings depending on context; it is not exclusive to Belgian Dutch.",
-    "sourceReference": "Original example written for this app.",
+    "sourceReference": "Original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
     "interval": 0,
     "easeFactor": 2.5,
     "repetitions": 0,
-    "dueDate": "2026-12-28"
+    "dueDate": "2026-12-28",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "sourceNoteIds": [
+      "1722795370877",
+      "1722795370903",
+      "1722795370928",
+      "1722795370950",
+      "1722795370981"
+    ],
+    "imageUrl": "assets/nederlanki/note-1722795370877.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795370877.mp3",
+    "additionalMeanings": [
+      "(originally) having the characteristics of a group of companions or a company",
+      "(figurative) evoking the atmosphere of a lively group of people who take pleasure in each other\"s company",
+      "socially pleasant (in company)",
+      "cozy",
+      "fun, entertaining",
+      "cozy / fun"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Het was gisteren heel gezellig.",
+        "translation": "It was very cozy/fun yesterday.",
+        "meaning": "(originally) having the characteristics of a group of companions or a company"
+      },
+      {
+        "sentence": "Het kerstdiner was bijzonder gezellig, met alle familieleden die lachten en verhalen deelden.",
+        "translation": "The Christmas dinner was particularly cozy, with all family members laughing and sharing stories.",
+        "sourceNoteId": "1722795370903",
+        "meaning": "(figurative) evoking the atmosphere of a lively group of people who take pleasure in each other\"s company",
+        "imageUrl": "assets/nederlanki/note-1722795370903.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795370903.mp3"
+      },
+      {
+        "sentence": "De avond was bijzonder gezellig met vrienden rond het haardvuur.",
+        "translation": "The evening was particularly cozy with friends around the fireplace.",
+        "sourceNoteId": "1722795370928",
+        "meaning": "socially pleasant (in company)",
+        "imageUrl": "assets/nederlanki/note-1722795370928.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795370928.mp3"
+      },
+      {
+        "sentence": "De gezellige sfeer in het café maakte de kille avond veel aangenamer.",
+        "translation": "The cozy atmosphere in the café made the chilly evening much more pleasant.",
+        "sourceNoteId": "1722795370950",
+        "meaning": "cozy",
+        "imageUrl": "assets/nederlanki/note-1722795370950.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795370950.mp3"
+      },
+      {
+        "sentence": "Het diner met vrienden was erg gezellig.",
+        "translation": "The dinner with friends was very cozy and enjoyable.",
+        "sourceNoteId": "1722795370981",
+        "meaning": "fun, entertaining",
+        "imageUrl": "assets/nederlanki/note-1722795370981.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795370981.mp3"
+      },
+      {
+        "sentence": "De kamer voelde direct heel gezellig aan toen de oude vrienden samenkwamen voor de reünie.",
+        "translation": "The room immediately felt very cozy when the old friends gathered for the reunion.",
+        "meaning": "(originally) having the characteristics of a group of companions or a company",
+        "imageUrl": "assets/nederlanki/note-1722795370877.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795370877.mp3",
+        "sourceNoteId": "1722795370877"
+      }
+    ]
   },
   {
     "id": "contrib-a2-vocab-008",
@@ -848,7 +1176,12 @@
     "objective": "Name a common item requested at a pharmacy.",
     "prompt": "medicijn",
     "answer": "medicine; medication",
-    "options": ["medicijn", "voeding", "instrument", "toestel"],
+    "options": [
+      "medicijn",
+      "voeding",
+      "instrument",
+      "toestel"
+    ],
     "exampleSentence": "Ik heb een medicijn tegen de pijn nodig.",
     "exampleTranslation": "I need medicine for the pain.",
     "grammarNote": "",
@@ -868,7 +1201,12 @@
     "objective": "Talk about paying rent for a home.",
     "prompt": "huur",
     "answer": "rent",
-    "options": ["huur", "koop", "belasting", "servicekosten"],
+    "options": [
+      "huur",
+      "koop",
+      "belasting",
+      "servicekosten"
+    ],
     "exampleSentence": "We betalen elke maand huur voor ons appartement.",
     "exampleTranslation": "We pay rent for our apartment every month.",
     "grammarNote": "",
@@ -888,16 +1226,37 @@
     "objective": "Find the place where letters can be sent.",
     "prompt": "postkantoor",
     "answer": "post office",
-    "options": ["postkantoor", "bank", "winkel", "café"],
+    "options": [
+      "postkantoor",
+      "bank",
+      "winkel",
+      "café"
+    ],
     "exampleSentence": "Ik ga naar het postkantoor om een brief te versturen.",
     "exampleTranslation": "I am going to the post office to send a letter.",
     "grammarNote": "",
-    "note": "",
-    "sourceReference": "Original example written for this app.",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Original example written for this app.; Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: aankopen en diensten; subtheme: diensten. Original Dutch example written for this app.",
     "interval": 0,
     "easeFactor": 2.5,
     "repetitions": 0,
-    "dueDate": "2026-12-28"
+    "dueDate": "2026-12-28",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Ik ga naar het postkantoor om een brief te sturen.",
+        "translation": "I go to the post office to send a letter."
+      },
+      {
+        "sentence": "Ik stuur de brief vanuit het postkantoor.",
+        "translation": "I send the letter from the post office."
+      }
+    ],
+    "sourceTerms": [
+      "het postkantoor"
+    ]
   },
   {
     "id": "contrib-b1-vocab-001",
@@ -908,7 +1267,12 @@
     "objective": "Talk about when a work task must be finished.",
     "prompt": "deadline",
     "answer": "deadline",
-    "options": ["deadline", "afspraak", "belofte", "doel"],
+    "options": [
+      "deadline",
+      "afspraak",
+      "belofte",
+      "doel"
+    ],
     "exampleSentence": "De deadline voor het rapport is vrijdag.",
     "exampleTranslation": "The deadline for the report is Friday.",
     "grammarNote": "",
@@ -928,7 +1292,12 @@
     "objective": "Ask about produce grown without synthetic pesticides or fertilizers.",
     "prompt": "biologisch",
     "answer": "organic",
-    "options": ["biologisch", "vers", "kunstmatig", "gezond"],
+    "options": [
+      "biologisch",
+      "vers",
+      "kunstmatig",
+      "gezond"
+    ],
     "exampleSentence": "Koopt u ook biologische groenten?",
     "exampleTranslation": "Do you also buy organic vegetables?",
     "grammarNote": "The adjective takes -e before the plural noun groenten.",
@@ -948,7 +1317,12 @@
     "objective": "Ask for or talk about a piece of cheese.",
     "prompt": "kaas",
     "answer": "cheese",
-    "options": ["kaas", "yoghurt", "boter", "soep"],
+    "options": [
+      "kaas",
+      "yoghurt",
+      "boter",
+      "soep"
+    ],
     "exampleSentence": "Ik koop graag een stukje Belgische kaas.",
     "exampleTranslation": "I like buying a piece of Belgian cheese.",
     "grammarNote": "",
@@ -968,7 +1342,12 @@
     "objective": "Buy a ticket for a train journey.",
     "prompt": "treinkaartje",
     "answer": "train ticket",
-    "options": ["treinkaartje", "busticket", "vluchtbiljet", "parkeerkaart"],
+    "options": [
+      "treinkaartje",
+      "busticket",
+      "vluchtbiljet",
+      "parkeerkaart"
+    ],
     "exampleSentence": "Ik koop een treinkaartje naar Brussel.",
     "exampleTranslation": "I am buying a train ticket to Brussels.",
     "grammarNote": "",
@@ -988,29 +1367,14 @@
     "objective": "Talk about washing clothes at home.",
     "prompt": "wasmachine",
     "answer": "washing machine",
-    "options": ["wasmachine", "droogmachine", "spoelbak", "strijkijzer"],
+    "options": [
+      "wasmachine",
+      "droogmachine",
+      "spoelbak",
+      "strijkijzer"
+    ],
     "exampleSentence": "Ik stop mijn kleding in de wasmachine.",
     "exampleTranslation": "I put my clothes in the washing machine.",
-    "grammarNote": "",
-    "note": "",
-    "sourceReference": "Original example written for this app.",
-    "interval": 0,
-    "easeFactor": 2.5,
-    "repetitions": 0,
-    "dueDate": "2026-12-28"
-  },
-  {
-    "id": "contrib-b1-vocab-006",
-    "level": "B1",
-    "type": "vocab",
-    "category": "social",
-    "topic": "Giving a compliment",
-    "objective": "Recognize the word for praise or a kind remark.",
-    "prompt": "compliment",
-    "answer": "compliment",
-    "options": ["compliment", "kritiek", "advies", "mening"],
-    "exampleSentence": "Dat is een mooi compliment.",
-    "exampleTranslation": "That is a nice compliment.",
     "grammarNote": "",
     "note": "",
     "sourceReference": "Original example written for this app.",
@@ -1028,7 +1392,12 @@
     "objective": "Name the place where medicines can be bought.",
     "prompt": "apotheek",
     "answer": "pharmacy",
-    "options": ["apotheek", "kliniek", "ziekenhuis", "artsenpraktijk"],
+    "options": [
+      "apotheek",
+      "kliniek",
+      "ziekenhuis",
+      "artsenpraktijk"
+    ],
     "exampleSentence": "Ik ga naar de apotheek voor een hoestmiddel.",
     "exampleTranslation": "I am going to the pharmacy for cough medicine.",
     "grammarNote": "",
@@ -1048,7 +1417,12 @@
     "objective": "Understand a common word related to financing a home.",
     "prompt": "hypotheek",
     "answer": "mortgage",
-    "options": ["hypotheek", "huur", "akkoord", "akte"],
+    "options": [
+      "hypotheek",
+      "huur",
+      "akkoord",
+      "akte"
+    ],
     "exampleSentence": "We hebben vorig jaar een hypotheek afgesloten.",
     "exampleTranslation": "We took out a mortgage last year.",
     "grammarNote": "",
@@ -1068,16 +1442,48 @@
     "objective": "Talk about contacting the police to report a crime.",
     "prompt": "politie",
     "answer": "police",
-    "options": ["politie", "brandweer", "gemeente", "rechter"],
+    "options": [
+      "politie",
+      "brandweer",
+      "gemeente",
+      "rechter"
+    ],
     "exampleSentence": "Ik bel de politie om een inbraak te melden.",
     "exampleTranslation": "I am calling the police to report a burglary.",
     "grammarNote": "",
-    "note": "",
-    "sourceReference": "Original example written for this app.",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Original example written for this app.; Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
     "interval": 0,
     "easeFactor": 2.5,
     "repetitions": 0,
-    "dueDate": "2026-12-28"
+    "dueDate": "2026-12-28",
+    "relatedCategories": [
+      "work"
+    ],
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "sourceNoteIds": [
+      "1722795254353"
+    ],
+    "sourceTerms": [
+      "politie"
+    ],
+    "imageUrl": "assets/nederlanki/note-1722795254353.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795254353.mp3",
+    "additionalMeanings": [
+      "(colloquial), (profession) an official or officer within the police force"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "De politieagent hielp de verdwaalde toerist om de weg naar zijn hotel te vinden.",
+        "translation": "The police officer helped the lost tourist find his way to the hotel.",
+        "sourceNoteId": "1722795254353",
+        "imageUrl": "assets/nederlanki/note-1722795254353.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795254353.mp3",
+        "meaning": "(colloquial), (profession) an official or officer within the police force"
+      }
+    ]
   },
   {
     "id": "contrib-b2-vocab-001",
@@ -1088,7 +1494,12 @@
     "objective": "Talk about working independently for different clients.",
     "prompt": "freelancer",
     "answer": "freelancer; independent contractor",
-    "options": ["freelancer", "werknemer", "werkgever", "stagiair"],
+    "options": [
+      "freelancer",
+      "werknemer",
+      "werkgever",
+      "stagiair"
+    ],
     "exampleSentence": "Ik werk als freelancer voor verschillende organisaties.",
     "exampleTranslation": "I work as a freelancer for several organizations.",
     "grammarNote": "",
@@ -1108,7 +1519,12 @@
     "objective": "Ask whether a discount is available.",
     "prompt": "korting",
     "answer": "discount",
-    "options": ["korting", "besteding", "aanbieding", "proef"],
+    "options": [
+      "korting",
+      "besteding",
+      "aanbieding",
+      "proef"
+    ],
     "exampleSentence": "Heeft u korting voor studenten?",
     "exampleTranslation": "Do you offer a discount for students?",
     "grammarNote": "",
@@ -1128,7 +1544,12 @@
     "objective": "Ask to see the menu in a restaurant.",
     "prompt": "menukaart",
     "answer": "menu",
-    "options": ["menukaart", "rekening", "tafel", "bestelling"],
+    "options": [
+      "menukaart",
+      "rekening",
+      "tafel",
+      "bestelling"
+    ],
     "exampleSentence": "Kan ik de menukaart zien, alstublieft?",
     "exampleTranslation": "Could I see the menu, please?",
     "grammarNote": "",
@@ -1148,7 +1569,12 @@
     "objective": "Talk about cycling as part of daily travel.",
     "prompt": "fiets",
     "answer": "bicycle",
-    "options": ["fiets", "auto", "tram", "trein"],
+    "options": [
+      "fiets",
+      "auto",
+      "tram",
+      "trein"
+    ],
     "exampleSentence": "In Vlaanderen fietsen we vaak naar het werk.",
     "exampleTranslation": "In Flanders, we often cycle to work.",
     "grammarNote": "",
@@ -1168,7 +1594,12 @@
     "objective": "Describe a work or study timetable that has no free space.",
     "prompt": "rooster",
     "answer": "timetable; schedule",
-    "options": ["rooster", "kalender", "agenda", "tijdschema"],
+    "options": [
+      "rooster",
+      "kalender",
+      "agenda",
+      "tijdschema"
+    ],
     "exampleSentence": "Mijn rooster is deze week helemaal vol.",
     "exampleTranslation": "My schedule is completely full this week.",
     "grammarNote": "",
@@ -1188,7 +1619,12 @@
     "objective": "Ask another person what they think about something.",
     "prompt": "mening",
     "answer": "opinion",
-    "options": ["mening", "feit", "cijfer", "resultaat"],
+    "options": [
+      "mening",
+      "feit",
+      "cijfer",
+      "resultaat"
+    ],
     "exampleSentence": "Ik ben benieuwd naar jouw mening over de film.",
     "exampleTranslation": "I am curious about your opinion of the film.",
     "grammarNote": "",
@@ -1208,7 +1644,12 @@
     "objective": "Use the word for symptoms when describing an illness.",
     "prompt": "symptomen",
     "answer": "symptoms",
-    "options": ["symptomen", "diagnose", "recept", "verzekering"],
+    "options": [
+      "symptomen",
+      "diagnose",
+      "recept",
+      "verzekering"
+    ],
     "exampleSentence": "De symptomen zijn hoofdpijn en koorts.",
     "exampleTranslation": "The symptoms are a headache and a fever.",
     "grammarNote": "",
@@ -1228,29 +1669,14 @@
     "objective": "Talk about the inside design or furnishings of a home.",
     "prompt": "interieur",
     "answer": "interior; interior design",
-    "options": ["interieur", "bouw", "tuin", "sieraad"],
+    "options": [
+      "interieur",
+      "bouw",
+      "tuin",
+      "sieraad"
+    ],
     "exampleSentence": "We willen het interieur van onze nieuwe woning verbeteren.",
     "exampleTranslation": "We want to improve the interior of our new home.",
-    "grammarNote": "",
-    "note": "",
-    "sourceReference": "Original example written for this app.",
-    "interval": 0,
-    "easeFactor": 2.5,
-    "repetitions": 0,
-    "dueDate": "2026-12-28"
-  },
-  {
-    "id": "contrib-b2-vocab-009",
-    "level": "B2",
-    "type": "vocab",
-    "category": "public services",
-    "topic": "Using the library",
-    "objective": "Talk about studying or borrowing books at a library.",
-    "prompt": "bibliotheek",
-    "answer": "library",
-    "options": ["bibliotheek", "museum", "winkel", "park"],
-    "exampleSentence": "Ik studeer vaak in de bibliotheek.",
-    "exampleTranslation": "I often study in the library.",
     "grammarNote": "",
     "note": "",
     "sourceReference": "Original example written for this app.",
@@ -1390,35 +1816,17 @@
     "targetDutch": "sleutels",
     "hint": "You use these to lock and unlock a door.",
     "answer": "keys",
-    "options": ["sleutels", "bril", "portefeuille", "telefoon"],
+    "options": [
+      "sleutels",
+      "bril",
+      "portefeuille",
+      "telefoon"
+    ],
     "exampleSentence": "Ik neem mijn sleutels mee als ik naar het werk ga.",
     "exampleTranslation": "I take my keys with me when I go to work.",
     "grammarNote": "",
     "note": "",
     "sourceReference": "Original example written for this app; broad A1 functional practice.",
-    "interval": 0,
-    "easeFactor": 2.5,
-    "repetitions": 0,
-    "dueDate": "2026-12-27"
-  },
-  {
-    "id": "preview-a2-vocab-001",
-    "level": "A2",
-    "type": "vocab",
-    "category": "healthcare",
-    "topic": "Making a doctor's appointment",
-    "objective": "Use afspraak in a practical healthcare sentence.",
-    "prompt": "Ik maak volgende week een ___ bij de huisarts.",
-    "targetDutch": "afspraak",
-    "hint": "A planned time to meet a doctor.",
-    "variantOf": "a2-vocab-001",
-    "answer": "appointment",
-    "options": ["afspraak", "voorschrift", "verzekering", "behandeling"],
-    "exampleSentence": "Ik maak volgende week een afspraak bij de huisarts.",
-    "exampleTranslation": "I am making an appointment with the GP for next week.",
-    "grammarNote": "The common expression is een afspraak maken.",
-    "note": "",
-    "sourceReference": "Original example written for this app; broad A2 functional practice.",
     "interval": 0,
     "easeFactor": 2.5,
     "repetitions": 0,
@@ -1435,7 +1843,12 @@
     "targetDutch": "bewijsstuk",
     "hint": "A document that supports a claim or application.",
     "answer": "supporting document; proof",
-    "options": ["bewijsstuk", "aanvraag", "beslissing", "bevestiging"],
+    "options": [
+      "bewijsstuk",
+      "aanvraag",
+      "beslissing",
+      "bevestiging"
+    ],
     "exampleSentence": "Stuur een bewijsstuk mee waaruit je adres blijkt.",
     "exampleTranslation": "Include a supporting document that shows your address.",
     "grammarNote": "",
@@ -1444,6 +1857,12 @@
     "interval": 0,
     "easeFactor": 2.5,
     "repetitions": 0,
-    "dueDate": "2026-12-27"
+    "dueDate": "2026-12-27",
+    "additionalExamples": [
+      {
+        "sentence": "Voeg een bewijsstuk toe waaruit je adres blijkt.",
+        "translation": "Add a supporting document that shows your address."
+      }
+    ]
   }
 ]

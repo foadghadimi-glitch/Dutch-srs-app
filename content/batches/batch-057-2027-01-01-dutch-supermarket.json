@@ -1,0 +1,584 @@
+[
+  {
+    "id": "dutchpod-supermarket-conserven-6fb87e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Supermarket",
+    "objective": "Recognize and use a Dutch term related to supermarket.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "conserven",
+    "answer": "canned food",
+    "options": [
+      "conserven",
+      "gangpad",
+      "bakkerij",
+      "kassa"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘conserven’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘canned food’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_supermarket.pdf, page 1; original example written for this app.",
+    "sourceTerm": "conserven",
+    "sourceLocations": [
+      "Dutch_supermarket.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.conserven",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-supermarket-bakkerij-529843",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Supermarket",
+    "objective": "Recognize and use a Dutch term related to supermarket.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "bakkerij",
+    "answer": "bakery",
+    "options": [
+      "bakkerij",
+      "gangpad",
+      "conserven",
+      "kassa"
+    ],
+    "exampleSentence": "De docent legt het woord ‘bakkerij’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘bakery’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_supermarket.pdf, page 1; original example written for this app.",
+    "sourceTerm": "bakkerij",
+    "sourceLocations": [
+      "Dutch_supermarket.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bakkerij",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-supermarket-bakspullen-aa5928",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Supermarket",
+    "objective": "Recognize and use a Dutch term related to supermarket.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "bakspullen",
+    "answer": "baking supplies",
+    "options": [
+      "bakspullen",
+      "gangpad",
+      "conserven",
+      "bakkerij"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘bakspullen’.",
+    "exampleTranslation": "Today I practise the word ‘baking supplies’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_supermarket.pdf, page 1; original example written for this app.",
+    "sourceTerm": "bakspullen",
+    "sourceLocations": [
+      "Dutch_supermarket.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bakspullen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-supermarket-drank-6aaa16",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Supermarket",
+    "objective": "Recognize and use a Dutch term related to supermarket.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "drank",
+    "answer": "beverage",
+    "options": [
+      "drank",
+      "gangpad",
+      "conserven",
+      "bakkerij"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘drank’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘beverage’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_supermarket.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "drank",
+    "sourceLocations": [
+      "Dutch_supermarket.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.drank",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795365151.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795365151.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Na een lange wandeling dronk hij een grote glas koele drank om zijn dorst te lessen.",
+        "translation": "After a long walk, he drank a large glass of cool drink to quench his thirst.",
+        "sourceNoteId": "1722795365151",
+        "meaning": "(from drinking) drinkable liquid meant to quench thirst",
+        "imageUrl": "assets/nederlanki/note-1722795365151.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795365151.mp3"
+      },
+      {
+        "sentence": "Tijdens de viering was er veel drank aanwezig, waaronder wijn en bier.",
+        "translation": "During the celebration, there was a lot of drink available, including wine and beer.",
+        "sourceNoteId": "1722795365182",
+        "imageUrl": "assets/nederlanki/note-1722795365182.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795365182.mp3",
+        "meaning": "(to drink), like [1], but specifically with alcohol"
+      },
+      {
+        "sentence": "Na de operatie kreeg de patiënt een speciale medicinale drank om het herstel te versnellen.",
+        "translation": "After the surgery, the patient received a special medicinal drink to accelerate recovery.",
+        "sourceNoteId": "1722795365200",
+        "imageUrl": "assets/nederlanki/note-1722795365200.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795365200.mp3",
+        "meaning": "(drinking), (medical) drinkable medicine"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795365151",
+      "1722795365182",
+      "1722795365200"
+    ],
+    "additionalMeanings": [
+      "(from drinking) drinkable liquid meant to quench thirst",
+      "(to drink), like [1], but specifically with alcohol",
+      "(drinking), (medical) drinkable medicine"
+    ]
+  },
+  {
+    "id": "dutchpod-supermarket-condiment-22f250",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Supermarket",
+    "objective": "Recognize and use a Dutch term related to supermarket.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "condiment",
+    "answer": "condiment",
+    "options": [
+      "condiment",
+      "gangpad",
+      "conserven",
+      "bakkerij"
+    ],
+    "exampleSentence": "Kun je het woord ‘condiment’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘condiment’?",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_supermarket.pdf, page 1; original example written for this app.",
+    "sourceTerm": "condiment",
+    "sourceLocations": [
+      "Dutch_supermarket.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.condiment",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-supermarket-ontbijtwaren-a07eb8",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Supermarket",
+    "objective": "Recognize and use a Dutch term related to supermarket.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "ontbijtwaren",
+    "answer": "breakfast foods",
+    "options": [
+      "ontbijtwaren",
+      "gangpad",
+      "conserven",
+      "bakkerij"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘ontbijtwaren’.",
+    "exampleTranslation": "Today I practise the word ‘breakfast foods’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_supermarket.pdf, page 1; original example written for this app.",
+    "sourceTerm": "ontbijtwaren",
+    "sourceLocations": [
+      "Dutch_supermarket.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.ontbijtwaren",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-supermarket-zuivelprodukten-d1e5c8",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Supermarket",
+    "objective": "Recognize and use a Dutch term related to supermarket.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "zuivelprodukten",
+    "answer": "dairy products",
+    "options": [
+      "zuivelprodukten",
+      "gangpad",
+      "conserven",
+      "bakkerij"
+    ],
+    "exampleSentence": "Kun je het woord ‘zuivelprodukten’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘dairy products’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_supermarket.pdf, page 1; original example written for this app.",
+    "sourceTerm": "zuivelprodukten",
+    "sourceLocations": [
+      "Dutch_supermarket.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.zuivelprodukten",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-supermarket-lekkernijen-84dd7d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Supermarket",
+    "objective": "Recognize and use a Dutch term related to supermarket.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "lekkernijen",
+    "answer": "deli",
+    "options": [
+      "lekkernijen",
+      "gangpad",
+      "conserven",
+      "bakkerij"
+    ],
+    "exampleSentence": "De docent legt het woord ‘lekkernijen’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘deli’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_supermarket.pdf, page 3; original example written for this app.",
+    "sourceTerm": "lekkernijen",
+    "sourceLocations": [
+      "Dutch_supermarket.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.lekkernijen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-supermarket-produkt-12d43b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Supermarket",
+    "objective": "Recognize and use a Dutch term related to supermarket.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "produkt",
+    "answer": "produce",
+    "options": [
+      "produkt",
+      "gangpad",
+      "conserven",
+      "bakkerij"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘produkt’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘produce’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_supermarket.pdf, page 3; original example written for this app.",
+    "sourceTerm": "produkt",
+    "sourceLocations": [
+      "Dutch_supermarket.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.produkt",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-supermarket-bloemenafdeling-d67c67",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Supermarket",
+    "objective": "Recognize and use a Dutch term related to supermarket.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "bloemenafdeling",
+    "answer": "floral department",
+    "options": [
+      "bloemenafdeling",
+      "gangpad",
+      "conserven",
+      "bakkerij"
+    ],
+    "exampleSentence": "Kun je het woord ‘bloemenafdeling’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘floral department’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_supermarket.pdf, page 3; original example written for this app.",
+    "sourceTerm": "bloemenafdeling",
+    "sourceLocations": [
+      "Dutch_supermarket.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.bloemenafdeling",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-supermarket-boodschappenmand-ef2cce",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Supermarket",
+    "objective": "Recognize and use a Dutch term related to supermarket.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "boodschappenmand",
+    "answer": "shopping basket",
+    "options": [
+      "boodschappenmand",
+      "gangpad",
+      "conserven",
+      "bakkerij"
+    ],
+    "exampleSentence": "Kun je het woord ‘boodschappenmand’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘shopping basket’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_supermarket.pdf, page 3; original example written for this app.",
+    "sourceTerm": "boodschappenmand",
+    "sourceLocations": [
+      "Dutch_supermarket.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.boodschappenmand",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-supermarket-diepvries-eten-3af9d3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Supermarket",
+    "objective": "Recognize and use a Dutch term related to supermarket.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "diepvries eten",
+    "answer": "frozen food",
+    "options": [
+      "diepvries eten",
+      "gangpad",
+      "conserven",
+      "bakkerij"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘diepvries eten’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘frozen food’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_supermarket.pdf, page 3; original example written for this app.",
+    "sourceTerm": "diepvries eten",
+    "sourceLocations": [
+      "Dutch_supermarket.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.diepvries-eten",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-supermarket-winkelwagen-68d35f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Supermarket",
+    "objective": "Recognize and use a Dutch term related to supermarket.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "winkelwagen",
+    "answer": "shopping cart",
+    "options": [
+      "winkelwagen",
+      "gangpad",
+      "conserven",
+      "bakkerij"
+    ],
+    "exampleSentence": "Kun je het woord ‘winkelwagen’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘shopping cart’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_supermarket.pdf, page 3; original example written for this app.",
+    "sourceTerm": "winkelwagen",
+    "sourceLocations": [
+      "Dutch_supermarket.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.winkelwagen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-supermarket-groentezak-82162a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Supermarket",
+    "objective": "Recognize and use a Dutch term related to supermarket.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "groentezak",
+    "answer": "grocery bag",
+    "options": [
+      "groentezak",
+      "gangpad",
+      "conserven",
+      "bakkerij"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘groentezak’.",
+    "exampleTranslation": "Today I practise the word ‘grocery bag’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_supermarket.pdf, page 3; original example written for this app.",
+    "sourceTerm": "groentezak",
+    "sourceLocations": [
+      "Dutch_supermarket.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.groentezak",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-supermarket-huishoudelijke-artikelen-fd8b7b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Supermarket",
+    "objective": "Recognize and use a Dutch term related to supermarket.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "huishoudelijke artikelen",
+    "answer": "household needs",
+    "options": [
+      "huishoudelijke artikelen",
+      "gangpad",
+      "conserven",
+      "bakkerij"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘huishoudelijke artikelen’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘household needs’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_supermarket.pdf, page 3; original example written for this app.",
+    "sourceTerm": "huishoudelijke artikelen",
+    "sourceLocations": [
+      "Dutch_supermarket.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.huishoudelijke-artikelen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-supermarket-tussendoortje-1be901",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Supermarket",
+    "objective": "Recognize and use a Dutch term related to supermarket.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "tussendoortje",
+    "answer": "snack",
+    "options": [
+      "tussendoortje",
+      "gangpad",
+      "conserven",
+      "bakkerij"
+    ],
+    "exampleSentence": "De docent legt het woord ‘tussendoortje’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘snack’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_supermarket.pdf, page 3; original example written for this app.",
+    "sourceTerm": "tussendoortje",
+    "sourceLocations": [
+      "Dutch_supermarket.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.tussendoortje",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

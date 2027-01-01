@@ -1,0 +1,512 @@
+[
+  {
+    "id": "dutchpod-postoffice-envelop-efe3fd",
+    "level": "A2",
+    "type": "vocab",
+    "category": "public services",
+    "topic": "Post office",
+    "objective": "Recognize and use a Dutch term related to post office.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "envelop",
+    "answer": "envelope",
+    "options": [
+      "envelop",
+      "geldautomaat",
+      "noppenfolie",
+      "vloermat"
+    ],
+    "exampleSentence": "Kun je het woord ‘envelop’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘envelope’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_postoffice.pdf, page 1; original example written for this app.",
+    "sourceTerm": "envelop",
+    "sourceLocations": [
+      "Dutch_postoffice.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.envelop",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-postoffice-noppenfolie-06508e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "public services",
+    "topic": "Post office",
+    "objective": "Recognize and use a Dutch term related to post office.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "noppenfolie",
+    "answer": "bubble wrap",
+    "options": [
+      "noppenfolie",
+      "geldautomaat",
+      "envelop",
+      "vloermat"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘noppenfolie’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘bubble wrap’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_postoffice.pdf, page 1; original example written for this app.",
+    "sourceTerm": "noppenfolie",
+    "sourceLocations": [
+      "Dutch_postoffice.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.noppenfolie",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-postoffice-vloermat-43d2f5",
+    "level": "A2",
+    "type": "vocab",
+    "category": "public services",
+    "topic": "Post office",
+    "objective": "Recognize and use a Dutch term related to post office.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "vloermat",
+    "answer": "floor mat",
+    "options": [
+      "vloermat",
+      "geldautomaat",
+      "envelop",
+      "noppenfolie"
+    ],
+    "exampleSentence": "De docent legt het woord ‘vloermat’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘floor mat’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_postoffice.pdf, page 1; original example written for this app.",
+    "sourceTerm": "vloermat",
+    "sourceLocations": [
+      "Dutch_postoffice.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.vloermat",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-postoffice-kartonnen-doos-5bc3b9",
+    "level": "A2",
+    "type": "vocab",
+    "category": "public services",
+    "topic": "Post office",
+    "objective": "Recognize and use a Dutch term related to post office.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "kartonnen doos",
+    "answer": "cardboard box",
+    "options": [
+      "kartonnen doos",
+      "geldautomaat",
+      "envelop",
+      "noppenfolie"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘kartonnen doos’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘cardboard box’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_postoffice.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kartonnen doos",
+    "sourceLocations": [
+      "Dutch_postoffice.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kartonnen-doos",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-postoffice-ontvangstbalie-342637",
+    "level": "A2",
+    "type": "vocab",
+    "category": "public services",
+    "topic": "Post office",
+    "objective": "Recognize and use a Dutch term related to post office.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "ontvangstbalie",
+    "answer": "front counter",
+    "options": [
+      "ontvangstbalie",
+      "geldautomaat",
+      "envelop",
+      "noppenfolie"
+    ],
+    "exampleSentence": "De docent legt het woord ‘ontvangstbalie’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘front counter’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_postoffice.pdf, page 1; original example written for this app.",
+    "sourceTerm": "ontvangstbalie",
+    "sourceLocations": [
+      "Dutch_postoffice.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.ontvangstbalie",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-postoffice-wenskaart-798935",
+    "level": "A2",
+    "type": "vocab",
+    "category": "public services",
+    "topic": "Post office",
+    "objective": "Recognize and use a Dutch term related to post office.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "wenskaart",
+    "answer": "greeting card",
+    "options": [
+      "wenskaart",
+      "geldautomaat",
+      "envelop",
+      "noppenfolie"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘wenskaart’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘greeting card’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_postoffice.pdf, page 1; original example written for this app.",
+    "sourceTerm": "wenskaart",
+    "sourceLocations": [
+      "Dutch_postoffice.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.wenskaart",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-postoffice-brief-57c8dd",
+    "level": "A2",
+    "type": "vocab",
+    "category": "public services",
+    "topic": "Post office",
+    "objective": "Recognize and use a Dutch term related to post office.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "brief",
+    "answer": "letter",
+    "options": [
+      "brief",
+      "geldautomaat",
+      "envelop",
+      "noppenfolie"
+    ],
+    "exampleSentence": "De docent legt het woord ‘brief’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘letter’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_postoffice.pdf, page 1; original example written for this app.",
+    "sourceTerm": "brief",
+    "sourceLocations": [
+      "Dutch_postoffice.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.brief",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-postoffice-moistener-4f478b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "public services",
+    "topic": "Post office",
+    "objective": "Recognize and use a Dutch term related to post office.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "moistener",
+    "answer": "letter moistener",
+    "options": [
+      "moistener",
+      "geldautomaat",
+      "envelop",
+      "noppenfolie"
+    ],
+    "exampleSentence": "Kun je het woord ‘moistener’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘letter moistener’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_postoffice.pdf, page 3; original example written for this app.",
+    "sourceTerm": "moistener",
+    "sourceLocations": [
+      "Dutch_postoffice.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.moistener",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-postoffice-ansichtkaart-0f0212",
+    "level": "A2",
+    "type": "vocab",
+    "category": "public services",
+    "topic": "Post office",
+    "objective": "Recognize and use a Dutch term related to post office.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "ansichtkaart",
+    "answer": "postcard",
+    "options": [
+      "ansichtkaart",
+      "geldautomaat",
+      "envelop",
+      "noppenfolie"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘ansichtkaart’.",
+    "exampleTranslation": "Today I practise the word ‘postcard’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_postoffice.pdf, page 3; original example written for this app.",
+    "sourceTerm": "ansichtkaart",
+    "sourceLocations": [
+      "Dutch_postoffice.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.ansichtkaart",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-postoffice-brievenweger-fccf6f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "public services",
+    "topic": "Post office",
+    "objective": "Recognize and use a Dutch term related to post office.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "brievenweger",
+    "answer": "letter scale",
+    "options": [
+      "brievenweger",
+      "geldautomaat",
+      "envelop",
+      "noppenfolie"
+    ],
+    "exampleSentence": "De docent legt het woord ‘brievenweger’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘letter scale’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_postoffice.pdf, page 3; original example written for this app.",
+    "sourceTerm": "brievenweger",
+    "sourceLocations": [
+      "Dutch_postoffice.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.brievenweger",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-postoffice-verpakkingstape-a03bc3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "public services",
+    "topic": "Post office",
+    "objective": "Recognize and use a Dutch term related to post office.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "verpakkingstape",
+    "answer": "packaging tape",
+    "options": [
+      "verpakkingstape",
+      "geldautomaat",
+      "envelop",
+      "noppenfolie"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘verpakkingstape’.",
+    "exampleTranslation": "Today I practise the word ‘packaging tape’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_postoffice.pdf, page 3; original example written for this app.",
+    "sourceTerm": "verpakkingstape",
+    "sourceLocations": [
+      "Dutch_postoffice.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.verpakkingstape",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-postoffice-pakket-044d84",
+    "level": "A2",
+    "type": "vocab",
+    "category": "public services",
+    "topic": "Post office",
+    "objective": "Recognize and use a Dutch term related to post office.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "pakket",
+    "answer": "parcel",
+    "options": [
+      "pakket",
+      "geldautomaat",
+      "envelop",
+      "noppenfolie"
+    ],
+    "exampleSentence": "Kun je het woord ‘pakket’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘parcel’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_postoffice.pdf, page 3; original example written for this app.",
+    "sourceTerm": "pakket",
+    "sourceLocations": [
+      "Dutch_postoffice.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.pakket",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-postoffice-postzegel-d3de64",
+    "level": "A2",
+    "type": "vocab",
+    "category": "public services",
+    "topic": "Post office",
+    "objective": "Recognize and use a Dutch term related to post office.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "postzegel",
+    "answer": "stamp",
+    "options": [
+      "postzegel",
+      "geldautomaat",
+      "envelop",
+      "noppenfolie"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘postzegel’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘stamp’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_postoffice.pdf, page 3; original example written for this app.",
+    "sourceTerm": "postzegel",
+    "sourceLocations": [
+      "Dutch_postoffice.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.postzegel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-postoffice-postbus-759d7b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "public services",
+    "topic": "Post office",
+    "objective": "Recognize and use a Dutch term related to post office.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "postbus",
+    "answer": "PO Box",
+    "options": [
+      "postbus",
+      "geldautomaat",
+      "envelop",
+      "noppenfolie"
+    ],
+    "exampleSentence": "De docent legt het woord ‘postbus’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘PO Box’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_postoffice.pdf, page 3; original example written for this app.",
+    "sourceTerm": "postbus",
+    "sourceLocations": [
+      "Dutch_postoffice.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.postbus",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-postoffice-postzegel-automaat-fd5481",
+    "level": "A2",
+    "type": "vocab",
+    "category": "public services",
+    "topic": "Post office",
+    "objective": "Recognize and use a Dutch term related to post office.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "postzegel-automaat",
+    "answer": "stamp machine",
+    "options": [
+      "postzegel-automaat",
+      "geldautomaat",
+      "envelop",
+      "noppenfolie"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘postzegel-automaat’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘stamp machine’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_postoffice.pdf, page 3; original example written for this app.",
+    "sourceTerm": "postzegel-automaat",
+    "sourceLocations": [
+      "Dutch_postoffice.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.postzegel-automaat",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

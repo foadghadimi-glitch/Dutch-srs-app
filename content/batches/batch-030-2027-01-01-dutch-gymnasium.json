@@ -1,0 +1,816 @@
+[
+  {
+    "id": "dutchpod-gymnasium-evenwichtsbalk-421394",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Gym",
+    "objective": "Recognize and use a Dutch term related to gym.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "evenwichtsbalk",
+    "answer": "balance beam",
+    "options": [
+      "evenwichtsbalk",
+      "bloeddrukmachine",
+      "basketbal",
+      "kleedkamer"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘evenwichtsbalk’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘balance beam’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gymnasium.pdf, page 1; original example written for this app.",
+    "sourceTerm": "evenwichtsbalk",
+    "sourceLocations": [
+      "Dutch_gymnasium.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.evenwichtsbalk",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gymnasium-bloeddrukmachine-fa7287",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Gym",
+    "objective": "Recognize and use a Dutch term related to gym.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "bloeddrukmachine",
+    "answer": "blood pressure machine",
+    "options": [
+      "bloeddrukmachine",
+      "evenwichtsbalk",
+      "basketbal",
+      "kleedkamer"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘bloeddrukmachine’.",
+    "exampleTranslation": "Today I practise the word ‘blood pressure machine’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gymnasium.pdf, page 1; original example written for this app.",
+    "sourceTerm": "bloeddrukmachine",
+    "sourceLocations": [
+      "Dutch_gymnasium.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bloeddrukmachine",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gymnasium-basketbal-fcb286",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Gym",
+    "objective": "Recognize and use a Dutch term related to gym.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "basketbal",
+    "answer": "basketball",
+    "options": [
+      "basketbal",
+      "evenwichtsbalk",
+      "bloeddrukmachine",
+      "kleedkamer"
+    ],
+    "exampleSentence": "De docent legt het woord ‘basketbal’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘basketball’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gymnasium.pdf, page 1; original example written for this app.",
+    "sourceTerm": "basketbal",
+    "sourceLocations": [
+      "Dutch_gymnasium.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.basketbal",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gymnasium-kleedkamer-5fe4c2",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Gym",
+    "objective": "Recognize and use a Dutch term related to gym.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "kleedkamer",
+    "answer": "changing room",
+    "options": [
+      "kleedkamer",
+      "evenwichtsbalk",
+      "bloeddrukmachine",
+      "basketbal"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘kleedkamer’.",
+    "exampleTranslation": "Today I practise the word ‘changing room’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gymnasium.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kleedkamer",
+    "sourceLocations": [
+      "Dutch_gymnasium.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kleedkamer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gymnasium-duikplank-cf1365",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Gym",
+    "objective": "Recognize and use a Dutch term related to gym.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "duikplank",
+    "answer": "diving board",
+    "options": [
+      "duikplank",
+      "evenwichtsbalk",
+      "bloeddrukmachine",
+      "basketbal"
+    ],
+    "exampleSentence": "De docent legt het woord ‘duikplank’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘diving board’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gymnasium.pdf, page 1; original example written for this app.",
+    "sourceTerm": "duikplank",
+    "sourceLocations": [
+      "Dutch_gymnasium.pdf, page 1",
+      "Dutch_subdivision.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.duikplank",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gymnasium-basket-c9be01",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Gym",
+    "objective": "Recognize and use a Dutch term related to gym.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "basket",
+    "answer": "basketball hoop",
+    "options": [
+      "basket",
+      "evenwichtsbalk",
+      "bloeddrukmachine",
+      "basketbal"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘basket’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘basketball hoop’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gymnasium.pdf, page 1; original example written for this app.",
+    "sourceTerm": "basket",
+    "sourceLocations": [
+      "Dutch_gymnasium.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.basket",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gymnasium-gymnastiekzaal-3c9c1e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Gym",
+    "objective": "Recognize and use a Dutch term related to gym.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "gymnastiekzaal",
+    "answer": "gymnastics room",
+    "options": [
+      "gymnastiekzaal",
+      "evenwichtsbalk",
+      "bloeddrukmachine",
+      "basketbal"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘gymnastiekzaal’.",
+    "exampleTranslation": "Today I practise the word ‘gymnastics room’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gymnasium.pdf, page 1; original example written for this app.",
+    "sourceTerm": "gymnastiekzaal",
+    "sourceLocations": [
+      "Dutch_gymnasium.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.gymnastiekzaal",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gymnasium-lobby-6dc571",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Gym",
+    "objective": "Recognize and use a Dutch term related to gym.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "lobby",
+    "answer": "lobby",
+    "options": [
+      "lobby",
+      "evenwichtsbalk",
+      "bloeddrukmachine",
+      "basketbal"
+    ],
+    "exampleSentence": "Kun je het woord ‘lobby’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘lobby’?",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_gymnasium.pdf, page 3; original example written for this app.",
+    "sourceTerm": "lobby",
+    "sourceLocations": [
+      "Dutch_gymnasium.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.lobby",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gymnasium-racket-1bb4c8",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Gym",
+    "objective": "Recognize and use a Dutch term related to gym.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "racket",
+    "answer": "racket",
+    "options": [
+      "racket",
+      "evenwichtsbalk",
+      "bloeddrukmachine",
+      "basketbal"
+    ],
+    "exampleSentence": "De docent legt het woord ‘racket’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘racket’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_gymnasium.pdf, page 3; original example written for this app.",
+    "sourceTerm": "racket",
+    "sourceLocations": [
+      "Dutch_gymnasium.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.racket",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gymnasium-kluis-9ac49b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Gym",
+    "objective": "Recognize and use a Dutch term related to gym.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "kluis",
+    "answer": "locker",
+    "options": [
+      "kluis",
+      "evenwichtsbalk",
+      "bloeddrukmachine",
+      "basketbal"
+    ],
+    "exampleSentence": "Kun je het woord ‘kluis’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘locker’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gymnasium.pdf, page 3; original example written for this app.",
+    "sourceTerm": "kluis",
+    "sourceLocations": [
+      "Dutch_gymnasium.pdf, page 3",
+      "Dutch_school.pdf, page 1",
+      "Dutch_subway.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kluis",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gymnasium-squashbaan-da59c2",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Gym",
+    "objective": "Recognize and use a Dutch term related to gym.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "squashbaan",
+    "answer": "racquetball court",
+    "options": [
+      "squashbaan",
+      "evenwichtsbalk",
+      "bloeddrukmachine",
+      "basketbal"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘squashbaan’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘racquetball court’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gymnasium.pdf, page 3; original example written for this app.",
+    "sourceTerm": "squashbaan",
+    "sourceLocations": [
+      "Dutch_gymnasium.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.squashbaan",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gymnasium-sauna-2cc815",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Gym",
+    "objective": "Recognize and use a Dutch term related to gym.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "sauna",
+    "answer": "sauna",
+    "options": [
+      "sauna",
+      "evenwichtsbalk",
+      "bloeddrukmachine",
+      "basketbal"
+    ],
+    "exampleSentence": "Kun je het woord ‘sauna’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘sauna’?",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_gymnasium.pdf, page 3; original example written for this app.",
+    "sourceTerm": "sauna",
+    "sourceLocations": [
+      "Dutch_gymnasium.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.sauna",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gymnasium-batje-7e23fb",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Gym",
+    "objective": "Recognize and use a Dutch term related to gym.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "batje",
+    "answer": "paddle",
+    "options": [
+      "batje",
+      "evenwichtsbalk",
+      "bloeddrukmachine",
+      "basketbal"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘batje’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘paddle’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gymnasium.pdf, page 3; original example written for this app.",
+    "sourceTerm": "batje",
+    "sourceLocations": [
+      "Dutch_gymnasium.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.batje",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gymnasium-opslagruimte-820129",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Gym",
+    "objective": "Recognize and use a Dutch term related to gym.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "opslagruimte",
+    "answer": "storage room",
+    "options": [
+      "opslagruimte",
+      "evenwichtsbalk",
+      "bloeddrukmachine",
+      "basketbal"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘opslagruimte’.",
+    "exampleTranslation": "Today I practise the word ‘storage room’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gymnasium.pdf, page 3; original example written for this app.",
+    "sourceTerm": "opslagruimte",
+    "sourceLocations": [
+      "Dutch_gymnasium.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.opslagruimte",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gymnasium-ping-pong-tafel-790964",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Gym",
+    "objective": "Recognize and use a Dutch term related to gym.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "ping-pong tafel",
+    "answer": "ping pong table",
+    "options": [
+      "ping-pong tafel",
+      "evenwichtsbalk",
+      "bloeddrukmachine",
+      "basketbal"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘ping-pong tafel’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘ping pong table’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gymnasium.pdf, page 3; original example written for this app.",
+    "sourceTerm": "ping-pong tafel",
+    "sourceLocations": [
+      "Dutch_gymnasium.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.ping-pong-tafel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gymnasium-zwembad-9afc21",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Gym",
+    "objective": "Recognize and use a Dutch term related to gym.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "zwembad",
+    "answer": "swimming pool",
+    "options": [
+      "zwembad",
+      "evenwichtsbalk",
+      "bloeddrukmachine",
+      "basketbal"
+    ],
+    "exampleSentence": "Kun je het woord ‘zwembad’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘swimming pool’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gymnasium.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "zwembad",
+    "sourceLocations": [
+      "Dutch_gymnasium.pdf, page 3",
+      "Dutch_subdivision.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.zwembad",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795312806.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795312806.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Tijdens de zomervakantie gingen we elke dag naar het zwembad om af te koelen en plezier te maken.",
+        "translation": "During the summer vacation, we went to the swimming pool every day to cool off and have fun.",
+        "sourceNoteId": "1722795312806",
+        "meaning": "(swimming) a basin to swim in",
+        "imageUrl": "assets/nederlanki/note-1722795312806.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795312806.mp3"
+      },
+      {
+        "sentence": "Het nieuwe zwembad in de stad heeft drie verschillende glijbanen en een golfslagbad.",
+        "translation": "The new swimming pool in the city has three different slides and a wave pool.",
+        "sourceNoteId": "1722795312826",
+        "imageUrl": "assets/nederlanki/note-1722795312826.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795312826.mp3",
+        "meaning": "a facility for swimming"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795312806",
+      "1722795312826"
+    ],
+    "additionalMeanings": [
+      "(swimming) a basin to swim in",
+      "a facility for swimming"
+    ]
+  },
+  {
+    "id": "dutchpod-gymnasium-trainingsruimte-e35b31",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Gym",
+    "objective": "Recognize and use a Dutch term related to gym.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "trainingsruimte",
+    "answer": "training room",
+    "options": [
+      "trainingsruimte",
+      "evenwichtsbalk",
+      "bloeddrukmachine",
+      "basketbal"
+    ],
+    "exampleSentence": "De docent legt het woord ‘trainingsruimte’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘training room’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gymnasium.pdf, page 5; original example written for this app.",
+    "sourceTerm": "trainingsruimte",
+    "sourceLocations": [
+      "Dutch_gymnasium.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.trainingsruimte",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gymnasium-volleyballnet-7c3a54",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Gym",
+    "objective": "Recognize and use a Dutch term related to gym.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "volleyballnet",
+    "answer": "volleyball net",
+    "options": [
+      "volleyballnet",
+      "evenwichtsbalk",
+      "bloeddrukmachine",
+      "basketbal"
+    ],
+    "exampleSentence": "Kun je het woord ‘volleyballnet’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘volleyball net’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gymnasium.pdf, page 5; original example written for this app.",
+    "sourceTerm": "volleyballnet",
+    "sourceLocations": [
+      "Dutch_gymnasium.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.volleyballnet",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gymnasium-trofeeenkast-027b02",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Gym",
+    "objective": "Recognize and use a Dutch term related to gym.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "trofeeënkast",
+    "answer": "trophy case",
+    "options": [
+      "trofeeënkast",
+      "evenwichtsbalk",
+      "bloeddrukmachine",
+      "basketbal"
+    ],
+    "exampleSentence": "De docent legt het woord ‘trofeeënkast’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘trophy case’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gymnasium.pdf, page 5; original example written for this app.",
+    "sourceTerm": "trofeeënkast",
+    "sourceLocations": [
+      "Dutch_gymnasium.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.trofeeënkast",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gymnasium-fitnessapparaat-79eaea",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Gym",
+    "objective": "Recognize and use a Dutch term related to gym.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "fitnessapparaat",
+    "answer": "weight machine",
+    "options": [
+      "fitnessapparaat",
+      "evenwichtsbalk",
+      "bloeddrukmachine",
+      "basketbal"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘fitnessapparaat’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘weight machine’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gymnasium.pdf, page 5; original example written for this app.",
+    "sourceTerm": "fitnessapparaat",
+    "sourceLocations": [
+      "Dutch_gymnasium.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.fitnessapparaat",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gymnasium-fitnessruimte-f9c642",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Gym",
+    "objective": "Recognize and use a Dutch term related to gym.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "fitnessruimte",
+    "answer": "weight room",
+    "options": [
+      "fitnessruimte",
+      "evenwichtsbalk",
+      "bloeddrukmachine",
+      "basketbal"
+    ],
+    "exampleSentence": "Kun je het woord ‘fitnessruimte’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘weight room’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gymnasium.pdf, page 5; original example written for this app.",
+    "sourceTerm": "fitnessruimte",
+    "sourceLocations": [
+      "Dutch_gymnasium.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.fitnessruimte",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gymnasium-volleybal-f9044a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Gym",
+    "objective": "Recognize and use a Dutch term related to gym.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "volleybal",
+    "answer": "volleyball",
+    "options": [
+      "volleybal",
+      "evenwichtsbalk",
+      "bloeddrukmachine",
+      "basketbal"
+    ],
+    "exampleSentence": "Kun je het woord ‘volleybal’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘volleyball’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gymnasium.pdf, page 5; original example written for this app.",
+    "sourceTerm": "volleybal",
+    "sourceLocations": [
+      "Dutch_gymnasium.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.volleybal",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gymnasium-volleybalveld-581a7b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Gym",
+    "objective": "Recognize and use a Dutch term related to gym.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "volleybalveld",
+    "answer": "volleyball court",
+    "options": [
+      "volleybalveld",
+      "evenwichtsbalk",
+      "bloeddrukmachine",
+      "basketbal"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘volleybalveld’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘volleyball court’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gymnasium.pdf, page 5; original example written for this app.",
+    "sourceTerm": "volleybalveld",
+    "sourceLocations": [
+      "Dutch_gymnasium.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.volleybalveld",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

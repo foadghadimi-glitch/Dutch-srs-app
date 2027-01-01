@@ -1,0 +1,608 @@
+[
+  {
+    "id": "dutchpod-clinic-verband-682642",
+    "level": "A2",
+    "type": "vocab",
+    "category": "healthcare",
+    "topic": "Clinic",
+    "objective": "Recognize and use a Dutch term related to clinic.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "verband",
+    "answer": "bandage",
+    "options": [
+      "verband",
+      "onderzoekskamer",
+      "bloedrukmeter",
+      "onderzoekstafel"
+    ],
+    "exampleSentence": "Kun je het woord ‘verband’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘bandage’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clinic.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "verband",
+    "sourceLocations": [
+      "Dutch_clinic.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.verband",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795237604.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795237604.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De verpleegster wikkelde een verband om de arm van de patiënt om de bloeding te stoppen.",
+        "translation": "The nurse wrapped a bandage around the patient's arm to stop the bleeding.",
+        "sourceNoteId": "1722795237604",
+        "meaning": "a strip of cloth used to cover a wound, etc.",
+        "imageUrl": "assets/nederlanki/note-1722795237604.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795237604.mp3"
+      },
+      {
+        "sentence": "In de bouw zorgt een juist verband ervoor dat de constructie steviger en duurzamer is.",
+        "translation": "In construction, a proper staggering of joints ensures that the structure is stronger and more durable.",
+        "sourceNoteId": "1722795237632",
+        "imageUrl": "assets/nederlanki/note-1722795237632.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795237632.mp3",
+        "meaning": "(construction) the staggering of joints relative to each other"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795237604",
+      "1722795237632"
+    ],
+    "additionalMeanings": [
+      "a strip of cloth used to cover a wound, etc.",
+      "(construction) the staggering of joints relative to each other"
+    ]
+  },
+  {
+    "id": "dutchpod-clinic-onderzoekskamer-cf82c0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "healthcare",
+    "topic": "Clinic",
+    "objective": "Recognize and use a Dutch term related to clinic.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "onderzoekskamer",
+    "answer": "examination room",
+    "options": [
+      "onderzoekskamer",
+      "verband",
+      "bloedrukmeter",
+      "onderzoekstafel"
+    ],
+    "exampleSentence": "De docent legt het woord ‘onderzoekskamer’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘examination room’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clinic.pdf, page 1; original example written for this app.",
+    "sourceTerm": "onderzoekskamer",
+    "sourceLocations": [
+      "Dutch_clinic.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.onderzoekskamer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clinic-bloedrukmeter-41bdc9",
+    "level": "A2",
+    "type": "vocab",
+    "category": "healthcare",
+    "topic": "Clinic",
+    "objective": "Recognize and use a Dutch term related to clinic.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "bloedrukmeter",
+    "answer": "blood pressure meter",
+    "options": [
+      "bloedrukmeter",
+      "verband",
+      "onderzoekskamer",
+      "onderzoekstafel"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘bloedrukmeter’.",
+    "exampleTranslation": "Today I practise the word ‘blood pressure meter’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clinic.pdf, page 1; original example written for this app.",
+    "sourceTerm": "bloedrukmeter",
+    "sourceLocations": [
+      "Dutch_clinic.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bloedrukmeter",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clinic-onderzoekstafel-2e34dd",
+    "level": "A2",
+    "type": "vocab",
+    "category": "healthcare",
+    "topic": "Clinic",
+    "objective": "Recognize and use a Dutch term related to clinic.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "onderzoekstafel",
+    "answer": "examination table",
+    "options": [
+      "onderzoekstafel",
+      "verband",
+      "onderzoekskamer",
+      "bloedrukmeter"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘onderzoekstafel’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘examination table’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clinic.pdf, page 1; original example written for this app.",
+    "sourceTerm": "onderzoekstafel",
+    "sourceLocations": [
+      "Dutch_clinic.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.onderzoekstafel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clinic-stok-e4ca26",
+    "level": "A2",
+    "type": "vocab",
+    "category": "healthcare",
+    "topic": "Clinic",
+    "objective": "Recognize and use a Dutch term related to clinic.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "stok",
+    "answer": "cane",
+    "options": [
+      "stok",
+      "verband",
+      "onderzoekskamer",
+      "bloedrukmeter"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘stok’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘cane’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clinic.pdf, page 1; original example written for this app.",
+    "sourceTerm": "stok",
+    "sourceLocations": [
+      "Dutch_clinic.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.stok",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clinic-ziekenhuisbed-97fa27",
+    "level": "A2",
+    "type": "vocab",
+    "category": "healthcare",
+    "topic": "Clinic",
+    "objective": "Recognize and use a Dutch term related to clinic.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "ziekenhuisbed",
+    "answer": "hospital bed",
+    "options": [
+      "ziekenhuisbed",
+      "verband",
+      "onderzoekskamer",
+      "bloedrukmeter"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘ziekenhuisbed’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘hospital bed’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clinic.pdf, page 1; original example written for this app.",
+    "sourceTerm": "ziekenhuisbed",
+    "sourceLocations": [
+      "Dutch_clinic.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.ziekenhuisbed",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clinic-gipsverband-4bbad5",
+    "level": "A2",
+    "type": "vocab",
+    "category": "healthcare",
+    "topic": "Clinic",
+    "objective": "Recognize and use a Dutch term related to clinic.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "gipsverband",
+    "answer": "cast",
+    "options": [
+      "gipsverband",
+      "verband",
+      "onderzoekskamer",
+      "bloedrukmeter"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘gipsverband’.",
+    "exampleTranslation": "Today I practise the word ‘cast’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clinic.pdf, page 1; original example written for this app.",
+    "sourceTerm": "gipsverband",
+    "sourceLocations": [
+      "Dutch_clinic.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.gipsverband",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clinic-infuus-25fd3d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "healthcare",
+    "topic": "Clinic",
+    "objective": "Recognize and use a Dutch term related to clinic.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "infuus",
+    "answer": "IV",
+    "options": [
+      "infuus",
+      "verband",
+      "onderzoekskamer",
+      "bloedrukmeter"
+    ],
+    "exampleSentence": "De docent legt het woord ‘infuus’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘IV’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clinic.pdf, page 1; original example written for this app.",
+    "sourceTerm": "infuus",
+    "sourceLocations": [
+      "Dutch_clinic.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.infuus",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clinic-krukken-d3a9a5",
+    "level": "A2",
+    "type": "vocab",
+    "category": "healthcare",
+    "topic": "Clinic",
+    "objective": "Recognize and use a Dutch term related to clinic.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "krukken",
+    "answer": "crutches",
+    "options": [
+      "krukken",
+      "verband",
+      "onderzoekskamer",
+      "bloedrukmeter"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘krukken’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘crutches’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clinic.pdf, page 1; original example written for this app.",
+    "sourceTerm": "krukken",
+    "sourceLocations": [
+      "Dutch_clinic.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.krukken",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clinic-medische-weegschaal-89670c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "healthcare",
+    "topic": "Clinic",
+    "objective": "Recognize and use a Dutch term related to clinic.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "medische weegschaal",
+    "answer": "medical scale",
+    "options": [
+      "medische weegschaal",
+      "verband",
+      "onderzoekskamer",
+      "bloedrukmeter"
+    ],
+    "exampleSentence": "De docent legt het woord ‘medische weegschaal’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘medical scale’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clinic.pdf, page 1; original example written for this app.",
+    "sourceTerm": "medische weegschaal",
+    "sourceLocations": [
+      "Dutch_clinic.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.medische-weegschaal",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clinic-medicatie-a32687",
+    "level": "A2",
+    "type": "vocab",
+    "category": "healthcare",
+    "topic": "Clinic",
+    "objective": "Recognize and use a Dutch term related to clinic.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "medicatie",
+    "answer": "medication",
+    "options": [
+      "medicatie",
+      "verband",
+      "onderzoekskamer",
+      "bloedrukmeter"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘medicatie’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘medication’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clinic.pdf, page 3; original example written for this app.",
+    "sourceTerm": "medicatie",
+    "sourceLocations": [
+      "Dutch_clinic.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.medicatie",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clinic-echoscoop-a217de",
+    "level": "A2",
+    "type": "vocab",
+    "category": "healthcare",
+    "topic": "Clinic",
+    "objective": "Recognize and use a Dutch term related to clinic.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "echoscoop",
+    "answer": "ultrasound scanner",
+    "options": [
+      "echoscoop",
+      "verband",
+      "onderzoekskamer",
+      "bloedrukmeter"
+    ],
+    "exampleSentence": "De docent legt het woord ‘echoscoop’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘ultrasound scanner’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clinic.pdf, page 3; original example written for this app.",
+    "sourceTerm": "echoscoop",
+    "sourceLocations": [
+      "Dutch_clinic.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.echoscoop",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clinic-rolstoel-232ecf",
+    "level": "A2",
+    "type": "vocab",
+    "category": "healthcare",
+    "topic": "Clinic",
+    "objective": "Recognize and use a Dutch term related to clinic.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "rolstoel",
+    "answer": "wheelchair",
+    "options": [
+      "rolstoel",
+      "verband",
+      "onderzoekskamer",
+      "bloedrukmeter"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘rolstoel’.",
+    "exampleTranslation": "Today I practise the word ‘wheelchair’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clinic.pdf, page 3; original example written for this app.",
+    "sourceTerm": "rolstoel",
+    "sourceLocations": [
+      "Dutch_clinic.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.rolstoel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clinic-stethoscoop-5b1c83",
+    "level": "A2",
+    "type": "vocab",
+    "category": "healthcare",
+    "topic": "Clinic",
+    "objective": "Recognize and use a Dutch term related to clinic.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "stethoscoop",
+    "answer": "stethoscope",
+    "options": [
+      "stethoscoop",
+      "verband",
+      "onderzoekskamer",
+      "bloedrukmeter"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘stethoscoop’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘stethoscope’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clinic.pdf, page 3; original example written for this app.",
+    "sourceTerm": "stethoscoop",
+    "sourceLocations": [
+      "Dutch_clinic.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.stethoscoop",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clinic-rontgen-124a65",
+    "level": "A2",
+    "type": "vocab",
+    "category": "healthcare",
+    "topic": "Clinic",
+    "objective": "Recognize and use a Dutch term related to clinic.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "röntgen",
+    "answer": "X-ray",
+    "options": [
+      "röntgen",
+      "verband",
+      "onderzoekskamer",
+      "bloedrukmeter"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘röntgen’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘X-ray’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clinic.pdf, page 3; original example written for this app.",
+    "sourceTerm": "röntgen",
+    "sourceLocations": [
+      "Dutch_clinic.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.röntgen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clinic-spuit-872628",
+    "level": "A2",
+    "type": "vocab",
+    "category": "healthcare",
+    "topic": "Clinic",
+    "objective": "Recognize and use a Dutch term related to clinic.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "spuit",
+    "answer": "syringe",
+    "options": [
+      "spuit",
+      "verband",
+      "onderzoekskamer",
+      "bloedrukmeter"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘spuit’.",
+    "exampleTranslation": "Today I practise the word ‘syringe’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clinic.pdf, page 3; original example written for this app.",
+    "sourceTerm": "spuit",
+    "sourceLocations": [
+      "Dutch_clinic.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.spuit",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clinic-thermometer-d2e587",
+    "level": "A2",
+    "type": "vocab",
+    "category": "healthcare",
+    "topic": "Clinic",
+    "objective": "Recognize and use a Dutch term related to clinic.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "thermometer",
+    "answer": "thermometer",
+    "options": [
+      "thermometer",
+      "verband",
+      "onderzoekskamer",
+      "bloedrukmeter"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘thermometer’.",
+    "exampleTranslation": "Today I practise the word ‘thermometer’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_clinic.pdf, page 3; original example written for this app.",
+    "sourceTerm": "thermometer",
+    "sourceLocations": [
+      "Dutch_clinic.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.thermometer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

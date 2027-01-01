@@ -1,0 +1,410 @@
+[
+  {
+    "id": "dutchpod-reptilehouse-alligator-6a9b2b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Reptile house",
+    "objective": "Recognize and use a Dutch term related to reptile house.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "alligator",
+    "answer": "alligator",
+    "options": [
+      "alligator",
+      "kikker",
+      "anaconda",
+      "gekko"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘alligator’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘alligator’ in my notebook.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_reptilehouse.pdf, page 1; original example written for this app.",
+    "sourceTerm": "alligator",
+    "sourceLocations": [
+      "Dutch_reptilehouse.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.alligator",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-reptilehouse-anaconda-ebdd56",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Reptile house",
+    "objective": "Recognize and use a Dutch term related to reptile house.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "anaconda",
+    "answer": "anaconda",
+    "options": [
+      "anaconda",
+      "alligator",
+      "kikker",
+      "gekko"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘anaconda’.",
+    "exampleTranslation": "Today I practise the word ‘anaconda’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_reptilehouse.pdf, page 1; original example written for this app.",
+    "sourceTerm": "anaconda",
+    "sourceLocations": [
+      "Dutch_reptilehouse.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.anaconda",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-reptilehouse-gekko-0aaeab",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Reptile house",
+    "objective": "Recognize and use a Dutch term related to reptile house.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "gekko",
+    "answer": "gecko",
+    "options": [
+      "gekko",
+      "alligator",
+      "kikker",
+      "anaconda"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘gekko’.",
+    "exampleTranslation": "Today I practise the word ‘gecko’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_reptilehouse.pdf, page 1; original example written for this app.",
+    "sourceTerm": "gekko",
+    "sourceLocations": [
+      "Dutch_reptilehouse.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.gekko",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-reptilehouse-kameleon-37d3c0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Reptile house",
+    "objective": "Recognize and use a Dutch term related to reptile house.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "kameleon",
+    "answer": "chameleon",
+    "options": [
+      "kameleon",
+      "alligator",
+      "kikker",
+      "anaconda"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘kameleon’.",
+    "exampleTranslation": "Today I practise the word ‘chameleon’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_reptilehouse.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kameleon",
+    "sourceLocations": [
+      "Dutch_reptilehouse.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kameleon",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-reptilehouse-reuzenschildpad-245572",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Reptile house",
+    "objective": "Recognize and use a Dutch term related to reptile house.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "reuzenschildpad",
+    "answer": "giant tortoise",
+    "options": [
+      "reuzenschildpad",
+      "alligator",
+      "kikker",
+      "anaconda"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘reuzenschildpad’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘giant tortoise’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_reptilehouse.pdf, page 1; original example written for this app.",
+    "sourceTerm": "reuzenschildpad",
+    "sourceLocations": [
+      "Dutch_reptilehouse.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.reuzenschildpad",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-reptilehouse-cobra-95b53a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Reptile house",
+    "objective": "Recognize and use a Dutch term related to reptile house.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "cobra",
+    "answer": "cobra",
+    "options": [
+      "cobra",
+      "alligator",
+      "kikker",
+      "anaconda"
+    ],
+    "exampleSentence": "Kun je het woord ‘cobra’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘cobra’?",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_reptilehouse.pdf, page 1; original example written for this app.",
+    "sourceTerm": "cobra",
+    "sourceLocations": [
+      "Dutch_reptilehouse.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.cobra",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-reptilehouse-krokodil-31c353",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Reptile house",
+    "objective": "Recognize and use a Dutch term related to reptile house.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "krokodil",
+    "answer": "crocodile",
+    "options": [
+      "krokodil",
+      "alligator",
+      "kikker",
+      "anaconda"
+    ],
+    "exampleSentence": "Kun je het woord ‘krokodil’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘crocodile’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_reptilehouse.pdf, page 1; original example written for this app.",
+    "sourceTerm": "krokodil",
+    "sourceLocations": [
+      "Dutch_reptilehouse.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.krokodil",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-reptilehouse-komodovaraan-3a4b91",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Reptile house",
+    "objective": "Recognize and use a Dutch term related to reptile house.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "Komodovaraan",
+    "answer": "Komodo dragon",
+    "options": [
+      "Komodovaraan",
+      "alligator",
+      "kikker",
+      "anaconda"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘Komodovaraan’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘Komodo dragon’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_reptilehouse.pdf, page 1; original example written for this app.",
+    "sourceTerm": "Komodovaraan",
+    "sourceLocations": [
+      "Dutch_reptilehouse.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.komodovaraan",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-reptilehouse-hagedis-a8396e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Reptile house",
+    "objective": "Recognize and use a Dutch term related to reptile house.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "hagedis",
+    "answer": "lizard",
+    "options": [
+      "hagedis",
+      "alligator",
+      "kikker",
+      "anaconda"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘hagedis’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘lizard’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_reptilehouse.pdf, page 3; original example written for this app.",
+    "sourceTerm": "hagedis",
+    "sourceLocations": [
+      "Dutch_reptilehouse.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.hagedis",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-reptilehouse-salamander-cef4da",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Reptile house",
+    "objective": "Recognize and use a Dutch term related to reptile house.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "salamander",
+    "answer": "salamander",
+    "options": [
+      "salamander",
+      "alligator",
+      "kikker",
+      "anaconda"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘salamander’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘salamander’ in my notebook.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_reptilehouse.pdf, page 3; original example written for this app.",
+    "sourceTerm": "salamander",
+    "sourceLocations": [
+      "Dutch_reptilehouse.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.salamander",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-reptilehouse-schorpioen-2dc71e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Reptile house",
+    "objective": "Recognize and use a Dutch term related to reptile house.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "schorpioen",
+    "answer": "scorpion",
+    "options": [
+      "schorpioen",
+      "alligator",
+      "kikker",
+      "anaconda"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘schorpioen’.",
+    "exampleTranslation": "Today I practise the word ‘scorpion’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_reptilehouse.pdf, page 3; original example written for this app.",
+    "sourceTerm": "schorpioen",
+    "sourceLocations": [
+      "Dutch_reptilehouse.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.schorpioen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-reptilehouse-schildpad-4f619f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Reptile house",
+    "objective": "Recognize and use a Dutch term related to reptile house.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "schildpad",
+    "answer": "turtle",
+    "options": [
+      "schildpad",
+      "alligator",
+      "kikker",
+      "anaconda"
+    ],
+    "exampleSentence": "Kun je het woord ‘schildpad’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘turtle’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_reptilehouse.pdf, page 3; original example written for this app.",
+    "sourceTerm": "schildpad",
+    "sourceLocations": [
+      "Dutch_reptilehouse.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.schildpad",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

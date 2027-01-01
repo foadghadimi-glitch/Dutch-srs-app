@@ -1,0 +1,818 @@
+[
+  {
+    "id": "dutchpod-countryside-gerstveld-01f87a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Countryside",
+    "objective": "Recognize and use a Dutch term related to countryside.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "gerstveld",
+    "answer": "barley field",
+    "options": [
+      "gerstveld",
+      "hek",
+      "stier",
+      "geit"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘gerstveld’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘barley field’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_countryside.pdf, page 1; original example written for this app.",
+    "sourceTerm": "gerstveld",
+    "sourceLocations": [
+      "Dutch_countryside.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.gerstveld",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-countryside-hek-f35683",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Countryside",
+    "objective": "Recognize and use a Dutch term related to countryside.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "hek",
+    "answer": "fence",
+    "options": [
+      "hek",
+      "gerstveld",
+      "stier",
+      "geit"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘hek’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘fence’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_countryside.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "hek",
+    "sourceLocations": [
+      "Dutch_countryside.pdf, page 1",
+      "Dutch_farm.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.hek",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795258256.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795258256.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Het oude hek in de tuin was vervallen en moest dringend vervangen worden.",
+        "translation": "The old fence in the garden was dilapidated and needed to be replaced urgently.",
+        "sourceNoteId": "1722795258256",
+        "meaning": "fence, barrier",
+        "imageUrl": "assets/nederlanki/note-1722795258256.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795258256.mp3"
+      },
+      {
+        "sentence": "Het hek bij ons huis piept een beetje als je het opent, maar het werkt prima.",
+        "translation": "The gate at our house squeaks a bit when you open it, but it works fine.",
+        "sourceNoteId": "1722795258283",
+        "imageUrl": "assets/nederlanki/note-1722795258283.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795258283.mp3",
+        "meaning": "rotating part of a fence, used as the access point"
+      },
+      {
+        "sentence": "De molenaar repareerde het hek van de molenwiek om ervoor te zorgen dat de molen weer optimaal kon draaien.",
+        "translation": "The miller repaired the framework of the windmill sail to ensure that the mill could operate optimally again.",
+        "sourceNoteId": "1722795258309",
+        "imageUrl": "assets/nederlanki/note-1722795258309.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795258309.mp3",
+        "meaning": "(millers\" craft) framework of slats of a windmill sail"
+      },
+      {
+        "sentence": "De matroos leunde tegen het hek terwijl hij de zonsondergang bewonderde.",
+        "translation": "The sailor leaned against the stern rail while admiring the sunset.",
+        "sourceNoteId": "1722795258327",
+        "imageUrl": "assets/nederlanki/note-1722795258327.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795258327.mp3",
+        "meaning": "(nautical) the upper rear end of a ship, stern rail"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795258256",
+      "1722795258283",
+      "1722795258309",
+      "1722795258327"
+    ],
+    "additionalMeanings": [
+      "fence, barrier",
+      "rotating part of a fence, used as the access point",
+      "(millers\" craft) framework of slats of a windmill sail",
+      "(nautical) the upper rear end of a ship, stern rail"
+    ]
+  },
+  {
+    "id": "dutchpod-countryside-stier-41cc96",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Countryside",
+    "objective": "Recognize and use a Dutch term related to countryside.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "stier",
+    "answer": "bull",
+    "options": [
+      "stier",
+      "gerstveld",
+      "hek",
+      "geit"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘stier’.",
+    "exampleTranslation": "Today I practise the word ‘bull’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_countryside.pdf, page 1; original example written for this app.",
+    "sourceTerm": "stier",
+    "sourceLocations": [
+      "Dutch_countryside.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.stier",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-countryside-geit-27f5e9",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Countryside",
+    "objective": "Recognize and use a Dutch term related to countryside.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "geit",
+    "answer": "goat",
+    "options": [
+      "geit",
+      "gerstveld",
+      "hek",
+      "stier"
+    ],
+    "exampleSentence": "Kun je het woord ‘geit’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘goat’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_countryside.pdf, page 1; original example written for this app.",
+    "sourceTerm": "geit",
+    "sourceLocations": [
+      "Dutch_countryside.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.geit",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-countryside-vee-80aebd",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Countryside",
+    "objective": "Recognize and use a Dutch term related to countryside.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "vee",
+    "answer": "cattle",
+    "options": [
+      "vee",
+      "gerstveld",
+      "hek",
+      "stier"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘vee’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘cattle’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_countryside.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "vee",
+    "sourceLocations": [
+      "Dutch_countryside.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.vee",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795263585.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795263585.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Op de boerderij houden we veel verschillende soorten vee, zoals koeien, varkens en kippen, om onze landbouwproducten te ondersteunen.",
+        "translation": "On the farm, we keep many different types of livestock, such as cows, pigs, and chickens, to support our agricultural products.",
+        "sourceNoteId": "1722795263585",
+        "meaning": "(livestock farming) animals kept by humans for economic reasons, primarily cattle, pigs, and chickens",
+        "imageUrl": "assets/nederlanki/note-1722795263585.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795263585.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795263585"
+    ],
+    "additionalMeanings": [
+      "(livestock farming) animals kept by humans for economic reasons, primarily cattle, pigs, and chickens"
+    ]
+  },
+  {
+    "id": "dutchpod-countryside-golfbaan-6ab2b2",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Countryside",
+    "objective": "Recognize and use a Dutch term related to countryside.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "golfbaan",
+    "answer": "golf course",
+    "options": [
+      "golfbaan",
+      "gerstveld",
+      "hek",
+      "stier"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘golfbaan’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘golf course’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_countryside.pdf, page 1; original example written for this app.",
+    "sourceTerm": "golfbaan",
+    "sourceLocations": [
+      "Dutch_countryside.pdf, page 1",
+      "Dutch_earth.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.golfbaan",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-countryside-maisveld-483f89",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Countryside",
+    "objective": "Recognize and use a Dutch term related to countryside.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "maïsveld",
+    "answer": "corn field",
+    "options": [
+      "maïsveld",
+      "gerstveld",
+      "hek",
+      "stier"
+    ],
+    "exampleSentence": "De docent legt het woord ‘maïsveld’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘corn field’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_countryside.pdf, page 1; original example written for this app.",
+    "sourceTerm": "maïsveld",
+    "sourceLocations": [
+      "Dutch_countryside.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.maïsveld",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-countryside-wei-8fa883",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Countryside",
+    "objective": "Recognize and use a Dutch term related to countryside.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "wei",
+    "answer": "meadow",
+    "options": [
+      "wei",
+      "gerstveld",
+      "hek",
+      "stier"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘wei’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘meadow’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_countryside.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "wei",
+    "sourceLocations": [
+      "Dutch_countryside.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.wei",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795214155.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795214155.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De koeien grazen vredig in de groene wei naast de boerderij.",
+        "translation": "The cows graze peacefully in the green pasture next to the farm.",
+        "sourceNoteId": "1722795214155",
+        "meaning": "a piece of grassland for grazing by livestock",
+        "imageUrl": "assets/nederlanki/note-1722795214155.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795214155.mp3"
+      },
+      {
+        "sentence": "Bij het maken van kaas blijft er altijd een aanzienlijke hoeveelheid wei over.",
+        "translation": "When making cheese, there is always a considerable amount of whey left over.",
+        "sourceNoteId": "1722795214182",
+        "imageUrl": "assets/nederlanki/note-1722795214182.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795214182.mp3",
+        "meaning": "a liquid that is produced as a by-product in cheesemaking"
+      },
+      {
+        "sentence": "Tijdens het laboratoriumonderzoek werd de wei gescheiden van de bloedcellen om de bloedstroom te analyseren.",
+        "translation": "During the laboratory examination, the blood plasma was separated from the blood cells to analyze the blood flow.",
+        "sourceNoteId": "1722795214207",
+        "imageUrl": "assets/nederlanki/note-1722795214207.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795214207.mp3",
+        "meaning": "liquid part of the blood that remains after the removal of blood cells and clotting factors, blood plasma"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795214155",
+      "1722795214182",
+      "1722795214207"
+    ],
+    "additionalMeanings": [
+      "a piece of grassland for grazing by livestock",
+      "a liquid that is produced as a by-product in cheesemaking",
+      "liquid part of the blood that remains after the removal of blood cells and clotting factors, blood plasma"
+    ]
+  },
+  {
+    "id": "dutchpod-countryside-boerderij-2413fd",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Countryside",
+    "objective": "Recognize and use a Dutch term related to countryside.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "boerderij",
+    "answer": "farm",
+    "options": [
+      "boerderij",
+      "gerstveld",
+      "hek",
+      "stier"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘boerderij’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘farm’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_countryside.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "boerderij",
+    "sourceLocations": [
+      "Dutch_countryside.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.boerderij",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795334757.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795334757.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De familie Jansen woont al generaties lang op dezelfde oude boerderij.",
+        "translation": "The Jansen family has lived on the same old farm for generations.",
+        "sourceNoteId": "1722795334757",
+        "meaning": "(agriculture) a dwelling with business space of a farmer",
+        "imageUrl": "assets/nederlanki/note-1722795334757.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795334757.mp3"
+      },
+      {
+        "sentence": "Elke ochtend begint de boer zijn werk op de boerderij met het voeren van de koeien.",
+        "translation": "Every morning, the farmer begins his work on the farm by feeding the cows.",
+        "sourceNoteId": "1722795334776",
+        "imageUrl": "assets/nederlanki/note-1722795334776.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795334776.mp3",
+        "meaning": "(agriculture) a farm enterprise operated by a farmer"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795334757",
+      "1722795334776"
+    ],
+    "additionalMeanings": [
+      "(agriculture) a dwelling with business space of a farmer",
+      "(agriculture) a farm enterprise operated by a farmer"
+    ]
+  },
+  {
+    "id": "dutchpod-countryside-boomgaard-b5be9b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Countryside",
+    "objective": "Recognize and use a Dutch term related to countryside.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "boomgaard",
+    "answer": "orchard",
+    "options": [
+      "boomgaard",
+      "gerstveld",
+      "hek",
+      "stier"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘boomgaard’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘orchard’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_countryside.pdf, page 1; original example written for this app.",
+    "sourceTerm": "boomgaard",
+    "sourceLocations": [
+      "Dutch_countryside.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.boomgaard",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-countryside-weiland-9865fe",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Countryside",
+    "objective": "Recognize and use a Dutch term related to countryside.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "weiland",
+    "answer": "pasture",
+    "options": [
+      "weiland",
+      "gerstveld",
+      "hek",
+      "stier"
+    ],
+    "exampleSentence": "De docent legt het woord ‘weiland’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘pasture’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_countryside.pdf, page 3; original example written for this app.",
+    "sourceTerm": "weiland",
+    "sourceLocations": [
+      "Dutch_countryside.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.weiland",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-countryside-beek-e00e94",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Countryside",
+    "objective": "Recognize and use a Dutch term related to countryside.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "beek",
+    "answer": "stream",
+    "options": [
+      "beek",
+      "gerstveld",
+      "hek",
+      "stier"
+    ],
+    "exampleSentence": "Kun je het woord ‘beek’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘stream’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_countryside.pdf, page 3; original example written for this app.",
+    "sourceTerm": "beek",
+    "sourceLocations": [
+      "Dutch_countryside.pdf, page 3",
+      "Dutch_forest.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.beek",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-countryside-aardappelveld-effded",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Countryside",
+    "objective": "Recognize and use a Dutch term related to countryside.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "aardappelveld",
+    "answer": "potato field",
+    "options": [
+      "aardappelveld",
+      "gerstveld",
+      "hek",
+      "stier"
+    ],
+    "exampleSentence": "Kun je het woord ‘aardappelveld’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘potato field’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_countryside.pdf, page 3; original example written for this app.",
+    "sourceTerm": "aardappelveld",
+    "sourceLocations": [
+      "Dutch_countryside.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.aardappelveld",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-countryside-rotonde-f89b36",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Countryside",
+    "objective": "Recognize and use a Dutch term related to countryside.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "rotonde",
+    "answer": "roundabout",
+    "options": [
+      "rotonde",
+      "gerstveld",
+      "hek",
+      "stier"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘rotonde’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘roundabout’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_countryside.pdf, page 3; original example written for this app.",
+    "sourceTerm": "rotonde",
+    "sourceLocations": [
+      "Dutch_countryside.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.rotonde",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-countryside-wijngaard-16acf5",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Countryside",
+    "objective": "Recognize and use a Dutch term related to countryside.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "wijngaard",
+    "answer": "vineyard",
+    "options": [
+      "wijngaard",
+      "gerstveld",
+      "hek",
+      "stier"
+    ],
+    "exampleSentence": "De docent legt het woord ‘wijngaard’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘vineyard’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_countryside.pdf, page 3; original example written for this app.",
+    "sourceTerm": "wijngaard",
+    "sourceLocations": [
+      "Dutch_countryside.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.wijngaard",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-countryside-schaap-1d8e87",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Countryside",
+    "objective": "Recognize and use a Dutch term related to countryside.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "schaap",
+    "answer": "sheep",
+    "options": [
+      "schaap",
+      "gerstveld",
+      "hek",
+      "stier"
+    ],
+    "exampleSentence": "Kun je het woord ‘schaap’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘sheep’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_countryside.pdf, page 3; original example written for this app.",
+    "sourceTerm": "schaap",
+    "sourceLocations": [
+      "Dutch_countryside.pdf, page 3",
+      "Dutch_farm.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.schaap",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-countryside-tarweveld-c7eade",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Countryside",
+    "objective": "Recognize and use a Dutch term related to countryside.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "tarweveld",
+    "answer": "wheat field",
+    "options": [
+      "tarweveld",
+      "gerstveld",
+      "hek",
+      "stier"
+    ],
+    "exampleSentence": "Kun je het woord ‘tarweveld’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘wheat field’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_countryside.pdf, page 3; original example written for this app.",
+    "sourceTerm": "tarweveld",
+    "sourceLocations": [
+      "Dutch_countryside.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.tarweveld",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-countryside-sojabonenveld-fc5e04",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Countryside",
+    "objective": "Recognize and use a Dutch term related to countryside.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "sojabonenveld",
+    "answer": "soybean field",
+    "options": [
+      "sojabonenveld",
+      "gerstveld",
+      "hek",
+      "stier"
+    ],
+    "exampleSentence": "De docent legt het woord ‘sojabonenveld’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘soybean field’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_countryside.pdf, page 3; original example written for this app.",
+    "sourceTerm": "sojabonenveld",
+    "sourceLocations": [
+      "Dutch_countryside.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.sojabonenveld",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-countryside-wilde-bloemen-25e1fd",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Countryside",
+    "objective": "Recognize and use a Dutch term related to countryside.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "wilde bloemen",
+    "answer": "wildflowers",
+    "options": [
+      "wilde bloemen",
+      "gerstveld",
+      "hek",
+      "stier"
+    ],
+    "exampleSentence": "De docent legt het woord ‘wilde bloemen’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘wildflowers’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_countryside.pdf, page 3; original example written for this app.",
+    "sourceTerm": "wilde bloemen",
+    "sourceLocations": [
+      "Dutch_countryside.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.wilde-bloemen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-countryside-bos-c992da",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Countryside",
+    "objective": "Recognize and use a Dutch term related to countryside.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "bos",
+    "answer": "woods",
+    "options": [
+      "bos",
+      "gerstveld",
+      "hek",
+      "stier"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘bos’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘woods’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_countryside.pdf, page 5; original example written for this app.",
+    "sourceTerm": "bos",
+    "sourceLocations": [
+      "Dutch_countryside.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.bos",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

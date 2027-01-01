@@ -1,0 +1,922 @@
+[
+  {
+    "id": "dutchpod-gardencenter-grondboor-3a9a99",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Garden centre",
+    "objective": "Recognize and use a Dutch term related to garden centre.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "grondboor",
+    "answer": "auger",
+    "options": [
+      "grondboor",
+      "kantjesmaaier",
+      "vogelbad",
+      "kunstmest"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘grondboor’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘auger’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gardencenter.pdf, page 1; original example written for this app.",
+    "sourceTerm": "grondboor",
+    "sourceLocations": [
+      "Dutch_gardencenter.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.grondboor",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gardencenter-kantjesmaaier-0147a6",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Garden centre",
+    "objective": "Recognize and use a Dutch term related to garden centre.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "kantjesmaaier",
+    "answer": "edger",
+    "options": [
+      "kantjesmaaier",
+      "grondboor",
+      "vogelbad",
+      "kunstmest"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘kantjesmaaier’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘edger’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gardencenter.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kantjesmaaier",
+    "sourceLocations": [
+      "Dutch_gardencenter.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kantjesmaaier",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gardencenter-vogelbad-a627d8",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Garden centre",
+    "objective": "Recognize and use a Dutch term related to garden centre.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "vogelbad",
+    "answer": "bird bath",
+    "options": [
+      "vogelbad",
+      "grondboor",
+      "kantjesmaaier",
+      "kunstmest"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘vogelbad’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘bird bath’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gardencenter.pdf, page 1; original example written for this app.",
+    "sourceTerm": "vogelbad",
+    "sourceLocations": [
+      "Dutch_gardencenter.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.vogelbad",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gardencenter-kunstmest-4b7783",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Garden centre",
+    "objective": "Recognize and use a Dutch term related to garden centre.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "kunstmest",
+    "answer": "fertilizer",
+    "options": [
+      "kunstmest",
+      "grondboor",
+      "kantjesmaaier",
+      "vogelbad"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘kunstmest’.",
+    "exampleTranslation": "Today I practise the word ‘fertilizer’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gardencenter.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kunstmest",
+    "sourceLocations": [
+      "Dutch_gardencenter.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kunstmest",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gardencenter-bonsai-956238",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Garden centre",
+    "objective": "Recognize and use a Dutch term related to garden centre.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "bonsai",
+    "answer": "bonsai",
+    "options": [
+      "bonsai",
+      "grondboor",
+      "kantjesmaaier",
+      "vogelbad"
+    ],
+    "exampleSentence": "Kun je het woord ‘bonsai’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘bonsai’?",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_gardencenter.pdf, page 1; original example written for this app.",
+    "sourceTerm": "bonsai",
+    "sourceLocations": [
+      "Dutch_gardencenter.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bonsai",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gardencenter-bloemenschaar-a6a8c1",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Garden centre",
+    "objective": "Recognize and use a Dutch term related to garden centre.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "bloemenschaar",
+    "answer": "floral scissors",
+    "options": [
+      "bloemenschaar",
+      "grondboor",
+      "kantjesmaaier",
+      "vogelbad"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘bloemenschaar’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘floral scissors’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gardencenter.pdf, page 1; original example written for this app.",
+    "sourceTerm": "bloemenschaar",
+    "sourceLocations": [
+      "Dutch_gardencenter.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bloemenschaar",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gardencenter-bollenplanter-3917b9",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Garden centre",
+    "objective": "Recognize and use a Dutch term related to garden centre.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "bollenplanter",
+    "answer": "bulb planter",
+    "options": [
+      "bollenplanter",
+      "grondboor",
+      "kantjesmaaier",
+      "vogelbad"
+    ],
+    "exampleSentence": "De docent legt het woord ‘bollenplanter’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘bulb planter’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gardencenter.pdf, page 1; original example written for this app.",
+    "sourceTerm": "bollenplanter",
+    "sourceLocations": [
+      "Dutch_gardencenter.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bollenplanter",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gardencenter-fontein-80b842",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Garden centre",
+    "objective": "Recognize and use a Dutch term related to garden centre.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "fontein",
+    "answer": "fountain",
+    "options": [
+      "fontein",
+      "grondboor",
+      "kantjesmaaier",
+      "vogelbad"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘fontein’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘fountain’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gardencenter.pdf, page 1; original example written for this app.",
+    "sourceTerm": "fontein",
+    "sourceLocations": [
+      "Dutch_gardencenter.pdf, page 1",
+      "Dutch_mall.pdf, page 1",
+      "Dutch_park.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.fontein",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gardencenter-compost-c0601a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Garden centre",
+    "objective": "Recognize and use a Dutch term related to garden centre.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "compost",
+    "answer": "compost",
+    "options": [
+      "compost",
+      "grondboor",
+      "kantjesmaaier",
+      "vogelbad"
+    ],
+    "exampleSentence": "De docent legt het woord ‘compost’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘compost’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_gardencenter.pdf, page 1; original example written for this app.",
+    "sourceTerm": "compost",
+    "sourceLocations": [
+      "Dutch_gardencenter.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.compost",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gardencenter-tuinvork-6566a5",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Garden centre",
+    "objective": "Recognize and use a Dutch term related to garden centre.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "tuinvork",
+    "answer": "garden fork",
+    "options": [
+      "tuinvork",
+      "grondboor",
+      "kantjesmaaier",
+      "vogelbad"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘tuinvork’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘garden fork’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gardencenter.pdf, page 1; original example written for this app.",
+    "sourceTerm": "tuinvork",
+    "sourceLocations": [
+      "Dutch_gardencenter.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.tuinvork",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gardencenter-tuinslang-8c1ae4",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Garden centre",
+    "objective": "Recognize and use a Dutch term related to garden centre.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "tuinslang",
+    "answer": "garden hose",
+    "options": [
+      "tuinslang",
+      "grondboor",
+      "kantjesmaaier",
+      "vogelbad"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘tuinslang’.",
+    "exampleTranslation": "Today I practise the word ‘garden hose’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gardencenter.pdf, page 3; original example written for this app.",
+    "sourceTerm": "tuinslang",
+    "sourceLocations": [
+      "Dutch_gardencenter.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.tuinslang",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gardencenter-grasmaaier-18c1c7",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Garden centre",
+    "objective": "Recognize and use a Dutch term related to garden centre.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "grasmaaier",
+    "answer": "lawn mower",
+    "options": [
+      "grasmaaier",
+      "grondboor",
+      "kantjesmaaier",
+      "vogelbad"
+    ],
+    "exampleSentence": "Kun je het woord ‘grasmaaier’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘lawn mower’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gardencenter.pdf, page 3; original example written for this app.",
+    "sourceTerm": "grasmaaier",
+    "sourceLocations": [
+      "Dutch_gardencenter.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.grasmaaier",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gardencenter-takkenschaar-d2cecb",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Garden centre",
+    "objective": "Recognize and use a Dutch term related to garden centre.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "takkenschaar",
+    "answer": "hand pruner",
+    "options": [
+      "takkenschaar",
+      "grondboor",
+      "kantjesmaaier",
+      "vogelbad"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘takkenschaar’.",
+    "exampleTranslation": "Today I practise the word ‘hand pruner’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gardencenter.pdf, page 3; original example written for this app.",
+    "sourceTerm": "takkenschaar",
+    "sourceLocations": [
+      "Dutch_gardencenter.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.takkenschaar",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gardencenter-veenmos-5f0f67",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Garden centre",
+    "objective": "Recognize and use a Dutch term related to garden centre.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "veenmos",
+    "answer": "peat moss",
+    "options": [
+      "veenmos",
+      "grondboor",
+      "kantjesmaaier",
+      "vogelbad"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘veenmos’.",
+    "exampleTranslation": "Today I practise the word ‘peat moss’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gardencenter.pdf, page 3; original example written for this app.",
+    "sourceTerm": "veenmos",
+    "sourceLocations": [
+      "Dutch_gardencenter.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.veenmos",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gardencenter-handschepje-dcdf15",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Garden centre",
+    "objective": "Recognize and use a Dutch term related to garden centre.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "handschepje",
+    "answer": "hand shovel",
+    "options": [
+      "handschepje",
+      "grondboor",
+      "kantjesmaaier",
+      "vogelbad"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘handschepje’.",
+    "exampleTranslation": "Today I practise the word ‘hand shovel’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gardencenter.pdf, page 3; original example written for this app.",
+    "sourceTerm": "handschepje",
+    "sourceLocations": [
+      "Dutch_gardencenter.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.handschepje",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gardencenter-plantenvoeding-8c10a6",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Garden centre",
+    "objective": "Recognize and use a Dutch term related to garden centre.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "plantenvoeding",
+    "answer": "plant food",
+    "options": [
+      "plantenvoeding",
+      "grondboor",
+      "kantjesmaaier",
+      "vogelbad"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘plantenvoeding’.",
+    "exampleTranslation": "Today I practise the word ‘plant food’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gardencenter.pdf, page 3; original example written for this app.",
+    "sourceTerm": "plantenvoeding",
+    "sourceLocations": [
+      "Dutch_gardencenter.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.plantenvoeding",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gardencenter-heggenschaar-2f6004",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Garden centre",
+    "objective": "Recognize and use a Dutch term related to garden centre.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "heggenschaar",
+    "answer": "hedge shears",
+    "options": [
+      "heggenschaar",
+      "grondboor",
+      "kantjesmaaier",
+      "vogelbad"
+    ],
+    "exampleSentence": "De docent legt het woord ‘heggenschaar’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘hedge shears’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gardencenter.pdf, page 3; original example written for this app.",
+    "sourceTerm": "heggenschaar",
+    "sourceLocations": [
+      "Dutch_gardencenter.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.heggenschaar",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gardencenter-potgrond-5a244c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Garden centre",
+    "objective": "Recognize and use a Dutch term related to garden centre.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "potgrond",
+    "answer": "potting soil",
+    "options": [
+      "potgrond",
+      "grondboor",
+      "kantjesmaaier",
+      "vogelbad"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘potgrond’.",
+    "exampleTranslation": "Today I practise the word ‘potting soil’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gardencenter.pdf, page 3; original example written for this app.",
+    "sourceTerm": "potgrond",
+    "sourceLocations": [
+      "Dutch_gardencenter.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.potgrond",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gardencenter-schoffel-537b69",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Garden centre",
+    "objective": "Recognize and use a Dutch term related to garden centre.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "schoffel",
+    "answer": "hoe",
+    "options": [
+      "schoffel",
+      "grondboor",
+      "kantjesmaaier",
+      "vogelbad"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘schoffel’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘hoe’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gardencenter.pdf, page 3; original example written for this app.",
+    "sourceTerm": "schoffel",
+    "sourceLocations": [
+      "Dutch_gardencenter.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.schoffel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gardencenter-hark-b2ffc7",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Garden centre",
+    "objective": "Recognize and use a Dutch term related to garden centre.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "hark",
+    "answer": "rake",
+    "options": [
+      "hark",
+      "grondboor",
+      "kantjesmaaier",
+      "vogelbad"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘hark’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘rake’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gardencenter.pdf, page 3; original example written for this app.",
+    "sourceTerm": "hark",
+    "sourceLocations": [
+      "Dutch_gardencenter.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.hark",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gardencenter-zitmaaier-501275",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Garden centre",
+    "objective": "Recognize and use a Dutch term related to garden centre.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "zitmaaier",
+    "answer": "riding lawn mower",
+    "options": [
+      "zitmaaier",
+      "grondboor",
+      "kantjesmaaier",
+      "vogelbad"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘zitmaaier’.",
+    "exampleTranslation": "Today I practise the word ‘riding lawn mower’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gardencenter.pdf, page 5; original example written for this app.",
+    "sourceTerm": "zitmaaier",
+    "sourceLocations": [
+      "Dutch_gardencenter.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.zitmaaier",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gardencenter-wijnstok-556bd3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Garden centre",
+    "objective": "Recognize and use a Dutch term related to garden centre.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "wijnstok",
+    "answer": "vine",
+    "options": [
+      "wijnstok",
+      "grondboor",
+      "kantjesmaaier",
+      "vogelbad"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘wijnstok’.",
+    "exampleTranslation": "Today I practise the word ‘vine’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gardencenter.pdf, page 5; original example written for this app.",
+    "sourceTerm": "wijnstok",
+    "sourceLocations": [
+      "Dutch_gardencenter.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.wijnstok",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gardencenter-graszode-639e43",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Garden centre",
+    "objective": "Recognize and use a Dutch term related to garden centre.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "graszode",
+    "answer": "sod",
+    "options": [
+      "graszode",
+      "grondboor",
+      "kantjesmaaier",
+      "vogelbad"
+    ],
+    "exampleSentence": "Kun je het woord ‘graszode’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘sod’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gardencenter.pdf, page 5; original example written for this app.",
+    "sourceTerm": "graszode",
+    "sourceLocations": [
+      "Dutch_gardencenter.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.graszode",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gardencenter-kruiwagen-5fd19c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Garden centre",
+    "objective": "Recognize and use a Dutch term related to garden centre.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "kruiwagen",
+    "answer": "wheelbarrow",
+    "options": [
+      "kruiwagen",
+      "grondboor",
+      "kantjesmaaier",
+      "vogelbad"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘kruiwagen’.",
+    "exampleTranslation": "Today I practise the word ‘wheelbarrow’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gardencenter.pdf, page 5; original example written for this app.",
+    "sourceTerm": "kruiwagen",
+    "sourceLocations": [
+      "Dutch_gardencenter.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.kruiwagen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gardencenter-spade-848503",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Garden centre",
+    "objective": "Recognize and use a Dutch term related to garden centre.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "spade",
+    "answer": "spade",
+    "options": [
+      "spade",
+      "grondboor",
+      "kantjesmaaier",
+      "vogelbad"
+    ],
+    "exampleSentence": "De docent legt het woord ‘spade’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘spade’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_gardencenter.pdf, page 5; original example written for this app.",
+    "sourceTerm": "spade",
+    "sourceLocations": [
+      "Dutch_gardencenter.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.spade",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gardencenter-ploegmachine-a483ca",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Garden centre",
+    "objective": "Recognize and use a Dutch term related to garden centre.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "ploegmachine",
+    "answer": "tiller",
+    "options": [
+      "ploegmachine",
+      "grondboor",
+      "kantjesmaaier",
+      "vogelbad"
+    ],
+    "exampleSentence": "Kun je het woord ‘ploegmachine’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘tiller’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gardencenter.pdf, page 5; original example written for this app.",
+    "sourceTerm": "ploegmachine",
+    "sourceLocations": [
+      "Dutch_gardencenter.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.ploegmachine",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-gardencenter-traliewerk-1f1647",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Garden centre",
+    "objective": "Recognize and use a Dutch term related to garden centre.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "traliewerk",
+    "answer": "trellis",
+    "options": [
+      "traliewerk",
+      "grondboor",
+      "kantjesmaaier",
+      "vogelbad"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘traliewerk’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘trellis’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_gardencenter.pdf, page 5; original example written for this app.",
+    "sourceTerm": "traliewerk",
+    "sourceLocations": [
+      "Dutch_gardencenter.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.traliewerk",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

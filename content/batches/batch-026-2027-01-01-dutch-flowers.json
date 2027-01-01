@@ -1,0 +1,935 @@
+[
+  {
+    "id": "dutchpod-flowers-azalea-c0e017",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Flowers",
+    "objective": "Recognize and use a Dutch term related to flowers.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "azalea",
+    "answer": "azalea",
+    "options": [
+      "azalea",
+      "chrysant",
+      "begonia",
+      "cosmos"
+    ],
+    "exampleSentence": "De docent legt het woord ‘azalea’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘azalea’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_flowers.pdf, page 1; original example written for this app.",
+    "sourceTerm": "azalea",
+    "sourceLocations": [
+      "Dutch_flowers.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.azalea",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-flowers-chrysant-4469d4",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Flowers",
+    "objective": "Recognize and use a Dutch term related to flowers.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "chrysant",
+    "answer": "chrysanthemum",
+    "options": [
+      "chrysant",
+      "azalea",
+      "begonia",
+      "cosmos"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘chrysant’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘chrysanthemum’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_flowers.pdf, page 1; original example written for this app.",
+    "sourceTerm": "chrysant",
+    "sourceLocations": [
+      "Dutch_flowers.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.chrysant",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-flowers-begonia-12e079",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Flowers",
+    "objective": "Recognize and use a Dutch term related to flowers.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "begonia",
+    "answer": "begonia",
+    "options": [
+      "begonia",
+      "azalea",
+      "chrysant",
+      "cosmos"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘begonia’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘begonia’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_flowers.pdf, page 1; original example written for this app.",
+    "sourceTerm": "begonia",
+    "sourceLocations": [
+      "Dutch_flowers.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.begonia",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-flowers-cosmos-094c26",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Flowers",
+    "objective": "Recognize and use a Dutch term related to flowers.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "cosmos",
+    "answer": "cosmos",
+    "options": [
+      "cosmos",
+      "azalea",
+      "chrysant",
+      "begonia"
+    ],
+    "exampleSentence": "Kun je het woord ‘cosmos’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘cosmos’?",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_flowers.pdf, page 1; original example written for this app.",
+    "sourceTerm": "cosmos",
+    "sourceLocations": [
+      "Dutch_flowers.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.cosmos",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-flowers-witte-aronskelk-ef6ed3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Flowers",
+    "objective": "Recognize and use a Dutch term related to flowers.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "witte aronskelk",
+    "answer": "calla lily",
+    "options": [
+      "witte aronskelk",
+      "azalea",
+      "chrysant",
+      "begonia"
+    ],
+    "exampleSentence": "Kun je het woord ‘witte aronskelk’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘calla lily’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_flowers.pdf, page 1; original example written for this app.",
+    "sourceTerm": "witte aronskelk",
+    "sourceLocations": [
+      "Dutch_flowers.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.witte-aronskelk",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-flowers-krokus-07297c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Flowers",
+    "objective": "Recognize and use a Dutch term related to flowers.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "krokus",
+    "answer": "crocus",
+    "options": [
+      "krokus",
+      "azalea",
+      "chrysant",
+      "begonia"
+    ],
+    "exampleSentence": "De docent legt het woord ‘krokus’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘crocus’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_flowers.pdf, page 1; original example written for this app.",
+    "sourceTerm": "krokus",
+    "sourceLocations": [
+      "Dutch_flowers.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.krokus",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-flowers-camellia-3a03be",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Flowers",
+    "objective": "Recognize and use a Dutch term related to flowers.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "camellia",
+    "answer": "camellia",
+    "options": [
+      "camellia",
+      "azalea",
+      "chrysant",
+      "begonia"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘camellia’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘camellia’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_flowers.pdf, page 1; original example written for this app.",
+    "sourceTerm": "camellia",
+    "sourceLocations": [
+      "Dutch_flowers.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.camellia",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-flowers-narcis-c42243",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Flowers",
+    "objective": "Recognize and use a Dutch term related to flowers.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "narcis",
+    "answer": "daffodil",
+    "options": [
+      "narcis",
+      "azalea",
+      "chrysant",
+      "begonia"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘narcis’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘daffodil’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_flowers.pdf, page 1; original example written for this app.",
+    "sourceTerm": "narcis",
+    "sourceLocations": [
+      "Dutch_flowers.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.narcis",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-flowers-anjer-9207dc",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Flowers",
+    "objective": "Recognize and use a Dutch term related to flowers.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "anjer",
+    "answer": "carnation",
+    "options": [
+      "anjer",
+      "azalea",
+      "chrysant",
+      "begonia"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘anjer’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘carnation’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_flowers.pdf, page 1; original example written for this app.",
+    "sourceTerm": "anjer",
+    "sourceLocations": [
+      "Dutch_flowers.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.anjer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-flowers-madelief-21305c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Flowers",
+    "objective": "Recognize and use a Dutch term related to flowers.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "madelief",
+    "answer": "daisy",
+    "options": [
+      "madelief",
+      "azalea",
+      "chrysant",
+      "begonia"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘madelief’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘daisy’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_flowers.pdf, page 1; original example written for this app.",
+    "sourceTerm": "madelief",
+    "sourceLocations": [
+      "Dutch_flowers.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.madelief",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-flowers-paardebloem-80045a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Flowers",
+    "objective": "Recognize and use a Dutch term related to flowers.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "paardebloem",
+    "answer": "dandelion",
+    "options": [
+      "paardebloem",
+      "azalea",
+      "chrysant",
+      "begonia"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘paardebloem’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘dandelion’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_flowers.pdf, page 3; original example written for this app.",
+    "sourceTerm": "paardebloem",
+    "sourceLocations": [
+      "Dutch_flowers.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.paardebloem",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-flowers-sering-cedc08",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Flowers",
+    "objective": "Recognize and use a Dutch term related to flowers.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "sering",
+    "answer": "lilac",
+    "options": [
+      "sering",
+      "azalea",
+      "chrysant",
+      "begonia"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘sering’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘lilac’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_flowers.pdf, page 3; original example written for this app.",
+    "sourceTerm": "sering",
+    "sourceLocations": [
+      "Dutch_flowers.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.sering",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-flowers-freesia-091b78",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Flowers",
+    "objective": "Recognize and use a Dutch term related to flowers.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "freesia",
+    "answer": "freesia",
+    "options": [
+      "freesia",
+      "azalea",
+      "chrysant",
+      "begonia"
+    ],
+    "exampleSentence": "Kun je het woord ‘freesia’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘freesia’?",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_flowers.pdf, page 3; original example written for this app.",
+    "sourceTerm": "freesia",
+    "sourceLocations": [
+      "Dutch_flowers.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.freesia",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-flowers-lelie-38f8b5",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Flowers",
+    "objective": "Recognize and use a Dutch term related to flowers.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "lelie",
+    "answer": "lily",
+    "options": [
+      "lelie",
+      "azalea",
+      "chrysant",
+      "begonia"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘lelie’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘lily’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_flowers.pdf, page 3; original example written for this app.",
+    "sourceTerm": "lelie",
+    "sourceLocations": [
+      "Dutch_flowers.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.lelie",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-flowers-hibiscus-315874",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Flowers",
+    "objective": "Recognize and use a Dutch term related to flowers.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "hibiscus",
+    "answer": "hibiscus",
+    "options": [
+      "hibiscus",
+      "azalea",
+      "chrysant",
+      "begonia"
+    ],
+    "exampleSentence": "Kun je het woord ‘hibiscus’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘hibiscus’?",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_flowers.pdf, page 3; original example written for this app.",
+    "sourceTerm": "hibiscus",
+    "sourceLocations": [
+      "Dutch_flowers.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.hibiscus",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-flowers-lelietje-van-dalen-8cc988",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Flowers",
+    "objective": "Recognize and use a Dutch term related to flowers.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "lelietje van dalen",
+    "answer": "lily of the valley",
+    "options": [
+      "lelietje van dalen",
+      "azalea",
+      "chrysant",
+      "begonia"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘lelietje van dalen’.",
+    "exampleTranslation": "Today I practise the word ‘lily of the valley’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_flowers.pdf, page 3; original example written for this app.",
+    "sourceTerm": "lelietje van dalen",
+    "sourceLocations": [
+      "Dutch_flowers.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.lelietje-van-dalen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-flowers-jasmijn-2f6973",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Flowers",
+    "objective": "Recognize and use a Dutch term related to flowers.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "jasmijn",
+    "answer": "jasmine",
+    "options": [
+      "jasmijn",
+      "azalea",
+      "chrysant",
+      "begonia"
+    ],
+    "exampleSentence": "De docent legt het woord ‘jasmijn’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘jasmine’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_flowers.pdf, page 3; original example written for this app.",
+    "sourceTerm": "jasmijn",
+    "sourceLocations": [
+      "Dutch_flowers.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.jasmijn",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-flowers-lotus-fc6edd",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Flowers",
+    "objective": "Recognize and use a Dutch term related to flowers.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "lotus",
+    "answer": "lotus",
+    "options": [
+      "lotus",
+      "azalea",
+      "chrysant",
+      "begonia"
+    ],
+    "exampleSentence": "De docent legt het woord ‘lotus’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘lotus’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_flowers.pdf, page 3; original example written for this app.",
+    "sourceTerm": "lotus",
+    "sourceLocations": [
+      "Dutch_flowers.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.lotus",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-flowers-lavendel-589663",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Flowers",
+    "objective": "Recognize and use a Dutch term related to flowers.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "lavendel",
+    "answer": "lavender",
+    "options": [
+      "lavendel",
+      "azalea",
+      "chrysant",
+      "begonia"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘lavendel’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘lavender’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_flowers.pdf, page 3; original example written for this app.",
+    "sourceTerm": "lavendel",
+    "sourceLocations": [
+      "Dutch_flowers.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.lavendel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-flowers-orchidee-4c1c09",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Flowers",
+    "objective": "Recognize and use a Dutch term related to flowers.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "orchidee",
+    "answer": "orchid",
+    "options": [
+      "orchidee",
+      "azalea",
+      "chrysant",
+      "begonia"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘orchidee’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘orchid’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_flowers.pdf, page 3; original example written for this app.",
+    "sourceTerm": "orchidee",
+    "sourceLocations": [
+      "Dutch_flowers.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.orchidee",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-flowers-viooltje-7a453a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Flowers",
+    "objective": "Recognize and use a Dutch term related to flowers.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "viooltje",
+    "answer": "pansy",
+    "options": [
+      "viooltje",
+      "azalea",
+      "chrysant",
+      "begonia"
+    ],
+    "exampleSentence": "De docent legt het woord ‘viooltje’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘pansy’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_flowers.pdf, page 5; original example written for this app.",
+    "sourceTerm": "viooltje",
+    "sourceLocations": [
+      "Dutch_flowers.pdf, page 5",
+      "Dutch_flowers.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.viooltje",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-flowers-papaver-b4072f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Flowers",
+    "objective": "Recognize and use a Dutch term related to flowers.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "papaver",
+    "answer": "poppy",
+    "options": [
+      "papaver",
+      "azalea",
+      "chrysant",
+      "begonia"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘papaver’.",
+    "exampleTranslation": "Today I practise the word ‘poppy’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_flowers.pdf, page 5; original example written for this app.",
+    "sourceTerm": "papaver",
+    "sourceLocations": [
+      "Dutch_flowers.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.papaver",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-flowers-blauweregen-d56f72",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Flowers",
+    "objective": "Recognize and use a Dutch term related to flowers.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "blauweregen",
+    "answer": "wisteria",
+    "options": [
+      "blauweregen",
+      "azalea",
+      "chrysant",
+      "begonia"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘blauweregen’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘wisteria’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_flowers.pdf, page 5; original example written for this app.",
+    "sourceTerm": "blauweregen",
+    "sourceLocations": [
+      "Dutch_flowers.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.blauweregen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-flowers-roos-8427e4",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Flowers",
+    "objective": "Recognize and use a Dutch term related to flowers.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "roos",
+    "answer": "rose",
+    "options": [
+      "roos",
+      "azalea",
+      "chrysant",
+      "begonia"
+    ],
+    "exampleSentence": "De docent legt het woord ‘roos’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘rose’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_flowers.pdf, page 5; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "roos",
+    "sourceLocations": [
+      "Dutch_flowers.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.roos",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795261679.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795261679.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De roos in onze tuin heeft prachtige rode bloemen die heerlijk ruiken.",
+        "translation": "The rose in our garden has beautiful red flowers that smell wonderful.",
+        "sourceNoteId": "1722795261679",
+        "meaning": "(botany) plant with thorns on the stem of the genus Rosa",
+        "imageUrl": "assets/nederlanki/note-1722795261679.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795261679.mp3"
+      },
+      {
+        "sentence": "De schutter mikte nauwkeurig en raakte de roos met zijn laatste pijl.",
+        "translation": "The archer aimed carefully and hit the bullseye with his last arrow.",
+        "sourceNoteId": "1722795261709",
+        "imageUrl": "assets/nederlanki/note-1722795261709.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795261709.mp3",
+        "meaning": "small circular center section of a target"
+      },
+      {
+        "sentence": "Hij gebruikte een speciale shampoo om van zijn roos af te komen.",
+        "translation": "He used a special shampoo to get rid of his dandruff.",
+        "sourceNoteId": "1722795261730",
+        "imageUrl": "assets/nederlanki/note-1722795261730.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795261730.mp3",
+        "meaning": "condition of the scalp that causes flakes"
+      },
+      {
+        "sentence": "De roos bloemen in de tuin zien er prachtig uit tegen de groene achtergrond.",
+        "translation": "The pink flowers in the garden look beautiful against the green background.",
+        "sourceNoteId": "1722795261759",
+        "imageUrl": "assets/nederlanki/note-1722795261759.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795261759.mp3",
+        "meaning": "the color pink"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795261679",
+      "1722795261709",
+      "1722795261730",
+      "1722795261759"
+    ],
+    "additionalMeanings": [
+      "(botany) plant with thorns on the stem of the genus Rosa",
+      "small circular center section of a target",
+      "condition of the scalp that causes flakes",
+      "the color pink"
+    ]
+  },
+  {
+    "id": "dutchpod-flowers-zonnebloem-014deb",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Flowers",
+    "objective": "Recognize and use a Dutch term related to flowers.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "zonnebloem",
+    "answer": "sunflower",
+    "options": [
+      "zonnebloem",
+      "azalea",
+      "chrysant",
+      "begonia"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘zonnebloem’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘sunflower’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_flowers.pdf, page 5; original example written for this app.",
+    "sourceTerm": "zonnebloem",
+    "sourceLocations": [
+      "Dutch_flowers.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.zonnebloem",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-flowers-tulp-d30b64",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Flowers",
+    "objective": "Recognize and use a Dutch term related to flowers.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "tulp",
+    "answer": "tulip",
+    "options": [
+      "tulp",
+      "azalea",
+      "chrysant",
+      "begonia"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘tulp’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘tulip’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_flowers.pdf, page 5; original example written for this app.",
+    "sourceTerm": "tulp",
+    "sourceLocations": [
+      "Dutch_flowers.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.tulp",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

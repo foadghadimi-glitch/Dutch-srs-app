@@ -1,0 +1,886 @@
+[
+  {
+    "id": "dutchpod-restaurant-barstol-44292d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Restaurant",
+    "objective": "Recognize and use a Dutch term related to restaurant.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "barstol",
+    "answer": "barstool",
+    "options": [
+      "barstol",
+      "kaffekande",
+      "bås",
+      "disk"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘barstol’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘barstool’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_restaurant.pdf, page 1; original example written for this app.",
+    "sourceTerm": "barstol",
+    "sourceLocations": [
+      "Dutch_restaurant.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.barstol",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-restaurant-kaffekande-b4575b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Restaurant",
+    "objective": "Recognize and use a Dutch term related to restaurant.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "kaffekande",
+    "answer": "coffee pot",
+    "options": [
+      "kaffekande",
+      "barstol",
+      "bås",
+      "disk"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘kaffekande’.",
+    "exampleTranslation": "Today I practise the word ‘coffee pot’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_restaurant.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kaffekande",
+    "sourceLocations": [
+      "Dutch_restaurant.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kaffekande",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-restaurant-bas-dabbc4",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Restaurant",
+    "objective": "Recognize and use a Dutch term related to restaurant.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "bås",
+    "answer": "booth",
+    "options": [
+      "bås",
+      "barstol",
+      "kaffekande",
+      "disk"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘bås’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘booth’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_restaurant.pdf, page 1; original example written for this app.",
+    "sourceTerm": "bås",
+    "sourceLocations": [
+      "Dutch_restaurant.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bås",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-restaurant-disk-a07bdc",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Restaurant",
+    "objective": "Recognize and use a Dutch term related to restaurant.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "disk",
+    "answer": "counter",
+    "options": [
+      "disk",
+      "barstol",
+      "kaffekande",
+      "bås"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘disk’.",
+    "exampleTranslation": "Today I practise the word ‘counter’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_restaurant.pdf, page 1; original example written for this app.",
+    "sourceTerm": "disk",
+    "sourceLocations": [
+      "Dutch_restaurant.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.disk",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-restaurant-kasseapparat-5585fd",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Restaurant",
+    "objective": "Recognize and use a Dutch term related to restaurant.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "kasseapparat",
+    "answer": "cash register",
+    "options": [
+      "kasseapparat",
+      "barstol",
+      "kaffekande",
+      "bås"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘kasseapparat’.",
+    "exampleTranslation": "Today I practise the word ‘cash register’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_restaurant.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kasseapparat",
+    "sourceLocations": [
+      "Dutch_restaurant.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kasseapparat",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-restaurant-fish-and-chips-831721",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Restaurant",
+    "objective": "Recognize and use a Dutch term related to restaurant.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "fish and chips",
+    "answer": "fish and chips",
+    "options": [
+      "fish and chips",
+      "barstol",
+      "kaffekande",
+      "bås"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘fish and chips’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘fish and chips’ in my notebook.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_restaurant.pdf, page 1; original example written for this app.",
+    "sourceTerm": "fish and chips",
+    "sourceLocations": [
+      "Dutch_restaurant.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.fish-and-chips",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-restaurant-cheeseburger-8baef0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Restaurant",
+    "objective": "Recognize and use a Dutch term related to restaurant.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "cheeseburger",
+    "answer": "cheeseburger",
+    "options": [
+      "cheeseburger",
+      "barstol",
+      "kaffekande",
+      "bås"
+    ],
+    "exampleSentence": "Kun je het woord ‘cheeseburger’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘cheeseburger’?",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_restaurant.pdf, page 1; original example written for this app.",
+    "sourceTerm": "cheeseburger",
+    "sourceLocations": [
+      "Dutch_restaurant.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.cheeseburger",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-restaurant-kaffekrus-410d5e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Restaurant",
+    "objective": "Recognize and use a Dutch term related to restaurant.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "kaffekrus",
+    "answer": "coffee mug",
+    "options": [
+      "kaffekrus",
+      "barstol",
+      "kaffekande",
+      "bås"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘kaffekrus’.",
+    "exampleTranslation": "Today I practise the word ‘coffee mug’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_restaurant.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kaffekrus",
+    "sourceLocations": [
+      "Dutch_restaurant.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kaffekrus",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-restaurant-pommes-frites-87da29",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Restaurant",
+    "objective": "Recognize and use a Dutch term related to restaurant.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "pommes frites",
+    "answer": "French fries",
+    "options": [
+      "pommes frites",
+      "barstol",
+      "kaffekande",
+      "bås"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘pommes frites’.",
+    "exampleTranslation": "Today I practise the word ‘French fries’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_restaurant.pdf, page 1; original example written for this app.",
+    "sourceTerm": "pommes frites",
+    "sourceLocations": [
+      "Dutch_restaurant.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.pommes-frites",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-restaurant-grill-e1545f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Restaurant",
+    "objective": "Recognize and use a Dutch term related to restaurant.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "grill",
+    "answer": "grill",
+    "options": [
+      "grill",
+      "barstol",
+      "kaffekande",
+      "bås"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘grill’.",
+    "exampleTranslation": "Today I practise the word ‘grill’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_restaurant.pdf, page 3; original example written for this app.",
+    "sourceTerm": "grill",
+    "sourceLocations": [
+      "Dutch_restaurant.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.grill",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-restaurant-menu-252a25",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Restaurant",
+    "objective": "Recognize and use a Dutch term related to restaurant.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "menu",
+    "answer": "menu",
+    "options": [
+      "menu",
+      "barstol",
+      "kaffekande",
+      "bås"
+    ],
+    "exampleSentence": "De docent legt het woord ‘menu’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘menu’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_restaurant.pdf, page 3; original example written for this app.",
+    "sourceTerm": "menu",
+    "sourceLocations": [
+      "Dutch_restaurant.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.menu",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-restaurant-iste-491b3a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Restaurant",
+    "objective": "Recognize and use a Dutch term related to restaurant.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "iste",
+    "answer": "iced tea",
+    "options": [
+      "iste",
+      "barstol",
+      "kaffekande",
+      "bås"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘iste’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘iced tea’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_restaurant.pdf, page 3; original example written for this app.",
+    "sourceTerm": "iste",
+    "sourceLocations": [
+      "Dutch_restaurant.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.iste",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-restaurant-sennep-ce7e2c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Restaurant",
+    "objective": "Recognize and use a Dutch term related to restaurant.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "sennep",
+    "answer": "mustard",
+    "options": [
+      "sennep",
+      "barstol",
+      "kaffekande",
+      "bås"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘sennep’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘mustard’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_restaurant.pdf, page 3; original example written for this app.",
+    "sourceTerm": "sennep",
+    "sourceLocations": [
+      "Dutch_restaurant.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.sennep",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-restaurant-servietholder-576f63",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Restaurant",
+    "objective": "Recognize and use a Dutch term related to restaurant.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "servietholder",
+    "answer": "napkin dispenser",
+    "options": [
+      "servietholder",
+      "barstol",
+      "kaffekande",
+      "bås"
+    ],
+    "exampleSentence": "De docent legt het woord ‘servietholder’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘napkin dispenser’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_restaurant.pdf, page 3; original example written for this app.",
+    "sourceTerm": "servietholder",
+    "sourceLocations": [
+      "Dutch_restaurant.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.servietholder",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-restaurant-k-kkenvask-498ef7",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Restaurant",
+    "objective": "Recognize and use a Dutch term related to restaurant.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "køkkenvask",
+    "answer": "kitchen sink",
+    "options": [
+      "køkkenvask",
+      "barstol",
+      "kaffekande",
+      "bås"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘køkkenvask’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘kitchen sink’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_restaurant.pdf, page 3; original example written for this app.",
+    "sourceTerm": "køkkenvask",
+    "sourceLocations": [
+      "Dutch_restaurant.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.køkkenvask",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-restaurant-sandwich-579db7",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Restaurant",
+    "objective": "Recognize and use a Dutch term related to restaurant.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "sandwich",
+    "answer": "sandwich",
+    "options": [
+      "sandwich",
+      "barstol",
+      "kaffekande",
+      "bås"
+    ],
+    "exampleSentence": "De docent legt het woord ‘sandwich’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘sandwich’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_restaurant.pdf, page 5; original example written for this app.",
+    "sourceTerm": "sandwich",
+    "sourceLocations": [
+      "Dutch_restaurant.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.sandwich",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-restaurant-kvittering-a84714",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Restaurant",
+    "objective": "Recognize and use a Dutch term related to restaurant.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "kvittering",
+    "answer": "receipt",
+    "options": [
+      "kvittering",
+      "barstol",
+      "kaffekande",
+      "bås"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘kvittering’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘receipt’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_restaurant.pdf, page 5; original example written for this app.",
+    "sourceTerm": "kvittering",
+    "sourceLocations": [
+      "Dutch_restaurant.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.kvittering",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-restaurant-sodavand-421b33",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Restaurant",
+    "objective": "Recognize and use a Dutch term related to restaurant.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "sodavand",
+    "answer": "soda",
+    "options": [
+      "sodavand",
+      "barstol",
+      "kaffekande",
+      "bås"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘sodavand’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘soda’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_restaurant.pdf, page 5; original example written for this app.",
+    "sourceTerm": "sodavand",
+    "sourceLocations": [
+      "Dutch_restaurant.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.sodavand",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-restaurant-k-leskab-150e67",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Restaurant",
+    "objective": "Recognize and use a Dutch term related to restaurant.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "køleskab",
+    "answer": "refrigerator",
+    "options": [
+      "køleskab",
+      "barstol",
+      "kaffekande",
+      "bås"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘køleskab’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘refrigerator’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_restaurant.pdf, page 5; original example written for this app.",
+    "sourceTerm": "køleskab",
+    "sourceLocations": [
+      "Dutch_restaurant.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.køleskab",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-restaurant-suppe-7f9283",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Restaurant",
+    "objective": "Recognize and use a Dutch term related to restaurant.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "suppe",
+    "answer": "soup",
+    "options": [
+      "suppe",
+      "barstol",
+      "kaffekande",
+      "bås"
+    ],
+    "exampleSentence": "De docent legt het woord ‘suppe’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘soup’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_restaurant.pdf, page 5; original example written for this app.",
+    "sourceTerm": "suppe",
+    "sourceLocations": [
+      "Dutch_restaurant.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.suppe",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-restaurant-spaghetti-2acfa5",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Restaurant",
+    "objective": "Recognize and use a Dutch term related to restaurant.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "spaghetti",
+    "answer": "spaghetti",
+    "options": [
+      "spaghetti",
+      "barstol",
+      "kaffekande",
+      "bås"
+    ],
+    "exampleSentence": "De docent legt het woord ‘spaghetti’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘spaghetti’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_restaurant.pdf, page 5; original example written for this app.",
+    "sourceTerm": "spaghetti",
+    "sourceLocations": [
+      "Dutch_restaurant.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.spaghetti",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-restaurant-opbevaringskabinet-9386b1",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Restaurant",
+    "objective": "Recognize and use a Dutch term related to restaurant.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "opbevaringskabinet",
+    "answer": "storage cabinet",
+    "options": [
+      "opbevaringskabinet",
+      "barstol",
+      "kaffekande",
+      "bås"
+    ],
+    "exampleSentence": "De docent legt het woord ‘opbevaringskabinet’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘storage cabinet’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_restaurant.pdf, page 7; original example written for this app.",
+    "sourceTerm": "opbevaringskabinet",
+    "sourceLocations": [
+      "Dutch_restaurant.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.opbevaringskabinet",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-restaurant-vand-4d9965",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Restaurant",
+    "objective": "Recognize and use a Dutch term related to restaurant.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "vand",
+    "answer": "water",
+    "options": [
+      "vand",
+      "barstol",
+      "kaffekande",
+      "bås"
+    ],
+    "exampleSentence": "De docent legt het woord ‘vand’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘water’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_restaurant.pdf, page 7; original example written for this app.",
+    "sourceTerm": "vand",
+    "sourceLocations": [
+      "Dutch_restaurant.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.vand",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-restaurant-to-go-boks-920675",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Restaurant",
+    "objective": "Recognize and use a Dutch term related to restaurant.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "to-go-boks",
+    "answer": "to-go box",
+    "options": [
+      "to-go-boks",
+      "barstol",
+      "kaffekande",
+      "bås"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘to-go-boks’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘to-go box’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_restaurant.pdf, page 7; original example written for this app.",
+    "sourceTerm": "to-go-boks",
+    "sourceLocations": [
+      "Dutch_restaurant.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.to-go-boks",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-restaurant-tandstik-00ffe6",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Restaurant",
+    "objective": "Recognize and use a Dutch term related to restaurant.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "tandstik",
+    "answer": "toothpick",
+    "options": [
+      "tandstik",
+      "barstol",
+      "kaffekande",
+      "bås"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘tandstik’.",
+    "exampleTranslation": "Today I practise the word ‘toothpick’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_restaurant.pdf, page 7; original example written for this app.",
+    "sourceTerm": "tandstik",
+    "sourceLocations": [
+      "Dutch_restaurant.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.tandstik",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-restaurant-skraldespand-1e218d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Restaurant",
+    "objective": "Recognize and use a Dutch term related to restaurant.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "skraldespand",
+    "answer": "trash can",
+    "options": [
+      "skraldespand",
+      "barstol",
+      "kaffekande",
+      "bås"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘skraldespand’.",
+    "exampleTranslation": "Today I practise the word ‘trash can’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_restaurant.pdf, page 7; original example written for this app.",
+    "sourceTerm": "skraldespand",
+    "sourceLocations": [
+      "Dutch_restaurant.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.skraldespand",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

@@ -1,0 +1,750 @@
+[
+  {
+    "id": "dutchpod-forest-dierlijke-uitwerpselen-b53dee",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Forest",
+    "objective": "Recognize and use a Dutch term related to forest.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "dierlijke uitwerpselen",
+    "answer": "animal droppings",
+    "options": [
+      "dierlijke uitwerpselen",
+      "everzwijn",
+      "dierensporen",
+      "frisling"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘dierlijke uitwerpselen’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘animal droppings’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_forest.pdf, page 1; original example written for this app.",
+    "sourceTerm": "dierlijke uitwerpselen",
+    "sourceLocations": [
+      "Dutch_forest.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.dierlijke-uitwerpselen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-forest-everzwijn-5df014",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Forest",
+    "objective": "Recognize and use a Dutch term related to forest.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "everzwijn",
+    "answer": "boar",
+    "options": [
+      "everzwijn",
+      "dierlijke uitwerpselen",
+      "dierensporen",
+      "frisling"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘everzwijn’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘boar’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_forest.pdf, page 1; original example written for this app.",
+    "sourceTerm": "everzwijn",
+    "sourceLocations": [
+      "Dutch_forest.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.everzwijn",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-forest-dierensporen-eee672",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Forest",
+    "objective": "Recognize and use a Dutch term related to forest.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "dierensporen",
+    "answer": "animal tracks",
+    "options": [
+      "dierensporen",
+      "dierlijke uitwerpselen",
+      "everzwijn",
+      "frisling"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘dierensporen’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘animal tracks’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_forest.pdf, page 1; original example written for this app.",
+    "sourceTerm": "dierensporen",
+    "sourceLocations": [
+      "Dutch_forest.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.dierensporen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-forest-frisling-dd3b59",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Forest",
+    "objective": "Recognize and use a Dutch term related to forest.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "frisling",
+    "answer": "boar piglet",
+    "options": [
+      "frisling",
+      "dierlijke uitwerpselen",
+      "everzwijn",
+      "dierensporen"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘frisling’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘boar piglet’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_forest.pdf, page 1; original example written for this app.",
+    "sourceTerm": "frisling",
+    "sourceLocations": [
+      "Dutch_forest.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.frisling",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-forest-beer-600982",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Forest",
+    "objective": "Recognize and use a Dutch term related to forest.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "beer",
+    "answer": "bear",
+    "options": [
+      "beer",
+      "dierlijke uitwerpselen",
+      "everzwijn",
+      "dierensporen"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘beer’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘bear’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_forest.pdf, page 1; original example written for this app.",
+    "sourceTerm": "beer",
+    "sourceLocations": [
+      "Dutch_forest.pdf, page 1",
+      "Dutch_zoo.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.beer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-forest-berenjong-73378e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Forest",
+    "objective": "Recognize and use a Dutch term related to forest.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "berenjong",
+    "answer": "bear cub",
+    "options": [
+      "berenjong",
+      "dierlijke uitwerpselen",
+      "everzwijn",
+      "dierensporen"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘berenjong’.",
+    "exampleTranslation": "Today I practise the word ‘bear cub’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_forest.pdf, page 1; original example written for this app.",
+    "sourceTerm": "berenjong",
+    "sourceLocations": [
+      "Dutch_forest.pdf, page 1",
+      "Dutch_zoo.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.berenjong",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-forest-eekhoorn-601a1f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Forest",
+    "objective": "Recognize and use a Dutch term related to forest.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "eekhoorn",
+    "answer": "chipmunk",
+    "options": [
+      "eekhoorn",
+      "dierlijke uitwerpselen",
+      "everzwijn",
+      "dierensporen"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘eekhoorn’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘chipmunk’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_forest.pdf, page 1; original example written for this app.",
+    "sourceTerm": "eekhoorn",
+    "sourceLocations": [
+      "Dutch_forest.pdf, page 1",
+      "Dutch_forest.pdf, page 3",
+      "Dutch_park.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.eekhoorn",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-forest-vogelnest-f7965d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Forest",
+    "objective": "Recognize and use a Dutch term related to forest.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "vogelnest",
+    "answer": "bird's nest",
+    "options": [
+      "vogelnest",
+      "dierlijke uitwerpselen",
+      "everzwijn",
+      "dierensporen"
+    ],
+    "exampleSentence": "De docent legt het woord ‘vogelnest’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘bird's nest’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_forest.pdf, page 1; original example written for this app.",
+    "sourceTerm": "vogelnest",
+    "sourceLocations": [
+      "Dutch_forest.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.vogelnest",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-forest-loofboom-615c4b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Forest",
+    "objective": "Recognize and use a Dutch term related to forest.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "loofboom",
+    "answer": "deciduous tree",
+    "options": [
+      "loofboom",
+      "dierlijke uitwerpselen",
+      "everzwijn",
+      "dierensporen"
+    ],
+    "exampleSentence": "De docent legt het woord ‘loofboom’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘deciduous tree’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_forest.pdf, page 1; original example written for this app.",
+    "sourceTerm": "loofboom",
+    "sourceLocations": [
+      "Dutch_forest.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.loofboom",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-forest-hert-68b444",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Forest",
+    "objective": "Recognize and use a Dutch term related to forest.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "hert",
+    "answer": "deer",
+    "options": [
+      "hert",
+      "dierlijke uitwerpselen",
+      "everzwijn",
+      "dierensporen"
+    ],
+    "exampleSentence": "Kun je het woord ‘hert’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘deer’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_forest.pdf, page 3; original example written for this app.",
+    "sourceTerm": "hert",
+    "sourceLocations": [
+      "Dutch_forest.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.hert",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-forest-dennenappel-83e7ae",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Forest",
+    "objective": "Recognize and use a Dutch term related to forest.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "dennenappel",
+    "answer": "pine cone",
+    "options": [
+      "dennenappel",
+      "dierlijke uitwerpselen",
+      "everzwijn",
+      "dierensporen"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘dennenappel’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘pine cone’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_forest.pdf, page 3; original example written for this app.",
+    "sourceTerm": "dennenappel",
+    "sourceLocations": [
+      "Dutch_forest.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.dennenappel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-forest-reekalf-6b1110",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Forest",
+    "objective": "Recognize and use a Dutch term related to forest.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "reekalf",
+    "answer": "deer fawn",
+    "options": [
+      "reekalf",
+      "dierlijke uitwerpselen",
+      "everzwijn",
+      "dierensporen"
+    ],
+    "exampleSentence": "De docent legt het woord ‘reekalf’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘deer fawn’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_forest.pdf, page 3; original example written for this app.",
+    "sourceTerm": "reekalf",
+    "sourceLocations": [
+      "Dutch_forest.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.reekalf",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-forest-dennenboom-bd1a8a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Forest",
+    "objective": "Recognize and use a Dutch term related to forest.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "dennenboom",
+    "answer": "pine tree",
+    "options": [
+      "dennenboom",
+      "dierlijke uitwerpselen",
+      "everzwijn",
+      "dierensporen"
+    ],
+    "exampleSentence": "Kun je het woord ‘dennenboom’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘pine tree’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_forest.pdf, page 3; original example written for this app.",
+    "sourceTerm": "dennenboom",
+    "sourceLocations": [
+      "Dutch_forest.pdf, page 3",
+      "Dutch_tree.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.dennenboom",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-forest-vuil-80a4fa",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Forest",
+    "objective": "Recognize and use a Dutch term related to forest.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "vuil",
+    "answer": "dirt",
+    "options": [
+      "vuil",
+      "dierlijke uitwerpselen",
+      "everzwijn",
+      "dierensporen"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘vuil’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘dirt’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_forest.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "vuil",
+    "sourceLocations": [
+      "Dutch_forest.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.vuil",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795251254.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795251254.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De vloer was zo vuil dat we hem twee keer moesten dweilen.",
+        "translation": "The floor was so dirty that we had to mop it twice.",
+        "sourceNoteId": "1722795251254",
+        "meaning": "not clean, dirty",
+        "imageUrl": "assets/nederlanki/note-1722795251254.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795251254.mp3"
+      },
+      {
+        "sentence": "Het vuil op de vloer moest dringend worden opgeruimd voordat de gasten arriveerden.",
+        "translation": "The dirt on the floor needed to be cleaned up urgently before the guests arrived.",
+        "sourceNoteId": "1722795251280",
+        "imageUrl": "assets/nederlanki/note-1722795251280.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795251280.mp3",
+        "meaning": "dirt, unclean matter"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795251254",
+      "1722795251280"
+    ],
+    "additionalMeanings": [
+      "not clean, dirty",
+      "dirt, unclean matter"
+    ]
+  },
+  {
+    "id": "dutchpod-forest-wasbeer-4be4d7",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Forest",
+    "objective": "Recognize and use a Dutch term related to forest.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "wasbeer",
+    "answer": "raccoon",
+    "options": [
+      "wasbeer",
+      "dierlijke uitwerpselen",
+      "everzwijn",
+      "dierensporen"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘wasbeer’.",
+    "exampleTranslation": "Today I practise the word ‘raccoon’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_forest.pdf, page 3; original example written for this app.",
+    "sourceTerm": "wasbeer",
+    "sourceLocations": [
+      "Dutch_forest.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.wasbeer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-forest-steen-16b3a8",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Forest",
+    "objective": "Recognize and use a Dutch term related to forest.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "steen",
+    "answer": "rock",
+    "options": [
+      "steen",
+      "dierlijke uitwerpselen",
+      "everzwijn",
+      "dierensporen"
+    ],
+    "exampleSentence": "De docent legt het woord ‘steen’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘rock’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_forest.pdf, page 3; original example written for this app.",
+    "sourceTerm": "steen",
+    "sourceLocations": [
+      "Dutch_forest.pdf, page 3",
+      "Dutch_park.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.steen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-forest-mos-68f54c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Forest",
+    "objective": "Recognize and use a Dutch term related to forest.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "mos",
+    "answer": "moss",
+    "options": [
+      "mos",
+      "dierlijke uitwerpselen",
+      "everzwijn",
+      "dierensporen"
+    ],
+    "exampleSentence": "Kun je het woord ‘mos’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘moss’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_forest.pdf, page 3; original example written for this app.",
+    "sourceTerm": "mos",
+    "sourceLocations": [
+      "Dutch_forest.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.mos",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-forest-stronk-69ee03",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Forest",
+    "objective": "Recognize and use a Dutch term related to forest.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "stronk",
+    "answer": "stump",
+    "options": [
+      "stronk",
+      "dierlijke uitwerpselen",
+      "everzwijn",
+      "dierensporen"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘stronk’.",
+    "exampleTranslation": "Today I practise the word ‘stump’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_forest.pdf, page 5; original example written for this app.",
+    "sourceTerm": "stronk",
+    "sourceLocations": [
+      "Dutch_forest.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.stronk",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-forest-takje-12c08a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Forest",
+    "objective": "Recognize and use a Dutch term related to forest.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "takje",
+    "answer": "twig",
+    "options": [
+      "takje",
+      "dierlijke uitwerpselen",
+      "everzwijn",
+      "dierensporen"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘takje’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘twig’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_forest.pdf, page 5; original example written for this app.",
+    "sourceTerm": "takje",
+    "sourceLocations": [
+      "Dutch_forest.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.takje",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-forest-wolf-a3cb73",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Forest",
+    "objective": "Recognize and use a Dutch term related to forest.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "wolf",
+    "answer": "wolf",
+    "options": [
+      "wolf",
+      "dierlijke uitwerpselen",
+      "everzwijn",
+      "dierensporen"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘wolf’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘wolf’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_forest.pdf, page 5; original example written for this app.",
+    "sourceTerm": "wolf",
+    "sourceLocations": [
+      "Dutch_forest.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.wolf",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-forest-wolvenjong-ad7982",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Forest",
+    "objective": "Recognize and use a Dutch term related to forest.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "wolvenjong",
+    "answer": "wolf cub",
+    "options": [
+      "wolvenjong",
+      "dierlijke uitwerpselen",
+      "everzwijn",
+      "dierensporen"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘wolvenjong’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘wolf cub’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_forest.pdf, page 5; original example written for this app.",
+    "sourceTerm": "wolvenjong",
+    "sourceLocations": [
+      "Dutch_forest.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.wolvenjong",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

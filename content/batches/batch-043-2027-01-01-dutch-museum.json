@@ -1,0 +1,682 @@
+[
+  {
+    "id": "dutchpod-museum-schild-7cd442",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Museum",
+    "objective": "Recognize and use a Dutch term related to museum.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "schild",
+    "answer": "armor",
+    "options": [
+      "schild",
+      "keramiek",
+      "pijlpunt",
+      "zuil"
+    ],
+    "exampleSentence": "Kun je het woord ‘schild’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘armor’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_museum.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "schild",
+    "sourceLocations": [
+      "Dutch_museum.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.schild",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795228775.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795228775.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De ridder hield zijn schild stevig vast om zich te beschermen tegen de pijlen van de vijand.",
+        "translation": "The knight held his shield firmly to protect himself from the enemy’s arrows.",
+        "sourceNoteId": "1722795228775",
+        "meaning": "(military) an object that is held in front of oneself as a defense against attacks from the enemy",
+        "imageUrl": "assets/nederlanki/note-1722795228775.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795228775.mp3"
+      },
+      {
+        "sentence": "Het schild van de schildpad biedt uitstekende bescherming tegen roofdieren.",
+        "translation": "The shell of the turtle provides excellent protection against predators.",
+        "sourceNoteId": "1722795228800",
+        "imageUrl": "assets/nederlanki/note-1722795228800.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795228800.mp3",
+        "meaning": "In zoology, a hard outer surface that protects the rest of the body of some animals"
+      },
+      {
+        "sentence": "Het oude schild boven de winkel is versierd met kleurrijke letters.",
+        "translation": "The old sign above the shop is decorated with colorful letters.",
+        "sourceNoteId": "1722795228828",
+        "imageUrl": "assets/nederlanki/note-1722795228828.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795228828.mp3",
+        "meaning": "sign with an inscription"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795228775",
+      "1722795228800",
+      "1722795228828"
+    ],
+    "additionalMeanings": [
+      "(military) an object that is held in front of oneself as a defense against attacks from the enemy",
+      "In zoology, a hard outer surface that protects the rest of the body of some animals",
+      "sign with an inscription"
+    ]
+  },
+  {
+    "id": "dutchpod-museum-keramiek-dde1b4",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Museum",
+    "objective": "Recognize and use a Dutch term related to museum.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "keramiek",
+    "answer": "ceramics",
+    "options": [
+      "keramiek",
+      "schild",
+      "pijlpunt",
+      "zuil"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘keramiek’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘ceramics’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_museum.pdf, page 1; original example written for this app.",
+    "sourceTerm": "keramiek",
+    "sourceLocations": [
+      "Dutch_museum.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.keramiek",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-museum-pijlpunt-0313ce",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Museum",
+    "objective": "Recognize and use a Dutch term related to museum.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "pijlpunt",
+    "answer": "arrowhead",
+    "options": [
+      "pijlpunt",
+      "schild",
+      "keramiek",
+      "zuil"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘pijlpunt’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘arrowhead’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_museum.pdf, page 1; original example written for this app.",
+    "sourceTerm": "pijlpunt",
+    "sourceLocations": [
+      "Dutch_museum.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.pijlpunt",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-museum-zuil-4b55b3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Museum",
+    "objective": "Recognize and use a Dutch term related to museum.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "zuil",
+    "answer": "column",
+    "options": [
+      "zuil",
+      "schild",
+      "keramiek",
+      "pijlpunt"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘zuil’.",
+    "exampleTranslation": "Today I practise the word ‘column’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_museum.pdf, page 1; original example written for this app.",
+    "sourceTerm": "zuil",
+    "sourceLocations": [
+      "Dutch_museum.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.zuil",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-museum-artefact-2fa950",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Museum",
+    "objective": "Recognize and use a Dutch term related to museum.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "artefact",
+    "answer": "artifact",
+    "options": [
+      "artefact",
+      "schild",
+      "keramiek",
+      "pijlpunt"
+    ],
+    "exampleSentence": "De docent legt het woord ‘artefact’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘artifact’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_museum.pdf, page 1; original example written for this app.",
+    "sourceTerm": "artefact",
+    "sourceLocations": [
+      "Dutch_museum.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.artefact",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-museum-kroon-c7d03a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Museum",
+    "objective": "Recognize and use a Dutch term related to museum.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "kroon",
+    "answer": "crown",
+    "options": [
+      "kroon",
+      "schild",
+      "keramiek",
+      "pijlpunt"
+    ],
+    "exampleSentence": "Kun je het woord ‘kroon’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘crown’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_museum.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kroon",
+    "sourceLocations": [
+      "Dutch_museum.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kroon",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-museum-audio-gids-4bc941",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Museum",
+    "objective": "Recognize and use a Dutch term related to museum.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "audio-gids",
+    "answer": "audio guide",
+    "options": [
+      "audio-gids",
+      "schild",
+      "keramiek",
+      "pijlpunt"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘audio-gids’.",
+    "exampleTranslation": "Today I practise the word ‘audio guide’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_museum.pdf, page 1; original example written for this app.",
+    "sourceTerm": "audio-gids",
+    "sourceLocations": [
+      "Dutch_museum.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.audio-gids",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-museum-dinosaurus-50e8e0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Museum",
+    "objective": "Recognize and use a Dutch term related to museum.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "dinosaurus",
+    "answer": "dinosaur",
+    "options": [
+      "dinosaurus",
+      "schild",
+      "keramiek",
+      "pijlpunt"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘dinosaurus’.",
+    "exampleTranslation": "Today I practise the word ‘dinosaur’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_museum.pdf, page 1; original example written for this app.",
+    "sourceTerm": "dinosaurus",
+    "sourceLocations": [
+      "Dutch_museum.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.dinosaurus",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-museum-borstbeeld-97aaf7",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Museum",
+    "objective": "Recognize and use a Dutch term related to museum.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "borstbeeld",
+    "answer": "bust",
+    "options": [
+      "borstbeeld",
+      "schild",
+      "keramiek",
+      "pijlpunt"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘borstbeeld’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘bust’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_museum.pdf, page 1; original example written for this app.",
+    "sourceTerm": "borstbeeld",
+    "sourceLocations": [
+      "Dutch_museum.pdf, page 1",
+      "Dutch_park.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.borstbeeld",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-museum-mineraal-701e40",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Museum",
+    "objective": "Recognize and use a Dutch term related to museum.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "mineraal",
+    "answer": "mineral",
+    "options": [
+      "mineraal",
+      "schild",
+      "keramiek",
+      "pijlpunt"
+    ],
+    "exampleSentence": "De docent legt het woord ‘mineraal’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘mineral’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_museum.pdf, page 3; original example written for this app.",
+    "sourceTerm": "mineraal",
+    "sourceLocations": [
+      "Dutch_museum.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.mineraal",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-museum-pottenbakkerij-d0f556",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Museum",
+    "objective": "Recognize and use a Dutch term related to museum.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "pottenbakkerij",
+    "answer": "pottery",
+    "options": [
+      "pottenbakkerij",
+      "schild",
+      "keramiek",
+      "pijlpunt"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘pottenbakkerij’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘pottery’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_museum.pdf, page 3; original example written for this app.",
+    "sourceTerm": "pottenbakkerij",
+    "sourceLocations": [
+      "Dutch_museum.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.pottenbakkerij",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-museum-model-1d06a0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Museum",
+    "objective": "Recognize and use a Dutch term related to museum.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "model",
+    "answer": "model",
+    "options": [
+      "model",
+      "schild",
+      "keramiek",
+      "pijlpunt"
+    ],
+    "exampleSentence": "Kun je het woord ‘model’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘model’?",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_museum.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "model",
+    "sourceLocations": [
+      "Dutch_museum.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.model",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795319325.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795319325.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De architect toonde het model van het nieuwe gebouw aan de cliënten.",
+        "translation": "The architect showed the model of the new building to the clients.",
+        "sourceNoteId": "1722795319325",
+        "meaning": "example, image or three-dimensional figure (model, mock-up)",
+        "imageUrl": "assets/nederlanki/note-1722795319325.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795319325.mp3"
+      },
+      {
+        "sentence": "Het model droeg een elegante jurk op de catwalk tijdens de modeshow.",
+        "translation": "The model wore an elegant dress on the catwalk during the fashion show.",
+        "sourceNoteId": "1722795319358",
+        "imageUrl": "assets/nederlanki/note-1722795319358.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795319358.mp3",
+        "meaning": "(profession) a person who presents fashion or is depicted (mannequin)"
+      },
+      {
+        "sentence": "De onderzoeker gebruikte een complex model om de variaties in klimaatverandering te analyseren.",
+        "translation": "The researcher used a complex model to analyze the variations in climate change.",
+        "sourceNoteId": "1722795319375",
+        "imageUrl": "assets/nederlanki/note-1722795319375.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795319375.mp3",
+        "meaning": "(statistics): a mathematical expression that tries to explain observed data with adjustable quantities"
+      },
+      {
+        "sentence": "De wetenschappers ontwikkelden een wiskundig model om de klimaatverandering nauwkeurig te voorspellen.",
+        "translation": "The scientists developed a mathematical model to accurately predict climate change.",
+        "sourceNoteId": "1722795319409",
+        "imageUrl": "assets/nederlanki/note-1722795319409.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795319409.mp3",
+        "meaning": "(mathematics) (systems science) a system that represents reality as accurately as possible"
+      },
+      {
+        "sentence": "Het model van een duurzame stad toont ons hoe toekomstige urbanisatie zou moeten plaatsvinden.",
+        "translation": "The model of a sustainable city shows us how future urbanization should occur.",
+        "sourceNoteId": "1722795319458",
+        "imageUrl": "assets/nederlanki/note-1722795319458.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795319458.mp3",
+        "meaning": "a standard, exemplar or example of how something should be"
+      },
+      {
+        "sentence": "De nieuwste model van deze smartphone heeft verbeterde camerafuncties.",
+        "translation": "The latest model of this smartphone has improved camera features.",
+        "sourceNoteId": "1722795319483",
+        "imageUrl": "assets/nederlanki/note-1722795319483.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795319483.mp3",
+        "meaning": "a specific version of a particular product"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795319325",
+      "1722795319358",
+      "1722795319375",
+      "1722795319409",
+      "1722795319458",
+      "1722795319483"
+    ],
+    "additionalMeanings": [
+      "example, image or three-dimensional figure (model, mock-up)",
+      "(profession) a person who presents fashion or is depicted (mannequin)",
+      "(statistics): a mathematical expression that tries to explain observed data with adjustable quantities",
+      "(mathematics) (systems science) a system that represents reality as accurately as possible",
+      "a standard, exemplar or example of how something should be",
+      "a specific version of a particular product"
+    ]
+  },
+  {
+    "id": "dutchpod-museum-taxidermie-60a35a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Museum",
+    "objective": "Recognize and use a Dutch term related to museum.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "taxidermie",
+    "answer": "taxidermy",
+    "options": [
+      "taxidermie",
+      "schild",
+      "keramiek",
+      "pijlpunt"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘taxidermie’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘taxidermy’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_museum.pdf, page 3; original example written for this app.",
+    "sourceTerm": "taxidermie",
+    "sourceLocations": [
+      "Dutch_museum.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.taxidermie",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-museum-pamflet-2c46c2",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Museum",
+    "objective": "Recognize and use a Dutch term related to museum.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "pamflet",
+    "answer": "pamphlet",
+    "options": [
+      "pamflet",
+      "schild",
+      "keramiek",
+      "pijlpunt"
+    ],
+    "exampleSentence": "Kun je het woord ‘pamflet’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘pamphlet’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_museum.pdf, page 3; original example written for this app.",
+    "sourceTerm": "pamflet",
+    "sourceLocations": [
+      "Dutch_museum.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.pamflet",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-museum-loket-aff54f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Museum",
+    "objective": "Recognize and use a Dutch term related to museum.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "loket",
+    "answer": "ticket counter",
+    "options": [
+      "loket",
+      "schild",
+      "keramiek",
+      "pijlpunt"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘loket’.",
+    "exampleTranslation": "Today I practise the word ‘ticket counter’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_museum.pdf, page 3; original example written for this app.",
+    "sourceTerm": "loket",
+    "sourceLocations": [
+      "Dutch_museum.pdf, page 3",
+      "Dutch_subway.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.loket",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-museum-foto-0eb576",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Museum",
+    "objective": "Recognize and use a Dutch term related to museum.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "foto",
+    "answer": "photograph",
+    "options": [
+      "foto",
+      "schild",
+      "keramiek",
+      "pijlpunt"
+    ],
+    "exampleSentence": "Kun je het woord ‘foto’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘photograph’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_museum.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "foto",
+    "sourceLocations": [
+      "Dutch_museum.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.foto",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795295001.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795295001.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Ik heb gisteren een mooie foto van de zonsondergang gemaakt.",
+        "translation": "Yesterday, I took a beautiful photograph of the sunset.",
+        "sourceNoteId": "1722795295001",
+        "meaning": "(photography) photographic image",
+        "imageUrl": "assets/nederlanki/note-1722795295001.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795295001.mp3"
+      },
+      {
+        "sentence": "Hij maakte een prachtige foto van de zonsondergang aan het strand.",
+        "translation": "He took a beautiful photo of the sunset at the beach.",
+        "sourceNoteId": "1722795295035",
+        "imageUrl": "assets/nederlanki/note-1722795295035.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795295035.mp3",
+        "meaning": "print of a photographic image"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795295001",
+      "1722795295035"
+    ],
+    "additionalMeanings": [
+      "(photography) photographic image",
+      "print of a photographic image"
+    ]
+  }
+]

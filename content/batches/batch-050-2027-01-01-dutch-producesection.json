@@ -1,0 +1,1193 @@
+[
+  {
+    "id": "dutchpod-producesection-bosbes-059b43",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Produce section",
+    "objective": "Recognize and use a Dutch term related to produce section.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "bosbes",
+    "answer": "blueberry",
+    "options": [
+      "bosbes",
+      "appel",
+      "abrikoos",
+      "broccoli"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘bosbes’.",
+    "exampleTranslation": "Today I practise the word ‘blueberry’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_producesection.pdf, page 1; original example written for this app.",
+    "sourceTerm": "bosbes",
+    "sourceLocations": [
+      "Dutch_producesection.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bosbes",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-producesection-abrikoos-79c5b0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Produce section",
+    "objective": "Recognize and use a Dutch term related to produce section.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "abrikoos",
+    "answer": "apricot",
+    "options": [
+      "abrikoos",
+      "appel",
+      "bosbes",
+      "broccoli"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘abrikoos’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘apricot’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_producesection.pdf, page 1; original example written for this app.",
+    "sourceTerm": "abrikoos",
+    "sourceLocations": [
+      "Dutch_producesection.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.abrikoos",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-producesection-broccoli-14400d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Produce section",
+    "objective": "Recognize and use a Dutch term related to produce section.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "broccoli",
+    "answer": "broccoli",
+    "options": [
+      "broccoli",
+      "appel",
+      "bosbes",
+      "abrikoos"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘broccoli’.",
+    "exampleTranslation": "Today I practise the word ‘broccoli’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_producesection.pdf, page 1; original example written for this app.",
+    "sourceTerm": "broccoli",
+    "sourceLocations": [
+      "Dutch_producesection.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.broccoli",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-producesection-banaan-54c67f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Produce section",
+    "objective": "Recognize and use a Dutch term related to produce section.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "banaan",
+    "answer": "banana",
+    "options": [
+      "banaan",
+      "appel",
+      "bosbes",
+      "abrikoos"
+    ],
+    "exampleSentence": "Kun je het woord ‘banaan’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘banana’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_producesection.pdf, page 1; original example written for this app.",
+    "sourceTerm": "banaan",
+    "sourceLocations": [
+      "Dutch_producesection.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.banaan",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-producesection-wortel-ac87b9",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Produce section",
+    "objective": "Recognize and use a Dutch term related to produce section.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "wortel",
+    "answer": "carrot",
+    "options": [
+      "wortel",
+      "appel",
+      "bosbes",
+      "abrikoos"
+    ],
+    "exampleSentence": "De docent legt het woord ‘wortel’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘carrot’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_producesection.pdf, page 1; original example written for this app.",
+    "sourceTerm": "wortel",
+    "sourceLocations": [
+      "Dutch_producesection.pdf, page 1",
+      "Dutch_tree.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.wortel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-producesection-bonenkiem-60858f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Produce section",
+    "objective": "Recognize and use a Dutch term related to produce section.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "bonenkiem",
+    "answer": "bean sprout",
+    "options": [
+      "bonenkiem",
+      "appel",
+      "bosbes",
+      "abrikoos"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘bonenkiem’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘bean sprout’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_producesection.pdf, page 1; original example written for this app.",
+    "sourceTerm": "bonenkiem",
+    "sourceLocations": [
+      "Dutch_producesection.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bonenkiem",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-producesection-bloemkool-31a842",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Produce section",
+    "objective": "Recognize and use a Dutch term related to produce section.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "bloemkool",
+    "answer": "cauliflower",
+    "options": [
+      "bloemkool",
+      "appel",
+      "bosbes",
+      "abrikoos"
+    ],
+    "exampleSentence": "Kun je het woord ‘bloemkool’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘cauliflower’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_producesection.pdf, page 1; original example written for this app.",
+    "sourceTerm": "bloemkool",
+    "sourceLocations": [
+      "Dutch_producesection.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bloemkool",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-producesection-paprika-601636",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Produce section",
+    "objective": "Recognize and use a Dutch term related to produce section.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "paprika",
+    "answer": "bell pepper",
+    "options": [
+      "paprika",
+      "appel",
+      "bosbes",
+      "abrikoos"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘paprika’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘bell pepper’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_producesection.pdf, page 1; original example written for this app.",
+    "sourceTerm": "paprika",
+    "sourceLocations": [
+      "Dutch_producesection.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.paprika",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-producesection-selderie-a2633d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Produce section",
+    "objective": "Recognize and use a Dutch term related to produce section.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "selderie",
+    "answer": "celery",
+    "options": [
+      "selderie",
+      "appel",
+      "bosbes",
+      "abrikoos"
+    ],
+    "exampleSentence": "De docent legt het woord ‘selderie’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘celery’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_producesection.pdf, page 1; original example written for this app.",
+    "sourceTerm": "selderie",
+    "sourceLocations": [
+      "Dutch_producesection.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.selderie",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-producesection-kers-8869ac",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Produce section",
+    "objective": "Recognize and use a Dutch term related to produce section.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "kers",
+    "answer": "cherry",
+    "options": [
+      "kers",
+      "appel",
+      "bosbes",
+      "abrikoos"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘kers’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘cherry’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_producesection.pdf, page 3; original example written for this app.",
+    "sourceTerm": "kers",
+    "sourceLocations": [
+      "Dutch_producesection.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.kers",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-producesection-knoflook-e8f65c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Produce section",
+    "objective": "Recognize and use a Dutch term related to produce section.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "knoflook",
+    "answer": "garlic",
+    "options": [
+      "knoflook",
+      "appel",
+      "bosbes",
+      "abrikoos"
+    ],
+    "exampleSentence": "De docent legt het woord ‘knoflook’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘garlic’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_producesection.pdf, page 3; original example written for this app.",
+    "sourceTerm": "knoflook",
+    "sourceLocations": [
+      "Dutch_producesection.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.knoflook",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-producesection-mais-4f728e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Produce section",
+    "objective": "Recognize and use a Dutch term related to produce section.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "mais",
+    "answer": "corn",
+    "options": [
+      "mais",
+      "appel",
+      "bosbes",
+      "abrikoos"
+    ],
+    "exampleSentence": "Kun je het woord ‘mais’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘corn’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_producesection.pdf, page 3; original example written for this app.",
+    "sourceTerm": "mais",
+    "sourceLocations": [
+      "Dutch_producesection.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.mais",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-producesection-gember-bb3664",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Produce section",
+    "objective": "Recognize and use a Dutch term related to produce section.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "gember",
+    "answer": "ginger",
+    "options": [
+      "gember",
+      "appel",
+      "bosbes",
+      "abrikoos"
+    ],
+    "exampleSentence": "De docent legt het woord ‘gember’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘ginger’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_producesection.pdf, page 3; original example written for this app.",
+    "sourceTerm": "gember",
+    "sourceLocations": [
+      "Dutch_producesection.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.gember",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-producesection-veenbes-78410c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Produce section",
+    "objective": "Recognize and use a Dutch term related to produce section.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "veenbes",
+    "answer": "cranberry",
+    "options": [
+      "veenbes",
+      "appel",
+      "bosbes",
+      "abrikoos"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘veenbes’.",
+    "exampleTranslation": "Today I practise the word ‘cranberry’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_producesection.pdf, page 3; original example written for this app.",
+    "sourceTerm": "veenbes",
+    "sourceLocations": [
+      "Dutch_producesection.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.veenbes",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-producesection-druif-155731",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Produce section",
+    "objective": "Recognize and use a Dutch term related to produce section.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "druif",
+    "answer": "grape",
+    "options": [
+      "druif",
+      "appel",
+      "bosbes",
+      "abrikoos"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘druif’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘grape’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_producesection.pdf, page 3; original example written for this app.",
+    "sourceTerm": "druif",
+    "sourceLocations": [
+      "Dutch_producesection.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.druif",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-producesection-komkommer-bc51c8",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Produce section",
+    "objective": "Recognize and use a Dutch term related to produce section.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "komkommer",
+    "answer": "cucumber",
+    "options": [
+      "komkommer",
+      "appel",
+      "bosbes",
+      "abrikoos"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘komkommer’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘cucumber’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_producesection.pdf, page 3; original example written for this app.",
+    "sourceTerm": "komkommer",
+    "sourceLocations": [
+      "Dutch_producesection.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.komkommer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-producesection-grapefruit-fec881",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Produce section",
+    "objective": "Recognize and use a Dutch term related to produce section.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "grapefruit",
+    "answer": "grapefruit",
+    "options": [
+      "grapefruit",
+      "appel",
+      "bosbes",
+      "abrikoos"
+    ],
+    "exampleSentence": "Kun je het woord ‘grapefruit’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘grapefruit’?",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_producesection.pdf, page 3; original example written for this app.",
+    "sourceTerm": "grapefruit",
+    "sourceLocations": [
+      "Dutch_producesection.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.grapefruit",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-producesection-aubergine-7c108d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Produce section",
+    "objective": "Recognize and use a Dutch term related to produce section.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "aubergine",
+    "answer": "eggplant",
+    "options": [
+      "aubergine",
+      "appel",
+      "bosbes",
+      "abrikoos"
+    ],
+    "exampleSentence": "Kun je het woord ‘aubergine’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘eggplant’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_producesection.pdf, page 3; original example written for this app.",
+    "sourceTerm": "aubergine",
+    "sourceLocations": [
+      "Dutch_producesection.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.aubergine",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-producesection-citroen-829985",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Produce section",
+    "objective": "Recognize and use a Dutch term related to produce section.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "citroen",
+    "answer": "lemon",
+    "options": [
+      "citroen",
+      "appel",
+      "bosbes",
+      "abrikoos"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘citroen’.",
+    "exampleTranslation": "Today I practise the word ‘lemon’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_producesection.pdf, page 3; original example written for this app.",
+    "sourceTerm": "citroen",
+    "sourceLocations": [
+      "Dutch_producesection.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.citroen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-producesection-sla-6eefaf",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Produce section",
+    "objective": "Recognize and use a Dutch term related to produce section.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "sla",
+    "answer": "lettuce",
+    "options": [
+      "sla",
+      "appel",
+      "bosbes",
+      "abrikoos"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘sla’.",
+    "exampleTranslation": "Today I practise the word ‘lettuce’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_producesection.pdf, page 5; original example written for this app.",
+    "sourceTerm": "sla",
+    "sourceLocations": [
+      "Dutch_producesection.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.sla",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-producesection-sinaasappel-8223f6",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Produce section",
+    "objective": "Recognize and use a Dutch term related to produce section.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "sinaasappel",
+    "answer": "orange",
+    "options": [
+      "sinaasappel",
+      "appel",
+      "bosbes",
+      "abrikoos"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘sinaasappel’.",
+    "exampleTranslation": "Today I practise the word ‘orange’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_producesection.pdf, page 5; original example written for this app.",
+    "sourceTerm": "sinaasappel",
+    "sourceLocations": [
+      "Dutch_producesection.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.sinaasappel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-producesection-limoen-65a61e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Produce section",
+    "objective": "Recognize and use a Dutch term related to produce section.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "limoen",
+    "answer": "lime",
+    "options": [
+      "limoen",
+      "appel",
+      "bosbes",
+      "abrikoos"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘limoen’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘lime’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_producesection.pdf, page 5; original example written for this app.",
+    "sourceTerm": "limoen",
+    "sourceLocations": [
+      "Dutch_producesection.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.limoen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-producesection-perzik-79c794",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Produce section",
+    "objective": "Recognize and use a Dutch term related to produce section.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "perzik",
+    "answer": "peach",
+    "options": [
+      "perzik",
+      "appel",
+      "bosbes",
+      "abrikoos"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘perzik’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘peach’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_producesection.pdf, page 5; original example written for this app.",
+    "sourceTerm": "perzik",
+    "sourceLocations": [
+      "Dutch_producesection.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.perzik",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-producesection-mango-934aae",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Produce section",
+    "objective": "Recognize and use a Dutch term related to produce section.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "mango",
+    "answer": "mango",
+    "options": [
+      "mango",
+      "appel",
+      "bosbes",
+      "abrikoos"
+    ],
+    "exampleSentence": "De docent legt het woord ‘mango’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘mango’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_producesection.pdf, page 5; original example written for this app.",
+    "sourceTerm": "mango",
+    "sourceLocations": [
+      "Dutch_producesection.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.mango",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-producesection-paddestoel-1f41f1",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Produce section",
+    "objective": "Recognize and use a Dutch term related to produce section.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "paddestoel",
+    "answer": "mushroom",
+    "options": [
+      "paddestoel",
+      "appel",
+      "bosbes",
+      "abrikoos"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘paddestoel’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘mushroom’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_producesection.pdf, page 5; original example written for this app.",
+    "sourceTerm": "paddestoel",
+    "sourceLocations": [
+      "Dutch_producesection.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.paddestoel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-producesection-ananas-755bd8",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Produce section",
+    "objective": "Recognize and use a Dutch term related to produce section.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "ananas",
+    "answer": "pineapple",
+    "options": [
+      "ananas",
+      "appel",
+      "bosbes",
+      "abrikoos"
+    ],
+    "exampleSentence": "De docent legt het woord ‘ananas’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘pineapple’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_producesection.pdf, page 5; original example written for this app.",
+    "sourceTerm": "ananas",
+    "sourceLocations": [
+      "Dutch_producesection.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.ananas",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-producesection-ui-636117",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Produce section",
+    "objective": "Recognize and use a Dutch term related to produce section.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "ui",
+    "answer": "onion",
+    "options": [
+      "ui",
+      "appel",
+      "bosbes",
+      "abrikoos"
+    ],
+    "exampleSentence": "Kun je het woord ‘ui’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘onion’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_producesection.pdf, page 5; original example written for this app.",
+    "sourceTerm": "ui",
+    "sourceLocations": [
+      "Dutch_producesection.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.ui",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-producesection-pruim-ca9441",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Produce section",
+    "objective": "Recognize and use a Dutch term related to produce section.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "pruim",
+    "answer": "plum",
+    "options": [
+      "pruim",
+      "appel",
+      "bosbes",
+      "abrikoos"
+    ],
+    "exampleSentence": "De docent legt het woord ‘pruim’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘plum’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_producesection.pdf, page 5; original example written for this app.",
+    "sourceTerm": "pruim",
+    "sourceLocations": [
+      "Dutch_producesection.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.pruim",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-producesection-aardappel-661fc1",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Produce section",
+    "objective": "Recognize and use a Dutch term related to produce section.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "aardappel",
+    "answer": "potato",
+    "options": [
+      "aardappel",
+      "appel",
+      "bosbes",
+      "abrikoos"
+    ],
+    "exampleSentence": "De docent legt het woord ‘aardappel’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘potato’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_producesection.pdf, page 7; original example written for this app.",
+    "sourceTerm": "aardappel",
+    "sourceLocations": [
+      "Dutch_producesection.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.aardappel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-producesection-knolraap-f7c14d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Produce section",
+    "objective": "Recognize and use a Dutch term related to produce section.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "knolraap",
+    "answer": "turnip",
+    "options": [
+      "knolraap",
+      "appel",
+      "bosbes",
+      "abrikoos"
+    ],
+    "exampleSentence": "De docent legt het woord ‘knolraap’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘turnip’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_producesection.pdf, page 7; original example written for this app.",
+    "sourceTerm": "knolraap",
+    "sourceLocations": [
+      "Dutch_producesection.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.knolraap",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-producesection-framboos-5b05ce",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Produce section",
+    "objective": "Recognize and use a Dutch term related to produce section.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "framboos",
+    "answer": "raspberry",
+    "options": [
+      "framboos",
+      "appel",
+      "bosbes",
+      "abrikoos"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘framboos’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘raspberry’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_producesection.pdf, page 7; original example written for this app.",
+    "sourceTerm": "framboos",
+    "sourceLocations": [
+      "Dutch_producesection.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.framboos",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-producesection-watermeloen-02b391",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Produce section",
+    "objective": "Recognize and use a Dutch term related to produce section.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "watermeloen",
+    "answer": "watermelon",
+    "options": [
+      "watermeloen",
+      "appel",
+      "bosbes",
+      "abrikoos"
+    ],
+    "exampleSentence": "De docent legt het woord ‘watermeloen’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘watermelon’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_producesection.pdf, page 7; original example written for this app.",
+    "sourceTerm": "watermeloen",
+    "sourceLocations": [
+      "Dutch_producesection.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.watermeloen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-producesection-sojaboon-5ed815",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Produce section",
+    "objective": "Recognize and use a Dutch term related to produce section.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "sojaboon",
+    "answer": "soybean",
+    "options": [
+      "sojaboon",
+      "appel",
+      "bosbes",
+      "abrikoos"
+    ],
+    "exampleSentence": "Kun je het woord ‘sojaboon’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘soybean’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_producesection.pdf, page 7; original example written for this app.",
+    "sourceTerm": "sojaboon",
+    "sourceLocations": [
+      "Dutch_producesection.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.sojaboon",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-producesection-spinazie-dbd696",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Produce section",
+    "objective": "Recognize and use a Dutch term related to produce section.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "spinazie",
+    "answer": "spinach",
+    "options": [
+      "spinazie",
+      "appel",
+      "bosbes",
+      "abrikoos"
+    ],
+    "exampleSentence": "Kun je het woord ‘spinazie’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘spinach’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_producesection.pdf, page 7; original example written for this app.",
+    "sourceTerm": "spinazie",
+    "sourceLocations": [
+      "Dutch_producesection.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.spinazie",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-producesection-zoete-aardappel-ef3776",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Produce section",
+    "objective": "Recognize and use a Dutch term related to produce section.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "zoete aardappel",
+    "answer": "sweet potato",
+    "options": [
+      "zoete aardappel",
+      "appel",
+      "bosbes",
+      "abrikoos"
+    ],
+    "exampleSentence": "Kun je het woord ‘zoete aardappel’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘sweet potato’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_producesection.pdf, page 7; original example written for this app.",
+    "sourceTerm": "zoete aardappel",
+    "sourceLocations": [
+      "Dutch_producesection.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.zoete-aardappel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

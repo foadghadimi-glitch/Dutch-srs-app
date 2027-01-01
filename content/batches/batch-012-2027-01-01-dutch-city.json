@@ -1,0 +1,415 @@
+[
+  {
+    "id": "dutchpod-city-appartementencomplex-166216",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "City",
+    "objective": "Recognize and use a Dutch term related to city.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "appartementencomplex",
+    "answer": "apartment complex",
+    "options": [
+      "appartementencomplex",
+      "rivier",
+      "campus",
+      "wolkenkrabber"
+    ],
+    "exampleSentence": "De docent legt het woord ‘appartementencomplex’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘apartment complex’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_city.pdf, page 1; original example written for this app.",
+    "sourceTerm": "appartementencomplex",
+    "sourceLocations": [
+      "Dutch_city.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.appartementencomplex",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-city-rivier-0a582b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "City",
+    "objective": "Recognize and use a Dutch term related to city.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "rivier",
+    "answer": "river",
+    "options": [
+      "rivier",
+      "appartementencomplex",
+      "campus",
+      "wolkenkrabber"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘rivier’.",
+    "exampleTranslation": "Today I practise the word ‘river’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_city.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "rivier",
+    "sourceLocations": [
+      "Dutch_city.pdf, page 1",
+      "Dutch_earth.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.rivier",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795340451.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795340451.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De rivier stroomt rustig door het uitgestrekte, groene landschap.",
+        "translation": "The river flows gently through the expansive, green landscape.",
+        "sourceNoteId": "1722795340451",
+        "meaning": "(geology) a natural watercourse",
+        "imageUrl": "assets/nederlanki/note-1722795340451.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795340451.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795340451"
+    ],
+    "additionalMeanings": [
+      "(geology) a natural watercourse"
+    ]
+  },
+  {
+    "id": "dutchpod-city-campus-3930d9",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "City",
+    "objective": "Recognize and use a Dutch term related to city.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "campus",
+    "answer": "campus",
+    "options": [
+      "campus",
+      "appartementencomplex",
+      "rivier",
+      "wolkenkrabber"
+    ],
+    "exampleSentence": "De docent legt het woord ‘campus’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘campus’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_city.pdf, page 1; original example written for this app.",
+    "sourceTerm": "campus",
+    "sourceLocations": [
+      "Dutch_city.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.campus",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-city-wolkenkrabber-c7e4dc",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "City",
+    "objective": "Recognize and use a Dutch term related to city.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "wolkenkrabber",
+    "answer": "skyscraper",
+    "options": [
+      "wolkenkrabber",
+      "appartementencomplex",
+      "rivier",
+      "campus"
+    ],
+    "exampleSentence": "Kun je het woord ‘wolkenkrabber’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘skyscraper’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_city.pdf, page 1; original example written for this app.",
+    "sourceTerm": "wolkenkrabber",
+    "sourceLocations": [
+      "Dutch_city.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.wolkenkrabber",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-city-downtown-248191",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "City",
+    "objective": "Recognize and use a Dutch term related to city.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "stadscentrum",
+    "answer": "downtown",
+    "options": [
+      "stadscentrum",
+      "appartementencomplex",
+      "rivier",
+      "campus"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘stadscentrum’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘downtown’ in my notebook.",
+    "grammarNote": "",
+    "note": "The source gives the English term on both sides; stadscentrum is the standard Dutch equivalent.",
+    "sourceReference": "Dutch_city.pdf, page 1; original example written for this app.",
+    "sourceTerm": "downtown",
+    "sourceLocations": [
+      "Dutch_city.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.stadscentrum",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-city-stadion-056518",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "City",
+    "objective": "Recognize and use a Dutch term related to city.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "stadion",
+    "answer": "stadium",
+    "options": [
+      "stadion",
+      "appartementencomplex",
+      "rivier",
+      "campus"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘stadion’.",
+    "exampleTranslation": "Today I practise the word ‘stadium’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_city.pdf, page 1; original example written for this app.",
+    "sourceTerm": "stadion",
+    "sourceLocations": [
+      "Dutch_city.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.stadion",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-city-meubel-en-woonartikelenwinkel-b06a32",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "City",
+    "objective": "Recognize and use a Dutch term related to city.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "meubel en woonartikelenwinkel",
+    "answer": "home improvement center",
+    "options": [
+      "meubel en woonartikelenwinkel",
+      "appartementencomplex",
+      "rivier",
+      "campus"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘meubel en woonartikelenwinkel’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘home improvement center’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_city.pdf, page 1; original example written for this app.",
+    "sourceTerm": "meubel en woonartikelenwinkel",
+    "sourceLocations": [
+      "Dutch_city.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.meubel-en-woonartikelenwinkel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-city-vertakking-de06b1",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "City",
+    "objective": "Recognize and use a Dutch term related to city.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "vertakking",
+    "answer": "subdivision",
+    "options": [
+      "vertakking",
+      "appartementencomplex",
+      "rivier",
+      "campus"
+    ],
+    "exampleSentence": "De docent legt het woord ‘vertakking’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘subdivision’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_city.pdf, page 1; original example written for this app.",
+    "sourceTerm": "vertakking",
+    "sourceLocations": [
+      "Dutch_city.pdf, page 1",
+      "Dutch_countryside.pdf, page 3",
+      "Dutch_earth.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.vertakking",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-city-winkelcentrum-a9d888",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "City",
+    "objective": "Recognize and use a Dutch term related to city.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "winkelcentrum",
+    "answer": "mall",
+    "options": [
+      "winkelcentrum",
+      "appartementencomplex",
+      "rivier",
+      "campus"
+    ],
+    "exampleSentence": "Kun je het woord ‘winkelcentrum’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘mall’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_city.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "winkelcentrum",
+    "sourceLocations": [
+      "Dutch_city.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.winkelcentrum",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795254381.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795254381.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Het nieuwe winkelcentrum in het stadscentrum trekt dagelijks duizenden bezoekers.",
+        "translation": "The new shopping center in the city center attracts thousands of visitors daily.",
+        "sourceNoteId": "1722795254381",
+        "meaning": "area or covered gallery where multiple shops and hospitality businesses are located",
+        "imageUrl": "assets/nederlanki/note-1722795254381.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795254381.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795254381"
+    ],
+    "additionalMeanings": [
+      "area or covered gallery where multiple shops and hospitality businesses are located"
+    ]
+  },
+  {
+    "id": "dutchpod-city-supermarkt-c3edaa",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "City",
+    "objective": "Recognize and use a Dutch term related to city.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "supermarkt",
+    "answer": "supermarket",
+    "options": [
+      "supermarkt",
+      "appartementencomplex",
+      "rivier",
+      "campus"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘supermarkt’.",
+    "exampleTranslation": "Today I practise the word ‘supermarket’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_city.pdf, page 1; original example written for this app.",
+    "sourceTerm": "supermarkt",
+    "sourceLocations": [
+      "Dutch_city.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.supermarkt",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-city-dierentuin-94c0f4",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "City",
+    "objective": "Recognize and use a Dutch term related to city.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "dierentuin",
+    "answer": "zoo",
+    "options": [
+      "dierentuin",
+      "appartementencomplex",
+      "rivier",
+      "campus"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘dierentuin’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘zoo’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_city.pdf, page 3; original example written for this app.",
+    "sourceTerm": "dierentuin",
+    "sourceLocations": [
+      "Dutch_city.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.dierentuin",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

@@ -1,0 +1,868 @@
+[
+  {
+    "id": "dutchpod-tree-acacia-964130",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Trees",
+    "objective": "Recognize and use a Dutch term related to trees.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "acacia",
+    "answer": "acacia",
+    "options": [
+      "acacia",
+      "cactus",
+      "baobab",
+      "ceder"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘acacia’.",
+    "exampleTranslation": "Today I practise the word ‘acacia’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_tree.pdf, page 1; original example written for this app.",
+    "sourceTerm": "acacia",
+    "sourceLocations": [
+      "Dutch_tree.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.acacia",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-tree-cactus-c3ee75",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Trees",
+    "objective": "Recognize and use a Dutch term related to trees.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "cactus",
+    "answer": "cactus",
+    "options": [
+      "cactus",
+      "acacia",
+      "baobab",
+      "ceder"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘cactus’.",
+    "exampleTranslation": "Today I practise the word ‘cactus’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_tree.pdf, page 1; original example written for this app.",
+    "sourceTerm": "cactus",
+    "sourceLocations": [
+      "Dutch_tree.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.cactus",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-tree-baobab-8973cd",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Trees",
+    "objective": "Recognize and use a Dutch term related to trees.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "baobab",
+    "answer": "baobab",
+    "options": [
+      "baobab",
+      "acacia",
+      "cactus",
+      "ceder"
+    ],
+    "exampleSentence": "De docent legt het woord ‘baobab’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘baobab’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_tree.pdf, page 1; original example written for this app.",
+    "sourceTerm": "baobab",
+    "sourceLocations": [
+      "Dutch_tree.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.baobab",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-tree-ceder-fcd04d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Trees",
+    "objective": "Recognize and use a Dutch term related to trees.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "ceder",
+    "answer": "cedar",
+    "options": [
+      "ceder",
+      "acacia",
+      "cactus",
+      "baobab"
+    ],
+    "exampleSentence": "De docent legt het woord ‘ceder’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘cedar’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_tree.pdf, page 1; original example written for this app.",
+    "sourceTerm": "ceder",
+    "sourceLocations": [
+      "Dutch_tree.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.ceder",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-tree-beuk-0cb511",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Trees",
+    "objective": "Recognize and use a Dutch term related to trees.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "beuk",
+    "answer": "beech",
+    "options": [
+      "beuk",
+      "acacia",
+      "cactus",
+      "baobab"
+    ],
+    "exampleSentence": "De docent legt het woord ‘beuk’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘beech’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_tree.pdf, page 1; original example written for this app.",
+    "sourceTerm": "beuk",
+    "sourceLocations": [
+      "Dutch_tree.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.beuk",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-tree-kersenboom-0f7ef3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Trees",
+    "objective": "Recognize and use a Dutch term related to trees.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "kersenboom",
+    "answer": "cherry tree",
+    "options": [
+      "kersenboom",
+      "acacia",
+      "cactus",
+      "baobab"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘kersenboom’.",
+    "exampleTranslation": "Today I practise the word ‘cherry tree’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_tree.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kersenboom",
+    "sourceLocations": [
+      "Dutch_tree.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kersenboom",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-tree-berk-eb71bc",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Trees",
+    "objective": "Recognize and use a Dutch term related to trees.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "berk",
+    "answer": "birch",
+    "options": [
+      "berk",
+      "acacia",
+      "cactus",
+      "baobab"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘berk’.",
+    "exampleTranslation": "Today I practise the word ‘birch’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_tree.pdf, page 1; original example written for this app.",
+    "sourceTerm": "berk",
+    "sourceLocations": [
+      "Dutch_tree.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.berk",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-tree-cipres-a612cf",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Trees",
+    "objective": "Recognize and use a Dutch term related to trees.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "cipres",
+    "answer": "cypress",
+    "options": [
+      "cipres",
+      "acacia",
+      "cactus",
+      "baobab"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘cipres’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘cypress’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_tree.pdf, page 1; original example written for this app.",
+    "sourceTerm": "cipres",
+    "sourceLocations": [
+      "Dutch_tree.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.cipres",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-tree-tak-fe7f4a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Trees",
+    "objective": "Recognize and use a Dutch term related to trees.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "tak",
+    "answer": "branch",
+    "options": [
+      "tak",
+      "acacia",
+      "cactus",
+      "baobab"
+    ],
+    "exampleSentence": "Kun je het woord ‘tak’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘branch’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_tree.pdf, page 1; original example written for this app.",
+    "sourceTerm": "tak",
+    "sourceLocations": [
+      "Dutch_tree.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.tak",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-tree-iep-93220e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Trees",
+    "objective": "Recognize and use a Dutch term related to trees.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "iep",
+    "answer": "elm",
+    "options": [
+      "iep",
+      "acacia",
+      "cactus",
+      "baobab"
+    ],
+    "exampleSentence": "De docent legt het woord ‘iep’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘elm’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_tree.pdf, page 1; original example written for this app.",
+    "sourceTerm": "iep",
+    "sourceLocations": [
+      "Dutch_tree.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.iep",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-tree-spar-f412a2",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Trees",
+    "objective": "Recognize and use a Dutch term related to trees.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "spar",
+    "answer": "fir",
+    "options": [
+      "spar",
+      "acacia",
+      "cactus",
+      "baobab"
+    ],
+    "exampleSentence": "Kun je het woord ‘spar’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘fir’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_tree.pdf, page 3; original example written for this app.",
+    "sourceTerm": "spar",
+    "sourceLocations": [
+      "Dutch_tree.pdf, page 3",
+      "Dutch_tree.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.spar",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-tree-lidmaat-5565c0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Trees",
+    "objective": "Recognize and use a Dutch term related to trees.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "lidmaat",
+    "answer": "limb",
+    "options": [
+      "lidmaat",
+      "acacia",
+      "cactus",
+      "baobab"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘lidmaat’.",
+    "exampleTranslation": "Today I practise the word ‘limb’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_tree.pdf, page 3; original example written for this app.",
+    "sourceTerm": "lidmaat",
+    "sourceLocations": [
+      "Dutch_tree.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.lidmaat",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-tree-japanse-notenboom-87f42d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Trees",
+    "objective": "Recognize and use a Dutch term related to trees.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "Japanse notenboom",
+    "answer": "ginkgo tree",
+    "options": [
+      "Japanse notenboom",
+      "acacia",
+      "cactus",
+      "baobab"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘Japanse notenboom’.",
+    "exampleTranslation": "Today I practise the word ‘ginkgo tree’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_tree.pdf, page 3; original example written for this app.",
+    "sourceTerm": "Japanse notenboom",
+    "sourceLocations": [
+      "Dutch_tree.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.japanse-notenboom",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-tree-esdoorn-df5c08",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Trees",
+    "objective": "Recognize and use a Dutch term related to trees.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "esdoorn",
+    "answer": "maple",
+    "options": [
+      "esdoorn",
+      "acacia",
+      "cactus",
+      "baobab"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘esdoorn’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘maple’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_tree.pdf, page 3; original example written for this app.",
+    "sourceTerm": "esdoorn",
+    "sourceLocations": [
+      "Dutch_tree.pdf, page 3",
+      "Dutch_tree.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.esdoorn",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-tree-jeneverstruik-93a7ee",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Trees",
+    "objective": "Recognize and use a Dutch term related to trees.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "jeneverstruik",
+    "answer": "juniper",
+    "options": [
+      "jeneverstruik",
+      "acacia",
+      "cactus",
+      "baobab"
+    ],
+    "exampleSentence": "De docent legt het woord ‘jeneverstruik’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘juniper’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_tree.pdf, page 3; original example written for this app.",
+    "sourceTerm": "jeneverstruik",
+    "sourceLocations": [
+      "Dutch_tree.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.jeneverstruik",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-tree-eik-d242af",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Trees",
+    "objective": "Recognize and use a Dutch term related to trees.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "eik",
+    "answer": "oak",
+    "options": [
+      "eik",
+      "acacia",
+      "cactus",
+      "baobab"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘eik’.",
+    "exampleTranslation": "Today I practise the word ‘oak’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_tree.pdf, page 3; original example written for this app.",
+    "sourceTerm": "eik",
+    "sourceLocations": [
+      "Dutch_tree.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.eik",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-tree-lariks-35bcb8",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Trees",
+    "objective": "Recognize and use a Dutch term related to trees.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "lariks",
+    "answer": "larch",
+    "options": [
+      "lariks",
+      "acacia",
+      "cactus",
+      "baobab"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘lariks’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘larch’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_tree.pdf, page 3; original example written for this app.",
+    "sourceTerm": "lariks",
+    "sourceLocations": [
+      "Dutch_tree.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.lariks",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-tree-olijf-a75b8d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Trees",
+    "objective": "Recognize and use a Dutch term related to trees.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "olijf",
+    "answer": "olive",
+    "options": [
+      "olijf",
+      "acacia",
+      "cactus",
+      "baobab"
+    ],
+    "exampleSentence": "De docent legt het woord ‘olijf’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘olive’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_tree.pdf, page 3; original example written for this app.",
+    "sourceTerm": "olijf",
+    "sourceLocations": [
+      "Dutch_tree.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.olijf",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-tree-blad-e7ccec",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Trees",
+    "objective": "Recognize and use a Dutch term related to trees.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "blad",
+    "answer": "leaf",
+    "options": [
+      "blad",
+      "acacia",
+      "cactus",
+      "baobab"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘blad’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘leaf’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_tree.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "blad",
+    "sourceLocations": [
+      "Dutch_tree.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.blad",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795299535.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795299535.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Het blad van de eik veranderde van groen naar geel in de herfst.",
+        "translation": "The leaf of the oak tree changed from green to yellow in the fall.",
+        "sourceNoteId": "1722795299535",
+        "meaning": "(descriptive botany) flat, green part of plants that grows on a branch",
+        "imageUrl": "assets/nederlanki/note-1722795299535.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795299535.mp3"
+      },
+      {
+        "sentence": "Ik heb een nieuw blad nodig om mijn tekening af te maken.",
+        "translation": "I need a new sheet of paper to finish my drawing.",
+        "sourceNoteId": "1722795299552",
+        "imageUrl": "assets/nederlanki/note-1722795299552.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795299552.mp3",
+        "meaning": "(writing and drawing materials) sheet of paper"
+      },
+      {
+        "sentence": "Ze las een interessant artikel in het nieuwste blad.",
+        "translation": "She read an interesting article in the latest magazine.",
+        "sourceNoteId": "1722795299583",
+        "imageUrl": "assets/nederlanki/note-1722795299583.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795299583.mp3",
+        "meaning": "a magazine"
+      },
+      {
+        "sentence": "De ober draagt een blad vol met lege glazen naar de bar.",
+        "translation": "The waiter carries a tray full of empty glasses to the bar.",
+        "sourceNoteId": "1722795299608",
+        "imageUrl": "assets/nederlanki/note-1722795299608.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795299608.mp3",
+        "meaning": "a flat object to carry glasses or cups on, tray"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795299535",
+      "1722795299552",
+      "1722795299583",
+      "1722795299608"
+    ],
+    "additionalMeanings": [
+      "(descriptive botany) flat, green part of plants that grows on a branch",
+      "(writing and drawing materials) sheet of paper",
+      "a magazine",
+      "a flat object to carry glasses or cups on, tray"
+    ]
+  },
+  {
+    "id": "dutchpod-tree-palmboom-975626",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Trees",
+    "objective": "Recognize and use a Dutch term related to trees.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "palmboom",
+    "answer": "palm tree",
+    "options": [
+      "palmboom",
+      "acacia",
+      "cactus",
+      "baobab"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘palmboom’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘palm tree’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_tree.pdf, page 3; original example written for this app.",
+    "sourceTerm": "palmboom",
+    "sourceLocations": [
+      "Dutch_tree.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.palmboom",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-tree-boomstam-3cc3ac",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Trees",
+    "objective": "Recognize and use a Dutch term related to trees.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "boomstam",
+    "answer": "tree trunk",
+    "options": [
+      "boomstam",
+      "acacia",
+      "cactus",
+      "baobab"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘boomstam’.",
+    "exampleTranslation": "Today I practise the word ‘tree trunk’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_tree.pdf, page 5; original example written for this app.",
+    "sourceTerm": "boomstam",
+    "sourceLocations": [
+      "Dutch_tree.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.boomstam",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-tree-populier-4c1b45",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Trees",
+    "objective": "Recognize and use a Dutch term related to trees.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "populier",
+    "answer": "poplar",
+    "options": [
+      "populier",
+      "acacia",
+      "cactus",
+      "baobab"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘populier’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘poplar’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_tree.pdf, page 5; original example written for this app.",
+    "sourceTerm": "populier",
+    "sourceLocations": [
+      "Dutch_tree.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.populier",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-tree-twijg-a5c3f8",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Trees",
+    "objective": "Recognize and use a Dutch term related to trees.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "twijg",
+    "answer": "twig",
+    "options": [
+      "twijg",
+      "acacia",
+      "cactus",
+      "baobab"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘twijg’.",
+    "exampleTranslation": "Today I practise the word ‘twig’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_tree.pdf, page 5; original example written for this app.",
+    "sourceTerm": "twijg",
+    "sourceLocations": [
+      "Dutch_tree.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.twijg",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-tree-treurwilg-3a031f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Trees",
+    "objective": "Recognize and use a Dutch term related to trees.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "treurwilg",
+    "answer": "weeping willow",
+    "options": [
+      "treurwilg",
+      "acacia",
+      "cactus",
+      "baobab"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘treurwilg’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘weeping willow’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_tree.pdf, page 5; original example written for this app.",
+    "sourceTerm": "treurwilg",
+    "sourceLocations": [
+      "Dutch_tree.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.treurwilg",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

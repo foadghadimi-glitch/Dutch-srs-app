@@ -1,0 +1,1453 @@
+[
+  {
+    "id": "dutchpod-earth-vliegveld-aa064e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Earth and geography",
+    "objective": "Recognize and use a Dutch term related to earth and geography.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "vliegveld",
+    "answer": "airport",
+    "options": [
+      "vliegveld",
+      "ravijn",
+      "baai",
+      "grot"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘vliegveld’.",
+    "exampleTranslation": "Today I practise the word ‘airport’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_earth.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "vliegveld",
+    "sourceLocations": [
+      "Dutch_earth.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.vliegveld",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795243982.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795243982.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Het vliegveld is druk met reizigers die vertrekken naar verschillende bestemmingen over de hele wereld.",
+        "translation": "The airport is busy with travelers departing to various destinations around the world.",
+        "sourceNoteId": "1722795243982",
+        "meaning": "(aviation) a site where airplanes can land and take off",
+        "imageUrl": "assets/nederlanki/note-1722795243982.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795243982.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795243982"
+    ],
+    "additionalMeanings": [
+      "(aviation) a site where airplanes can land and take off"
+    ]
+  },
+  {
+    "id": "dutchpod-earth-ravijn-b7fd53",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Earth and geography",
+    "objective": "Recognize and use a Dutch term related to earth and geography.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "ravijn",
+    "answer": "canyon",
+    "options": [
+      "ravijn",
+      "vliegveld",
+      "baai",
+      "grot"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘ravijn’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘canyon’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_earth.pdf, page 1; original example written for this app.",
+    "sourceTerm": "ravijn",
+    "sourceLocations": [
+      "Dutch_earth.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.ravijn",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-earth-baai-7a679d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Earth and geography",
+    "objective": "Recognize and use a Dutch term related to earth and geography.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "baai",
+    "answer": "bay",
+    "options": [
+      "baai",
+      "vliegveld",
+      "ravijn",
+      "grot"
+    ],
+    "exampleSentence": "De docent legt het woord ‘baai’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘bay’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_earth.pdf, page 1; original example written for this app.",
+    "sourceTerm": "baai",
+    "sourceLocations": [
+      "Dutch_earth.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.baai",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-earth-grot-0d9e7b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Earth and geography",
+    "objective": "Recognize and use a Dutch term related to earth and geography.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "grot",
+    "answer": "cave",
+    "options": [
+      "grot",
+      "vliegveld",
+      "ravijn",
+      "baai"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘grot’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘cave’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_earth.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "grot",
+    "sourceLocations": [
+      "Dutch_earth.pdf, page 1",
+      "Dutch_forest.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.grot",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795347757.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795347757.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Tijdens de wandeling ontdekten ze een verborgen grot achter de waterval.",
+        "translation": "During the hike, they discovered a hidden cave behind the waterfall.",
+        "sourceNoteId": "1722795347757",
+        "meaning": "an underground cavity",
+        "imageUrl": "assets/nederlanki/note-1722795347757.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795347757.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795347757"
+    ],
+    "additionalMeanings": [
+      "an underground cavity"
+    ]
+  },
+  {
+    "id": "dutchpod-earth-strand-d6ed2f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Earth and geography",
+    "objective": "Recognize and use a Dutch term related to earth and geography.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "strand",
+    "answer": "beach",
+    "options": [
+      "strand",
+      "vliegveld",
+      "ravijn",
+      "baai"
+    ],
+    "exampleSentence": "Kun je het woord ‘strand’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘beach’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_earth.pdf, page 1; original example written for this app.",
+    "sourceTerm": "strand",
+    "sourceLocations": [
+      "Dutch_earth.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.strand",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-earth-kei-e4d71a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Earth and geography",
+    "objective": "Recognize and use a Dutch term related to earth and geography.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "kei",
+    "answer": "boulder",
+    "options": [
+      "kei",
+      "vliegveld",
+      "ravijn",
+      "baai"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘kei’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘boulder’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_earth.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kei",
+    "sourceLocations": [
+      "Dutch_earth.pdf, page 1",
+      "Dutch_subdivision.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kei",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-earth-klif-236e11",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Earth and geography",
+    "objective": "Recognize and use a Dutch term related to earth and geography.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "klif",
+    "answer": "cliff",
+    "options": [
+      "klif",
+      "vliegveld",
+      "ravijn",
+      "baai"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘klif’.",
+    "exampleTranslation": "Today I practise the word ‘cliff’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_earth.pdf, page 1; original example written for this app.",
+    "sourceTerm": "klif",
+    "sourceLocations": [
+      "Dutch_earth.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.klif",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-earth-brug-71d396",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Earth and geography",
+    "objective": "Recognize and use a Dutch term related to earth and geography.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "brug",
+    "answer": "bridge",
+    "options": [
+      "brug",
+      "vliegveld",
+      "ravijn",
+      "baai"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘brug’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘bridge’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_earth.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "brug",
+    "sourceLocations": [
+      "Dutch_earth.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.brug",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795314828.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795314828.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De nieuwe brug over de rivier heeft het verkeer enorm verbeterd.",
+        "translation": "The new bridge over the river has greatly improved traffic.",
+        "sourceNoteId": "1722795314828",
+        "meaning": "(architecture), (traffic), (water management) artificial route over a depth",
+        "imageUrl": "assets/nederlanki/note-1722795314828.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795314828.mp3"
+      },
+      {
+        "sentence": "De tandarts stelde voor om een brug te plaatsen om de ontbrekende tanden te vervangen.",
+        "translation": "The dentist suggested placing a bridge to replace the missing teeth.",
+        "sourceNoteId": "1722795314856",
+        "imageUrl": "assets/nederlanki/note-1722795314856.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795314856.mp3",
+        "meaning": "(dentistry) element to replace one or more real teeth, usually in the form of multiple crowns"
+      },
+      {
+        "sentence": "In de scheikunde wordt een brug vaak gebruikt om de interactie tussen moleculen te bestuderen.",
+        "translation": "In chemistry, a bridge is often used to study the interaction between molecules.",
+        "sourceNoteId": "1722795314879",
+        "imageUrl": "assets/nederlanki/note-1722795314879.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795314879.mp3",
+        "meaning": "(chemistry) a connection between two molecules"
+      },
+      {
+        "sentence": "Tijdens de turnwedstrijd gebruikte de atleet de brug om indruk te maken op de jury.",
+        "translation": "During the gymnastics competition, the athlete used the apparatus to impress the judges.",
+        "sourceNoteId": "1722795314906",
+        "imageUrl": "assets/nederlanki/note-1722795314906.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795314906.mp3",
+        "meaning": "(sport) a gymnastics apparatus"
+      },
+      {
+        "sentence": "De monteur gebruikte de brug om de auto omhoog te tillen en de onderkant te inspecteren.",
+        "translation": "The mechanic used the lift to raise the car and inspect the underside.",
+        "sourceNoteId": "1722795314927",
+        "imageUrl": "assets/nederlanki/note-1722795314927.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795314927.mp3",
+        "meaning": "(technology) a tool in the garage used to lift a car"
+      },
+      {
+        "sentence": "De kapitein stond op de brug en gaf bevelen voor de koers van het schip.",
+        "translation": "The captain stood on the bridge and gave orders for the ship's course.",
+        "sourceNoteId": "1722795314957",
+        "imageUrl": "assets/nederlanki/note-1722795314957.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795314957.mp3",
+        "meaning": "(nautical) the place on a ship from which it is navigated"
+      },
+      {
+        "sentence": "De horlogemaker verving de brug om ervoor te zorgen dat de draaiende onderdelen soepel blijven bewegen.",
+        "translation": "The watchmaker replaced the bridge to ensure that the rotating parts continue to move smoothly.",
+        "sourceNoteId": "1722795314977",
+        "imageUrl": "assets/nederlanki/note-1722795314977.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795314977.mp3",
+        "meaning": "(technology) each of the support plates, located on one of the flat sides of a watch, for the rotating parts"
+      },
+      {
+        "sentence": "De technicus plaatste een brug over de defecte bedrading om de stroom opnieuw door het circuit te leiden.",
+        "translation": "The technician placed a bridge over the faulty wiring to redirect the current through the circuit.",
+        "sourceNoteId": "1722795315008",
+        "imageUrl": "assets/nederlanki/note-1722795315008.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795315008.mp3",
+        "meaning": "(physics) electrical connection placed over printed wiring"
+      },
+      {
+        "sentence": "De netwerkbeheerder configureerde de brug om de twee segmenten van het netwerk met elkaar te verbinden.",
+        "translation": "The network administrator configured the bridge to connect the two segments of the network with each other.",
+        "sourceNoteId": "1722795315029",
+        "imageUrl": "assets/nederlanki/note-1722795315029.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795315029.mp3",
+        "meaning": "(computing) connection possibility between similar networks"
+      },
+      {
+        "sentence": "De nieuwe brug over de rivier heeft de reistijd met tien minuten verkort.",
+        "translation": "The new bridge over the river has shortened the travel time by ten minutes.",
+        "sourceNoteId": "1722795315058",
+        "imageUrl": "assets/nederlanki/note-1722795315058.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795315058.mp3",
+        "meaning": "a structure that carries a road over water, a valley, or another road"
+      },
+      {
+        "sentence": "Het is belangrijk dat de brug van je bril goed past om comfort te garanderen.",
+        "translation": "It is important that the bridge of your glasses fits well to ensure comfort.",
+        "sourceNoteId": "1722795315077",
+        "imageUrl": "assets/nederlanki/note-1722795315077.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795315077.mp3",
+        "meaning": "bridge (optics) the central part of a pair of glasses"
+      },
+      {
+        "sentence": "De nieuwe brug tussen de twee steden heeft het reizen veel sneller en efficiënter gemaakt.",
+        "translation": "The new air bridge between the two cities has made travel much faster and more efficient.",
+        "sourceNoteId": "1722795315108",
+        "imageUrl": "assets/nederlanki/note-1722795315108.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795315108.mp3",
+        "meaning": "connection between two points with the help of airplanes"
+      },
+      {
+        "sentence": "De oude brug over de rivier is een populaire plek voor toeristen.",
+        "translation": "The old bridge over the river is a popular spot for tourists.",
+        "sourceNoteId": "1722795315128",
+        "imageUrl": "assets/nederlanki/note-1722795315128.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795315128.mp3",
+        "meaning": "A structure that connects two points over a physical obstacle such as water or a road"
+      },
+      {
+        "sentence": "De vioolmaker verving de oude brug van de viool om de klank te verbeteren.",
+        "translation": "The luthier replaced the old bridge of the violin to improve the sound.",
+        "sourceNoteId": "1722795315159",
+        "imageUrl": "assets/nederlanki/note-1722795315159.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795315159.mp3",
+        "meaning": "(music) (string instrument) a component at the top of the fingerboard, where the strings run from the fingerboard to the tuning pegs or tuning mechanisms, with the aim of maintaining the distances between the strings, and the distance between the fingerboard and strings"
+      },
+      {
+        "sentence": "De brug van de gitaar speelt een cruciale rol bij het overbrengen van de trillingen van de snaren naar de klankkast.",
+        "translation": "The bridge of the guitar plays a crucial role in transmitting the vibrations of the strings to the soundboard.",
+        "sourceNoteId": "1722795315177",
+        "imageUrl": "assets/nederlanki/note-1722795315177.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795315177.mp3",
+        "meaning": "(music) (guitar) attachment of the strings to the soundboard"
+      },
+      {
+        "sentence": "Bij het stemmen van de viool wordt de brug zorgvuldig geplaatst om een optimale klank te garanderen.",
+        "translation": "When tuning the violin, the bridge is carefully positioned to ensure optimal sound.",
+        "sourceNoteId": "1722795315207",
+        "imageUrl": "assets/nederlanki/note-1722795315207.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795315207.mp3",
+        "meaning": "(music) (violin) bridge, a part that connects the strings to the soundboard. This loan translation from English is confusing because this term is traditionally used in Dutch for a part at the far end of the fingerboard."
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795314828",
+      "1722795314856",
+      "1722795314879",
+      "1722795314906",
+      "1722795314927",
+      "1722795314957",
+      "1722795314977",
+      "1722795315008",
+      "1722795315029",
+      "1722795315058",
+      "1722795315077",
+      "1722795315108",
+      "1722795315128",
+      "1722795315159",
+      "1722795315177",
+      "1722795315207"
+    ],
+    "additionalMeanings": [
+      "(architecture), (traffic), (water management) artificial route over a depth",
+      "(dentistry) element to replace one or more real teeth, usually in the form of multiple crowns",
+      "(chemistry) a connection between two molecules",
+      "(sport) a gymnastics apparatus",
+      "(technology) a tool in the garage used to lift a car",
+      "(nautical) the place on a ship from which it is navigated",
+      "(technology) each of the support plates, located on one of the flat sides of a watch, for the rotating parts",
+      "(physics) electrical connection placed over printed wiring",
+      "(computing) connection possibility between similar networks",
+      "a structure that carries a road over water, a valley, or another road",
+      "bridge (optics) the central part of a pair of glasses",
+      "connection between two points with the help of airplanes",
+      "A structure that connects two points over a physical obstacle such as water or a road",
+      "(music) (string instrument) a component at the top of the fingerboard, where the strings run from the fingerboard to the tuning pegs or tuning mechanisms, with the aim of maintaining the distances between the strings, and the distance between the fingerboard and strings",
+      "(music) (guitar) attachment of the strings to the soundboard",
+      "(music) (violin) bridge, a part that connects the strings to the soundboard. This loan translation from English is confusing because this term is traditionally used in Dutch for a part at the far end of the fingerboard."
+    ]
+  },
+  {
+    "id": "dutchpod-earth-platteland-c16cb4",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Earth and geography",
+    "objective": "Recognize and use a Dutch term related to earth and geography.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "platteland",
+    "answer": "countryside",
+    "options": [
+      "platteland",
+      "vliegveld",
+      "ravijn",
+      "baai"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘platteland’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘countryside’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_earth.pdf, page 1; original example written for this app.",
+    "sourceTerm": "platteland",
+    "sourceLocations": [
+      "Dutch_earth.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.platteland",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-earth-cruiseschip-bf3413",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Earth and geography",
+    "objective": "Recognize and use a Dutch term related to earth and geography.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "cruiseschip",
+    "answer": "cruise ship",
+    "options": [
+      "cruiseschip",
+      "vliegveld",
+      "ravijn",
+      "baai"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘cruiseschip’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘cruise ship’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_earth.pdf, page 3; original example written for this app.",
+    "sourceTerm": "cruiseschip",
+    "sourceLocations": [
+      "Dutch_earth.pdf, page 3",
+      "Dutch_ocean.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.cruiseschip",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-earth-snelweg-3a067e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Earth and geography",
+    "objective": "Recognize and use a Dutch term related to earth and geography.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "snelweg",
+    "answer": "freeway",
+    "options": [
+      "snelweg",
+      "vliegveld",
+      "ravijn",
+      "baai"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘snelweg’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘freeway’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_earth.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "snelweg",
+    "sourceLocations": [
+      "Dutch_earth.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.snelweg",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795211556.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795211556.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Tijdens de spitsuren kan het ontzettend druk zijn op de snelweg.",
+        "translation": "During rush hours, it can be incredibly busy on the highway.",
+        "sourceNoteId": "1722795211556",
+        "meaning": "a large, wide road specially designed for motor vehicles",
+        "imageUrl": "assets/nederlanki/note-1722795211556.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795211556.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795211556"
+    ],
+    "additionalMeanings": [
+      "a large, wide road specially designed for motor vehicles"
+    ]
+  },
+  {
+    "id": "dutchpod-earth-delta-736fca",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Earth and geography",
+    "objective": "Recognize and use a Dutch term related to earth and geography.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "delta",
+    "answer": "delta",
+    "options": [
+      "delta",
+      "vliegveld",
+      "ravijn",
+      "baai"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘delta’.",
+    "exampleTranslation": "Today I practise the word ‘delta’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_earth.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "delta",
+    "sourceLocations": [
+      "Dutch_earth.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.delta",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795302903.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795302903.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "In de wiskunde wordt de delta vaak gebruikt om verandering aan te duiden.",
+        "translation": "In mathematics, the delta is often used to indicate change.",
+        "sourceNoteId": "1722795302903",
+        "meaning": "(linguistics) fourth letter of the Greek alphabet and mathematical operator",
+        "imageUrl": "assets/nederlanki/note-1722795302903.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795302903.mp3"
+      },
+      {
+        "sentence": "De Nijl vormt een bekend delta in Egypte, waar de rivier zich splitst en een vruchtbaar gebied creëert.",
+        "translation": "The Nile forms a well-known delta in Egypt, where the river splits and creates a fertile area.",
+        "sourceNoteId": "1722795302934",
+        "imageUrl": "assets/nederlanki/note-1722795302934.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795302934.mp3",
+        "meaning": "(geology) triangular-shaped estuarine area of rivers"
+      },
+      {
+        "sentence": "Bij het spellen van mijn naam gebruik ik 'delta' voor de letter D.",
+        "translation": "When spelling my name, I use 'delta' for the letter D.",
+        "sourceNoteId": "1722795302951",
+        "imageUrl": "assets/nederlanki/note-1722795302951.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795302951.mp3",
+        "meaning": "(phonetic alphabet) code word of the ITU/NATO phonetic alphabet for the letter d"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795302903",
+      "1722795302934",
+      "1722795302951"
+    ],
+    "additionalMeanings": [
+      "(linguistics) fourth letter of the Greek alphabet and mathematical operator",
+      "(geology) triangular-shaped estuarine area of rivers",
+      "(phonetic alphabet) code word of the ITU/NATO phonetic alphabet for the letter d"
+    ]
+  },
+  {
+    "id": "dutchpod-earth-woestijn-ec5110",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Earth and geography",
+    "objective": "Recognize and use a Dutch term related to earth and geography.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "woestijn",
+    "answer": "desert",
+    "options": [
+      "woestijn",
+      "vliegveld",
+      "ravijn",
+      "baai"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘woestijn’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘desert’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_earth.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "woestijn",
+    "sourceLocations": [
+      "Dutch_earth.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.woestijn",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795355751.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795355751.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Tijdens onze reis door Afrika bezochten we de Sahara, de grootste woestijn ter wereld.",
+        "translation": "During our trip through Africa, we visited the Sahara, the largest desert in the world.",
+        "sourceNoteId": "1722795355751",
+        "meaning": "large arid plain, with little precipitation (relative to the prevailing temperature there) and little vegetation",
+        "imageUrl": "assets/nederlanki/note-1722795355751.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795355751.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795355751"
+    ],
+    "additionalMeanings": [
+      "large arid plain, with little precipitation (relative to the prevailing temperature there) and little vegetation"
+    ]
+  },
+  {
+    "id": "dutchpod-earth-grasland-b380a8",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Earth and geography",
+    "objective": "Recognize and use a Dutch term related to earth and geography.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "grasland",
+    "answer": "grassland",
+    "options": [
+      "grasland",
+      "vliegveld",
+      "ravijn",
+      "baai"
+    ],
+    "exampleSentence": "Kun je het woord ‘grasland’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘grassland’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_earth.pdf, page 3; original example written for this app.",
+    "sourceTerm": "grasland",
+    "sourceLocations": [
+      "Dutch_earth.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.grasland",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-earth-dinosaurusbotten-aca38b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Earth and geography",
+    "objective": "Recognize and use a Dutch term related to earth and geography.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "dinosaurusbotten",
+    "answer": "dinosaur bones",
+    "options": [
+      "dinosaurusbotten",
+      "vliegveld",
+      "ravijn",
+      "baai"
+    ],
+    "exampleSentence": "De docent legt het woord ‘dinosaurusbotten’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘dinosaur bones’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_earth.pdf, page 3; original example written for this app.",
+    "sourceTerm": "dinosaurusbotten",
+    "sourceLocations": [
+      "Dutch_earth.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.dinosaurusbotten",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-earth-haven-b4ee29",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Earth and geography",
+    "objective": "Recognize and use a Dutch term related to earth and geography.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "haven",
+    "answer": "harbor",
+    "options": [
+      "haven",
+      "vliegveld",
+      "ravijn",
+      "baai"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘haven’.",
+    "exampleTranslation": "Today I practise the word ‘harbor’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_earth.pdf, page 3; original example written for this app.",
+    "sourceTerm": "haven",
+    "sourceLocations": [
+      "Dutch_earth.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.haven",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-earth-woud-c6fb1f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Earth and geography",
+    "objective": "Recognize and use a Dutch term related to earth and geography.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "woud",
+    "answer": "forest",
+    "options": [
+      "woud",
+      "vliegveld",
+      "ravijn",
+      "baai"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘woud’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘forest’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_earth.pdf, page 3; original example written for this app.",
+    "sourceTerm": "woud",
+    "sourceLocations": [
+      "Dutch_earth.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.woud",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-earth-heuvel-6db1b2",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Earth and geography",
+    "objective": "Recognize and use a Dutch term related to earth and geography.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "heuvel",
+    "answer": "hill",
+    "options": [
+      "heuvel",
+      "vliegveld",
+      "ravijn",
+      "baai"
+    ],
+    "exampleSentence": "Kun je het woord ‘heuvel’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘hill’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_earth.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "heuvel",
+    "sourceLocations": [
+      "Dutch_earth.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.heuvel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795211604.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795211604.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De kinderen renden vrolijk de heuvel op tijdens hun vakantie op de boerderij.",
+        "translation": "The children ran happily up the hill during their vacation on the farm.",
+        "sourceNoteId": "1722795211604",
+        "meaning": "elevation in the landscape that is lower than a mountain",
+        "imageUrl": "assets/nederlanki/note-1722795211604.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795211604.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795211604"
+    ],
+    "additionalMeanings": [
+      "elevation in the landscape that is lower than a mountain"
+    ]
+  },
+  {
+    "id": "dutchpod-earth-industriegebied-f70c9e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Earth and geography",
+    "objective": "Recognize and use a Dutch term related to earth and geography.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "industriegebied",
+    "answer": "industrial zone",
+    "options": [
+      "industriegebied",
+      "vliegveld",
+      "ravijn",
+      "baai"
+    ],
+    "exampleSentence": "De docent legt het woord ‘industriegebied’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘industrial zone’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_earth.pdf, page 5; original example written for this app.",
+    "sourceTerm": "industriegebied",
+    "sourceLocations": [
+      "Dutch_earth.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.industriegebied",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-earth-berg-79e9f2",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Earth and geography",
+    "objective": "Recognize and use a Dutch term related to earth and geography.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "berg",
+    "answer": "mountain",
+    "options": [
+      "berg",
+      "vliegveld",
+      "ravijn",
+      "baai"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘berg’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘mountain’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_earth.pdf, page 5; original example written for this app.",
+    "sourceTerm": "berg",
+    "sourceLocations": [
+      "Dutch_earth.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.berg",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-earth-knooppunt-768d40",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Earth and geography",
+    "objective": "Recognize and use a Dutch term related to earth and geography.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "knooppunt",
+    "answer": "interchange",
+    "options": [
+      "knooppunt",
+      "vliegveld",
+      "ravijn",
+      "baai"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘knooppunt’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘interchange’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_earth.pdf, page 5; original example written for this app.",
+    "sourceTerm": "knooppunt",
+    "sourceLocations": [
+      "Dutch_earth.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.knooppunt",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-earth-oase-0b4664",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Earth and geography",
+    "objective": "Recognize and use a Dutch term related to earth and geography.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "oase",
+    "answer": "oasis",
+    "options": [
+      "oase",
+      "vliegveld",
+      "ravijn",
+      "baai"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘oase’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘oasis’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_earth.pdf, page 5; original example written for this app.",
+    "sourceTerm": "oase",
+    "sourceLocations": [
+      "Dutch_earth.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.oase",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-earth-eiland-4e3b0f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Earth and geography",
+    "objective": "Recognize and use a Dutch term related to earth and geography.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "eiland",
+    "answer": "island",
+    "options": [
+      "eiland",
+      "vliegveld",
+      "ravijn",
+      "baai"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘eiland’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘island’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_earth.pdf, page 5; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "eiland",
+    "sourceLocations": [
+      "Dutch_earth.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.eiland",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795240082.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795240082.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Het eiland was een paradijs met witte zandstranden en helderblauw water.",
+        "translation": "The island was a paradise with white sandy beaches and crystal clear water.",
+        "sourceNoteId": "1722795240082",
+        "meaning": "(geography) a piece of land that is surrounded by water",
+        "imageUrl": "assets/nederlanki/note-1722795240082.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795240082.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795240082"
+    ],
+    "additionalMeanings": [
+      "(geography) a piece of land that is surrounded by water"
+    ]
+  },
+  {
+    "id": "dutchpod-earth-meer-f735a9",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Earth and geography",
+    "objective": "Recognize and use a Dutch term related to earth and geography.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "meer",
+    "answer": "lake",
+    "options": [
+      "meer",
+      "vliegveld",
+      "ravijn",
+      "baai"
+    ],
+    "exampleSentence": "De docent legt het woord ‘meer’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘lake’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_earth.pdf, page 5; original example written for this app.",
+    "sourceTerm": "meer",
+    "sourceLocations": [
+      "Dutch_earth.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.meer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-earth-piek-4ed221",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Earth and geography",
+    "objective": "Recognize and use a Dutch term related to earth and geography.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "piek",
+    "answer": "peak",
+    "options": [
+      "piek",
+      "vliegveld",
+      "ravijn",
+      "baai"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘piek’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘peak’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_earth.pdf, page 5; original example written for this app.",
+    "sourceTerm": "piek",
+    "sourceLocations": [
+      "Dutch_earth.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.piek",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-earth-moeras-68175f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Earth and geography",
+    "objective": "Recognize and use a Dutch term related to earth and geography.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "moeras",
+    "answer": "marsh",
+    "options": [
+      "moeras",
+      "vliegveld",
+      "ravijn",
+      "baai"
+    ],
+    "exampleSentence": "Kun je het woord ‘moeras’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘marsh’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_earth.pdf, page 5; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "moeras",
+    "sourceLocations": [
+      "Dutch_earth.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.moeras",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795254505.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795254505.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Het moeras was zo gevaarlijk dat de onderzoekers speciale laarzen moesten dragen om hun weg te vinden.",
+        "translation": "The swamp was so dangerous that the researchers had to wear special boots to find their way.",
+        "sourceNoteId": "1722795254505",
+        "meaning": "a swampy area where one can easily sink (geology)",
+        "imageUrl": "assets/nederlanki/note-1722795254505.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795254505.mp3"
+      },
+      {
+        "sentence": "Hij vond zichzelf in een moeras van bureaucratie, zonder enig idee hoe eruit te komen.",
+        "translation": "He found himself in a quagmire of bureaucracy, with no idea how to get out.",
+        "sourceNoteId": "1722795254532",
+        "imageUrl": "assets/nederlanki/note-1722795254532.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795254532.mp3",
+        "meaning": "A difficult and/or completely unmanageable situation from which one usually cannot extricate themselves well (figuratively speaking)."
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795254505",
+      "1722795254532"
+    ],
+    "additionalMeanings": [
+      "a swampy area where one can easily sink (geology)",
+      "A difficult and/or completely unmanageable situation from which one usually cannot extricate themselves well (figuratively speaking)."
+    ]
+  },
+  {
+    "id": "dutchpod-earth-vlakte-bcfcc9",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Earth and geography",
+    "objective": "Recognize and use a Dutch term related to earth and geography.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "vlakte",
+    "answer": "plain",
+    "options": [
+      "vlakte",
+      "vliegveld",
+      "ravijn",
+      "baai"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘vlakte’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘plain’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_earth.pdf, page 5; original example written for this app.",
+    "sourceTerm": "vlakte",
+    "sourceLocations": [
+      "Dutch_earth.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.vlakte",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-earth-plateau-b6b5c0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Earth and geography",
+    "objective": "Recognize and use a Dutch term related to earth and geography.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "plateau",
+    "answer": "plateau",
+    "options": [
+      "plateau",
+      "vliegveld",
+      "ravijn",
+      "baai"
+    ],
+    "exampleSentence": "De docent legt het woord ‘plateau’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘plateau’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_earth.pdf, page 7; original example written for this app.",
+    "sourceTerm": "plateau",
+    "sourceLocations": [
+      "Dutch_earth.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.plateau",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-earth-vallei-010a3c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Earth and geography",
+    "objective": "Recognize and use a Dutch term related to earth and geography.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "vallei",
+    "answer": "valley",
+    "options": [
+      "vallei",
+      "vliegveld",
+      "ravijn",
+      "baai"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘vallei’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘valley’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_earth.pdf, page 7; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "vallei",
+    "sourceLocations": [
+      "Dutch_earth.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.vallei",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795297430.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795297430.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De vallei was gevuld met kleurrijke bloemen en helder stromende beekjes.",
+        "translation": "The valley was filled with colorful flowers and clear running streams.",
+        "sourceNoteId": "1722795297430",
+        "meaning": "a low area between mountains",
+        "imageUrl": "assets/nederlanki/note-1722795297430.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795297430.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795297430"
+    ],
+    "additionalMeanings": [
+      "a low area between mountains"
+    ]
+  },
+  {
+    "id": "dutchpod-earth-regenwoud-e070bb",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Earth and geography",
+    "objective": "Recognize and use a Dutch term related to earth and geography.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "regenwoud",
+    "answer": "rainforest",
+    "options": [
+      "regenwoud",
+      "vliegveld",
+      "ravijn",
+      "baai"
+    ],
+    "exampleSentence": "Kun je het woord ‘regenwoud’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘rainforest’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_earth.pdf, page 7; original example written for this app.",
+    "sourceTerm": "regenwoud",
+    "sourceLocations": [
+      "Dutch_earth.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.regenwoud",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-earth-waterval-a760a2",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Earth and geography",
+    "objective": "Recognize and use a Dutch term related to earth and geography.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "waterval",
+    "answer": "waterfall",
+    "options": [
+      "waterval",
+      "vliegveld",
+      "ravijn",
+      "baai"
+    ],
+    "exampleSentence": "De docent legt het woord ‘waterval’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘waterfall’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_earth.pdf, page 7; original example written for this app.",
+    "sourceTerm": "waterval",
+    "sourceLocations": [
+      "Dutch_earth.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.waterval",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-earth-tolpoort-34570c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Earth and geography",
+    "objective": "Recognize and use a Dutch term related to earth and geography.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "tolpoort",
+    "answer": "tollgate",
+    "options": [
+      "tolpoort",
+      "vliegveld",
+      "ravijn",
+      "baai"
+    ],
+    "exampleSentence": "De docent legt het woord ‘tolpoort’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘tollgate’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_earth.pdf, page 7; original example written for this app.",
+    "sourceTerm": "tolpoort",
+    "sourceLocations": [
+      "Dutch_earth.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.tolpoort",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

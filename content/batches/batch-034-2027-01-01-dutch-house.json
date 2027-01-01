@@ -1,0 +1,887 @@
+[
+  {
+    "id": "dutchpod-house-achtertuin-23c176",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "House",
+    "objective": "Recognize and use a Dutch term related to house.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "achtertuin",
+    "answer": "backyard",
+    "options": [
+      "achtertuin",
+      "eetkamer",
+      "badkamer",
+      "deur"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘achtertuin’.",
+    "exampleTranslation": "Today I practise the word ‘backyard’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_house.pdf, page 1; original example written for this app.",
+    "sourceTerm": "achtertuin",
+    "sourceLocations": [
+      "Dutch_house.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.achtertuin",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-house-eetkamer-e7bde9",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "House",
+    "objective": "Recognize and use a Dutch term related to house.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "eetkamer",
+    "answer": "dining room",
+    "options": [
+      "eetkamer",
+      "achtertuin",
+      "badkamer",
+      "deur"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘eetkamer’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘dining room’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_house.pdf, page 1; original example written for this app.",
+    "sourceTerm": "eetkamer",
+    "sourceLocations": [
+      "Dutch_house.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.eetkamer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-house-badkamer-381a96",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "House",
+    "objective": "Recognize and use a Dutch term related to house.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "badkamer",
+    "answer": "bathroom",
+    "options": [
+      "badkamer",
+      "achtertuin",
+      "eetkamer",
+      "deur"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘badkamer’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘bathroom’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_house.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "badkamer",
+    "sourceLocations": [
+      "Dutch_house.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.badkamer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795337552.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795337552.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Na een lange dag werken, kijkt Lisa altijd uit naar een ontspannend bad in haar ruime badkamer.",
+        "translation": "After a long day of work, Lisa always looks forward to a relaxing bath in her spacious bathroom.",
+        "sourceNoteId": "1722795337552",
+        "meaning": "(sanitary), (room) a room where one can wash and take care of oneself",
+        "imageUrl": "assets/nederlanki/note-1722795337552.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795337552.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795337552"
+    ],
+    "additionalMeanings": [
+      "(sanitary), (room) a room where one can wash and take care of oneself"
+    ]
+  },
+  {
+    "id": "dutchpod-house-slaapkamer-fbd225",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "House",
+    "objective": "Recognize and use a Dutch term related to house.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "slaapkamer",
+    "answer": "bedroom",
+    "options": [
+      "slaapkamer",
+      "achtertuin",
+      "eetkamer",
+      "badkamer"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘slaapkamer’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘bedroom’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_house.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "slaapkamer",
+    "sourceLocations": [
+      "Dutch_house.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.slaapkamer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795320375.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795320375.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Na een lange dag kon Peter niet wachten om naar zijn slaapkamer te gaan en in zijn comfortabele bed te duiken.",
+        "translation": "After a long day, Peter couldn't wait to go to his bedroom and dive into his comfortable bed.",
+        "sourceNoteId": "1722795320375",
+        "meaning": "(architecture) a room that is used for sleeping",
+        "imageUrl": "assets/nederlanki/note-1722795320375.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795320375.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795320375"
+    ],
+    "additionalMeanings": [
+      "(architecture) a room that is used for sleeping"
+    ]
+  },
+  {
+    "id": "dutchpod-house-oprijlaan-669c6d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "House",
+    "objective": "Recognize and use a Dutch term related to house.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "oprijlaan",
+    "answer": "driveway",
+    "options": [
+      "oprijlaan",
+      "achtertuin",
+      "eetkamer",
+      "badkamer"
+    ],
+    "exampleSentence": "De docent legt het woord ‘oprijlaan’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘driveway’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_house.pdf, page 1; original example written for this app.",
+    "sourceTerm": "oprijlaan",
+    "sourceLocations": [
+      "Dutch_house.pdf, page 1",
+      "Dutch_subdivision.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.oprijlaan",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-house-struik-e736df",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "House",
+    "objective": "Recognize and use a Dutch term related to house.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "struik",
+    "answer": "bush",
+    "options": [
+      "struik",
+      "achtertuin",
+      "eetkamer",
+      "badkamer"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘struik’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘bush’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_house.pdf, page 1; original example written for this app.",
+    "sourceTerm": "struik",
+    "sourceLocations": [
+      "Dutch_house.pdf, page 1",
+      "Dutch_park.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.struik",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-house-leiding-dd6d80",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "House",
+    "objective": "Recognize and use a Dutch term related to house.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "leiding",
+    "answer": "duct",
+    "options": [
+      "leiding",
+      "achtertuin",
+      "eetkamer",
+      "badkamer"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘leiding’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘duct’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_house.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "leiding",
+    "sourceLocations": [
+      "Dutch_house.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.leiding",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795343401.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795343401.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De nieuwe directeur nam de leiding van het bedrijf tijdens een cruciale periode.",
+        "translation": "The new director took the leadership of the company during a crucial period.",
+        "sourceNoteId": "1722795343401",
+        "meaning": "determining what a group or organization should do",
+        "imageUrl": "assets/nederlanki/note-1722795343401.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795343401.mp3"
+      },
+      {
+        "sentence": "De nieuwe CEO heeft de leiding overgenomen en is van plan formidabele wijzigingen te implementeren.",
+        "translation": "The new CEO has taken over the leadership and plans to implement formidable changes.",
+        "sourceNoteId": "1722795343432",
+        "imageUrl": "assets/nederlanki/note-1722795343432.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795343432.mp3",
+        "meaning": "(business management) those who are in charge of management"
+      },
+      {
+        "sentence": "Tijdens de renovatie van het huis was het nodig om nieuwe leidingen te installeren voor het water en het gas.",
+        "translation": "During the renovation of the house, it was necessary to install new pipes for water and gas.",
+        "sourceNoteId": "1722795343451",
+        "imageUrl": "assets/nederlanki/note-1722795343451.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795343451.mp3",
+        "meaning": "a pipe, tube, or hose that conducts a fluid, gas, or power from one place to another"
+      },
+      {
+        "sentence": "Tijdens de renovatie van het huis werd nieuwe leiding aangelegd om de elektrische installatie te verbeteren.",
+        "translation": "During the renovation of the house, new wiring was installed to improve the electrical system.",
+        "sourceNoteId": "1722795343483",
+        "imageUrl": "assets/nederlanki/note-1722795343483.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795343483.mp3",
+        "meaning": "(electrical engineering) wire (usually made of copper) through which current can flow"
+      },
+      {
+        "sentence": "Na de eerste helft van de race nam de coureur de leiding.",
+        "translation": "After the first half of the race, the driver took the lead.",
+        "sourceNoteId": "1722795343502",
+        "imageUrl": "assets/nederlanki/note-1722795343502.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795343502.mp3",
+        "meaning": "a leading position in a race or competition"
+      },
+      {
+        "sentence": "De manager nam de leiding tijdens de crisis om alles in goede banen te leiden.",
+        "translation": "The manager took the lead during the crisis to steer everything in the right direction.",
+        "sourceNoteId": "1722795343535",
+        "imageUrl": "assets/nederlanki/note-1722795343535.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795343535.mp3",
+        "meaning": "the act of leading (see for example manual or guidance)"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795343401",
+      "1722795343432",
+      "1722795343451",
+      "1722795343483",
+      "1722795343502",
+      "1722795343535"
+    ],
+    "additionalMeanings": [
+      "determining what a group or organization should do",
+      "(business management) those who are in charge of management",
+      "a pipe, tube, or hose that conducts a fluid, gas, or power from one place to another",
+      "(electrical engineering) wire (usually made of copper) through which current can flow",
+      "a leading position in a race or competition",
+      "the act of leading (see for example manual or guidance)"
+    ]
+  },
+  {
+    "id": "dutchpod-house-schoorsteen-4595fb",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "House",
+    "objective": "Recognize and use a Dutch term related to house.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "schoorsteen",
+    "answer": "chimney",
+    "options": [
+      "schoorsteen",
+      "achtertuin",
+      "eetkamer",
+      "badkamer"
+    ],
+    "exampleSentence": "Kun je het woord ‘schoorsteen’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘chimney’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_house.pdf, page 1; original example written for this app.",
+    "sourceTerm": "schoorsteen",
+    "sourceLocations": [
+      "Dutch_house.pdf, page 1",
+      "Dutch_livingroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.schoorsteen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-house-voortuin-2bd46c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "House",
+    "objective": "Recognize and use a Dutch term related to house.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "voortuin",
+    "answer": "front yard",
+    "options": [
+      "voortuin",
+      "achtertuin",
+      "eetkamer",
+      "badkamer"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘voortuin’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘front yard’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_house.pdf, page 1; original example written for this app.",
+    "sourceTerm": "voortuin",
+    "sourceLocations": [
+      "Dutch_house.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.voortuin",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-house-garage-4c2f65",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "House",
+    "objective": "Recognize and use a Dutch term related to house.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "garage",
+    "answer": "garage",
+    "options": [
+      "garage",
+      "achtertuin",
+      "eetkamer",
+      "badkamer"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘garage’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘garage’ in my notebook.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_house.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "garage",
+    "sourceLocations": [
+      "Dutch_house.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.garage",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795298804.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795298804.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Ik parkeer mijn auto altijd in de garage om hem te beschermen tegen het weer.",
+        "translation": "I always park my car in the garage to protect it from the weather.",
+        "sourceNoteId": "1722795298804",
+        "meaning": "a covered space where cars can be parked",
+        "imageUrl": "assets/nederlanki/note-1722795298804.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795298804.mp3"
+      },
+      {
+        "sentence": "Mijn auto had problemen met de motor, dus bracht ik hem naar de garage voor een reparatie.",
+        "translation": "My car had engine problems, so I took it to the garage for a repair.",
+        "sourceNoteId": "1722795298831",
+        "imageUrl": "assets/nederlanki/note-1722795298831.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795298831.mp3",
+        "meaning": "a company that provides repair services for motor vehicles"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795298804",
+      "1722795298831"
+    ],
+    "additionalMeanings": [
+      "a covered space where cars can be parked",
+      "a company that provides repair services for motor vehicles"
+    ]
+  },
+  {
+    "id": "dutchpod-house-gang-6465ec",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "House",
+    "objective": "Recognize and use a Dutch term related to house.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "gang",
+    "answer": "hallway",
+    "options": [
+      "gang",
+      "achtertuin",
+      "eetkamer",
+      "badkamer"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘gang’.",
+    "exampleTranslation": "Today I practise the word ‘hallway’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_house.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "gang",
+    "sourceLocations": [
+      "Dutch_house.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.gang",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795272727.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795272727.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De gang in het oude kasteel was lang en donker, met slechts enkele fakkels aan de muur.",
+        "translation": "The hallway in the old castle was long and dark, with only a few torches on the wall.",
+        "sourceNoteId": "1722795272727",
+        "meaning": "(architecture) long, narrow passageway in a building or underground",
+        "imageUrl": "assets/nederlanki/note-1722795272727.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795272727.mp3"
+      },
+      {
+        "sentence": "De gang in het oor helpt bij het transporteren van geluid naar het binnenoor.",
+        "translation": "The channel in the ear helps to transport sound to the inner ear.",
+        "sourceNoteId": "1722795272759",
+        "imageUrl": "assets/nederlanki/note-1722795272759.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795272759.mp3",
+        "meaning": "(anatomy) a channel/tube in a body"
+      },
+      {
+        "sentence": "De eerste gang van het diner was een heerlijke soep.",
+        "translation": "The first course of the dinner was a delicious soup.",
+        "sourceNoteId": "1722795272782",
+        "imageUrl": "assets/nederlanki/note-1722795272782.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795272782.mp3",
+        "meaning": "(culinary) component of a meal"
+      },
+      {
+        "sentence": "De gang van het nieuwe project ging sneller dan verwacht.",
+        "translation": "The progress of the new project went faster than expected.",
+        "sourceNoteId": "1722795272810",
+        "imageUrl": "assets/nederlanki/note-1722795272810.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795272810.mp3",
+        "meaning": "movement, speed (also (figuratively))"
+      },
+      {
+        "sentence": "Tijdens de wedstrijd werd de elegante gang van het paard hoog gewaardeerd door de jury.",
+        "translation": "During the competition, the elegant gait of the horse was highly appreciated by the judges.",
+        "sourceNoteId": "1722795272827",
+        "imageUrl": "assets/nederlanki/note-1722795272827.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795272827.mp3",
+        "meaning": "(equestrianism) the manner of movement of horses"
+      },
+      {
+        "sentence": "De gang van het project verloopt soepel dankzij een goede planning.",
+        "translation": "The progress of the project is going smoothly thanks to good planning.",
+        "sourceNoteId": "1722795272859",
+        "imageUrl": "assets/nederlanki/note-1722795272859.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795272859.mp3",
+        "meaning": "the act of going/moving"
+      },
+      {
+        "sentence": "De kinderen liepen rustig door de gang op weg naar hun klaslokaal.",
+        "translation": "The children walked calmly through the hallway on their way to their classroom.",
+        "sourceNoteId": "1722795272884",
+        "imageUrl": "assets/nederlanki/note-1722795272884.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795272884.mp3",
+        "meaning": "path (taken)"
+      },
+      {
+        "sentence": "De politie was bezig met een operatie om een gevaarlijke gang in de stad op te rollen.",
+        "translation": "The police were conducting an operation to dismantle a dangerous gang in the city.",
+        "sourceNoteId": "1722795272909",
+        "imageUrl": "assets/nederlanki/note-1722795272909.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795272909.mp3",
+        "meaning": "Gang, originates from the English language."
+      },
+      {
+        "sentence": "De geoloog bestudeerde de gang in het gesteente om meer te weten te komen over de geschiedenis van de aardlaag.",
+        "translation": "The geologist studied the fissure filling in the rock to learn more about the history of the geological layer.",
+        "sourceNoteId": "1722795272929",
+        "imageUrl": "assets/nederlanki/note-1722795272929.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795272929.mp3",
+        "meaning": "A filling of a fissure in a rock (geology)"
+      },
+      {
+        "sentence": "De nieuwe gang van het tijdschrift bevat tal van interessante artikelen.",
+        "translation": "The new volume of the magazine contains many interesting articles.",
+        "sourceNoteId": "1722795272960",
+        "imageUrl": "assets/nederlanki/note-1722795272960.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795272960.mp3",
+        "meaning": "volume, year (in the context of an annual publication or series)"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795272727",
+      "1722795272759",
+      "1722795272782",
+      "1722795272810",
+      "1722795272827",
+      "1722795272859",
+      "1722795272884",
+      "1722795272909",
+      "1722795272929",
+      "1722795272960"
+    ],
+    "additionalMeanings": [
+      "(architecture) long, narrow passageway in a building or underground",
+      "(anatomy) a channel/tube in a body",
+      "(culinary) component of a meal",
+      "movement, speed (also (figuratively))",
+      "(equestrianism) the manner of movement of horses",
+      "the act of going/moving",
+      "path (taken)",
+      "Gang, originates from the English language.",
+      "A filling of a fissure in a rock (geology)",
+      "volume, year (in the context of an annual publication or series)"
+    ]
+  },
+  {
+    "id": "dutchpod-house-patio-e19bdd",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "House",
+    "objective": "Recognize and use a Dutch term related to house.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "patio",
+    "answer": "patio",
+    "options": [
+      "patio",
+      "achtertuin",
+      "eetkamer",
+      "badkamer"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘patio’.",
+    "exampleTranslation": "Today I practise the word ‘patio’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_house.pdf, page 3; original example written for this app.",
+    "sourceTerm": "patio",
+    "sourceLocations": [
+      "Dutch_house.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.patio",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-house-kinderkamer-0cd36b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "House",
+    "objective": "Recognize and use a Dutch term related to house.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "kinderkamer",
+    "answer": "kid's room",
+    "options": [
+      "kinderkamer",
+      "achtertuin",
+      "eetkamer",
+      "badkamer"
+    ],
+    "exampleSentence": "De docent legt het woord ‘kinderkamer’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘kid's room’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_house.pdf, page 3; original example written for this app.",
+    "sourceTerm": "kinderkamer",
+    "sourceLocations": [
+      "Dutch_house.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.kinderkamer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-house-veranda-1728e8",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "House",
+    "objective": "Recognize and use a Dutch term related to house.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "veranda",
+    "answer": "porch",
+    "options": [
+      "veranda",
+      "achtertuin",
+      "eetkamer",
+      "badkamer"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘veranda’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘porch’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_house.pdf, page 3; original example written for this app.",
+    "sourceTerm": "veranda",
+    "sourceLocations": [
+      "Dutch_house.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.veranda",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-house-keuken-c5fd9a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "House",
+    "objective": "Recognize and use a Dutch term related to house.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "keuken",
+    "answer": "kitchen",
+    "options": [
+      "keuken",
+      "achtertuin",
+      "eetkamer",
+      "badkamer"
+    ],
+    "exampleSentence": "De docent legt het woord ‘keuken’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘kitchen’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_house.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "keuken",
+    "sourceLocations": [
+      "Dutch_house.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.keuken",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795282801.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795282801.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Elke ochtend maakt zij ontbijt in de keuken terwijl de kinderen zich klaarmaken voor school.",
+        "translation": "Every morning she makes breakfast in the kitchen while the children get ready for school.",
+        "sourceNoteId": "1722795282801",
+        "meaning": "a place where cooking is done, space where people prepare their food",
+        "imageUrl": "assets/nederlanki/note-1722795282801.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795282801.mp3"
+      },
+      {
+        "sentence": "De Franse keuken staat bekend om zijn rijke smaken en verfijnde technieken.",
+        "translation": "The French cuisine is known for its rich flavors and refined techniques.",
+        "sourceNoteId": "1722795282830",
+        "imageUrl": "assets/nederlanki/note-1722795282830.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795282830.mp3",
+        "meaning": "(figuratively) (cuisine) the manner in which food is prepared in a country or region"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795282801",
+      "1722795282830"
+    ],
+    "additionalMeanings": [
+      "a place where cooking is done, space where people prepare their food",
+      "(figuratively) (cuisine) the manner in which food is prepared in a country or region"
+    ]
+  },
+  {
+    "id": "dutchpod-house-voetpad-e57aef",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "House",
+    "objective": "Recognize and use a Dutch term related to house.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "voetpad",
+    "answer": "sidewalk",
+    "options": [
+      "voetpad",
+      "achtertuin",
+      "eetkamer",
+      "badkamer"
+    ],
+    "exampleSentence": "Kun je het woord ‘voetpad’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘sidewalk’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_house.pdf, page 3; original example written for this app.",
+    "sourceTerm": "voetpad",
+    "sourceLocations": [
+      "Dutch_house.pdf, page 3",
+      "Dutch_intersection.pdf, page 3",
+      "Dutch_subdivision.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.voetpad",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-house-woonkamer-c8ca8d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "House",
+    "objective": "Recognize and use a Dutch term related to house.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "woonkamer",
+    "answer": "living room",
+    "options": [
+      "woonkamer",
+      "achtertuin",
+      "eetkamer",
+      "badkamer"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘woonkamer’.",
+    "exampleTranslation": "Today I practise the word ‘living room’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_house.pdf, page 3; original example written for this app.",
+    "sourceTerm": "woonkamer",
+    "sourceLocations": [
+      "Dutch_house.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.woonkamer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-house-wasruimte-2f4258",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "House",
+    "objective": "Recognize and use a Dutch term related to house.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "wasruimte",
+    "answer": "utility room",
+    "options": [
+      "wasruimte",
+      "achtertuin",
+      "eetkamer",
+      "badkamer"
+    ],
+    "exampleSentence": "De docent legt het woord ‘wasruimte’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘utility room’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_house.pdf, page 5; original example written for this app.",
+    "sourceTerm": "wasruimte",
+    "sourceLocations": [
+      "Dutch_house.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.wasruimte",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

@@ -1,0 +1,622 @@
+[
+  {
+    "id": "dutchpod-solarsystem-asteroidengordel-e4499a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Solar system",
+    "objective": "Recognize and use a Dutch term related to solar system.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "asteroïdengordel",
+    "answer": "asteroid belt",
+    "options": [
+      "asteroïdengordel",
+      "Mars",
+      "komeet",
+      "Mercurius"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘asteroïdengordel’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘asteroid belt’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_solarsystem.pdf, page 1; original example written for this app.",
+    "sourceTerm": "asteroïdengordel",
+    "sourceLocations": [
+      "Dutch_solarsystem.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.asteroïdengordel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-solarsystem-mars-44a07a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Solar system",
+    "objective": "Recognize and use a Dutch term related to solar system.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "Mars",
+    "answer": "Mars",
+    "options": [
+      "Mars",
+      "asteroïdengordel",
+      "komeet",
+      "Mercurius"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘Mars’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘Mars’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_solarsystem.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "Mars",
+    "sourceLocations": [
+      "Dutch_solarsystem.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.mars",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795371729.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795371729.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Tijdens de parade hielden de soldaten een strikte mars om indruk te maken op de toeschouwers.",
+        "translation": "During the parade, the soldiers maintained a strict march to impress the spectators.",
+        "sourceNoteId": "1722795371729",
+        "meaning": "(military) regular way of walking with measured steps, especially used by soldiers and at ceremonies.",
+        "imageUrl": "assets/nederlanki/note-1722795371729.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795371729.mp3"
+      },
+      {
+        "sentence": "Tijdens onze vakantie in de bergen organiseerden we een lange mars door het prachtige bos.",
+        "translation": "During our vacation in the mountains, we organized a long hike through the beautiful forest.",
+        "sourceNoteId": "1722795371751",
+        "imageUrl": "assets/nederlanki/note-1722795371751.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795371751.mp3",
+        "meaning": "a hike"
+      },
+      {
+        "sentence": "De boer gebruikte een mars om de geoogste appels gemakkelijk te vervoeren.",
+        "translation": "The farmer used a mars to easily transport the harvested apples.",
+        "sourceNoteId": "1722795371780",
+        "imageUrl": "assets/nederlanki/note-1722795371780.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795371780.mp3",
+        "meaning": "a basket or crate that is carried on the back."
+      },
+      {
+        "sentence": "De bemanning klom naar de mars om een beter overzicht te krijgen over de uitgestrekte zee.",
+        "translation": "The crew climbed to the mars to get a better overview of the vast sea.",
+        "sourceNoteId": "1722795371803",
+        "imageUrl": "assets/nederlanki/note-1722795371803.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795371803.mp3",
+        "meaning": "(nautical) the half-round platform at the top of the lower part of the mast of a sailing ship."
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795371729",
+      "1722795371751",
+      "1722795371780",
+      "1722795371803"
+    ],
+    "additionalMeanings": [
+      "(military) regular way of walking with measured steps, especially used by soldiers and at ceremonies.",
+      "a hike",
+      "a basket or crate that is carried on the back.",
+      "(nautical) the half-round platform at the top of the lower part of the mast of a sailing ship."
+    ]
+  },
+  {
+    "id": "dutchpod-solarsystem-komeet-761dc8",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Solar system",
+    "objective": "Recognize and use a Dutch term related to solar system.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "komeet",
+    "answer": "comet",
+    "options": [
+      "komeet",
+      "asteroïdengordel",
+      "Mars",
+      "Mercurius"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘komeet’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘comet’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_solarsystem.pdf, page 1; original example written for this app.",
+    "sourceTerm": "komeet",
+    "sourceLocations": [
+      "Dutch_solarsystem.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.komeet",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-solarsystem-mercurius-a6062e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Solar system",
+    "objective": "Recognize and use a Dutch term related to solar system.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "Mercurius",
+    "answer": "Mercury",
+    "options": [
+      "Mercurius",
+      "asteroïdengordel",
+      "Mars",
+      "komeet"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘Mercurius’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘Mercury’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_solarsystem.pdf, page 1; original example written for this app.",
+    "sourceTerm": "Mercurius",
+    "sourceLocations": [
+      "Dutch_solarsystem.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.mercurius",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-solarsystem-aarde-677d65",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Solar system",
+    "objective": "Recognize and use a Dutch term related to solar system.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "aarde",
+    "answer": "Earth",
+    "options": [
+      "aarde",
+      "asteroïdengordel",
+      "Mars",
+      "komeet"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘aarde’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘Earth’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_solarsystem.pdf, page 1; original example written for this app.",
+    "sourceTerm": "aarde",
+    "sourceLocations": [
+      "Dutch_solarsystem.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.aarde",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-solarsystem-maan-4aaaf3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Solar system",
+    "objective": "Recognize and use a Dutch term related to solar system.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "maan",
+    "answer": "moon",
+    "options": [
+      "maan",
+      "asteroïdengordel",
+      "Mars",
+      "komeet"
+    ],
+    "exampleSentence": "Kun je het woord ‘maan’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘moon’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_solarsystem.pdf, page 1; original example written for this app.",
+    "sourceTerm": "maan",
+    "sourceLocations": [
+      "Dutch_solarsystem.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.maan",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-solarsystem-internationaal-ruimtestation-000c21",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Solar system",
+    "objective": "Recognize and use a Dutch term related to solar system.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "Internationaal Ruimtestation",
+    "answer": "International Space Station",
+    "options": [
+      "Internationaal Ruimtestation",
+      "asteroïdengordel",
+      "Mars",
+      "komeet"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘Internationaal Ruimtestation’.",
+    "exampleTranslation": "Today I practise the word ‘International Space Station’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_solarsystem.pdf, page 1; original example written for this app.",
+    "sourceTerm": "Internationaal Ruimtestation",
+    "sourceLocations": [
+      "Dutch_solarsystem.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.internationaal-ruimtestation",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-solarsystem-neptunus-b46cfb",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Solar system",
+    "objective": "Recognize and use a Dutch term related to solar system.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "Neptunus",
+    "answer": "Neptune",
+    "options": [
+      "Neptunus",
+      "asteroïdengordel",
+      "Mars",
+      "komeet"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘Neptunus’.",
+    "exampleTranslation": "Today I practise the word ‘Neptune’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_solarsystem.pdf, page 1; original example written for this app.",
+    "sourceTerm": "Neptunus",
+    "sourceLocations": [
+      "Dutch_solarsystem.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.neptunus",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-solarsystem-jupiter-a2f7fc",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Solar system",
+    "objective": "Recognize and use a Dutch term related to solar system.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "Jupiter",
+    "answer": "Jupiter",
+    "options": [
+      "Jupiter",
+      "asteroïdengordel",
+      "Mars",
+      "komeet"
+    ],
+    "exampleSentence": "De docent legt het woord ‘Jupiter’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘Jupiter’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_solarsystem.pdf, page 1; original example written for this app.",
+    "sourceTerm": "Jupiter",
+    "sourceLocations": [
+      "Dutch_solarsystem.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.jupiter",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-solarsystem-pluto-b3c8a9",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Solar system",
+    "objective": "Recognize and use a Dutch term related to solar system.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "Pluto",
+    "answer": "Pluto",
+    "options": [
+      "Pluto",
+      "asteroïdengordel",
+      "Mars",
+      "komeet"
+    ],
+    "exampleSentence": "Kun je het woord ‘Pluto’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘Pluto’?",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_solarsystem.pdf, page 1; original example written for this app.",
+    "sourceTerm": "Pluto",
+    "sourceLocations": [
+      "Dutch_solarsystem.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.pluto",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-solarsystem-satelliet-cee187",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Solar system",
+    "objective": "Recognize and use a Dutch term related to solar system.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "satelliet",
+    "answer": "satellite",
+    "options": [
+      "satelliet",
+      "asteroïdengordel",
+      "Mars",
+      "komeet"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘satelliet’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘satellite’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_solarsystem.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "satelliet",
+    "sourceLocations": [
+      "Dutch_solarsystem.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.satelliet",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795263753.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795263753.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De satelliet werd succesvol gelanceerd om weergegevens naar de aarde te sturen.",
+        "translation": "The satellite was successfully launched to send weather data to Earth.",
+        "sourceNoteId": "1722795263753",
+        "meaning": "(electronics) (space travel) artificial moon",
+        "imageUrl": "assets/nederlanki/note-1722795263753.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795263753.mp3"
+      },
+      {
+        "sentence": "De aarde heeft één natuurlijke satelliet, de maan, die om onze planeet draait.",
+        "translation": "The Earth has one natural satellite, the moon, which orbits our planet.",
+        "sourceNoteId": "1722795263787",
+        "imageUrl": "assets/nederlanki/note-1722795263787.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795263787.mp3",
+        "meaning": "(astronomy) a celestial body that orbits around another, larger celestial body"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795263753",
+      "1722795263787"
+    ],
+    "additionalMeanings": [
+      "(electronics) (space travel) artificial moon",
+      "(astronomy) a celestial body that orbits around another, larger celestial body"
+    ]
+  },
+  {
+    "id": "dutchpod-solarsystem-venus-c8721b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Solar system",
+    "objective": "Recognize and use a Dutch term related to solar system.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "Venus",
+    "answer": "Venus",
+    "options": [
+      "Venus",
+      "asteroïdengordel",
+      "Mars",
+      "komeet"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘Venus’.",
+    "exampleTranslation": "Today I practise the word ‘Venus’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_solarsystem.pdf, page 3; original example written for this app.",
+    "sourceTerm": "Venus",
+    "sourceLocations": [
+      "Dutch_solarsystem.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.venus",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-solarsystem-saturnus-d4f1cf",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Solar system",
+    "objective": "Recognize and use a Dutch term related to solar system.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "Saturnus",
+    "answer": "Saturn",
+    "options": [
+      "Saturnus",
+      "asteroïdengordel",
+      "Mars",
+      "komeet"
+    ],
+    "exampleSentence": "De docent legt het woord ‘Saturnus’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘Saturn’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_solarsystem.pdf, page 3; original example written for this app.",
+    "sourceTerm": "Saturnus",
+    "sourceLocations": [
+      "Dutch_solarsystem.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.saturnus",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-solarsystem-space-shuttle-bb0933",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Solar system",
+    "objective": "Recognize and use a Dutch term related to solar system.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "space shuttle",
+    "answer": "space shuttle",
+    "options": [
+      "space shuttle",
+      "asteroïdengordel",
+      "Mars",
+      "komeet"
+    ],
+    "exampleSentence": "De docent legt het woord ‘space shuttle’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘space shuttle’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_solarsystem.pdf, page 3; original example written for this app.",
+    "sourceTerm": "space shuttle",
+    "sourceLocations": [
+      "Dutch_solarsystem.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.space-shuttle",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-solarsystem-zon-83e3ad",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Solar system",
+    "objective": "Recognize and use a Dutch term related to solar system.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "zon",
+    "answer": "sun",
+    "options": [
+      "zon",
+      "asteroïdengordel",
+      "Mars",
+      "komeet"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘zon’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘sun’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_solarsystem.pdf, page 3; original example written for this app.",
+    "sourceTerm": "zon",
+    "sourceLocations": [
+      "Dutch_solarsystem.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.zon",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-solarsystem-uranus-8c572a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Solar system",
+    "objective": "Recognize and use a Dutch term related to solar system.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "Uranus",
+    "answer": "Uranus",
+    "options": [
+      "Uranus",
+      "asteroïdengordel",
+      "Mars",
+      "komeet"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘Uranus’.",
+    "exampleTranslation": "Today I practise the word ‘Uranus’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_solarsystem.pdf, page 3; original example written for this app.",
+    "sourceTerm": "Uranus",
+    "sourceLocations": [
+      "Dutch_solarsystem.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.uranus",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

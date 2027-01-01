@@ -1,0 +1,1099 @@
+[
+  {
+    "id": "dutchpod-musicstore-accordeon-781a02",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Music store",
+    "objective": "Recognize and use a Dutch term related to music store.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "accordeon",
+    "answer": "accordion",
+    "options": [
+      "accordeon",
+      "klokken",
+      "akoestische gitaar",
+      "bongo"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘accordeon’.",
+    "exampleTranslation": "Today I practise the word ‘accordion’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_musicstore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "accordeon",
+    "sourceLocations": [
+      "Dutch_musicstore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.accordeon",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-musicstore-klokken-24dddf",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Music store",
+    "objective": "Recognize and use a Dutch term related to music store.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "klokken",
+    "answer": "bells",
+    "options": [
+      "klokken",
+      "accordeon",
+      "akoestische gitaar",
+      "bongo"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘klokken’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘bells’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_musicstore.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "klokken",
+    "sourceLocations": [
+      "Dutch_musicstore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.klokken",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795287610.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795287610.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De atleten moesten hun ronden klokken om hun voortgang te meten.",
+        "translation": "The athletes had to clock their laps to measure their progress.",
+        "sourceNoteId": "1722795287610",
+        "meaning": "to record a time",
+        "imageUrl": "assets/nederlanki/note-1722795287610.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795287610.mp3"
+      },
+      {
+        "sentence": "De boer hoorde de kippen klokken in de vroege ochtend.",
+        "translation": "The farmer heard the chickens clucking in the early morning.",
+        "sourceNoteId": "1722795287630",
+        "imageUrl": "assets/nederlanki/note-1722795287630.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795287630.mp3",
+        "meaning": "to produce a sound that resembles \"klok\""
+      },
+      {
+        "sentence": "Na het winnen van de wedstrijd begonnen de spelers champagne te klokken in de kleedkamer.",
+        "translation": "After winning the match, the players started chugging champagne in the locker room.",
+        "sourceNoteId": "1722795287653",
+        "imageUrl": "assets/nederlanki/note-1722795287653.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795287653.mp3",
+        "meaning": "to drink quickly"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795287610",
+      "1722795287630",
+      "1722795287653"
+    ],
+    "additionalMeanings": [
+      "to record a time",
+      "to produce a sound that resembles \"klok\"",
+      "to drink quickly"
+    ]
+  },
+  {
+    "id": "dutchpod-musicstore-akoestische-gitaar-7d9f61",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Music store",
+    "objective": "Recognize and use a Dutch term related to music store.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "akoestische gitaar",
+    "answer": "acoustic guitar",
+    "options": [
+      "akoestische gitaar",
+      "accordeon",
+      "klokken",
+      "bongo"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘akoestische gitaar’.",
+    "exampleTranslation": "Today I practise the word ‘acoustic guitar’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_musicstore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "akoestische gitaar",
+    "sourceLocations": [
+      "Dutch_musicstore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.akoestische-gitaar",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-musicstore-bongo-145ec9",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Music store",
+    "objective": "Recognize and use a Dutch term related to music store.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "bongo",
+    "answer": "bongos",
+    "options": [
+      "bongo",
+      "accordeon",
+      "klokken",
+      "akoestische gitaar"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘bongo’.",
+    "exampleTranslation": "Today I practise the word ‘bongos’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_musicstore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "bongo",
+    "sourceLocations": [
+      "Dutch_musicstore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bongo",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-musicstore-album-032380",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Music store",
+    "objective": "Recognize and use a Dutch term related to music store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "album",
+    "answer": "album",
+    "options": [
+      "album",
+      "accordeon",
+      "klokken",
+      "akoestische gitaar"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘album’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘album’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_musicstore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "album",
+    "sourceLocations": [
+      "Dutch_musicstore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.album",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-musicstore-cello-b7cf79",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Music store",
+    "objective": "Recognize and use a Dutch term related to music store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "cello",
+    "answer": "cello",
+    "options": [
+      "cello",
+      "accordeon",
+      "klokken",
+      "akoestische gitaar"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘cello’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘cello’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_musicstore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "cello",
+    "sourceLocations": [
+      "Dutch_musicstore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.cello",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-musicstore-basgitaar-63b9d7",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Music store",
+    "objective": "Recognize and use a Dutch term related to music store.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "basgitaar",
+    "answer": "bass guitar",
+    "options": [
+      "basgitaar",
+      "accordeon",
+      "klokken",
+      "akoestische gitaar"
+    ],
+    "exampleSentence": "Kun je het woord ‘basgitaar’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘bass guitar’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_musicstore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "basgitaar",
+    "sourceLocations": [
+      "Dutch_musicstore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.basgitaar",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-musicstore-klarinet-ad1341",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Music store",
+    "objective": "Recognize and use a Dutch term related to music store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "klarinet",
+    "answer": "clarinet",
+    "options": [
+      "klarinet",
+      "accordeon",
+      "klokken",
+      "akoestische gitaar"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘klarinet’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘clarinet’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_musicstore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "klarinet",
+    "sourceLocations": [
+      "Dutch_musicstore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.klarinet",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-musicstore-fagot-93fcf6",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Music store",
+    "objective": "Recognize and use a Dutch term related to music store.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "fagot",
+    "answer": "bassoon",
+    "options": [
+      "fagot",
+      "accordeon",
+      "klokken",
+      "akoestische gitaar"
+    ],
+    "exampleSentence": "De docent legt het woord ‘fagot’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘bassoon’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_musicstore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "fagot",
+    "sourceLocations": [
+      "Dutch_musicstore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.fagot",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-musicstore-drumstel-91b63b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Music store",
+    "objective": "Recognize and use a Dutch term related to music store.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "drumstel",
+    "answer": "drum set",
+    "options": [
+      "drumstel",
+      "accordeon",
+      "klokken",
+      "akoestische gitaar"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘drumstel’.",
+    "exampleTranslation": "Today I practise the word ‘drum set’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_musicstore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "drumstel",
+    "sourceLocations": [
+      "Dutch_musicstore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.drumstel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-musicstore-elektrische-gitaar-7eb63a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Music store",
+    "objective": "Recognize and use a Dutch term related to music store.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "elektrische gitaar",
+    "answer": "electric guitar",
+    "options": [
+      "elektrische gitaar",
+      "accordeon",
+      "klokken",
+      "akoestische gitaar"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘elektrische gitaar’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘electric guitar’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_musicstore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "elektrische gitaar",
+    "sourceLocations": [
+      "Dutch_musicstore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.elektrische-gitaar",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-musicstore-harp-6ceb89",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Music store",
+    "objective": "Recognize and use a Dutch term related to music store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "harp",
+    "answer": "harp",
+    "options": [
+      "harp",
+      "accordeon",
+      "klokken",
+      "akoestische gitaar"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘harp’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘harp’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_musicstore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "harp",
+    "sourceLocations": [
+      "Dutch_musicstore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.harp",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-musicstore-fluit-9c5a04",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Music store",
+    "objective": "Recognize and use a Dutch term related to music store.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "fluit",
+    "answer": "flute",
+    "options": [
+      "fluit",
+      "accordeon",
+      "klokken",
+      "akoestische gitaar"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘fluit’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘flute’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_musicstore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "fluit",
+    "sourceLocations": [
+      "Dutch_musicstore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.fluit",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-musicstore-keyboard-384a8a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Music store",
+    "objective": "Recognize and use a Dutch term related to music store.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "keyboard",
+    "answer": "keyboard",
+    "options": [
+      "keyboard",
+      "accordeon",
+      "klokken",
+      "akoestische gitaar"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘keyboard’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘keyboard’ in my notebook.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_musicstore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "keyboard",
+    "sourceLocations": [
+      "Dutch_musicstore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.keyboard",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-musicstore-franse-hoorn-2007ba",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Music store",
+    "objective": "Recognize and use a Dutch term related to music store.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "Franse hoorn",
+    "answer": "French horn",
+    "options": [
+      "Franse hoorn",
+      "accordeon",
+      "klokken",
+      "akoestische gitaar"
+    ],
+    "exampleSentence": "De docent legt het woord ‘Franse hoorn’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘French horn’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_musicstore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "Franse hoorn",
+    "sourceLocations": [
+      "Dutch_musicstore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.franse-hoorn",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-musicstore-mandoline-670d2a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Music store",
+    "objective": "Recognize and use a Dutch term related to music store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "mandoline",
+    "answer": "mandolin",
+    "options": [
+      "mandoline",
+      "accordeon",
+      "klokken",
+      "akoestische gitaar"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘mandoline’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘mandolin’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_musicstore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "mandoline",
+    "sourceLocations": [
+      "Dutch_musicstore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.mandoline",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-musicstore-gong-370f86",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Music store",
+    "objective": "Recognize and use a Dutch term related to music store.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "gong",
+    "answer": "gong",
+    "options": [
+      "gong",
+      "accordeon",
+      "klokken",
+      "akoestische gitaar"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘gong’.",
+    "exampleTranslation": "Today I practise the word ‘gong’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_musicstore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "gong",
+    "sourceLocations": [
+      "Dutch_musicstore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.gong",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-musicstore-hobo-79f723",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Music store",
+    "objective": "Recognize and use a Dutch term related to music store.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "hobo",
+    "answer": "oboe",
+    "options": [
+      "hobo",
+      "accordeon",
+      "klokken",
+      "akoestische gitaar"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘hobo’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘oboe’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_musicstore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "hobo",
+    "sourceLocations": [
+      "Dutch_musicstore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.hobo",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-musicstore-harmonica-959910",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Music store",
+    "objective": "Recognize and use a Dutch term related to music store.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "harmonica",
+    "answer": "harmonica",
+    "options": [
+      "harmonica",
+      "accordeon",
+      "klokken",
+      "akoestische gitaar"
+    ],
+    "exampleSentence": "Kun je het woord ‘harmonica’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘harmonica’?",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_musicstore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "harmonica",
+    "sourceLocations": [
+      "Dutch_musicstore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.harmonica",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-musicstore-piano-5c07d1",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Music store",
+    "objective": "Recognize and use a Dutch term related to music store.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "piano",
+    "answer": "piano",
+    "options": [
+      "piano",
+      "accordeon",
+      "klokken",
+      "akoestische gitaar"
+    ],
+    "exampleSentence": "De docent legt het woord ‘piano’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘piano’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_musicstore.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "piano",
+    "sourceLocations": [
+      "Dutch_musicstore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.piano",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795357976.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795357976.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Mijn zus is pas begonnen met pianolessen en kan al een paar eenvoudige liedjes spelen.",
+        "translation": "My sister just started piano lessons and can already play a few simple songs.",
+        "sourceNoteId": "1722795357976",
+        "meaning": "(musical instrument) a general term for a large string instrument whose strings can be struck softly or hard via a keyboard (keyboard) by hammers",
+        "imageUrl": "assets/nederlanki/note-1722795357976.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795357976.mp3"
+      },
+      {
+        "sentence": "In veel huizen vind je een piano, waarbij de toetsen handig sind haaks op de muur.",
+        "translation": "In many homes, you will find an upright piano, where the keys are conveniently perpendicular to the wall.",
+        "sourceNoteId": "1722795358003",
+        "imageUrl": "assets/nederlanki/note-1722795358003.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795358003.mp3",
+        "meaning": "(musical instrument) specific term for the \"upright model\" of an instrument where the keyboard is perpendicular to the cabinet"
+      },
+      {
+        "sentence": "De violist speelt het concertstuk piano om de subtiele emoties te benadrukken.",
+        "translation": "The violinist plays the concert piece softly to emphasize the subtle emotions.",
+        "sourceNoteId": "1722795358028",
+        "imageUrl": "assets/nederlanki/note-1722795358028.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795358028.mp3",
+        "meaning": "(music) with a low sound level"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795357976",
+      "1722795358003",
+      "1722795358028"
+    ],
+    "additionalMeanings": [
+      "(musical instrument) a general term for a large string instrument whose strings can be struck softly or hard via a keyboard (keyboard) by hammers",
+      "(musical instrument) specific term for the \"upright model\" of an instrument where the keyboard is perpendicular to the cabinet",
+      "(music) with a low sound level"
+    ]
+  },
+  {
+    "id": "dutchpod-musicstore-piccolo-406a0d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Music store",
+    "objective": "Recognize and use a Dutch term related to music store.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "piccolo",
+    "answer": "piccolo",
+    "options": [
+      "piccolo",
+      "accordeon",
+      "klokken",
+      "akoestische gitaar"
+    ],
+    "exampleSentence": "Kun je het woord ‘piccolo’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘piccolo’?",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_musicstore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "piccolo",
+    "sourceLocations": [
+      "Dutch_musicstore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.piccolo",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-musicstore-trompet-5fb2e1",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Music store",
+    "objective": "Recognize and use a Dutch term related to music store.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "trompet",
+    "answer": "trumpet",
+    "options": [
+      "trompet",
+      "accordeon",
+      "klokken",
+      "akoestische gitaar"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘trompet’.",
+    "exampleTranslation": "Today I practise the word ‘trumpet’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_musicstore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "trompet",
+    "sourceLocations": [
+      "Dutch_musicstore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.trompet",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-musicstore-saxofoon-efd2dd",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Music store",
+    "objective": "Recognize and use a Dutch term related to music store.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "saxofoon",
+    "answer": "saxophone",
+    "options": [
+      "saxofoon",
+      "accordeon",
+      "klokken",
+      "akoestische gitaar"
+    ],
+    "exampleSentence": "Kun je het woord ‘saxofoon’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘saxophone’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_musicstore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "saxofoon",
+    "sourceLocations": [
+      "Dutch_musicstore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.saxofoon",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-musicstore-ukelele-c35ec5",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Music store",
+    "objective": "Recognize and use a Dutch term related to music store.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "ukelele",
+    "answer": "ukelele",
+    "options": [
+      "ukelele",
+      "accordeon",
+      "klokken",
+      "akoestische gitaar"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘ukelele’.",
+    "exampleTranslation": "Today I practise the word ‘ukelele’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_musicstore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "ukelele",
+    "sourceLocations": [
+      "Dutch_musicstore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.ukelele",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-musicstore-bladmuziek-1720bd",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Music store",
+    "objective": "Recognize and use a Dutch term related to music store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "bladmuziek",
+    "answer": "sheet music",
+    "options": [
+      "bladmuziek",
+      "accordeon",
+      "klokken",
+      "akoestische gitaar"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘bladmuziek’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘sheet music’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_musicstore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "bladmuziek",
+    "sourceLocations": [
+      "Dutch_musicstore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.bladmuziek",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-musicstore-vinylplaat-505647",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Music store",
+    "objective": "Recognize and use a Dutch term related to music store.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "vinylplaat",
+    "answer": "vinyl record",
+    "options": [
+      "vinylplaat",
+      "accordeon",
+      "klokken",
+      "akoestische gitaar"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘vinylplaat’.",
+    "exampleTranslation": "Today I practise the word ‘vinyl record’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_musicstore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "vinylplaat",
+    "sourceLocations": [
+      "Dutch_musicstore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.vinylplaat",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-musicstore-triangel-3c8167",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Music store",
+    "objective": "Recognize and use a Dutch term related to music store.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "triangel",
+    "answer": "triangle",
+    "options": [
+      "triangel",
+      "accordeon",
+      "klokken",
+      "akoestische gitaar"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘triangel’.",
+    "exampleTranslation": "Today I practise the word ‘triangle’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_musicstore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "triangel",
+    "sourceLocations": [
+      "Dutch_musicstore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.triangel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-musicstore-viool-13962f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Music store",
+    "objective": "Recognize and use a Dutch term related to music store.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "Viool",
+    "answer": "viola",
+    "options": [
+      "Viool",
+      "accordeon",
+      "klokken",
+      "akoestische gitaar"
+    ],
+    "exampleSentence": "Kun je het woord ‘Viool’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘viola’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_musicstore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "Viool",
+    "sourceLocations": [
+      "Dutch_musicstore.pdf, page 5",
+      "Dutch_musicstore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.viool",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-musicstore-trombone-a638ce",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Music store",
+    "objective": "Recognize and use a Dutch term related to music store.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "trombone",
+    "answer": "trombone",
+    "options": [
+      "trombone",
+      "accordeon",
+      "klokken",
+      "akoestische gitaar"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘trombone’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘trombone’ in my notebook.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_musicstore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "trombone",
+    "sourceLocations": [
+      "Dutch_musicstore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.trombone",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-musicstore-xylofoon-ffb16c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Music store",
+    "objective": "Recognize and use a Dutch term related to music store.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "xylofoon",
+    "answer": "xylophone",
+    "options": [
+      "xylofoon",
+      "accordeon",
+      "klokken",
+      "akoestische gitaar"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘xylofoon’.",
+    "exampleTranslation": "Today I practise the word ‘xylophone’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_musicstore.pdf, page 7; original example written for this app.",
+    "sourceTerm": "xylofoon",
+    "sourceLocations": [
+      "Dutch_musicstore.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.xylofoon",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

@@ -1,0 +1,1142 @@
+[
+  {
+    "id": "dutchpod-clothingstore-badpak-0ee8db",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Clothing store",
+    "objective": "Recognize and use a Dutch term related to clothing store.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "badpak",
+    "answer": "bathing suit",
+    "options": [
+      "badpak",
+      "jas",
+      "riem",
+      "jurk"
+    ],
+    "exampleSentence": "Kun je het woord ‘badpak’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘bathing suit’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clothingstore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "badpak",
+    "sourceLocations": [
+      "Dutch_clothingstore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.badpak",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clothingstore-jas-6201de",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Clothing store",
+    "objective": "Recognize and use a Dutch term related to clothing store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "jas",
+    "answer": "coat",
+    "options": [
+      "jas",
+      "badpak",
+      "riem",
+      "jurk"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘jas’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘coat’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clothingstore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "jas",
+    "sourceLocations": [
+      "Dutch_clothingstore.pdf, page 1",
+      "Dutch_clothingstore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.jas",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clothingstore-riem-6b96db",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Clothing store",
+    "objective": "Recognize and use a Dutch term related to clothing store.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "riem",
+    "answer": "belt",
+    "options": [
+      "riem",
+      "badpak",
+      "jas",
+      "jurk"
+    ],
+    "exampleSentence": "De docent legt het woord ‘riem’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘belt’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clothingstore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "riem",
+    "sourceLocations": [
+      "Dutch_clothingstore.pdf, page 1",
+      "Dutch_petstore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.riem",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clothingstore-jurk-85dd12",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Clothing store",
+    "objective": "Recognize and use a Dutch term related to clothing store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "jurk",
+    "answer": "dress",
+    "options": [
+      "jurk",
+      "badpak",
+      "jas",
+      "riem"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘jurk’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘dress’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clothingstore.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "jurk",
+    "sourceLocations": [
+      "Dutch_clothingstore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.jurk",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795299158.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795299158.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Ze droeg een prachtige rode jurk op het feest, die haar perfect stond.",
+        "translation": "She wore a beautiful red dress at the party, which suited her perfectly.",
+        "sourceNoteId": "1722795299158",
+        "meaning": "(clothing) a garment for women that extends from the shoulders to the legs and often covers completely",
+        "imageUrl": "assets/nederlanki/note-1722795299158.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795299158.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795299158"
+    ],
+    "additionalMeanings": [
+      "(clothing) a garment for women that extends from the shoulders to the legs and often covers completely"
+    ]
+  },
+  {
+    "id": "dutchpod-clothingstore-blouse-b7cf5b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Clothing store",
+    "objective": "Recognize and use a Dutch term related to clothing store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "blouse",
+    "answer": "blouse",
+    "options": [
+      "blouse",
+      "badpak",
+      "jas",
+      "riem"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘blouse’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘blouse’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_clothingstore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "blouse",
+    "sourceLocations": [
+      "Dutch_clothingstore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.blouse",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clothingstore-paskamer-b6b53e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Clothing store",
+    "objective": "Recognize and use a Dutch term related to clothing store.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "paskamer",
+    "answer": "fitting room",
+    "options": [
+      "paskamer",
+      "badpak",
+      "jas",
+      "riem"
+    ],
+    "exampleSentence": "De docent legt het woord ‘paskamer’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘fitting room’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clothingstore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "paskamer",
+    "sourceLocations": [
+      "Dutch_clothingstore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.paskamer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clothingstore-kostuum-b93b6f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Clothing store",
+    "objective": "Recognize and use a Dutch term related to clothing store.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "kostuum",
+    "answer": "business suit",
+    "options": [
+      "kostuum",
+      "badpak",
+      "jas",
+      "riem"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘kostuum’.",
+    "exampleTranslation": "Today I practise the word ‘business suit’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clothingstore.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "kostuum",
+    "sourceLocations": [
+      "Dutch_clothingstore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kostuum",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795227654.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795227654.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Hij trok zijn kostuum aan voor het toneelstuk waarin hij de hoofdrol speelde.",
+        "translation": "He put on his costume for the play in which he played the lead role.",
+        "sourceNoteId": "1722795227654",
+        "meaning": "(clothing) the clothing of someone that pertains to a specific activity, office, or theatrical role",
+        "imageUrl": "assets/nederlanki/note-1722795227654.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795227654.mp3"
+      },
+      {
+        "sentence": "Hij droeg een stijlvol zwart kostuum naar het gala.",
+        "translation": "He wore a stylish black suit to the gala.",
+        "sourceNoteId": "1722795227681",
+        "imageUrl": "assets/nederlanki/note-1722795227681.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795227681.mp3",
+        "meaning": "(clothing) a set of clothes, a coat, pants, and a vest for men"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795227654",
+      "1722795227681"
+    ],
+    "additionalMeanings": [
+      "(clothing) the clothing of someone that pertains to a specific activity, office, or theatrical role",
+      "(clothing) a set of clothes, a coat, pants, and a vest for men"
+    ]
+  },
+  {
+    "id": "dutchpod-clothingstore-handschoen-468732",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Clothing store",
+    "objective": "Recognize and use a Dutch term related to clothing store.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "handschoen",
+    "answer": "glove",
+    "options": [
+      "handschoen",
+      "badpak",
+      "jas",
+      "riem"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘handschoen’.",
+    "exampleTranslation": "Today I practise the word ‘glove’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clothingstore.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "handschoen",
+    "sourceLocations": [
+      "Dutch_clothingstore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.handschoen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795315278.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795315278.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "In de winter draag ik altijd een dikke handschoen om mijn handen warm te houden.",
+        "translation": "In the winter, I always wear a thick glove to keep my hands warm.",
+        "sourceNoteId": "1722795315278",
+        "meaning": "(clothing) a hand garment with separate fingers",
+        "imageUrl": "assets/nederlanki/note-1722795315278.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795315278.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795315278"
+    ],
+    "additionalMeanings": [
+      "(clothing) a hand garment with separate fingers"
+    ]
+  },
+  {
+    "id": "dutchpod-clothingstore-hanger-0e4458",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Clothing store",
+    "objective": "Recognize and use a Dutch term related to clothing store.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "hanger",
+    "answer": "hanger",
+    "options": [
+      "hanger",
+      "badpak",
+      "jas",
+      "riem"
+    ],
+    "exampleSentence": "Kun je het woord ‘hanger’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘hanger’?",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_clothingstore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "hanger",
+    "sourceLocations": [
+      "Dutch_clothingstore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.hanger",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clothingstore-hoed-f7e1e7",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Clothing store",
+    "objective": "Recognize and use a Dutch term related to clothing store.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "hoed",
+    "answer": "hat",
+    "options": [
+      "hoed",
+      "badpak",
+      "jas",
+      "riem"
+    ],
+    "exampleSentence": "De docent legt het woord ‘hoed’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘hat’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clothingstore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "hoed",
+    "sourceLocations": [
+      "Dutch_clothingstore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.hoed",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clothingstore-herenafdeling-da8f92",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Clothing store",
+    "objective": "Recognize and use a Dutch term related to clothing store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "herenafdeling",
+    "answer": "men's department",
+    "options": [
+      "herenafdeling",
+      "badpak",
+      "jas",
+      "riem"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘herenafdeling’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘men's department’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clothingstore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "herenafdeling",
+    "sourceLocations": [
+      "Dutch_clothingstore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.herenafdeling",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clothingstore-hoge-hakken-d27ea0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Clothing store",
+    "objective": "Recognize and use a Dutch term related to clothing store.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "hoge hakken",
+    "answer": "high heels",
+    "options": [
+      "hoge hakken",
+      "badpak",
+      "jas",
+      "riem"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘hoge hakken’.",
+    "exampleTranslation": "Today I practise the word ‘high heels’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clothingstore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "hoge hakken",
+    "sourceLocations": [
+      "Dutch_clothingstore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.hoge-hakken",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clothingstore-stropdas-55d282",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Clothing store",
+    "objective": "Recognize and use a Dutch term related to clothing store.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "stropdas",
+    "answer": "necktie",
+    "options": [
+      "stropdas",
+      "badpak",
+      "jas",
+      "riem"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘stropdas’.",
+    "exampleTranslation": "Today I practise the word ‘necktie’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clothingstore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "stropdas",
+    "sourceLocations": [
+      "Dutch_clothingstore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.stropdas",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clothingstore-spijkerbroek-d41ed8",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Clothing store",
+    "objective": "Recognize and use a Dutch term related to clothing store.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "spijkerbroek",
+    "answer": "jeans",
+    "options": [
+      "spijkerbroek",
+      "badpak",
+      "jas",
+      "riem"
+    ],
+    "exampleSentence": "De docent legt het woord ‘spijkerbroek’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘jeans’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clothingstore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "spijkerbroek",
+    "sourceLocations": [
+      "Dutch_clothingstore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.spijkerbroek",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clothingstore-pyjama-c74395",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Clothing store",
+    "objective": "Recognize and use a Dutch term related to clothing store.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "pyjama",
+    "answer": "pajamas",
+    "options": [
+      "pyjama",
+      "badpak",
+      "jas",
+      "riem"
+    ],
+    "exampleSentence": "Kun je het woord ‘pyjama’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘pajamas’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clothingstore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "pyjama",
+    "sourceLocations": [
+      "Dutch_clothingstore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.pyjama",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clothingstore-paspop-eee430",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Clothing store",
+    "objective": "Recognize and use a Dutch term related to clothing store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "paspop",
+    "answer": "mannequin",
+    "options": [
+      "paspop",
+      "badpak",
+      "jas",
+      "riem"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘paspop’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘mannequin’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clothingstore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "paspop",
+    "sourceLocations": [
+      "Dutch_clothingstore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.paspop",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clothingstore-broek-8f2114",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Clothing store",
+    "objective": "Recognize and use a Dutch term related to clothing store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "broek",
+    "answer": "pants",
+    "options": [
+      "broek",
+      "badpak",
+      "jas",
+      "riem"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘broek’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘pants’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clothingstore.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "broek",
+    "sourceLocations": [
+      "Dutch_clothingstore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.broek",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795279402.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795279402.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De wandeling door het broek was uitdagend vanwege het moerassige terrein.",
+        "translation": "The walk through the marsh was challenging due to the boggy terrain.",
+        "sourceNoteId": "1722795279402",
+        "meaning": "a marshy/boggy area",
+        "imageUrl": "assets/nederlanki/note-1722795279402.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795279402.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795279402"
+    ],
+    "additionalMeanings": [
+      "a marshy/boggy area"
+    ]
+  },
+  {
+    "id": "dutchpod-clothingstore-poloshirt-ec167c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Clothing store",
+    "objective": "Recognize and use a Dutch term related to clothing store.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "poloshirt",
+    "answer": "polo shirt",
+    "options": [
+      "poloshirt",
+      "badpak",
+      "jas",
+      "riem"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘poloshirt’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘polo shirt’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clothingstore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "poloshirt",
+    "sourceLocations": [
+      "Dutch_clothingstore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.poloshirt",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clothingstore-kousen-8c0bc2",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Clothing store",
+    "objective": "Recognize and use a Dutch term related to clothing store.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "kousen",
+    "answer": "stockings",
+    "options": [
+      "kousen",
+      "badpak",
+      "jas",
+      "riem"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘kousen’.",
+    "exampleTranslation": "Today I practise the word ‘stockings’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clothingstore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "kousen",
+    "sourceLocations": [
+      "Dutch_clothingstore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.kousen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clothingstore-rek-96956e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Clothing store",
+    "objective": "Recognize and use a Dutch term related to clothing store.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "rek",
+    "answer": "rack",
+    "options": [
+      "rek",
+      "badpak",
+      "jas",
+      "riem"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘rek’.",
+    "exampleTranslation": "Today I practise the word ‘rack’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clothingstore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "rek",
+    "sourceLocations": [
+      "Dutch_clothingstore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.rek",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clothingstore-colbert-47d337",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Clothing store",
+    "objective": "Recognize and use a Dutch term related to clothing store.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "colbert",
+    "answer": "suit jacket",
+    "options": [
+      "colbert",
+      "badpak",
+      "jas",
+      "riem"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘colbert’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘suit jacket’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clothingstore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "colbert",
+    "sourceLocations": [
+      "Dutch_clothingstore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.colbert",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clothingstore-korte-broek-e35a81",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Clothing store",
+    "objective": "Recognize and use a Dutch term related to clothing store.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "korte broek",
+    "answer": "shorts",
+    "options": [
+      "korte broek",
+      "badpak",
+      "jas",
+      "riem"
+    ],
+    "exampleSentence": "De docent legt het woord ‘korte broek’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘shorts’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clothingstore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "korte broek",
+    "sourceLocations": [
+      "Dutch_clothingstore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.korte-broek",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clothingstore-zonnebril-6309ba",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Clothing store",
+    "objective": "Recognize and use a Dutch term related to clothing store.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "zonnebril",
+    "answer": "sunglasses",
+    "options": [
+      "zonnebril",
+      "badpak",
+      "jas",
+      "riem"
+    ],
+    "exampleSentence": "Kun je het woord ‘zonnebril’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘sunglasses’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clothingstore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "zonnebril",
+    "sourceLocations": [
+      "Dutch_clothingstore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.zonnebril",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clothingstore-rok-91d1dd",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Clothing store",
+    "objective": "Recognize and use a Dutch term related to clothing store.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "rok",
+    "answer": "skirt",
+    "options": [
+      "rok",
+      "badpak",
+      "jas",
+      "riem"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘rok’.",
+    "exampleTranslation": "Today I practise the word ‘skirt’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clothingstore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "rok",
+    "sourceLocations": [
+      "Dutch_clothingstore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.rok",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clothingstore-trui-39d00a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Clothing store",
+    "objective": "Recognize and use a Dutch term related to clothing store.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "trui",
+    "answer": "sweater",
+    "options": [
+      "trui",
+      "badpak",
+      "jas",
+      "riem"
+    ],
+    "exampleSentence": "De docent legt het woord ‘trui’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘sweater’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clothingstore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "trui",
+    "sourceLocations": [
+      "Dutch_clothingstore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.trui",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clothingstore-sok-fb9fdc",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Clothing store",
+    "objective": "Recognize and use a Dutch term related to clothing store.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "sok",
+    "answer": "sock",
+    "options": [
+      "sok",
+      "badpak",
+      "jas",
+      "riem"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘sok’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘sock’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clothingstore.pdf, page 5; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "sok",
+    "sourceLocations": [
+      "Dutch_clothingstore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.sok",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795295734.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795295734.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De technicus gebruikte een sok om de twee waterleidingen stevig met elkaar te verbinden.",
+        "translation": "The technician used a socket to firmly connect the two water pipes.",
+        "sourceNoteId": "1722795295734",
+        "meaning": "(engineering) connecting piece that is slid over two pipes to connect them, sleeve [3]",
+        "imageUrl": "assets/nederlanki/note-1722795295734.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795295734.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795295734"
+    ],
+    "additionalMeanings": [
+      "(engineering) connecting piece that is slid over two pipes to connect them, sleeve [3]"
+    ]
+  },
+  {
+    "id": "dutchpod-clothingstore-sweater-506227",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Clothing store",
+    "objective": "Recognize and use a Dutch term related to clothing store.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "sweater",
+    "answer": "sweatshirt",
+    "options": [
+      "sweater",
+      "badpak",
+      "jas",
+      "riem"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘sweater’.",
+    "exampleTranslation": "Today I practise the word ‘sweatshirt’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clothingstore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "sweater",
+    "sourceLocations": [
+      "Dutch_clothingstore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.sweater",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clothingstore-zwempak-198ba9",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Clothing store",
+    "objective": "Recognize and use a Dutch term related to clothing store.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "zwempak",
+    "answer": "swimsuit",
+    "options": [
+      "zwempak",
+      "badpak",
+      "jas",
+      "riem"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘zwempak’.",
+    "exampleTranslation": "Today I practise the word ‘swimsuit’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clothingstore.pdf, page 7; original example written for this app.",
+    "sourceTerm": "zwempak",
+    "sourceLocations": [
+      "Dutch_clothingstore.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.zwempak",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-clothingstore-ondergoed-2002f4",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Clothing store",
+    "objective": "Recognize and use a Dutch term related to clothing store.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "ondergoed",
+    "answer": "underpants",
+    "options": [
+      "ondergoed",
+      "badpak",
+      "jas",
+      "riem"
+    ],
+    "exampleSentence": "De docent legt het woord ‘ondergoed’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘underpants’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clothingstore.pdf, page 7; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "ondergoed",
+    "sourceLocations": [
+      "Dutch_clothingstore.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.ondergoed",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795225905.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795225905.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "In de winter draag ik vaak thermisch ondergoed om warm te blijven.",
+        "translation": "In the winter, I often wear thermal underwear to stay warm.",
+        "sourceNoteId": "1722795225905",
+        "meaning": "(clothing) clothing that is worn directly on the body, usually underneath other clothing",
+        "imageUrl": "assets/nederlanki/note-1722795225905.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795225905.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795225905"
+    ],
+    "additionalMeanings": [
+      "(clothing) clothing that is worn directly on the body, usually underneath other clothing"
+    ]
+  },
+  {
+    "id": "dutchpod-clothingstore-damesafdeling-da39d6",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Clothing store",
+    "objective": "Recognize and use a Dutch term related to clothing store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "damesafdeling",
+    "answer": "women's department",
+    "options": [
+      "damesafdeling",
+      "badpak",
+      "jas",
+      "riem"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘damesafdeling’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘women's department’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_clothingstore.pdf, page 7; original example written for this app.",
+    "sourceTerm": "damesafdeling",
+    "sourceLocations": [
+      "Dutch_clothingstore.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.damesafdeling",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

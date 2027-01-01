@@ -1,0 +1,730 @@
+[
+  {
+    "id": "dutchpod-petstore-kat-72cc14",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Pet store",
+    "objective": "Recognize and use a Dutch term related to pet store.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "kat",
+    "answer": "cat",
+    "options": [
+      "kat",
+      "kassa",
+      "balie",
+      "hond"
+    ],
+    "exampleSentence": "Kun je het woord ‘kat’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘cat’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_petstore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kat",
+    "sourceLocations": [
+      "Dutch_petstore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kat",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-petstore-hond-e28056",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Pet store",
+    "objective": "Recognize and use a Dutch term related to pet store.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "hond",
+    "answer": "dog",
+    "options": [
+      "hond",
+      "kassa",
+      "balie",
+      "kat"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘hond’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘dog’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_petstore.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "hond",
+    "sourceLocations": [
+      "Dutch_petstore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.hond",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795265229.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795265229.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Elke ochtend maakt de hond een wandeling met zijn baasje door het park.",
+        "translation": "Every morning, the dog takes a walk with its owner through the park.",
+        "sourceNoteId": "1722795265229",
+        "meaning": "(Carnivores) Canis lupus familiaris, a mammal from the family of canids (Canidae), and a domesticated subspecies of the wolf that has been used by humans on all continents for thousands of years.",
+        "imageUrl": "assets/nederlanki/note-1722795265229.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795265229.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795265229"
+    ],
+    "additionalMeanings": [
+      "(Carnivores) Canis lupus familiaris, a mammal from the family of canids (Canidae), and a domesticated subspecies of the wolf that has been used by humans on all continents for thousands of years."
+    ]
+  },
+  {
+    "id": "dutchpod-petstore-kattenvoer-f87cf2",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Pet store",
+    "objective": "Recognize and use a Dutch term related to pet store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "kattenvoer",
+    "answer": "cat food",
+    "options": [
+      "kattenvoer",
+      "kassa",
+      "balie",
+      "kat"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘kattenvoer’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘cat food’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_petstore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kattenvoer",
+    "sourceLocations": [
+      "Dutch_petstore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kattenvoer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-petstore-hondenvoer-098b06",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Pet store",
+    "objective": "Recognize and use a Dutch term related to pet store.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "hondenvoer",
+    "answer": "dog food",
+    "options": [
+      "hondenvoer",
+      "kassa",
+      "balie",
+      "kat"
+    ],
+    "exampleSentence": "Kun je het woord ‘hondenvoer’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘dog food’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_petstore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "hondenvoer",
+    "sourceLocations": [
+      "Dutch_petstore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.hondenvoer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-petstore-kauwspeeltje-e9ddde",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Pet store",
+    "objective": "Recognize and use a Dutch term related to pet store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "kauwspeeltje",
+    "answer": "chew toy",
+    "options": [
+      "kauwspeeltje",
+      "kassa",
+      "balie",
+      "kat"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘kauwspeeltje’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘chew toy’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_petstore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kauwspeeltje",
+    "sourceLocations": [
+      "Dutch_petstore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kauwspeeltje",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-petstore-hondenhok-e66549",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Pet store",
+    "objective": "Recognize and use a Dutch term related to pet store.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "hondenhok",
+    "answer": "dog house",
+    "options": [
+      "hondenhok",
+      "kassa",
+      "balie",
+      "kat"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘hondenhok’.",
+    "exampleTranslation": "Today I practise the word ‘dog house’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_petstore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "hondenhok",
+    "sourceLocations": [
+      "Dutch_petstore.pdf, page 1",
+      "Dutch_subdivision.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.hondenhok",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-petstore-halsband-4273da",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Pet store",
+    "objective": "Recognize and use a Dutch term related to pet store.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "halsband",
+    "answer": "collar",
+    "options": [
+      "halsband",
+      "kassa",
+      "balie",
+      "kat"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘halsband’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘collar’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_petstore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "halsband",
+    "sourceLocations": [
+      "Dutch_petstore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.halsband",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-petstore-fret-d4e105",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Pet store",
+    "objective": "Recognize and use a Dutch term related to pet store.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "fret",
+    "answer": "ferret",
+    "options": [
+      "fret",
+      "kassa",
+      "balie",
+      "kat"
+    ],
+    "exampleSentence": "De docent legt het woord ‘fret’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘ferret’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_petstore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "fret",
+    "sourceLocations": [
+      "Dutch_petstore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.fret",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-petstore-goudvis-851969",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Pet store",
+    "objective": "Recognize and use a Dutch term related to pet store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "goudvis",
+    "answer": "goldfish",
+    "options": [
+      "goudvis",
+      "kassa",
+      "balie",
+      "kat"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘goudvis’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘goldfish’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_petstore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "goudvis",
+    "sourceLocations": [
+      "Dutch_petstore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.goudvis",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-petstore-kitten-440607",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Pet store",
+    "objective": "Recognize and use a Dutch term related to pet store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "kitten",
+    "answer": "kitten",
+    "options": [
+      "kitten",
+      "kassa",
+      "balie",
+      "kat"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘kitten’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘kitten’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_petstore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "kitten",
+    "sourceLocations": [
+      "Dutch_petstore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.kitten",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-petstore-cavia-07d3cf",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Pet store",
+    "objective": "Recognize and use a Dutch term related to pet store.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "cavia",
+    "answer": "guinea pig",
+    "options": [
+      "cavia",
+      "kassa",
+      "balie",
+      "kat"
+    ],
+    "exampleSentence": "De docent legt het woord ‘cavia’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘guinea pig’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_petstore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "cavia",
+    "sourceLocations": [
+      "Dutch_petstore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.cavia",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-petstore-hamsterbal-caa414",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Pet store",
+    "objective": "Recognize and use a Dutch term related to pet store.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "hamsterbal",
+    "answer": "hamster ball",
+    "options": [
+      "hamsterbal",
+      "kassa",
+      "balie",
+      "kat"
+    ],
+    "exampleSentence": "De docent legt het woord ‘hamsterbal’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘hamster ball’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_petstore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "hamsterbal",
+    "sourceLocations": [
+      "Dutch_petstore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.hamsterbal",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-petstore-leguaan-78b83d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Pet store",
+    "objective": "Recognize and use a Dutch term related to pet store.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "leguaan",
+    "answer": "iguana",
+    "options": [
+      "leguaan",
+      "kassa",
+      "balie",
+      "kat"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘leguaan’.",
+    "exampleTranslation": "Today I practise the word ‘iguana’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_petstore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "leguaan",
+    "sourceLocations": [
+      "Dutch_petstore.pdf, page 3",
+      "Dutch_reptilehouse.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.leguaan",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-petstore-parkiet-060191",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Pet store",
+    "objective": "Recognize and use a Dutch term related to pet store.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "parkiet",
+    "answer": "parakeet",
+    "options": [
+      "parkiet",
+      "kassa",
+      "balie",
+      "kat"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘parkiet’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘parakeet’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_petstore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "parkiet",
+    "sourceLocations": [
+      "Dutch_petstore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.parkiet",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-petstore-kennel-98c4a3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Pet store",
+    "objective": "Recognize and use a Dutch term related to pet store.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "kennel",
+    "answer": "kennel",
+    "options": [
+      "kennel",
+      "kassa",
+      "balie",
+      "kat"
+    ],
+    "exampleSentence": "De docent legt het woord ‘kennel’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘kennel’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_petstore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "kennel",
+    "sourceLocations": [
+      "Dutch_petstore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.kennel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-petstore-pup-b7257d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Pet store",
+    "objective": "Recognize and use a Dutch term related to pet store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "pup",
+    "answer": "puppy",
+    "options": [
+      "pup",
+      "kassa",
+      "balie",
+      "kat"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘pup’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘puppy’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_petstore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "pup",
+    "sourceLocations": [
+      "Dutch_petstore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.pup",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-petstore-konijn-b40212",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Pet store",
+    "objective": "Recognize and use a Dutch term related to pet store.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "konijn",
+    "answer": "rabbit",
+    "options": [
+      "konijn",
+      "kassa",
+      "balie",
+      "kat"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘konijn’.",
+    "exampleTranslation": "Today I practise the word ‘rabbit’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_petstore.pdf, page 5; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "konijn",
+    "sourceLocations": [
+      "Dutch_petstore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.konijn",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795259654.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795259654.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Het konijn huppelde vrolijk door de tuin op zoek naar verse groenten.",
+        "translation": "The rabbit hopped happily through the garden looking for fresh vegetables.",
+        "sourceNoteId": "1722795259654",
+        "meaning": "(lagomorphs) a specific type of mammal Oryctolagus cuniculus that can also be kept domesticated",
+        "imageUrl": "assets/nederlanki/note-1722795259654.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795259654.mp3"
+      },
+      {
+        "sentence": "In het Chinese sterrenbeeldensysteem is het konijn bekend om zijn voorzichtigheid en intelligentie.",
+        "translation": "In the Chinese zodiac system, the rabbit is known for its caution and intelligence.",
+        "sourceNoteId": "1722795259683",
+        "imageUrl": "assets/nederlanki/note-1722795259683.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795259683.mp3",
+        "meaning": "(astronomy) Chinese zodiac sign"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795259654",
+      "1722795259683"
+    ],
+    "additionalMeanings": [
+      "(lagomorphs) a specific type of mammal Oryctolagus cuniculus that can also be kept domesticated",
+      "(astronomy) Chinese zodiac sign"
+    ]
+  },
+  {
+    "id": "dutchpod-petstore-rat-359ce0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Pet store",
+    "objective": "Recognize and use a Dutch term related to pet store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "rat",
+    "answer": "rat",
+    "options": [
+      "rat",
+      "kassa",
+      "balie",
+      "kat"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘rat’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘rat’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_petstore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "rat",
+    "sourceLocations": [
+      "Dutch_petstore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.rat",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-petstore-krabpaal-bfa932",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Pet store",
+    "objective": "Recognize and use a Dutch term related to pet store.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "krabpaal",
+    "answer": "scratching post",
+    "options": [
+      "krabpaal",
+      "kassa",
+      "balie",
+      "kat"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘krabpaal’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘scratching post’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_petstore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "krabpaal",
+    "sourceLocations": [
+      "Dutch_petstore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.krabpaal",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-petstore-tarantula-436b93",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Pet store",
+    "objective": "Recognize and use a Dutch term related to pet store.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "tarantula",
+    "answer": "tarantula",
+    "options": [
+      "tarantula",
+      "kassa",
+      "balie",
+      "kat"
+    ],
+    "exampleSentence": "De docent legt het woord ‘tarantula’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘tarantula’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_petstore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "tarantula",
+    "sourceLocations": [
+      "Dutch_petstore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.tarantula",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

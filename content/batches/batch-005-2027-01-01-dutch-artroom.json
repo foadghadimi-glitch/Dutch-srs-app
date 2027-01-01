@@ -1,0 +1,478 @@
+[
+  {
+    "id": "dutchpod-artroom-kalligrafiepen-c06ae4",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Art room",
+    "objective": "Recognize and use a Dutch term related to art room.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "kalligrafiepen",
+    "answer": "calligraphy pen",
+    "options": [
+      "kalligrafiepen",
+      "verfkwast",
+      "houtskoolpotlood",
+      "droogoven"
+    ],
+    "exampleSentence": "De docent legt het woord ‘kalligrafiepen’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘calligraphy pen’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_artroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kalligrafiepen",
+    "sourceLocations": [
+      "Dutch_artroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kalligrafiepen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-artroom-verfkwast-ea40d2",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Art room",
+    "objective": "Recognize and use a Dutch term related to art room.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "verfkwast",
+    "answer": "inkbrush",
+    "options": [
+      "verfkwast",
+      "kalligrafiepen",
+      "houtskoolpotlood",
+      "droogoven"
+    ],
+    "exampleSentence": "Kun je het woord ‘verfkwast’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘inkbrush’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_artroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "verfkwast",
+    "sourceLocations": [
+      "Dutch_artroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.verfkwast",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-artroom-houtskoolpotlood-2cd9aa",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Art room",
+    "objective": "Recognize and use a Dutch term related to art room.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "houtskoolpotlood",
+    "answer": "charcoal pencil",
+    "options": [
+      "houtskoolpotlood",
+      "kalligrafiepen",
+      "verfkwast",
+      "droogoven"
+    ],
+    "exampleSentence": "Kun je het woord ‘houtskoolpotlood’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘charcoal pencil’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_artroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "houtskoolpotlood",
+    "sourceLocations": [
+      "Dutch_artroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.houtskoolpotlood",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-artroom-droogoven-c423f9",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Art room",
+    "objective": "Recognize and use a Dutch term related to art room.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "droogoven",
+    "answer": "kiln",
+    "options": [
+      "droogoven",
+      "kalligrafiepen",
+      "verfkwast",
+      "houtskoolpotlood"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘droogoven’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘kiln’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_artroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "droogoven",
+    "sourceLocations": [
+      "Dutch_artroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.droogoven",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-artroom-klei-41db1e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Art room",
+    "objective": "Recognize and use a Dutch term related to art room.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "klei",
+    "answer": "clay",
+    "options": [
+      "klei",
+      "kalligrafiepen",
+      "verfkwast",
+      "houtskoolpotlood"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘klei’.",
+    "exampleTranslation": "Today I practise the word ‘clay’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_artroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "klei",
+    "sourceLocations": [
+      "Dutch_artroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.klei",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-artroom-spuitbus-f96831",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Art room",
+    "objective": "Recognize and use a Dutch term related to art room.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "spuitbus",
+    "answer": "paint can",
+    "options": [
+      "spuitbus",
+      "kalligrafiepen",
+      "verfkwast",
+      "houtskoolpotlood"
+    ],
+    "exampleSentence": "Kun je het woord ‘spuitbus’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘paint can’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_artroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "spuitbus",
+    "sourceLocations": [
+      "Dutch_artroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.spuitbus",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-artroom-ezel-480300",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Art room",
+    "objective": "Recognize and use a Dutch term related to art room.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "ezel",
+    "answer": "easel",
+    "options": [
+      "ezel",
+      "kalligrafiepen",
+      "verfkwast",
+      "houtskoolpotlood"
+    ],
+    "exampleSentence": "De docent legt het woord ‘ezel’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘easel’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_artroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "ezel",
+    "sourceLocations": [
+      "Dutch_artroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.ezel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-artroom-penseel-7d0f2d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Art room",
+    "objective": "Recognize and use a Dutch term related to art room.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "penseel",
+    "answer": "paintbrush",
+    "options": [
+      "penseel",
+      "kalligrafiepen",
+      "verfkwast",
+      "houtskoolpotlood"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘penseel’.",
+    "exampleTranslation": "Today I practise the word ‘paintbrush’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_artroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "penseel",
+    "sourceLocations": [
+      "Dutch_artroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.penseel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-artroom-indische-inkt-2069a9",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Art room",
+    "objective": "Recognize and use a Dutch term related to art room.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "Indische inkt",
+    "answer": "India ink",
+    "options": [
+      "Indische inkt",
+      "kalligrafiepen",
+      "verfkwast",
+      "houtskoolpotlood"
+    ],
+    "exampleSentence": "De docent legt het woord ‘Indische inkt’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘India ink’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_artroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "Indische inkt",
+    "sourceLocations": [
+      "Dutch_artroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.indische-inkt",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-artroom-palet-f9da86",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Art room",
+    "objective": "Recognize and use a Dutch term related to art room.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "palet",
+    "answer": "palette",
+    "options": [
+      "palet",
+      "kalligrafiepen",
+      "verfkwast",
+      "houtskoolpotlood"
+    ],
+    "exampleSentence": "Kun je het woord ‘palet’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘palette’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_artroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "palet",
+    "sourceLocations": [
+      "Dutch_artroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.palet",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-artroom-kleurkrijt-242327",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Art room",
+    "objective": "Recognize and use a Dutch term related to art room.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "kleurkrijt",
+    "answer": "pastel",
+    "options": [
+      "kleurkrijt",
+      "kalligrafiepen",
+      "verfkwast",
+      "houtskoolpotlood"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘kleurkrijt’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘pastel’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_artroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "kleurkrijt",
+    "sourceLocations": [
+      "Dutch_artroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.kleurkrijt",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-artroom-schetsboek-6b122d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Art room",
+    "objective": "Recognize and use a Dutch term related to art room.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "schetsboek",
+    "answer": "sketch book",
+    "options": [
+      "schetsboek",
+      "kalligrafiepen",
+      "verfkwast",
+      "houtskoolpotlood"
+    ],
+    "exampleSentence": "De docent legt het woord ‘schetsboek’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘sketch book’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_artroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "schetsboek",
+    "sourceLocations": [
+      "Dutch_artroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.schetsboek",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-artroom-waterverf-0c63c6",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Art room",
+    "objective": "Recognize and use a Dutch term related to art room.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "waterverf",
+    "answer": "watercolor",
+    "options": [
+      "waterverf",
+      "kalligrafiepen",
+      "verfkwast",
+      "houtskoolpotlood"
+    ],
+    "exampleSentence": "De docent legt het woord ‘waterverf’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘watercolor’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_artroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "waterverf",
+    "sourceLocations": [
+      "Dutch_artroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.waterverf",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-artroom-houten-model-2b07ae",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Art room",
+    "objective": "Recognize and use a Dutch term related to art room.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "houten model",
+    "answer": "wooden model",
+    "options": [
+      "houten model",
+      "kalligrafiepen",
+      "verfkwast",
+      "houtskoolpotlood"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘houten model’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘wooden model’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_artroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "houten model",
+    "sourceLocations": [
+      "Dutch_artroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.houten-model",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

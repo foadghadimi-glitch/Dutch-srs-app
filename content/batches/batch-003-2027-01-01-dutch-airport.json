@@ -1,0 +1,1038 @@
+[
+  {
+    "id": "dutchpod-airport-aankomsttijden-bord-44ddb7",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Airport",
+    "objective": "Recognize and use a Dutch term related to airport.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "aankomsttijden bord",
+    "answer": "arrivals board",
+    "options": [
+      "aankomsttijden bord",
+      "boardingticket",
+      "geldautomaat",
+      "aktentas"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘aankomsttijden bord’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘arrivals board’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airport.pdf, page 1; original example written for this app.",
+    "sourceTerm": "aankomsttijden bord",
+    "sourceLocations": [
+      "Dutch_airport.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.aankomsttijden-bord",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-airport-boardingticket-ce2ef7",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Airport",
+    "objective": "Recognize and use a Dutch term related to airport.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "boardingticket",
+    "answer": "boarding pass",
+    "options": [
+      "boardingticket",
+      "aankomsttijden bord",
+      "geldautomaat",
+      "aktentas"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘boardingticket’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘boarding pass’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airport.pdf, page 1; original example written for this app.",
+    "sourceTerm": "boardingticket",
+    "sourceLocations": [
+      "Dutch_airport.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.boardingticket",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-airport-geldautomaat-ded78c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Airport",
+    "objective": "Recognize and use a Dutch term related to airport.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "geldautomaat",
+    "answer": "ATM",
+    "options": [
+      "geldautomaat",
+      "aankomsttijden bord",
+      "boardingticket",
+      "aktentas"
+    ],
+    "exampleSentence": "De docent legt het woord ‘geldautomaat’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘ATM’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airport.pdf, page 1; original example written for this app.",
+    "sourceTerm": "geldautomaat",
+    "sourceLocations": [
+      "Dutch_airport.pdf, page 1",
+      "Dutch_conveniencestore.pdf, page 1",
+      "Dutch_postoffice.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.geldautomaat",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-airport-aktentas-048fd0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Airport",
+    "objective": "Recognize and use a Dutch term related to airport.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "aktentas",
+    "answer": "briefcase",
+    "options": [
+      "aktentas",
+      "aankomsttijden bord",
+      "boardingticket",
+      "geldautomaat"
+    ],
+    "exampleSentence": "Kun je het woord ‘aktentas’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘briefcase’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airport.pdf, page 1; original example written for this app.",
+    "sourceTerm": "aktentas",
+    "sourceLocations": [
+      "Dutch_airport.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.aktentas",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-airport-lopende-band-c131e4",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Airport",
+    "objective": "Recognize and use a Dutch term related to airport.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "lopende band",
+    "answer": "conveyor belt",
+    "options": [
+      "lopende band",
+      "aankomsttijden bord",
+      "boardingticket",
+      "geldautomaat"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘lopende band’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘conveyor belt’.",
+    "grammarNote": "",
+    "note": "The source gloss “baggage claim” is imprecise; lopende band means conveyor belt.",
+    "sourceReference": "Dutch_airport.pdf, page 1; original example written for this app.",
+    "sourceTerm": "lopende band",
+    "sourceLocations": [
+      "Dutch_airport.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.lopende-band",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-airport-bagagescanner-60337c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Airport",
+    "objective": "Recognize and use a Dutch term related to airport.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "bagagescanner",
+    "answer": "carry-on x-ray system",
+    "options": [
+      "bagagescanner",
+      "aankomsttijden bord",
+      "boardingticket",
+      "geldautomaat"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘bagagescanner’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘carry-on x-ray system’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airport.pdf, page 1; original example written for this app.",
+    "sourceTerm": "bagagescanner",
+    "sourceLocations": [
+      "Dutch_airport.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bagagescanner",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-airport-frisdrankautomaat-a984aa",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Airport",
+    "objective": "Recognize and use a Dutch term related to airport.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "frisdrankautomaat",
+    "answer": "beverage vending machine",
+    "options": [
+      "frisdrankautomaat",
+      "aankomsttijden bord",
+      "boardingticket",
+      "geldautomaat"
+    ],
+    "exampleSentence": "Kun je het woord ‘frisdrankautomaat’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘beverage vending machine’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airport.pdf, page 1; original example written for this app.",
+    "sourceTerm": "frisdrankautomaat",
+    "sourceLocations": [
+      "Dutch_airport.pdf, page 1",
+      "Dutch_hotel.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.frisdrankautomaat",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-airport-incheckbalie-011a79",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Airport",
+    "objective": "Recognize and use a Dutch term related to airport.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "incheckbalie",
+    "answer": "check-in counter",
+    "options": [
+      "incheckbalie",
+      "aankomsttijden bord",
+      "boardingticket",
+      "geldautomaat"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘incheckbalie’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘check-in counter’ in my notebook.",
+    "grammarNote": "",
+    "note": "The source also lists “check-in balie”; both spellings refer to the check-in counter.",
+    "sourceReference": "Dutch_airport.pdf, page 1; original example written for this app.",
+    "sourceTerm": "incheckbalie",
+    "sourceLocations": [
+      "Dutch_airport.pdf, page 1",
+      "Dutch_airport.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.incheckbalie",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "sourceTerms": [
+      "incheckbalie",
+      "check-in balie"
+    ]
+  },
+  {
+    "id": "dutchpod-airport-prullenbak-52b4c1",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Airport",
+    "objective": "Recognize and use a Dutch term related to airport.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "prullenbak",
+    "answer": "bin",
+    "options": [
+      "prullenbak",
+      "aankomsttijden bord",
+      "boardingticket",
+      "geldautomaat"
+    ],
+    "exampleSentence": "De docent legt het woord ‘prullenbak’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘bin’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airport.pdf, page 1; original example written for this app.",
+    "sourceTerm": "prullenbak",
+    "sourceLocations": [
+      "Dutch_airport.pdf, page 1",
+      "Dutch_kidsroom.pdf, page 3",
+      "Dutch_office.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.prullenbak",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-airport-klok-559c27",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Airport",
+    "objective": "Recognize and use a Dutch term related to airport.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "klok",
+    "answer": "clock",
+    "options": [
+      "klok",
+      "aankomsttijden bord",
+      "boardingticket",
+      "geldautomaat"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘klok’.",
+    "exampleTranslation": "Today I practise the word ‘clock’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airport.pdf, page 1; original example written for this app.",
+    "sourceTerm": "klok",
+    "sourceLocations": [
+      "Dutch_airport.pdf, page 1",
+      "Dutch_classroom.pdf, page 1",
+      "Dutch_postoffice.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.klok",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-airport-bagageband-779df3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Airport",
+    "objective": "Recognize and use a Dutch term related to airport.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "bagageband",
+    "answer": "baggage carousel",
+    "options": [
+      "bagageband",
+      "aankomsttijden bord",
+      "boardingticket",
+      "geldautomaat"
+    ],
+    "exampleSentence": "Kun je het woord ‘bagageband’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘baggage carousel’?",
+    "grammarNote": "",
+    "note": "In an airport, a bagageband is the carousel where luggage is collected.",
+    "sourceReference": "Dutch_airport.pdf, page 3; original example written for this app.",
+    "sourceTerm": "bagageband",
+    "sourceLocations": [
+      "Dutch_airport.pdf, page 3",
+      "Dutch_factory.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bagageband",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-airport-gate-3c5b49",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Airport",
+    "objective": "Recognize and use a Dutch term related to airport.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "gate",
+    "answer": "gate",
+    "options": [
+      "gate",
+      "aankomsttijden bord",
+      "boardingticket",
+      "geldautomaat"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘gate’.",
+    "exampleTranslation": "Today I practise the word ‘gate’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_airport.pdf, page 3; original example written for this app.",
+    "sourceTerm": "gate",
+    "sourceLocations": [
+      "Dutch_airport.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.gate",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-airport-vertrektijden-bord-597004",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Airport",
+    "objective": "Recognize and use a Dutch term related to airport.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "vertrektijden bord",
+    "answer": "departures board",
+    "options": [
+      "vertrektijden bord",
+      "aankomsttijden bord",
+      "boardingticket",
+      "geldautomaat"
+    ],
+    "exampleSentence": "Kun je het woord ‘vertrektijden bord’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘departures board’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airport.pdf, page 3; original example written for this app.",
+    "sourceTerm": "vertrektijden bord",
+    "sourceLocations": [
+      "Dutch_airport.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.vertrektijden-bord",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-airport-drinkfontein-3ecbe7",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Airport",
+    "objective": "Recognize and use a Dutch term related to airport.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "drinkfontein",
+    "answer": "drinking fountain",
+    "options": [
+      "drinkfontein",
+      "aankomsttijden bord",
+      "boardingticket",
+      "geldautomaat"
+    ],
+    "exampleSentence": "De docent legt het woord ‘drinkfontein’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘drinking fountain’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airport.pdf, page 3; original example written for this app.",
+    "sourceTerm": "drinkfontein",
+    "sourceLocations": [
+      "Dutch_airport.pdf, page 3",
+      "Dutch_gymnasium.pdf, page 1",
+      "Dutch_hotel.pdf, page 3",
+      "Dutch_museum.pdf, page 1",
+      "Dutch_school.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.drinkfontein",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-airport-kamerplant-cde473",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Airport",
+    "objective": "Recognize and use a Dutch term related to airport.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "kamerplant",
+    "answer": "houseplant",
+    "options": [
+      "kamerplant",
+      "aankomsttijden bord",
+      "boardingticket",
+      "geldautomaat"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘kamerplant’.",
+    "exampleTranslation": "Today I practise the word ‘houseplant’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airport.pdf, page 3; original example written for this app.",
+    "sourceTerm": "kamerplant",
+    "sourceLocations": [
+      "Dutch_airport.pdf, page 3",
+      "Dutch_bedroom.pdf, page 1",
+      "Dutch_hotel.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.kamerplant",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-airport-duffel-bag-4ec652",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Airport",
+    "objective": "Recognize and use a Dutch term related to airport.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "sporttas",
+    "answer": "duffel bag",
+    "options": [
+      "sporttas",
+      "aankomsttijden bord",
+      "boardingticket",
+      "geldautomaat"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘sporttas’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘duffel bag’.",
+    "grammarNote": "",
+    "note": "The source gives the English term on both sides; sporttas is the Dutch equivalent.",
+    "sourceReference": "Dutch_airport.pdf, page 3; original example written for this app.",
+    "sourceTerm": "duffel bag",
+    "sourceLocations": [
+      "Dutch_airport.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.sporttas",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-airport-kiosk-75a124",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Airport",
+    "objective": "Recognize and use a Dutch term related to airport.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "kiosk",
+    "answer": "kiosk",
+    "options": [
+      "kiosk",
+      "aankomsttijden bord",
+      "boardingticket",
+      "geldautomaat"
+    ],
+    "exampleSentence": "De docent legt het woord ‘kiosk’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘kiosk’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_airport.pdf, page 3; original example written for this app.",
+    "sourceTerm": "kiosk",
+    "sourceLocations": [
+      "Dutch_airport.pdf, page 3",
+      "Dutch_mall.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.kiosk",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-airport-roltrap-150b54",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Airport",
+    "objective": "Recognize and use a Dutch term related to airport.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "roltrap",
+    "answer": "escalator",
+    "options": [
+      "roltrap",
+      "aankomsttijden bord",
+      "boardingticket",
+      "geldautomaat"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘roltrap’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘escalator’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airport.pdf, page 3; original example written for this app.",
+    "sourceTerm": "roltrap",
+    "sourceLocations": [
+      "Dutch_airport.pdf, page 3",
+      "Dutch_mall.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.roltrap",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-airport-licht-57b38c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Airport",
+    "objective": "Recognize and use a Dutch term related to airport.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "licht",
+    "answer": "light",
+    "options": [
+      "licht",
+      "aankomsttijden bord",
+      "boardingticket",
+      "geldautomaat"
+    ],
+    "exampleSentence": "De docent legt het woord ‘licht’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘light’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airport.pdf, page 3; original example written for this app.",
+    "sourceTerm": "licht",
+    "sourceLocations": [
+      "Dutch_airport.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.licht",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-airport-metaaldetector-0472ad",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Airport",
+    "objective": "Recognize and use a Dutch term related to airport.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "metaaldetector",
+    "answer": "metal detector",
+    "options": [
+      "metaaldetector",
+      "aankomsttijden bord",
+      "boardingticket",
+      "geldautomaat"
+    ],
+    "exampleSentence": "Kun je het woord ‘metaaldetector’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘metal detector’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airport.pdf, page 5; original example written for this app.",
+    "sourceTerm": "metaaldetector",
+    "sourceLocations": [
+      "Dutch_airport.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.metaaldetector",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-airport-snoepautomaat-38917e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Airport",
+    "objective": "Recognize and use a Dutch term related to airport.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "snoepautomaat",
+    "answer": "snack vending machine",
+    "options": [
+      "snoepautomaat",
+      "aankomsttijden bord",
+      "boardingticket",
+      "geldautomaat"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘snoepautomaat’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘snack vending machine’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airport.pdf, page 5; original example written for this app.",
+    "sourceTerm": "snoepautomaat",
+    "sourceLocations": [
+      "Dutch_airport.pdf, page 5",
+      "Dutch_conveniencestore.pdf, page 9",
+      "Dutch_hotel.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.snoepautomaat",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-airport-paspoort-06a082",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Airport",
+    "objective": "Recognize and use a Dutch term related to airport.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "paspoort",
+    "answer": "passport",
+    "options": [
+      "paspoort",
+      "aankomsttijden bord",
+      "boardingticket",
+      "geldautomaat"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘paspoort’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘passport’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airport.pdf, page 5; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "paspoort",
+    "sourceLocations": [
+      "Dutch_airport.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.paspoort",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795252880.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795252880.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Voordat je op reis gaat naar het buitenland, moet je ervoor zorgen dat je paspoort nog geldig is.",
+        "translation": "Before traveling abroad, you need to make sure that your passport is still valid.",
+        "sourceNoteId": "1722795252880",
+        "meaning": "official document that identifies the holder as a citizen of a specific country, and requests authorization in the name of the government of the issuing country to allow the holder into the country",
+        "imageUrl": "assets/nederlanki/note-1722795252880.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795252880.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795252880"
+    ],
+    "additionalMeanings": [
+      "official document that identifies the holder as a citizen of a specific country, and requests authorization in the name of the government of the issuing country to allow the holder into the country"
+    ]
+  },
+  {
+    "id": "dutchpod-airport-paal-e8d51e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Airport",
+    "objective": "Recognize and use a Dutch term related to airport.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "paal",
+    "answer": "stanchion",
+    "options": [
+      "paal",
+      "aankomsttijden bord",
+      "boardingticket",
+      "geldautomaat"
+    ],
+    "exampleSentence": "De docent legt het woord ‘paal’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘stanchion’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airport.pdf, page 5; original example written for this app.",
+    "sourceTerm": "paal",
+    "sourceLocations": [
+      "Dutch_airport.pdf, page 5",
+      "Dutch_library.pdf, page 5",
+      "Dutch_postoffice.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.paal",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-airport-reisbox-c55989",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Airport",
+    "objective": "Recognize and use a Dutch term related to airport.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "reisbox",
+    "answer": "pet carrier",
+    "options": [
+      "reisbox",
+      "aankomsttijden bord",
+      "boardingticket",
+      "geldautomaat"
+    ],
+    "exampleSentence": "De docent legt het woord ‘reisbox’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘pet carrier’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airport.pdf, page 5; original example written for this app.",
+    "sourceTerm": "reisbox",
+    "sourceLocations": [
+      "Dutch_airport.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.reisbox",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-airport-koffer-5529db",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Airport",
+    "objective": "Recognize and use a Dutch term related to airport.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "koffer",
+    "answer": "suitcase",
+    "options": [
+      "koffer",
+      "aankomsttijden bord",
+      "boardingticket",
+      "geldautomaat"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘koffer’.",
+    "exampleTranslation": "Today I practise the word ‘suitcase’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airport.pdf, page 5; original example written for this app.",
+    "sourceTerm": "koffer",
+    "sourceLocations": [
+      "Dutch_airport.pdf, page 5",
+      "Dutch_hotel.pdf, page 9"
+    ],
+    "targetKey": "a2.vocab.source.koffer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-airport-selfservice-check-in-zuil-ab284f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Airport",
+    "objective": "Recognize and use a Dutch term related to airport.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "selfservice check-in zuil",
+    "answer": "self check-in machine",
+    "options": [
+      "selfservice check-in zuil",
+      "aankomsttijden bord",
+      "boardingticket",
+      "geldautomaat"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘selfservice check-in zuil’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘self check-in machine’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airport.pdf, page 5; original example written for this app.",
+    "sourceTerm": "selfservice check-in zuil",
+    "sourceLocations": [
+      "Dutch_airport.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.selfservice-check-in-zuil",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-airport-wachtruimte-415a68",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Airport",
+    "objective": "Recognize and use a Dutch term related to airport.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "wachtruimte",
+    "answer": "waiting area",
+    "options": [
+      "wachtruimte",
+      "aankomsttijden bord",
+      "boardingticket",
+      "geldautomaat"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘wachtruimte’.",
+    "exampleTranslation": "Today I practise the word ‘waiting area’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airport.pdf, page 5; original example written for this app.",
+    "sourceTerm": "wachtruimte",
+    "sourceLocations": [
+      "Dutch_airport.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.wachtruimte",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-airport-bord-ef0467",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Airport",
+    "objective": "Recognize and use a Dutch term related to airport.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "bord",
+    "answer": "sign",
+    "options": [
+      "bord",
+      "aankomsttijden bord",
+      "boardingticket",
+      "geldautomaat"
+    ],
+    "exampleSentence": "Kun je het woord ‘bord’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘sign’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_airport.pdf, page 5; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "bord",
+    "sourceLocations": [
+      "Dutch_airport.pdf, page 5",
+      "Dutch_restaurant.pdf, page 7",
+      "Dutch_subway.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.bord",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795271357.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795271357.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Ik legde het gebakken ei voorzichtig op het bord om het netjes te serveren.",
+        "translation": "I carefully placed the fried egg on the plate to serve it neatly.",
+        "sourceNoteId": "1722795271357",
+        "meaning": "(household) a disc-shaped object that is used to eat food from",
+        "imageUrl": "assets/nederlanki/note-1722795271357.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795271357.mp3"
+      },
+      {
+        "sentence": "Het verkeersbord gaf duidelijk aan dat er wegwerkzaamheden waren.",
+        "translation": "The traffic sign clearly indicated that there were roadworks.",
+        "sourceNoteId": "1722795271383",
+        "imageUrl": "assets/nederlanki/note-1722795271383.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795271383.mp3",
+        "meaning": "(communication) (transport) a flat object on which text or a symbol intended for many people is placed, for example in traffic"
+      },
+      {
+        "sentence": "We verzamelden allemaal rond het bord om ons favoriete bordspel te spelen.",
+        "translation": "We all gathered around the board to play our favorite board game.",
+        "sourceNoteId": "1722795271407",
+        "imageUrl": "assets/nederlanki/note-1722795271407.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795271407.mp3",
+        "meaning": "(game) flat object (often made of wood) created to play a specific game on it; these games are also called board games"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795271357",
+      "1722795271383",
+      "1722795271407"
+    ],
+    "additionalMeanings": [
+      "(household) a disc-shaped object that is used to eat food from",
+      "(communication) (transport) a flat object on which text or a symbol intended for many people is placed, for example in traffic",
+      "(game) flat object (often made of wood) created to play a specific game on it; these games are also called board games"
+    ]
+  }
+]

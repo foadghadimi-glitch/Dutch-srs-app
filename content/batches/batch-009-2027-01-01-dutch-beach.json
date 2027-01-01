@@ -1,0 +1,737 @@
+[
+  {
+    "id": "dutchpod-beach-boei-ade88a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Beach",
+    "objective": "Recognize and use a Dutch term related to beach.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "boei",
+    "answer": "buoy",
+    "options": [
+      "boei",
+      "engelvis",
+      "strandstoel",
+      "koelbox"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘boei’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘buoy’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_beach.pdf, page 1; original example written for this app.",
+    "sourceTerm": "boei",
+    "sourceLocations": [
+      "Dutch_beach.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.boei",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-beach-strandstoel-98bc1c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Beach",
+    "objective": "Recognize and use a Dutch term related to beach.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "strandstoel",
+    "answer": "beach chair",
+    "options": [
+      "strandstoel",
+      "engelvis",
+      "boei",
+      "koelbox"
+    ],
+    "exampleSentence": "De docent legt het woord ‘strandstoel’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘beach chair’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_beach.pdf, page 1; original example written for this app.",
+    "sourceTerm": "strandstoel",
+    "sourceLocations": [
+      "Dutch_beach.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.strandstoel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-beach-koelbox-759b30",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Beach",
+    "objective": "Recognize and use a Dutch term related to beach.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "koelbox",
+    "answer": "cooler",
+    "options": [
+      "koelbox",
+      "engelvis",
+      "boei",
+      "strandstoel"
+    ],
+    "exampleSentence": "De docent legt het woord ‘koelbox’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘cooler’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_beach.pdf, page 1; original example written for this app.",
+    "sourceTerm": "koelbox",
+    "sourceLocations": [
+      "Dutch_beach.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.koelbox",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-beach-strandhanddoek-7d0e5b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Beach",
+    "objective": "Recognize and use a Dutch term related to beach.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "strandhanddoek",
+    "answer": "beach towel",
+    "options": [
+      "strandhanddoek",
+      "engelvis",
+      "boei",
+      "strandstoel"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘strandhanddoek’.",
+    "exampleTranslation": "Today I practise the word ‘beach towel’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_beach.pdf, page 1; original example written for this app.",
+    "sourceTerm": "strandhanddoek",
+    "sourceLocations": [
+      "Dutch_beach.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.strandhanddoek",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-beach-koraal-bf249d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Beach",
+    "objective": "Recognize and use a Dutch term related to beach.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "koraal",
+    "answer": "coral",
+    "options": [
+      "koraal",
+      "engelvis",
+      "boei",
+      "strandstoel"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘koraal’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘coral’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_beach.pdf, page 1; original example written for this app.",
+    "sourceTerm": "koraal",
+    "sourceLocations": [
+      "Dutch_beach.pdf, page 1",
+      "Dutch_ocean.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.koraal",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-beach-strandparasol-889ce8",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Beach",
+    "objective": "Recognize and use a Dutch term related to beach.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "strandparasol",
+    "answer": "beach umbrella",
+    "options": [
+      "strandparasol",
+      "engelvis",
+      "boei",
+      "strandstoel"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘strandparasol’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘beach umbrella’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_beach.pdf, page 1; original example written for this app.",
+    "sourceTerm": "strandparasol",
+    "sourceLocations": [
+      "Dutch_beach.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.strandparasol",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-beach-emmer-df4a25",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Beach",
+    "objective": "Recognize and use a Dutch term related to beach.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "emmer",
+    "answer": "bucket",
+    "options": [
+      "emmer",
+      "engelvis",
+      "boei",
+      "strandstoel"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘emmer’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘bucket’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_beach.pdf, page 1; original example written for this app.",
+    "sourceTerm": "emmer",
+    "sourceLocations": [
+      "Dutch_beach.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.emmer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-beach-dok-3fa78f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Beach",
+    "objective": "Recognize and use a Dutch term related to beach.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "dok",
+    "answer": "dock",
+    "options": [
+      "dok",
+      "engelvis",
+      "boei",
+      "strandstoel"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘dok’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘dock’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_beach.pdf, page 1; original example written for this app.",
+    "sourceTerm": "dok",
+    "sourceLocations": [
+      "Dutch_beach.pdf, page 1",
+      "Dutch_lake.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.dok",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-beach-zeilboot-2a7902",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Beach",
+    "objective": "Recognize and use a Dutch term related to beach.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "zeilboot",
+    "answer": "sailboat",
+    "options": [
+      "zeilboot",
+      "engelvis",
+      "boei",
+      "strandstoel"
+    ],
+    "exampleSentence": "De docent legt het woord ‘zeilboot’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘sailboat’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_beach.pdf, page 3; original example written for this app.",
+    "sourceTerm": "zeilboot",
+    "sourceLocations": [
+      "Dutch_beach.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.zeilboot",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-beach-jetski-62ce00",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Beach",
+    "objective": "Recognize and use a Dutch term related to beach.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "jetski",
+    "answer": "jet ski",
+    "options": [
+      "jetski",
+      "engelvis",
+      "boei",
+      "strandstoel"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘jetski’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘jet ski’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_beach.pdf, page 3; original example written for this app.",
+    "sourceTerm": "jetski",
+    "sourceLocations": [
+      "Dutch_beach.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.jetski",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-beach-zand-249e56",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Beach",
+    "objective": "Recognize and use a Dutch term related to beach.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "zand",
+    "answer": "sand",
+    "options": [
+      "zand",
+      "engelvis",
+      "boei",
+      "strandstoel"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘zand’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘sand’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_beach.pdf, page 3; original example written for this app.",
+    "sourceTerm": "zand",
+    "sourceLocations": [
+      "Dutch_beach.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.zand",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-beach-lifeguard-toren-52f5e1",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Beach",
+    "objective": "Recognize and use a Dutch term related to beach.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "lifeguard toren",
+    "answer": "lifeguard tower",
+    "options": [
+      "lifeguard toren",
+      "engelvis",
+      "boei",
+      "strandstoel"
+    ],
+    "exampleSentence": "De docent legt het woord ‘lifeguard toren’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘lifeguard tower’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_beach.pdf, page 3; original example written for this app.",
+    "sourceTerm": "lifeguard toren",
+    "sourceLocations": [
+      "Dutch_beach.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.lifeguard-toren",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-beach-zandkasteel-3504ea",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Beach",
+    "objective": "Recognize and use a Dutch term related to beach.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "zandkasteel",
+    "answer": "sand castle",
+    "options": [
+      "zandkasteel",
+      "engelvis",
+      "boei",
+      "strandstoel"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘zandkasteel’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘sand castle’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_beach.pdf, page 3; original example written for this app.",
+    "sourceTerm": "zandkasteel",
+    "sourceLocations": [
+      "Dutch_beach.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.zandkasteel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-beach-motorboot-d0a502",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Beach",
+    "objective": "Recognize and use a Dutch term related to beach.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "motorboot",
+    "answer": "motorboat",
+    "options": [
+      "motorboot",
+      "engelvis",
+      "boei",
+      "strandstoel"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘motorboot’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘motorboat’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_beach.pdf, page 3; original example written for this app.",
+    "sourceTerm": "motorboot",
+    "sourceLocations": [
+      "Dutch_beach.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.motorboot",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-beach-zanddollar-a7fbdc",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Beach",
+    "objective": "Recognize and use a Dutch term related to beach.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "zanddollar",
+    "answer": "sand dollar",
+    "options": [
+      "zanddollar",
+      "engelvis",
+      "boei",
+      "strandstoel"
+    ],
+    "exampleSentence": "De docent legt het woord ‘zanddollar’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘sand dollar’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_beach.pdf, page 3; original example written for this app.",
+    "sourceTerm": "zanddollar",
+    "sourceLocations": [
+      "Dutch_beach.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.zanddollar",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-beach-oceaan-e6bfdb",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Beach",
+    "objective": "Recognize and use a Dutch term related to beach.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "oceaan",
+    "answer": "ocean",
+    "options": [
+      "oceaan",
+      "engelvis",
+      "boei",
+      "strandstoel"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘oceaan’.",
+    "exampleTranslation": "Today I practise the word ‘ocean’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_beach.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "oceaan",
+    "sourceLocations": [
+      "Dutch_beach.pdf, page 3",
+      "Dutch_earth.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.oceaan",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795305002.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795305002.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De Atlantische Oceaan scheidt Europa en Afrika van Noord- en Zuid-Amerika.",
+        "translation": "The Atlantic Ocean separates Europe and Africa from North and South America.",
+        "sourceNoteId": "1722795305002",
+        "meaning": "(geography) a very large sea between different continents",
+        "imageUrl": "assets/nederlanki/note-1722795305002.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795305002.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795305002"
+    ],
+    "additionalMeanings": [
+      "(geography) a very large sea between different continents"
+    ]
+  },
+  {
+    "id": "dutchpod-beach-meeuw-818d36",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Beach",
+    "objective": "Recognize and use a Dutch term related to beach.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "meeuw",
+    "answer": "seagull",
+    "options": [
+      "meeuw",
+      "engelvis",
+      "boei",
+      "strandstoel"
+    ],
+    "exampleSentence": "Kun je het woord ‘meeuw’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘seagull’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_beach.pdf, page 3; original example written for this app.",
+    "sourceTerm": "meeuw",
+    "sourceLocations": [
+      "Dutch_beach.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.meeuw",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-beach-schelp-f24f8b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Beach",
+    "objective": "Recognize and use a Dutch term related to beach.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "schelp",
+    "answer": "seashell",
+    "options": [
+      "schelp",
+      "engelvis",
+      "boei",
+      "strandstoel"
+    ],
+    "exampleSentence": "De docent legt het woord ‘schelp’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘seashell’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_beach.pdf, page 5; original example written for this app.",
+    "sourceTerm": "schelp",
+    "sourceLocations": [
+      "Dutch_beach.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.schelp",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-beach-zeewier-731742",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Beach",
+    "objective": "Recognize and use a Dutch term related to beach.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "zeewier",
+    "answer": "seaweed",
+    "options": [
+      "zeewier",
+      "engelvis",
+      "boei",
+      "strandstoel"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘zeewier’.",
+    "exampleTranslation": "Today I practise the word ‘seaweed’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_beach.pdf, page 5; original example written for this app.",
+    "sourceTerm": "zeewier",
+    "sourceLocations": [
+      "Dutch_beach.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.zeewier",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-beach-surfplank-478baa",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Beach",
+    "objective": "Recognize and use a Dutch term related to beach.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "surfplank",
+    "answer": "surfboard",
+    "options": [
+      "surfplank",
+      "engelvis",
+      "boei",
+      "strandstoel"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘surfplank’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘surfboard’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_beach.pdf, page 5; original example written for this app.",
+    "sourceTerm": "surfplank",
+    "sourceLocations": [
+      "Dutch_beach.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.surfplank",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-beach-golf-e53d92",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Beach",
+    "objective": "Recognize and use a Dutch term related to beach.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "golf",
+    "answer": "wave",
+    "options": [
+      "golf",
+      "engelvis",
+      "boei",
+      "strandstoel"
+    ],
+    "exampleSentence": "Kun je het woord ‘golf’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘wave’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_beach.pdf, page 5; original example written for this app.",
+    "sourceTerm": "golf",
+    "sourceLocations": [
+      "Dutch_beach.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.golf",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

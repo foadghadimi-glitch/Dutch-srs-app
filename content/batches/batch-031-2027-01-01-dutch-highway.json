@@ -1,0 +1,707 @@
+[
+  {
+    "id": "dutchpod-highway-reklamebord-cefc8f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Highway",
+    "objective": "Recognize and use a Dutch term related to highway.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "reklamebord",
+    "answer": "billboard",
+    "options": [
+      "reklamebord",
+      "vangrail",
+      "werk in uitvoering bord",
+      "snelwegafslag"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘reklamebord’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘billboard’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_highway.pdf, page 1; original example written for this app.",
+    "sourceTerm": "reklamebord",
+    "sourceLocations": [
+      "Dutch_highway.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.reklamebord",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-highway-vangrail-5337cd",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Highway",
+    "objective": "Recognize and use a Dutch term related to highway.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "vangrail",
+    "answer": "guard rail",
+    "options": [
+      "vangrail",
+      "reklamebord",
+      "werk in uitvoering bord",
+      "snelwegafslag"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘vangrail’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘guard rail’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_highway.pdf, page 1; original example written for this app.",
+    "sourceTerm": "vangrail",
+    "sourceLocations": [
+      "Dutch_highway.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.vangrail",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-highway-werk-in-uitvoering-bord-672bf0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Highway",
+    "objective": "Recognize and use a Dutch term related to highway.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "werk in uitvoering bord",
+    "answer": "construction sign",
+    "options": [
+      "werk in uitvoering bord",
+      "reklamebord",
+      "vangrail",
+      "snelwegafslag"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘werk in uitvoering bord’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘construction sign’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_highway.pdf, page 1; original example written for this app.",
+    "sourceTerm": "werk in uitvoering bord",
+    "sourceLocations": [
+      "Dutch_highway.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.werk-in-uitvoering-bord",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-highway-snelwegafslag-e7919b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Highway",
+    "objective": "Recognize and use a Dutch term related to highway.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "snelwegafslag",
+    "answer": "highway exit",
+    "options": [
+      "snelwegafslag",
+      "reklamebord",
+      "vangrail",
+      "werk in uitvoering bord"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘snelwegafslag’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘highway exit’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_highway.pdf, page 1; original example written for this app.",
+    "sourceTerm": "snelwegafslag",
+    "sourceLocations": [
+      "Dutch_highway.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.snelwegafslag",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-highway-bord-omweg-c6d1e3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Highway",
+    "objective": "Recognize and use a Dutch term related to highway.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "bord omweg",
+    "answer": "detour sign",
+    "options": [
+      "bord omweg",
+      "reklamebord",
+      "vangrail",
+      "werk in uitvoering bord"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘bord omweg’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘detour sign’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_highway.pdf, page 1; original example written for this app.",
+    "sourceTerm": "bord omweg",
+    "sourceLocations": [
+      "Dutch_highway.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bord-omweg",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-highway-limousine-602346",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Highway",
+    "objective": "Recognize and use a Dutch term related to highway.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "limousine",
+    "answer": "limousine",
+    "options": [
+      "limousine",
+      "reklamebord",
+      "vangrail",
+      "werk in uitvoering bord"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘limousine’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘limousine’ in my notebook.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_highway.pdf, page 1; original example written for this app.",
+    "sourceTerm": "limousine",
+    "sourceLocations": [
+      "Dutch_highway.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.limousine",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-highway-noodtelefoon-3fc47d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Highway",
+    "objective": "Recognize and use a Dutch term related to highway.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "noodtelefoon",
+    "answer": "emergency phone",
+    "options": [
+      "noodtelefoon",
+      "reklamebord",
+      "vangrail",
+      "werk in uitvoering bord"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘noodtelefoon’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘emergency phone’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_highway.pdf, page 1; original example written for this app.",
+    "sourceTerm": "noodtelefoon",
+    "sourceLocations": [
+      "Dutch_highway.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.noodtelefoon",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-highway-mediaan-849a77",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Highway",
+    "objective": "Recognize and use a Dutch term related to highway.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "mediaan",
+    "answer": "median",
+    "options": [
+      "mediaan",
+      "reklamebord",
+      "vangrail",
+      "werk in uitvoering bord"
+    ],
+    "exampleSentence": "De docent legt het woord ‘mediaan’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘median’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_highway.pdf, page 1; original example written for this app.",
+    "sourceTerm": "mediaan",
+    "sourceLocations": [
+      "Dutch_highway.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.mediaan",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-highway-uitgangsbord-22516e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Highway",
+    "objective": "Recognize and use a Dutch term related to highway.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "uitgangsbord",
+    "answer": "exit sign",
+    "options": [
+      "uitgangsbord",
+      "reklamebord",
+      "vangrail",
+      "werk in uitvoering bord"
+    ],
+    "exampleSentence": "Kun je het woord ‘uitgangsbord’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘exit sign’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_highway.pdf, page 1; original example written for this app.",
+    "sourceTerm": "uitgangsbord",
+    "sourceLocations": [
+      "Dutch_highway.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.uitgangsbord",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-highway-mile-marker-9734d9",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Highway",
+    "objective": "Recognize and use a Dutch term related to highway.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "mile marker",
+    "answer": "mile marker",
+    "options": [
+      "mile marker",
+      "reklamebord",
+      "vangrail",
+      "werk in uitvoering bord"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘mile marker’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘mile marker’ in my notebook.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_highway.pdf, page 1; original example written for this app.",
+    "sourceTerm": "mile marker",
+    "sourceLocations": [
+      "Dutch_highway.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.mile-marker",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-highway-viaduct-59eb9b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Highway",
+    "objective": "Recognize and use a Dutch term related to highway.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "viaduct",
+    "answer": "overpass",
+    "options": [
+      "viaduct",
+      "reklamebord",
+      "vangrail",
+      "werk in uitvoering bord"
+    ],
+    "exampleSentence": "Kun je het woord ‘viaduct’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘overpass’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_highway.pdf, page 3; original example written for this app.",
+    "sourceTerm": "viaduct",
+    "sourceLocations": [
+      "Dutch_highway.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.viaduct",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-highway-stationwagen-3482ca",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Highway",
+    "objective": "Recognize and use a Dutch term related to highway.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "stationwagen",
+    "answer": "station wagon",
+    "options": [
+      "stationwagen",
+      "reklamebord",
+      "vangrail",
+      "werk in uitvoering bord"
+    ],
+    "exampleSentence": "De docent legt het woord ‘stationwagen’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘station wagon’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_highway.pdf, page 3; original example written for this app.",
+    "sourceTerm": "stationwagen",
+    "sourceLocations": [
+      "Dutch_highway.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.stationwagen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-highway-gat-37079a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Highway",
+    "objective": "Recognize and use a Dutch term related to highway.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "gat",
+    "answer": "pothole",
+    "options": [
+      "gat",
+      "reklamebord",
+      "vangrail",
+      "werk in uitvoering bord"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘gat’.",
+    "exampleTranslation": "Today I practise the word ‘pothole’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_highway.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "gat",
+    "sourceLocations": [
+      "Dutch_highway.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.gat",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795256704.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795256704.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De hond verstopte zich in een gat in de tuin.",
+        "translation": "The dog hid in a hole in the garden.",
+        "sourceNoteId": "1722795256704",
+        "meaning": "opening or cavity",
+        "imageUrl": "assets/nederlanki/note-1722795256704.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795256704.mp3"
+      },
+      {
+        "sentence": "Het gat in zijn kennis van wiskunde werd duidelijk tijdens de toets.",
+        "translation": "The gap in his knowledge of mathematics became clear during the test.",
+        "sourceNoteId": "1722795256729",
+        "imageUrl": "assets/nederlanki/note-1722795256729.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795256729.mp3",
+        "meaning": "(figuratively) a shortage or missing part"
+      },
+      {
+        "sentence": "De tandarts ontdekte een klein gat in mijn kies tijdens de controle.",
+        "translation": "The dentist discovered a small cavity in my molar during the check-up.",
+        "sourceNoteId": "1722795256754",
+        "imageUrl": "assets/nederlanki/note-1722795256754.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795256754.mp3",
+        "meaning": "(diminutive), (dentistry) cavity: a case of tooth decay"
+      },
+      {
+        "sentence": "De hond viel op zijn gat toen hij uitgleed.",
+        "translation": "The dog fell on his rear end when he slipped.",
+        "sourceNoteId": "1722795256777",
+        "imageUrl": "assets/nederlanki/note-1722795256777.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795256777.mp3",
+        "meaning": "(dim. small hole) rear end"
+      },
+      {
+        "sentence": "Niemand wil naar dat gat verhuizen, er is niets te doen en iedereen kent elkaar.",
+        "translation": "Nobody wants to move to that place, there is nothing to do and everyone knows each other.",
+        "sourceNoteId": "1722795256802",
+        "imageUrl": "assets/nederlanki/note-1722795256802.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795256802.mp3",
+        "meaning": "(pejorative) place with few inhabitants"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795256704",
+      "1722795256729",
+      "1722795256754",
+      "1722795256777",
+      "1722795256802"
+    ],
+    "additionalMeanings": [
+      "opening or cavity",
+      "(figuratively) a shortage or missing part",
+      "(diminutive), (dentistry) cavity: a case of tooth decay",
+      "(dim. small hole) rear end",
+      "(pejorative) place with few inhabitants"
+    ]
+  },
+  {
+    "id": "dutchpod-highway-lantaarnpaal-cbcc5a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Highway",
+    "objective": "Recognize and use a Dutch term related to highway.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "lantaarnpaal",
+    "answer": "street light",
+    "options": [
+      "lantaarnpaal",
+      "reklamebord",
+      "vangrail",
+      "werk in uitvoering bord"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘lantaarnpaal’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘street light’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_highway.pdf, page 3; original example written for this app.",
+    "sourceTerm": "lantaarnpaal",
+    "sourceLocations": [
+      "Dutch_highway.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.lantaarnpaal",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-highway-reflector-0da7db",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Highway",
+    "objective": "Recognize and use a Dutch term related to highway.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "reflector",
+    "answer": "reflector",
+    "options": [
+      "reflector",
+      "reklamebord",
+      "vangrail",
+      "werk in uitvoering bord"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘reflector’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘reflector’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_highway.pdf, page 3; original example written for this app.",
+    "sourceTerm": "reflector",
+    "sourceLocations": [
+      "Dutch_highway.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.reflector",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-highway-afzetkegel-46680d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Highway",
+    "objective": "Recognize and use a Dutch term related to highway.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "afzetkegel",
+    "answer": "traffic cone",
+    "options": [
+      "afzetkegel",
+      "reklamebord",
+      "vangrail",
+      "werk in uitvoering bord"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘afzetkegel’.",
+    "exampleTranslation": "Today I practise the word ‘traffic cone’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_highway.pdf, page 3; original example written for this app.",
+    "sourceTerm": "afzetkegel",
+    "sourceLocations": [
+      "Dutch_highway.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.afzetkegel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-highway-maximum-snelheid-ed1291",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Highway",
+    "objective": "Recognize and use a Dutch term related to highway.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "maximum snelheid",
+    "answer": "speed limit sign",
+    "options": [
+      "maximum snelheid",
+      "reklamebord",
+      "vangrail",
+      "werk in uitvoering bord"
+    ],
+    "exampleSentence": "De docent legt het woord ‘maximum snelheid’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘speed limit sign’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_highway.pdf, page 3; original example written for this app.",
+    "sourceTerm": "maximum snelheid",
+    "sourceLocations": [
+      "Dutch_highway.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.maximum-snelheid",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-highway-verkeersbord-58ca8e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Highway",
+    "objective": "Recognize and use a Dutch term related to highway.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "verkeersbord",
+    "answer": "traffic indicator sign",
+    "options": [
+      "verkeersbord",
+      "reklamebord",
+      "vangrail",
+      "werk in uitvoering bord"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘verkeersbord’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘traffic indicator sign’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_highway.pdf, page 3; original example written for this app.",
+    "sourceTerm": "verkeersbord",
+    "sourceLocations": [
+      "Dutch_highway.pdf, page 3",
+      "Dutch_subdivision.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.verkeersbord",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-highway-sportwagen-2b3b39",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Highway",
+    "objective": "Recognize and use a Dutch term related to highway.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "sportwagen",
+    "answer": "sports car",
+    "options": [
+      "sportwagen",
+      "reklamebord",
+      "vangrail",
+      "werk in uitvoering bord"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘sportwagen’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘sports car’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_highway.pdf, page 3; original example written for this app.",
+    "sourceTerm": "sportwagen",
+    "sourceLocations": [
+      "Dutch_highway.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.sportwagen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

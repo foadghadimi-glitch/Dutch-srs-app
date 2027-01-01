@@ -1,0 +1,547 @@
+[
+  {
+    "id": "dutchpod-golfcourse-bunker-d00a4e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Golf course",
+    "objective": "Recognize and use a Dutch term related to golf course.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "bunker",
+    "answer": "bunker",
+    "options": [
+      "bunker",
+      "vlag",
+      "goflwagenpad",
+      "Golftas"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘bunker’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘bunker’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_golfcourse.pdf, page 1; original example written for this app.",
+    "sourceTerm": "bunker",
+    "sourceLocations": [
+      "Dutch_golfcourse.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bunker",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-golfcourse-vlag-abc2d9",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Golf course",
+    "objective": "Recognize and use a Dutch term related to golf course.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "vlag",
+    "answer": "flag pin",
+    "options": [
+      "vlag",
+      "bunker",
+      "goflwagenpad",
+      "Golftas"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘vlag’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘flag pin’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_golfcourse.pdf, page 1; original example written for this app.",
+    "sourceTerm": "vlag",
+    "sourceLocations": [
+      "Dutch_golfcourse.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.vlag",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-golfcourse-goflwagenpad-16a4d3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Golf course",
+    "objective": "Recognize and use a Dutch term related to golf course.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "goflwagenpad",
+    "answer": "cart path",
+    "options": [
+      "goflwagenpad",
+      "bunker",
+      "vlag",
+      "Golftas"
+    ],
+    "exampleSentence": "De docent legt het woord ‘goflwagenpad’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘cart path’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_golfcourse.pdf, page 1; original example written for this app.",
+    "sourceTerm": "goflwagenpad",
+    "sourceLocations": [
+      "Dutch_golfcourse.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.goflwagenpad",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-golfcourse-golftas-c6753f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Golf course",
+    "objective": "Recognize and use a Dutch term related to golf course.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "Golftas",
+    "answer": "golf bag",
+    "options": [
+      "Golftas",
+      "bunker",
+      "vlag",
+      "goflwagenpad"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘Golftas’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘golf bag’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_golfcourse.pdf, page 1; original example written for this app.",
+    "sourceTerm": "Golftas",
+    "sourceLocations": [
+      "Dutch_golfcourse.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.golftas",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-golfcourse-clubhuis-20fee2",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Golf course",
+    "objective": "Recognize and use a Dutch term related to golf course.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "clubhuis",
+    "answer": "club house",
+    "options": [
+      "clubhuis",
+      "bunker",
+      "vlag",
+      "goflwagenpad"
+    ],
+    "exampleSentence": "De docent legt het woord ‘clubhuis’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘club house’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_golfcourse.pdf, page 1; original example written for this app.",
+    "sourceTerm": "clubhuis",
+    "sourceLocations": [
+      "Dutch_golfcourse.pdf, page 1",
+      "Dutch_subdivision.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.clubhuis",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-golfcourse-golfbal-f30375",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Golf course",
+    "objective": "Recognize and use a Dutch term related to golf course.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "golfbal",
+    "answer": "golf ball",
+    "options": [
+      "golfbal",
+      "bunker",
+      "vlag",
+      "goflwagenpad"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘golfbal’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘golf ball’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_golfcourse.pdf, page 1; original example written for this app.",
+    "sourceTerm": "golfbal",
+    "sourceLocations": [
+      "Dutch_golfcourse.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.golfbal",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-golfcourse-driving-range-88f673",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Golf course",
+    "objective": "Recognize and use a Dutch term related to golf course.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "driving range",
+    "answer": "driving range",
+    "options": [
+      "driving range",
+      "bunker",
+      "vlag",
+      "goflwagenpad"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘driving range’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘driving range’ in my notebook.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_golfcourse.pdf, page 1; original example written for this app.",
+    "sourceTerm": "driving range",
+    "sourceLocations": [
+      "Dutch_golfcourse.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.driving-range",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-golfcourse-golfbalmachine-ab6422",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Golf course",
+    "objective": "Recognize and use a Dutch term related to golf course.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "golfbalmachine",
+    "answer": "golf ball machine",
+    "options": [
+      "golfbalmachine",
+      "bunker",
+      "vlag",
+      "goflwagenpad"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘golfbalmachine’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘golf ball machine’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_golfcourse.pdf, page 1; original example written for this app.",
+    "sourceTerm": "golfbalmachine",
+    "sourceLocations": [
+      "Dutch_golfcourse.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.golfbalmachine",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-golfcourse-fairway-e5647e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Golf course",
+    "objective": "Recognize and use a Dutch term related to golf course.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "fairway",
+    "answer": "fairway",
+    "options": [
+      "fairway",
+      "bunker",
+      "vlag",
+      "goflwagenpad"
+    ],
+    "exampleSentence": "Kun je het woord ‘fairway’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘fairway’?",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_golfcourse.pdf, page 1; original example written for this app.",
+    "sourceTerm": "fairway",
+    "sourceLocations": [
+      "Dutch_golfcourse.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.fairway",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-golfcourse-golfwagentje-54675b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Golf course",
+    "objective": "Recognize and use a Dutch term related to golf course.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "golfwagentje",
+    "answer": "golf cart",
+    "options": [
+      "golfwagentje",
+      "bunker",
+      "vlag",
+      "goflwagenpad"
+    ],
+    "exampleSentence": "Kun je het woord ‘golfwagentje’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘golf cart’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_golfcourse.pdf, page 1; original example written for this app.",
+    "sourceTerm": "golfwagentje",
+    "sourceLocations": [
+      "Dutch_golfcourse.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.golfwagentje",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-golfcourse-green-bc74f4",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Golf course",
+    "objective": "Recognize and use a Dutch term related to golf course.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "green",
+    "answer": "green",
+    "options": [
+      "green",
+      "bunker",
+      "vlag",
+      "goflwagenpad"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘green’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘green’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_golfcourse.pdf, page 3; original example written for this app.",
+    "sourceTerm": "green",
+    "sourceLocations": [
+      "Dutch_golfcourse.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.green",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-golfcourse-zandhark-cfed0d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Golf course",
+    "objective": "Recognize and use a Dutch term related to golf course.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "zandhark",
+    "answer": "sand rake",
+    "options": [
+      "zandhark",
+      "bunker",
+      "vlag",
+      "goflwagenpad"
+    ],
+    "exampleSentence": "De docent legt het woord ‘zandhark’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘sand rake’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_golfcourse.pdf, page 3; original example written for this app.",
+    "sourceTerm": "zandhark",
+    "sourceLocations": [
+      "Dutch_golfcourse.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.zandhark",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-golfcourse-tee-62a2f6",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Golf course",
+    "objective": "Recognize and use a Dutch term related to golf course.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "tee",
+    "answer": "tee",
+    "options": [
+      "tee",
+      "bunker",
+      "vlag",
+      "goflwagenpad"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘tee’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘tee’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_golfcourse.pdf, page 3; original example written for this app.",
+    "sourceTerm": "tee",
+    "sourceLocations": [
+      "Dutch_golfcourse.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.tee",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-golfcourse-practice-green-8832b4",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Golf course",
+    "objective": "Recognize and use a Dutch term related to golf course.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "practice green",
+    "answer": "practice green",
+    "options": [
+      "practice green",
+      "bunker",
+      "vlag",
+      "goflwagenpad"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘practice green’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘practice green’ in my notebook.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_golfcourse.pdf, page 3; original example written for this app.",
+    "sourceTerm": "practice green",
+    "sourceLocations": [
+      "Dutch_golfcourse.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.practice-green",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-golfcourse-pro-shop-95a9bd",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Golf course",
+    "objective": "Recognize and use a Dutch term related to golf course.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "pro-shop",
+    "answer": "pro shop",
+    "options": [
+      "pro-shop",
+      "bunker",
+      "vlag",
+      "goflwagenpad"
+    ],
+    "exampleSentence": "Kun je het woord ‘pro-shop’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘pro shop’?",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_golfcourse.pdf, page 3; original example written for this app.",
+    "sourceTerm": "pro-shop",
+    "sourceLocations": [
+      "Dutch_golfcourse.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.pro-shop",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-golfcourse-rough-6bb57c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Golf course",
+    "objective": "Recognize and use a Dutch term related to golf course.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "rough",
+    "answer": "rough",
+    "options": [
+      "rough",
+      "bunker",
+      "vlag",
+      "goflwagenpad"
+    ],
+    "exampleSentence": "De docent legt het woord ‘rough’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘rough’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_golfcourse.pdf, page 3; original example written for this app.",
+    "sourceTerm": "rough",
+    "sourceLocations": [
+      "Dutch_golfcourse.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.rough",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

@@ -1,0 +1,547 @@
+[
+  {
+    "id": "dutchpod-diningroom-bagd-r-6b2a12",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Dining room",
+    "objective": "Recognize and use a Dutch term related to dining room.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "achterdeur",
+    "answer": "back door",
+    "options": [
+      "achterdeur",
+      "gaffel",
+      "stearinlys",
+      "kniv"
+    ],
+    "exampleSentence": "De docent legt het woord ‘achterdeur’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘back door’.",
+    "grammarNote": "",
+    "note": "The PDF lists the Danish-looking form “bagdør”; standard Dutch for back door is achterdeur.",
+    "sourceReference": "Dutch_diningroom.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "bagdør",
+    "sourceLocations": [
+      "Dutch_diningroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.achterdeur",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795332684.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795332684.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De sleutel van de achterdeur lag nog op tafel.",
+        "translation": "The key to the back door was still on the table.",
+        "sourceNoteId": "1722795332684",
+        "meaning": "door at the back side of a building",
+        "imageUrl": "assets/nederlanki/note-1722795332684.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795332684.mp3"
+      },
+      {
+        "sentence": "Hij gebruikte een achterdeur om toegang te krijgen tot het systeem, wat strijdig is met de beveiligingsprotocollen.",
+        "translation": "He used a backdoor to gain access to the system, which is against the security protocols.",
+        "sourceNoteId": "1722795332702",
+        "imageUrl": "assets/nederlanki/note-1722795332702.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795332702.mp3",
+        "meaning": "(figurative) unofficial or clandestine method"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795332684",
+      "1722795332702"
+    ],
+    "additionalMeanings": [
+      "door at the back side of a building",
+      "(figurative) unofficial or clandestine method"
+    ]
+  },
+  {
+    "id": "dutchpod-diningroom-gaffel-d9e645",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Dining room",
+    "objective": "Recognize and use a Dutch term related to dining room.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "gaffel",
+    "answer": "fork",
+    "options": [
+      "gaffel",
+      "bagdør",
+      "stearinlys",
+      "kniv"
+    ],
+    "exampleSentence": "De docent legt het woord ‘gaffel’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘fork’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_diningroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "gaffel",
+    "sourceLocations": [
+      "Dutch_diningroom.pdf, page 1",
+      "Dutch_restaurant.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.gaffel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-diningroom-stearinlys-575298",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Dining room",
+    "objective": "Recognize and use a Dutch term related to dining room.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "stearinlys",
+    "answer": "candle",
+    "options": [
+      "stearinlys",
+      "bagdør",
+      "gaffel",
+      "kniv"
+    ],
+    "exampleSentence": "De docent legt het woord ‘stearinlys’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘candle’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_diningroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "stearinlys",
+    "sourceLocations": [
+      "Dutch_diningroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.stearinlys",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-diningroom-kniv-d89c56",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Dining room",
+    "objective": "Recognize and use a Dutch term related to dining room.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "kniv",
+    "answer": "knife",
+    "options": [
+      "kniv",
+      "bagdør",
+      "gaffel",
+      "stearinlys"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘kniv’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘knife’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_diningroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kniv",
+    "sourceLocations": [
+      "Dutch_diningroom.pdf, page 1",
+      "Dutch_restaurant.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.kniv",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-diningroom-udsk-ringskniv-3c0f01",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Dining room",
+    "objective": "Recognize and use a Dutch term related to dining room.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "udskæringskniv",
+    "answer": "carving knife",
+    "options": [
+      "udskæringskniv",
+      "bagdør",
+      "gaffel",
+      "stearinlys"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘udskæringskniv’.",
+    "exampleTranslation": "Today I practise the word ‘carving knife’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_diningroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "udskæringskniv",
+    "sourceLocations": [
+      "Dutch_diningroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.udskæringskniv",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-diningroom-peber-f777cc",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Dining room",
+    "objective": "Recognize and use a Dutch term related to dining room.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "peber",
+    "answer": "pepper",
+    "options": [
+      "peber",
+      "bagdør",
+      "gaffel",
+      "stearinlys"
+    ],
+    "exampleSentence": "De docent legt het woord ‘peber’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘pepper’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_diningroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "peber",
+    "sourceLocations": [
+      "Dutch_diningroom.pdf, page 1",
+      "Dutch_restaurant.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.peber",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-diningroom-stol-38bb58",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Dining room",
+    "objective": "Recognize and use a Dutch term related to dining room.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "stol",
+    "answer": "chair",
+    "options": [
+      "stol",
+      "bagdør",
+      "gaffel",
+      "stearinlys"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘stol’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘chair’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_diningroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "stol",
+    "sourceLocations": [
+      "Dutch_diningroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.stol",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-diningroom-tallerken-ba51bf",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Dining room",
+    "objective": "Recognize and use a Dutch term related to dining room.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "tallerken",
+    "answer": "plate",
+    "options": [
+      "tallerken",
+      "bagdør",
+      "gaffel",
+      "stearinlys"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘tallerken’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘plate’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_diningroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "tallerken",
+    "sourceLocations": [
+      "Dutch_diningroom.pdf, page 1",
+      "Dutch_restaurant.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.tallerken",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-diningroom-spisebord-534880",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Dining room",
+    "objective": "Recognize and use a Dutch term related to dining room.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "spisebord",
+    "answer": "dinner table",
+    "options": [
+      "spisebord",
+      "bagdør",
+      "gaffel",
+      "stearinlys"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘spisebord’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘dinner table’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_diningroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "spisebord",
+    "sourceLocations": [
+      "Dutch_diningroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.spisebord",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-diningroom-stegt-kylling-bb2fde",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Dining room",
+    "objective": "Recognize and use a Dutch term related to dining room.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "stegt kylling",
+    "answer": "roast chicken",
+    "options": [
+      "stegt kylling",
+      "bagdør",
+      "gaffel",
+      "stearinlys"
+    ],
+    "exampleSentence": "De docent legt het woord ‘stegt kylling’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘roast chicken’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_diningroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "stegt kylling",
+    "sourceLocations": [
+      "Dutch_diningroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.stegt-kylling",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-diningroom-salat-68b83a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Dining room",
+    "objective": "Recognize and use a Dutch term related to dining room.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "salat",
+    "answer": "salad",
+    "options": [
+      "salat",
+      "bagdør",
+      "gaffel",
+      "stearinlys"
+    ],
+    "exampleSentence": "Kun je het woord ‘salat’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘salad’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_diningroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "salat",
+    "sourceLocations": [
+      "Dutch_diningroom.pdf, page 3",
+      "Dutch_restaurant.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.salat",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-diningroom-salt-b295d1",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Dining room",
+    "objective": "Recognize and use a Dutch term related to dining room.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "salt",
+    "answer": "salt",
+    "options": [
+      "salt",
+      "bagdør",
+      "gaffel",
+      "stearinlys"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘salt’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘salt’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_diningroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "salt",
+    "sourceLocations": [
+      "Dutch_diningroom.pdf, page 3",
+      "Dutch_restaurant.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.salt",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-diningroom-sk-nk-bb7bba",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Dining room",
+    "objective": "Recognize and use a Dutch term related to dining room.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "skænk",
+    "answer": "sideboard",
+    "options": [
+      "skænk",
+      "bagdør",
+      "gaffel",
+      "stearinlys"
+    ],
+    "exampleSentence": "De docent legt het woord ‘skænk’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘sideboard’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_diningroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "skænk",
+    "sourceLocations": [
+      "Dutch_diningroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.skænk",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-diningroom-ske-101b33",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Dining room",
+    "objective": "Recognize and use a Dutch term related to dining room.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "ske",
+    "answer": "spoon",
+    "options": [
+      "ske",
+      "bagdør",
+      "gaffel",
+      "stearinlys"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘ske’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘spoon’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_diningroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "ske",
+    "sourceLocations": [
+      "Dutch_diningroom.pdf, page 3",
+      "Dutch_restaurant.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.ske",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-diningroom-vindue-272c01",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Dining room",
+    "objective": "Recognize and use a Dutch term related to dining room.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "vindue",
+    "answer": "window",
+    "options": [
+      "vindue",
+      "bagdør",
+      "gaffel",
+      "stearinlys"
+    ],
+    "exampleSentence": "Kun je het woord ‘vindue’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘window’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_diningroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "vindue",
+    "sourceLocations": [
+      "Dutch_diningroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.vindue",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

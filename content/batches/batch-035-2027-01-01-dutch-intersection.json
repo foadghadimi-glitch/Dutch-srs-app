@@ -1,0 +1,707 @@
+[
+  {
+    "id": "dutchpod-intersection-zebrapad-b9abcf",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Intersection",
+    "objective": "Recognize and use a Dutch term related to intersection.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "zebrapad",
+    "answer": "crosswalk",
+    "options": [
+      "zebrapad",
+      "bank",
+      "café",
+      "fiets"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘zebrapad’.",
+    "exampleTranslation": "Today I practise the word ‘crosswalk’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_intersection.pdf, page 1; original example written for this app.",
+    "sourceTerm": "zebrapad",
+    "sourceLocations": [
+      "Dutch_intersection.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.zebrapad",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-intersection-bus-32c70c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Intersection",
+    "objective": "Recognize and use a Dutch term related to intersection.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "bus",
+    "answer": "bus",
+    "options": [
+      "bus",
+      "bank",
+      "café",
+      "fiets"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘bus’.",
+    "exampleTranslation": "Today I practise the word ‘bus’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_intersection.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "bus",
+    "sourceLocations": [
+      "Dutch_intersection.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bus",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795218629.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795218629.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Elke ochtend neem ik de bus naar het werk omdat het comfortabeler is dan de trein.",
+        "translation": "Every morning, I take the bus to work because it is more comfortable than the train.",
+        "sourceNoteId": "1722795218629",
+        "meaning": "(vehicle) means of transportation on the road for a significant number of passengers (bus)",
+        "imageUrl": "assets/nederlanki/note-1722795218629.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795218629.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795218629"
+    ],
+    "additionalMeanings": [
+      "(vehicle) means of transportation on the road for a significant number of passengers (bus)"
+    ]
+  },
+  {
+    "id": "dutchpod-intersection-brandkraan-79ebf0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Intersection",
+    "objective": "Recognize and use a Dutch term related to intersection.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "brandkraan",
+    "answer": "fire hydrant",
+    "options": [
+      "brandkraan",
+      "bank",
+      "café",
+      "fiets"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘brandkraan’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘fire hydrant’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_intersection.pdf, page 1; original example written for this app.",
+    "sourceTerm": "brandkraan",
+    "sourceLocations": [
+      "Dutch_intersection.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.brandkraan",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-intersection-putdeksel-8668d5",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Intersection",
+    "objective": "Recognize and use a Dutch term related to intersection.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "putdeksel",
+    "answer": "manhole",
+    "options": [
+      "putdeksel",
+      "bank",
+      "café",
+      "fiets"
+    ],
+    "exampleSentence": "Kun je het woord ‘putdeksel’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘manhole’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_intersection.pdf, page 1; original example written for this app.",
+    "sourceTerm": "putdeksel",
+    "sourceLocations": [
+      "Dutch_intersection.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.putdeksel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-intersection-auto-0d612c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Intersection",
+    "objective": "Recognize and use a Dutch term related to intersection.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "auto",
+    "answer": "car",
+    "options": [
+      "auto",
+      "bank",
+      "café",
+      "fiets"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘auto’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘car’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_intersection.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "auto",
+    "sourceLocations": [
+      "Dutch_intersection.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.auto",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795289284.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795289284.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Mijn auto staat geparkeerd voor het huis.",
+        "translation": "My car is parked in front of the house.",
+        "sourceNoteId": "1722795289284",
+        "meaning": "(vehicle)(technology) vehicle with three or more wheels, an engine, and a body",
+        "imageUrl": "assets/nederlanki/note-1722795289284.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795289284.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795289284"
+    ],
+    "additionalMeanings": [
+      "(vehicle)(technology) vehicle with three or more wheels, an engine, and a body"
+    ]
+  },
+  {
+    "id": "dutchpod-intersection-motorfiets-46aa24",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Intersection",
+    "objective": "Recognize and use a Dutch term related to intersection.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "motorfiets",
+    "answer": "motorcycle",
+    "options": [
+      "motorfiets",
+      "bank",
+      "café",
+      "fiets"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘motorfiets’.",
+    "exampleTranslation": "Today I practise the word ‘motorcycle’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_intersection.pdf, page 1; original example written for this app.",
+    "sourceTerm": "motorfiets",
+    "sourceLocations": [
+      "Dutch_intersection.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.motorfiets",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-intersection-krantenwinkel-af9f2e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Intersection",
+    "objective": "Recognize and use a Dutch term related to intersection.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "krantenwinkel",
+    "answer": "newsstand",
+    "options": [
+      "krantenwinkel",
+      "bank",
+      "café",
+      "fiets"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘krantenwinkel’.",
+    "exampleTranslation": "Today I practise the word ‘newsstand’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_intersection.pdf, page 3; original example written for this app.",
+    "sourceTerm": "krantenwinkel",
+    "sourceLocations": [
+      "Dutch_intersection.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.krantenwinkel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-intersection-parkeermeter-8cccfa",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Intersection",
+    "objective": "Recognize and use a Dutch term related to intersection.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "parkeermeter",
+    "answer": "parking meter",
+    "options": [
+      "parkeermeter",
+      "bank",
+      "café",
+      "fiets"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘parkeermeter’.",
+    "exampleTranslation": "Today I practise the word ‘parking meter’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_intersection.pdf, page 3; original example written for this app.",
+    "sourceTerm": "parkeermeter",
+    "sourceLocations": [
+      "Dutch_intersection.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.parkeermeter",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-intersection-openbare-brievenbus-51c8be",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Intersection",
+    "objective": "Recognize and use a Dutch term related to intersection.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "openbare brievenbus",
+    "answer": "public mailbox",
+    "options": [
+      "openbare brievenbus",
+      "bank",
+      "café",
+      "fiets"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘openbare brievenbus’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘public mailbox’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_intersection.pdf, page 3; original example written for this app.",
+    "sourceTerm": "openbare brievenbus",
+    "sourceLocations": [
+      "Dutch_intersection.pdf, page 3",
+      "Dutch_postoffice.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.openbare-brievenbus",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-intersection-parkeerruimte-58a3c9",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Intersection",
+    "objective": "Recognize and use a Dutch term related to intersection.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "parkeerruimte",
+    "answer": "parking space",
+    "options": [
+      "parkeerruimte",
+      "bank",
+      "café",
+      "fiets"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘parkeerruimte’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘parking space’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_intersection.pdf, page 3; original example written for this app.",
+    "sourceTerm": "parkeerruimte",
+    "sourceLocations": [
+      "Dutch_intersection.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.parkeerruimte",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-intersection-scooter-26f3cd",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Intersection",
+    "objective": "Recognize and use a Dutch term related to intersection.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "scooter",
+    "answer": "scooter",
+    "options": [
+      "scooter",
+      "bank",
+      "café",
+      "fiets"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘scooter’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘scooter’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_intersection.pdf, page 3; original example written for this app.",
+    "sourceTerm": "scooter",
+    "sourceLocations": [
+      "Dutch_intersection.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.scooter",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-intersection-plantenbak-fd7bf5",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Intersection",
+    "objective": "Recognize and use a Dutch term related to intersection.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "plantenbak",
+    "answer": "planter",
+    "options": [
+      "plantenbak",
+      "bank",
+      "café",
+      "fiets"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘plantenbak’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘planter’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_intersection.pdf, page 3; original example written for this app.",
+    "sourceTerm": "plantenbak",
+    "sourceLocations": [
+      "Dutch_intersection.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.plantenbak",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-intersection-vrachtwagen-df2207",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Intersection",
+    "objective": "Recognize and use a Dutch term related to intersection.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "vrachtwagen",
+    "answer": "semi-truck",
+    "options": [
+      "vrachtwagen",
+      "bank",
+      "café",
+      "fiets"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘vrachtwagen’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘semi-truck’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_intersection.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "vrachtwagen",
+    "sourceLocations": [
+      "Dutch_intersection.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.vrachtwagen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795224582.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795224582.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De vrachtwagen vervoerde honderden kilo’s fruit naar de markt.",
+        "translation": "The truck transported hundreds of kilos of fruit to the market.",
+        "sourceNoteId": "1722795224582",
+        "meaning": "(traffic) a vehicle for transporting goods",
+        "imageUrl": "assets/nederlanki/note-1722795224582.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795224582.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795224582"
+    ],
+    "additionalMeanings": [
+      "(traffic) a vehicle for transporting goods"
+    ]
+  },
+  {
+    "id": "dutchpod-intersection-straatkolk-a80605",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Intersection",
+    "objective": "Recognize and use a Dutch term related to intersection.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "straatkolk",
+    "answer": "storm drain",
+    "options": [
+      "straatkolk",
+      "bank",
+      "café",
+      "fiets"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘straatkolk’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘storm drain’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_intersection.pdf, page 5; original example written for this app.",
+    "sourceTerm": "straatkolk",
+    "sourceLocations": [
+      "Dutch_intersection.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.straatkolk",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-intersection-bestelwagen-82955e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Intersection",
+    "objective": "Recognize and use a Dutch term related to intersection.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "bestelwagen",
+    "answer": "van",
+    "options": [
+      "bestelwagen",
+      "bank",
+      "café",
+      "fiets"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘bestelwagen’.",
+    "exampleTranslation": "Today I practise the word ‘van’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_intersection.pdf, page 5; original example written for this app.",
+    "sourceTerm": "bestelwagen",
+    "sourceLocations": [
+      "Dutch_intersection.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.bestelwagen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-intersection-taxi-4d8220",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Intersection",
+    "objective": "Recognize and use a Dutch term related to intersection.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "taxi",
+    "answer": "taxi",
+    "options": [
+      "taxi",
+      "bank",
+      "café",
+      "fiets"
+    ],
+    "exampleSentence": "De docent legt het woord ‘taxi’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘taxi’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_intersection.pdf, page 5; original example written for this app.",
+    "sourceTerm": "taxi",
+    "sourceLocations": [
+      "Dutch_intersection.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.taxi",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-intersection-stoplicht-4b1268",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Intersection",
+    "objective": "Recognize and use a Dutch term related to intersection.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "stoplicht",
+    "answer": "traﬃc light",
+    "options": [
+      "stoplicht",
+      "bank",
+      "café",
+      "fiets"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘stoplicht’.",
+    "exampleTranslation": "Today I practise the word ‘traﬃc light’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_intersection.pdf, page 5; original example written for this app.",
+    "sourceTerm": "stoplicht",
+    "sourceLocations": [
+      "Dutch_intersection.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.stoplicht",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-intersection-truck-7a4d63",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Intersection",
+    "objective": "Recognize and use a Dutch term related to intersection.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "truck",
+    "answer": "truck",
+    "options": [
+      "truck",
+      "bank",
+      "café",
+      "fiets"
+    ],
+    "exampleSentence": "De docent legt het woord ‘truck’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘truck’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_intersection.pdf, page 5; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "truck",
+    "sourceLocations": [
+      "Dutch_intersection.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.truck",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795229903.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795229903.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De chauffeur manoeuvreerde de truck behendig door het smalle steegje.",
+        "translation": "The driver maneuvered the truck skillfully through the narrow alley.",
+        "sourceNoteId": "1722795229903",
+        "meaning": "(traffic) truck where the trailer is mounted on a swivel undercarriage",
+        "imageUrl": "assets/nederlanki/note-1722795229903.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795229903.mp3"
+      },
+      {
+        "sentence": "De truck trok de grote oplegger langs de snelweg.",
+        "translation": "The truck pulled the large trailer along the highway.",
+        "sourceNoteId": "1722795229929",
+        "imageUrl": "assets/nederlanki/note-1722795229929.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795229929.mp3",
+        "meaning": "(traffic) the self-propelled part of a truck-trailer combination"
+      },
+      {
+        "sentence": "De bouwvakkers gebruikten een truck om de bouwmaterialen naar de werf te vervoeren.",
+        "translation": "The construction workers used a truck to transport the building materials to the site.",
+        "sourceNoteId": "1722795229953",
+        "imageUrl": "assets/nederlanki/note-1722795229953.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795229953.mp3",
+        "meaning": "(traffic) open truck"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795229903",
+      "1722795229929",
+      "1722795229953"
+    ],
+    "additionalMeanings": [
+      "(traffic) truck where the trailer is mounted on a swivel undercarriage",
+      "(traffic) the self-propelled part of a truck-trailer combination",
+      "(traffic) open truck"
+    ]
+  }
+]

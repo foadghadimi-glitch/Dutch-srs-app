@@ -1,0 +1,410 @@
+[
+  {
+    "id": "dutchpod-subway-landkaart-df84a6",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Subway",
+    "objective": "Recognize and use a Dutch term related to subway.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "landkaart",
+    "answer": "map",
+    "options": [
+      "landkaart",
+      "bank",
+      "wegwijzer",
+      "pilaar"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘landkaart’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘map’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_subway.pdf, page 1; original example written for this app.",
+    "sourceTerm": "landkaart",
+    "sourceLocations": [
+      "Dutch_subway.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.landkaart",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-subway-wegwijzer-5c1aa3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Subway",
+    "objective": "Recognize and use a Dutch term related to subway.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "wegwijzer",
+    "answer": "entrance sign",
+    "options": [
+      "wegwijzer",
+      "bank",
+      "landkaart",
+      "pilaar"
+    ],
+    "exampleSentence": "De docent legt het woord ‘wegwijzer’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘entrance sign’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_subway.pdf, page 1; original example written for this app.",
+    "sourceTerm": "wegwijzer",
+    "sourceLocations": [
+      "Dutch_subway.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.wegwijzer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-subway-pilaar-18adc9",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Subway",
+    "objective": "Recognize and use a Dutch term related to subway.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "pilaar",
+    "answer": "pillar",
+    "options": [
+      "pilaar",
+      "bank",
+      "landkaart",
+      "wegwijzer"
+    ],
+    "exampleSentence": "Kun je het woord ‘pilaar’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘pillar’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_subway.pdf, page 1; original example written for this app.",
+    "sourceTerm": "pilaar",
+    "sourceLocations": [
+      "Dutch_subway.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.pilaar",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-subway-handgreep-36cf04",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Subway",
+    "objective": "Recognize and use a Dutch term related to subway.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "handgreep",
+    "answer": "handgrip",
+    "options": [
+      "handgreep",
+      "bank",
+      "landkaart",
+      "wegwijzer"
+    ],
+    "exampleSentence": "Kun je het woord ‘handgreep’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘handgrip’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_subway.pdf, page 1; original example written for this app.",
+    "sourceTerm": "handgreep",
+    "sourceLocations": [
+      "Dutch_subway.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.handgreep",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-subway-route-beschrijving-ab0faf",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Subway",
+    "objective": "Recognize and use a Dutch term related to subway.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "route-beschrijving",
+    "answer": "route map",
+    "options": [
+      "route-beschrijving",
+      "bank",
+      "landkaart",
+      "wegwijzer"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘route-beschrijving’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘route map’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_subway.pdf, page 1; original example written for this app.",
+    "sourceTerm": "route-beschrijving",
+    "sourceLocations": [
+      "Dutch_subway.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.route-beschrijving",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-subway-bagagerek-dc330a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Subway",
+    "objective": "Recognize and use a Dutch term related to subway.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "bagagerek",
+    "answer": "luggage rack",
+    "options": [
+      "bagagerek",
+      "bank",
+      "landkaart",
+      "wegwijzer"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘bagagerek’.",
+    "exampleTranslation": "Today I practise the word ‘luggage rack’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_subway.pdf, page 1; original example written for this app.",
+    "sourceTerm": "bagagerek",
+    "sourceLocations": [
+      "Dutch_subway.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bagagerek",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-subway-spoorboekje-9cc3ff",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Subway",
+    "objective": "Recognize and use a Dutch term related to subway.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "spoorboekje",
+    "answer": "station guide",
+    "options": [
+      "spoorboekje",
+      "bank",
+      "landkaart",
+      "wegwijzer"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘spoorboekje’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘station guide’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_subway.pdf, page 3; original example written for this app.",
+    "sourceTerm": "spoorboekje",
+    "sourceLocations": [
+      "Dutch_subway.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.spoorboekje",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-subway-rails-79fdb8",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Subway",
+    "objective": "Recognize and use a Dutch term related to subway.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "rails",
+    "answer": "tracks",
+    "options": [
+      "rails",
+      "bank",
+      "landkaart",
+      "wegwijzer"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘rails’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘tracks’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_subway.pdf, page 3; original example written for this app.",
+    "sourceTerm": "rails",
+    "sourceLocations": [
+      "Dutch_subway.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.rails",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-subway-stationsbord-9f9b2e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Subway",
+    "objective": "Recognize and use a Dutch term related to subway.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "stationsbord",
+    "answer": "station sign",
+    "options": [
+      "stationsbord",
+      "bank",
+      "landkaart",
+      "wegwijzer"
+    ],
+    "exampleSentence": "Kun je het woord ‘stationsbord’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘station sign’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_subway.pdf, page 3; original example written for this app.",
+    "sourceTerm": "stationsbord",
+    "sourceLocations": [
+      "Dutch_subway.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.stationsbord",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-subway-tourniquet-e04142",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Subway",
+    "objective": "Recognize and use a Dutch term related to subway.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "tourniquet",
+    "answer": "turnstile",
+    "options": [
+      "tourniquet",
+      "bank",
+      "landkaart",
+      "wegwijzer"
+    ],
+    "exampleSentence": "Kun je het woord ‘tourniquet’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘turnstile’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_subway.pdf, page 3; original example written for this app.",
+    "sourceTerm": "tourniquet",
+    "sourceLocations": [
+      "Dutch_subway.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.tourniquet",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-subway-metro-wagen-2f0b98",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Subway",
+    "objective": "Recognize and use a Dutch term related to subway.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "metro wagen",
+    "answer": "subway car",
+    "options": [
+      "metro wagen",
+      "bank",
+      "landkaart",
+      "wegwijzer"
+    ],
+    "exampleSentence": "De docent legt het woord ‘metro wagen’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘subway car’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_subway.pdf, page 3; original example written for this app.",
+    "sourceTerm": "metro wagen",
+    "sourceLocations": [
+      "Dutch_subway.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.metro-wagen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-subway-kaartjesautomaat-02a800",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Subway",
+    "objective": "Recognize and use a Dutch term related to subway.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "kaartjesautomaat",
+    "answer": "ticket machine",
+    "options": [
+      "kaartjesautomaat",
+      "bank",
+      "landkaart",
+      "wegwijzer"
+    ],
+    "exampleSentence": "De docent legt het woord ‘kaartjesautomaat’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘ticket machine’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_subway.pdf, page 3; original example written for this app.",
+    "sourceTerm": "kaartjesautomaat",
+    "sourceLocations": [
+      "Dutch_subway.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.kaartjesautomaat",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]
