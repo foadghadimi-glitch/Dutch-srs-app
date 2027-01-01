@@ -1,0 +1,948 @@
+[
+  {
+    "id": "dutchpod-aviary-kardinaal-9d6204",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aviary",
+    "objective": "Recognize and use a Dutch term related to aviary.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "kardinaal",
+    "answer": "cardinal",
+    "options": [
+      "kardinaal",
+      "emoe",
+      "kraanvogel",
+      "valk"
+    ],
+    "exampleSentence": "De docent legt het woord ‘kardinaal’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘cardinal’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aviary.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kardinaal",
+    "sourceLocations": [
+      "Dutch_aviary.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kardinaal",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aviary-emoe-97114b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aviary",
+    "objective": "Recognize and use a Dutch term related to aviary.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "emoe",
+    "answer": "emu",
+    "options": [
+      "emoe",
+      "kardinaal",
+      "kraanvogel",
+      "valk"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘emoe’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘emu’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aviary.pdf, page 1; original example written for this app.",
+    "sourceTerm": "emoe",
+    "sourceLocations": [
+      "Dutch_aviary.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.emoe",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aviary-kraanvogel-994f22",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aviary",
+    "objective": "Recognize and use a Dutch term related to aviary.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "kraanvogel",
+    "answer": "crane",
+    "options": [
+      "kraanvogel",
+      "kardinaal",
+      "emoe",
+      "valk"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘kraanvogel’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘crane’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aviary.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kraanvogel",
+    "sourceLocations": [
+      "Dutch_aviary.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kraanvogel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aviary-valk-e3be8b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aviary",
+    "objective": "Recognize and use a Dutch term related to aviary.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "valk",
+    "answer": "falcon",
+    "options": [
+      "valk",
+      "kardinaal",
+      "emoe",
+      "kraanvogel"
+    ],
+    "exampleSentence": "De docent legt het woord ‘valk’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘falcon’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aviary.pdf, page 1; original example written for this app.",
+    "sourceTerm": "valk",
+    "sourceLocations": [
+      "Dutch_aviary.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.valk",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aviary-kraai-2374aa",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aviary",
+    "objective": "Recognize and use a Dutch term related to aviary.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "kraai",
+    "answer": "crow",
+    "options": [
+      "kraai",
+      "kardinaal",
+      "emoe",
+      "kraanvogel"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘kraai’.",
+    "exampleTranslation": "Today I practise the word ‘crow’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aviary.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kraai",
+    "sourceLocations": [
+      "Dutch_aviary.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kraai",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aviary-flamingo-14c064",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aviary",
+    "objective": "Recognize and use a Dutch term related to aviary.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "flamingo",
+    "answer": "flamingo",
+    "options": [
+      "flamingo",
+      "kardinaal",
+      "emoe",
+      "kraanvogel"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘flamingo’.",
+    "exampleTranslation": "Today I practise the word ‘flamingo’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_aviary.pdf, page 1; original example written for this app.",
+    "sourceTerm": "flamingo",
+    "sourceLocations": [
+      "Dutch_aviary.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.flamingo",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aviary-koekoek-6bc571",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aviary",
+    "objective": "Recognize and use a Dutch term related to aviary.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "koekoek",
+    "answer": "cuckoo",
+    "options": [
+      "koekoek",
+      "kardinaal",
+      "emoe",
+      "kraanvogel"
+    ],
+    "exampleSentence": "De docent legt het woord ‘koekoek’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘cuckoo’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aviary.pdf, page 1; original example written for this app.",
+    "sourceTerm": "koekoek",
+    "sourceLocations": [
+      "Dutch_aviary.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.koekoek",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aviary-reiger-6adece",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aviary",
+    "objective": "Recognize and use a Dutch term related to aviary.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "reiger",
+    "answer": "heron",
+    "options": [
+      "reiger",
+      "kardinaal",
+      "emoe",
+      "kraanvogel"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘reiger’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘heron’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aviary.pdf, page 1; original example written for this app.",
+    "sourceTerm": "reiger",
+    "sourceLocations": [
+      "Dutch_aviary.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.reiger",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aviary-arend-06447f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aviary",
+    "objective": "Recognize and use a Dutch term related to aviary.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "arend",
+    "answer": "eagle",
+    "options": [
+      "arend",
+      "kardinaal",
+      "emoe",
+      "kraanvogel"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘arend’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘eagle’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aviary.pdf, page 1; original example written for this app.",
+    "sourceTerm": "arend",
+    "sourceLocations": [
+      "Dutch_aviary.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.arend",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aviary-kolibrie-c395a9",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aviary",
+    "objective": "Recognize and use a Dutch term related to aviary.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "kolibrie",
+    "answer": "hummingbird",
+    "options": [
+      "kolibrie",
+      "kardinaal",
+      "emoe",
+      "kraanvogel"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘kolibrie’.",
+    "exampleTranslation": "Today I practise the word ‘hummingbird’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aviary.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kolibrie",
+    "sourceLocations": [
+      "Dutch_aviary.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kolibrie",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aviary-ibis-6c22e9",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aviary",
+    "objective": "Recognize and use a Dutch term related to aviary.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "ibis",
+    "answer": "ibis",
+    "options": [
+      "ibis",
+      "kardinaal",
+      "emoe",
+      "kraanvogel"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘ibis’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘ibis’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_aviary.pdf, page 3; original example written for this app.",
+    "sourceTerm": "ibis",
+    "sourceLocations": [
+      "Dutch_aviary.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.ibis",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aviary-nachtegaal-3e8bf9",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aviary",
+    "objective": "Recognize and use a Dutch term related to aviary.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "nachtegaal",
+    "answer": "nightingale",
+    "options": [
+      "nachtegaal",
+      "kardinaal",
+      "emoe",
+      "kraanvogel"
+    ],
+    "exampleSentence": "De docent legt het woord ‘nachtegaal’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘nightingale’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aviary.pdf, page 3; original example written for this app.",
+    "sourceTerm": "nachtegaal",
+    "sourceLocations": [
+      "Dutch_aviary.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.nachtegaal",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aviary-ijsvogel-456a25",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aviary",
+    "objective": "Recognize and use a Dutch term related to aviary.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "ijsvogel",
+    "answer": "kingfisher",
+    "options": [
+      "ijsvogel",
+      "kardinaal",
+      "emoe",
+      "kraanvogel"
+    ],
+    "exampleSentence": "Kun je het woord ‘ijsvogel’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘kingfisher’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aviary.pdf, page 3; original example written for this app.",
+    "sourceTerm": "ijsvogel",
+    "sourceLocations": [
+      "Dutch_aviary.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.ijsvogel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aviary-uil-e40257",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aviary",
+    "objective": "Recognize and use a Dutch term related to aviary.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "uil",
+    "answer": "owl",
+    "options": [
+      "uil",
+      "kardinaal",
+      "emoe",
+      "kraanvogel"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘uil’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘owl’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aviary.pdf, page 3; original example written for this app.",
+    "sourceTerm": "uil",
+    "sourceLocations": [
+      "Dutch_aviary.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.uil",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aviary-leeuwerik-29ead5",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aviary",
+    "objective": "Recognize and use a Dutch term related to aviary.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "leeuwerik",
+    "answer": "lark",
+    "options": [
+      "leeuwerik",
+      "kardinaal",
+      "emoe",
+      "kraanvogel"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘leeuwerik’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘lark’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aviary.pdf, page 3; original example written for this app.",
+    "sourceTerm": "leeuwerik",
+    "sourceLocations": [
+      "Dutch_aviary.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.leeuwerik",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aviary-papegaai-b70290",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aviary",
+    "objective": "Recognize and use a Dutch term related to aviary.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "papegaai",
+    "answer": "parrot",
+    "options": [
+      "papegaai",
+      "kardinaal",
+      "emoe",
+      "kraanvogel"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘papegaai’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘parrot’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aviary.pdf, page 3; original example written for this app.",
+    "sourceTerm": "papegaai",
+    "sourceLocations": [
+      "Dutch_aviary.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.papegaai",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aviary-ekster-9e3888",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aviary",
+    "objective": "Recognize and use a Dutch term related to aviary.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "ekster",
+    "answer": "magpie",
+    "options": [
+      "ekster",
+      "kardinaal",
+      "emoe",
+      "kraanvogel"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘ekster’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘magpie’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aviary.pdf, page 3; original example written for this app.",
+    "sourceTerm": "ekster",
+    "sourceLocations": [
+      "Dutch_aviary.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.ekster",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aviary-pauw-54912c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aviary",
+    "objective": "Recognize and use a Dutch term related to aviary.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "pauw",
+    "answer": "peacock",
+    "options": [
+      "pauw",
+      "kardinaal",
+      "emoe",
+      "kraanvogel"
+    ],
+    "exampleSentence": "Kun je het woord ‘pauw’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘peacock’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aviary.pdf, page 3; original example written for this app.",
+    "sourceTerm": "pauw",
+    "sourceLocations": [
+      "Dutch_aviary.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.pauw",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aviary-spotlijster-24b545",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aviary",
+    "objective": "Recognize and use a Dutch term related to aviary.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "spotlijster",
+    "answer": "mockingbird",
+    "options": [
+      "spotlijster",
+      "kardinaal",
+      "emoe",
+      "kraanvogel"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘spotlijster’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘mockingbird’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aviary.pdf, page 3; original example written for this app.",
+    "sourceTerm": "spotlijster",
+    "sourceLocations": [
+      "Dutch_aviary.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.spotlijster",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aviary-pelikaan-5ea165",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aviary",
+    "objective": "Recognize and use a Dutch term related to aviary.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "pelikaan",
+    "answer": "pelican",
+    "options": [
+      "pelikaan",
+      "kardinaal",
+      "emoe",
+      "kraanvogel"
+    ],
+    "exampleSentence": "Kun je het woord ‘pelikaan’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘pelican’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aviary.pdf, page 3; original example written for this app.",
+    "sourceTerm": "pelikaan",
+    "sourceLocations": [
+      "Dutch_aviary.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.pelikaan",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aviary-fazant-38321b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aviary",
+    "objective": "Recognize and use a Dutch term related to aviary.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "fazant",
+    "answer": "pheasant",
+    "options": [
+      "fazant",
+      "kardinaal",
+      "emoe",
+      "kraanvogel"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘fazant’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘pheasant’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aviary.pdf, page 5; original example written for this app.",
+    "sourceTerm": "fazant",
+    "sourceLocations": [
+      "Dutch_aviary.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.fazant",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aviary-gier-f2c806",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aviary",
+    "objective": "Recognize and use a Dutch term related to aviary.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "gier",
+    "answer": "vulture",
+    "options": [
+      "gier",
+      "kardinaal",
+      "emoe",
+      "kraanvogel"
+    ],
+    "exampleSentence": "De docent legt het woord ‘gier’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘vulture’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aviary.pdf, page 5; original example written for this app.",
+    "sourceTerm": "gier",
+    "sourceLocations": [
+      "Dutch_aviary.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.gier",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aviary-kwartel-8e10b2",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aviary",
+    "objective": "Recognize and use a Dutch term related to aviary.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "kwartel",
+    "answer": "quail",
+    "options": [
+      "kwartel",
+      "kardinaal",
+      "emoe",
+      "kraanvogel"
+    ],
+    "exampleSentence": "De docent legt het woord ‘kwartel’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘quail’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aviary.pdf, page 5; original example written for this app.",
+    "sourceTerm": "kwartel",
+    "sourceLocations": [
+      "Dutch_aviary.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.kwartel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aviary-specht-7124f2",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aviary",
+    "objective": "Recognize and use a Dutch term related to aviary.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "specht",
+    "answer": "woodpecker",
+    "options": [
+      "specht",
+      "kardinaal",
+      "emoe",
+      "kraanvogel"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘specht’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘woodpecker’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aviary.pdf, page 5; original example written for this app.",
+    "sourceTerm": "specht",
+    "sourceLocations": [
+      "Dutch_aviary.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.specht",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aviary-mus-1f4196",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aviary",
+    "objective": "Recognize and use a Dutch term related to aviary.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "mus",
+    "answer": "sparrow",
+    "options": [
+      "mus",
+      "kardinaal",
+      "emoe",
+      "kraanvogel"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘mus’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘sparrow’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aviary.pdf, page 5; original example written for this app.",
+    "sourceTerm": "mus",
+    "sourceLocations": [
+      "Dutch_aviary.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.mus",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aviary-ooievaar-fc9f14",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aviary",
+    "objective": "Recognize and use a Dutch term related to aviary.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "ooievaar",
+    "answer": "stork",
+    "options": [
+      "ooievaar",
+      "kardinaal",
+      "emoe",
+      "kraanvogel"
+    ],
+    "exampleSentence": "De docent legt het woord ‘ooievaar’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘stork’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aviary.pdf, page 5; original example written for this app.",
+    "sourceTerm": "ooievaar",
+    "sourceLocations": [
+      "Dutch_aviary.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.ooievaar",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aviary-kalkoen-3a3ab8",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aviary",
+    "objective": "Recognize and use a Dutch term related to aviary.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "kalkoen",
+    "answer": "turkey",
+    "options": [
+      "kalkoen",
+      "kardinaal",
+      "emoe",
+      "kraanvogel"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘kalkoen’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘turkey’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aviary.pdf, page 5; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "kalkoen",
+    "sourceLocations": [
+      "Dutch_aviary.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.kalkoen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795226829.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795226829.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Elke Thanksgiving bereidt mijn familie een heerlijke kalkoen in de oven.",
+        "translation": "Every Thanksgiving, my family prepares a delicious turkey in the oven.",
+        "sourceNoteId": "1722795226829",
+        "meaning": "A certain type of domesticated bird, Meleagris gallopavo, often referred to as turkey in English.",
+        "imageUrl": "assets/nederlanki/note-1722795226829.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795226829.mp3"
+      },
+      {
+        "sentence": "Elke Kerstmis maakt mijn moeder een heerlijke geroosterde kalkoen voor het hele gezin.",
+        "translation": "Every Christmas, my mother makes a delicious roasted turkey for the whole family.",
+        "sourceNoteId": "1722795226855",
+        "imageUrl": "assets/nederlanki/note-1722795226855.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795226855.mp3",
+        "meaning": "(food) meat from the poultry birds Meleagris gallopavo, traditionally often eaten around Christmas"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795226829",
+      "1722795226855"
+    ],
+    "additionalMeanings": [
+      "A certain type of domesticated bird, Meleagris gallopavo, often referred to as turkey in English.",
+      "(food) meat from the poultry birds Meleagris gallopavo, traditionally often eaten around Christmas"
+    ]
+  }
+]

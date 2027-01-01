@@ -1,0 +1,1820 @@
+[
+  {
+    "id": "dutchpod-conveniencestore-batterij-2d39cd",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "batterij",
+    "answer": "battery",
+    "options": [
+      "batterij",
+      "geldautomaat",
+      "kassa",
+      "kaas"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘batterij’.",
+    "exampleTranslation": "Today I practise the word ‘battery’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "batterij",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.batterij",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795216282.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795216282.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Mijn telefoon had geen stroom meer, dus moest ik de batterij opladen.",
+        "translation": "My phone was out of power, so I had to charge the battery.",
+        "sourceNoteId": "1722795216282",
+        "meaning": "(electronics) an electrotechnical component in which electrical energy can be stored",
+        "imageUrl": "assets/nederlanki/note-1722795216282.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795216282.mp3"
+      },
+      {
+        "sentence": "Tijdens de slag stelde de commandant een batterij op die de vijandelijke linies onder vuur nam.",
+        "translation": "During the battle, the commander set up a battery that fired upon the enemy lines.",
+        "sourceNoteId": "1722795216305",
+        "imageUrl": "assets/nederlanki/note-1722795216305.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795216305.mp3",
+        "meaning": "(military) an array of heavy weapons on the battlefield"
+      },
+      {
+        "sentence": "De pion en de loper vormden een sterke batterij op het schaakbord.",
+        "translation": "The pawn and the bishop formed a strong battery on the chessboard.",
+        "sourceNoteId": "1722795216333",
+        "imageUrl": "assets/nederlanki/note-1722795216333.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795216333.mp3",
+        "meaning": "(chess) a situation where two pieces defend each other"
+      },
+      {
+        "sentence": "In de batterij werden duizenden kippen onder zeer beperkte omstandigheden gehouden.",
+        "translation": "In the battery farm, thousands of chickens were kept under very confined conditions.",
+        "sourceNoteId": "1722795216355",
+        "imageUrl": "assets/nederlanki/note-1722795216355.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795216355.mp3",
+        "meaning": "a place where chickens are housed on a large scale (battery farming)"
+      },
+      {
+        "sentence": "De generaal gaf bevel tot een batterij versterkingen om de aanval af te slaan.",
+        "translation": "The general ordered a large number of reinforcements to repel the attack.",
+        "sourceNoteId": "1722795216382",
+        "imageUrl": "assets/nederlanki/note-1722795216382.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795216382.mp3",
+        "meaning": "a large number"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795216282",
+      "1722795216305",
+      "1722795216333",
+      "1722795216355",
+      "1722795216382"
+    ],
+    "additionalMeanings": [
+      "(electronics) an electrotechnical component in which electrical energy can be stored",
+      "(military) an array of heavy weapons on the battlefield",
+      "(chess) a situation where two pieces defend each other",
+      "a place where chickens are housed on a large scale (battery farming)",
+      "a large number"
+    ]
+  },
+  {
+    "id": "dutchpod-conveniencestore-bier-8b06c0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "bier",
+    "answer": "beer",
+    "options": [
+      "bier",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "Kun je het woord ‘bier’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘beer’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "bier",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bier",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795326479.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795326479.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Na een lange werkdag geniet Mark graag van een koud bier in zijn favoriete café.",
+        "translation": "After a long day of work, Mark enjoys a cold beer at his favorite café.",
+        "sourceNoteId": "1722795326479",
+        "meaning": "(drink) alcoholic beverage prepared from fermented malt with the addition of hops and herbs",
+        "imageUrl": "assets/nederlanki/note-1722795326479.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795326479.mp3"
+      },
+      {
+        "sentence": "De hele buurt verzamelde zich voor een bier in het lokale park om de zomer te vieren.",
+        "translation": "The whole neighborhood gathered for a beer at the local park to celebrate summer.",
+        "sourceNoteId": "1722795326501",
+        "imageUrl": "assets/nederlanki/note-1722795326501.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795326501.mp3",
+        "meaning": "(metonymic), (party) festive reception where generally beer [1] is consumed"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795326479",
+      "1722795326501"
+    ],
+    "additionalMeanings": [
+      "(drink) alcoholic beverage prepared from fermented malt with the addition of hops and herbs",
+      "(metonymic), (party) festive reception where generally beer [1] is consumed"
+    ]
+  },
+  {
+    "id": "dutchpod-conveniencestore-koffiemok-cfa3f5",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "koffiemok",
+    "answer": "coffee mug",
+    "options": [
+      "koffiemok",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "De docent legt het woord ‘koffiemok’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘coffee mug’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "koffiemok",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 1",
+      "Dutch_office.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.koffiemok",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-insectenspray-3a56ce",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "insectenspray",
+    "answer": "bug spray",
+    "options": [
+      "insectenspray",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘insectenspray’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘bug spray’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "insectenspray",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.insectenspray",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-koffieautomaat-dd9958",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "koffieautomaat",
+    "answer": "coffeemaker",
+    "options": [
+      "koffieautomaat",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘koffieautomaat’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘coffeemaker’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "koffieautomaat",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 1",
+      "Dutch_kitchen.pdf, page 1",
+      "Dutch_office.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.koffieautomaat",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-snoep-c1d801",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "snoep",
+    "answer": "candy",
+    "options": [
+      "snoep",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘snoep’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘candy’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "snoep",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 1",
+      "Dutch_movietheater.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.snoep",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-cracker-1c4cb4",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "cracker",
+    "answer": "crackers",
+    "options": [
+      "cracker",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘cracker’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘crackers’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "cracker",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.cracker",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-eieren-289f90",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "eieren",
+    "answer": "eggs",
+    "options": [
+      "eieren",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘eieren’.",
+    "exampleTranslation": "Today I practise the word ‘eggs’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "eieren",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.eieren",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-vruchtensap-83e6fc",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "vruchtensap",
+    "answer": "fruit juice",
+    "options": [
+      "vruchtensap",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘vruchtensap’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘fruit juice’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "vruchtensap",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.vruchtensap",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-energiedrankje-80b4e0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "energiedrankje",
+    "answer": "energy drink",
+    "options": [
+      "energiedrankje",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘energiedrankje’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘energy drink’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "energiedrankje",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.energiedrankje",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-mueslireep-dddb0a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "mueslireep",
+    "answer": "granola bar",
+    "options": [
+      "mueslireep",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘mueslireep’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘granola bar’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "mueslireep",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.mueslireep",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-oogdruppels-eaf1a3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "oogdruppels",
+    "answer": "eye drops",
+    "options": [
+      "oogdruppels",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "Kun je het woord ‘oogdruppels’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘eye drops’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "oogdruppels",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.oogdruppels",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-ijs-e3968f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "ijs",
+    "answer": "ice",
+    "options": [
+      "ijs",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "De docent legt het woord ‘ijs’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘ice’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "ijs",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.ijs",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-film-ad363a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "film",
+    "answer": "film",
+    "options": [
+      "film",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘film’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘film’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "film",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.film",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-roomijs-b5880f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "roomijs",
+    "answer": "ice cream",
+    "options": [
+      "roomijs",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘roomijs’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘ice cream’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "roomijs",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 3",
+      "Dutch_movietheater.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.roomijs",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-koeling-2d87bb",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "koeling",
+    "answer": "freezer",
+    "options": [
+      "koeling",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘koeling’.",
+    "exampleTranslation": "Today I practise the word ‘freezer’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "koeling",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.koeling",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-ijs-doos-6bbdb7",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "ijs (doos)",
+    "answer": "ice cream",
+    "options": [
+      "ijs (doos)",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "De docent legt het woord ‘ijs (doos)’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘ice cream’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "ijs (doos)",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.ijs-doos",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-gedroogd-vlees-7e6ba7",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "gedroogd vlees",
+    "answer": "jerky",
+    "options": [
+      "gedroogd vlees",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘gedroogd vlees’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘jerky’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "gedroogd vlees",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.gedroogd-vlees",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-bladenrek-1764ad",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "bladenrek",
+    "answer": "magazine rack",
+    "options": [
+      "bladenrek",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘bladenrek’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘magazine rack’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "bladenrek",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.bladenrek",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-mat-cc7c5b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "mat",
+    "answer": "mat",
+    "options": [
+      "mat",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "Kun je het woord ‘mat’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘mat’?",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "mat",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.mat",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-aansteker-23834b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "aansteker",
+    "answer": "lighter",
+    "options": [
+      "aansteker",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘aansteker’.",
+    "exampleTranslation": "Today I practise the word ‘lighter’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "aansteker",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.aansteker",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-geneeskunde-45db98",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "geneeskunde",
+    "answer": "medicine",
+    "options": [
+      "geneeskunde",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "Kun je het woord ‘geneeskunde’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘medicine’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "geneeskunde",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.geneeskunde",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-lot-dcf6aa",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "lot",
+    "answer": "lottery ticket",
+    "options": [
+      "lot",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘lot’.",
+    "exampleTranslation": "Today I practise the word ‘lottery ticket’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 5; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "lot",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.lot",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795327957.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795327957.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Elk voorjaar inspecteer ik de loten aan de appelboom om te zien hoe goed hij groeit.",
+        "translation": "Every spring, I inspect the new branches on the apple tree to see how well it is growing.",
+        "sourceNoteId": "1722795327957",
+        "meaning": "(botany) newly grown branch on a tree",
+        "imageUrl": "assets/nederlanki/note-1722795327957.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795327957.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795327957"
+    ],
+    "additionalMeanings": [
+      "(botany) newly grown branch on a tree"
+    ]
+  },
+  {
+    "id": "dutchpod-conveniencestore-herentoilet-5cca9d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "herentoilet",
+    "answer": "men's restroom",
+    "options": [
+      "herentoilet",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "De docent legt het woord ‘herentoilet’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘men's restroom’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "herentoilet",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 5",
+      "Dutch_gymnasium.pdf, page 3",
+      "Dutch_school.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.herentoilet",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-lunchvlees-a9ec03",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "lunchvlees",
+    "answer": "lunch meat",
+    "options": [
+      "lunchvlees",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "Kun je het woord ‘lunchvlees’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘lunch meat’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "lunchvlees",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.lunchvlees",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-magnetron-5c11d6",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "magnetron",
+    "answer": "microwave oven",
+    "options": [
+      "magnetron",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "De docent legt het woord ‘magnetron’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘microwave oven’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "magnetron",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 5",
+      "Dutch_electronicsstore.pdf, page 3",
+      "Dutch_kitchen.pdf, page 3",
+      "Dutch_office.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.magnetron",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-gemengde-noten-eebc86",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "gemengde noten",
+    "answer": "mixed nuts",
+    "options": [
+      "gemengde noten",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘gemengde noten’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘mixed nuts’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 7; original example written for this app.",
+    "sourceTerm": "gemengde noten",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.gemengde-noten",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-popcorn-9299b2",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "popcorn",
+    "answer": "popcorn",
+    "options": [
+      "popcorn",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘popcorn’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘popcorn’ in my notebook.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 7; original example written for this app.",
+    "sourceTerm": "popcorn",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 7",
+      "Dutch_movietheater.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.popcorn",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-waterijs-b242b2",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "waterijs",
+    "answer": "popsicle",
+    "options": [
+      "waterijs",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘waterijs’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘popsicle’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 7; original example written for this app.",
+    "sourceTerm": "waterijs",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.waterijs",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-krant-718d5b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "krant",
+    "answer": "newspaper",
+    "options": [
+      "krant",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘krant’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘newspaper’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 7; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "krant",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 7",
+      "Dutch_hotel.pdf, page 5",
+      "Dutch_library.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.krant",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795247752.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795247752.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Elke ochtend lees ik de krant om op de hoogte te blijven van het laatste nieuws.",
+        "translation": "Every morning I read the newspaper to stay informed about the latest news.",
+        "sourceNoteId": "1722795247752",
+        "meaning": "(media) classic mass medium, printed on paper and aimed at disseminating news",
+        "imageUrl": "assets/nederlanki/note-1722795247752.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795247752.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795247752"
+    ],
+    "additionalMeanings": [
+      "(media) classic mass medium, printed on paper and aimed at disseminating news"
+    ]
+  },
+  {
+    "id": "dutchpod-conveniencestore-chips-1247eb",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "chips",
+    "answer": "potato chips",
+    "options": [
+      "chips",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘chips’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘potato chips’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 7; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "chips",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.chips",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795361129.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795361129.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Chips, ik heb weer de verkeerde sleutels meegenomen!",
+        "translation": "Chips, I took the wrong keys again!",
+        "sourceNoteId": "1722795361129",
+        "meaning": "(youth language) (expletive) an exclamation of annoyance where you just avoid saying shit",
+        "imageUrl": "assets/nederlanki/note-1722795361129.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795361129.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795361129"
+    ],
+    "additionalMeanings": [
+      "(youth language) (expletive) an exclamation of annoyance where you just avoid saying shit"
+    ]
+  },
+  {
+    "id": "dutchpod-conveniencestore-zalf-2da0ed",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "zalf",
+    "answer": "ointment",
+    "options": [
+      "zalf",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘zalf’.",
+    "exampleTranslation": "Today I practise the word ‘ointment’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 7; original example written for this app.",
+    "sourceTerm": "zalf",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.zalf",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-beveiligingscamera-44b171",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "beveiligingscamera",
+    "answer": "security camera",
+    "options": [
+      "beveiligingscamera",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘beveiligingscamera’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘security camera’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 7; original example written for this app.",
+    "sourceTerm": "beveiligingscamera",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 7",
+      "Dutch_museum.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.beveiligingscamera",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-telefooncel-3a8d9f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "telefooncel",
+    "answer": "pay phone",
+    "options": [
+      "telefooncel",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘telefooncel’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘pay phone’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 7; original example written for this app.",
+    "sourceTerm": "telefooncel",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.telefooncel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-plank-11b681",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "plank",
+    "answer": "shelf",
+    "options": [
+      "plank",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "De docent legt het woord ‘plank’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘shelf’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 7; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "plank",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.plank",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795264980.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795264980.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "We moeten een stevige plank gebruiken om de boekenplank te repareren.",
+        "translation": "We need to use a sturdy plank to repair the bookshelf.",
+        "sourceNoteId": "1722795264980",
+        "meaning": "a flat and elongated piece of wood",
+        "imageUrl": "assets/nederlanki/note-1722795264980.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795264980.mp3"
+      },
+      {
+        "sentence": "Ik heb een plank in de keuken opgehangen om mijn kruidenpotjes op te zetten.",
+        "translation": "I hung a shelf in the kitchen to put my spice jars on.",
+        "sourceNoteId": "1722795265010",
+        "imageUrl": "assets/nederlanki/note-1722795265010.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795265010.mp3",
+        "meaning": "a board to put something on -> shelf"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795264980",
+      "1722795265010"
+    ],
+    "additionalMeanings": [
+      "a flat and elongated piece of wood",
+      "a board to put something on -> shelf"
+    ]
+  },
+  {
+    "id": "dutchpod-conveniencestore-schuifdeur-92f6cf",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "schuifdeur",
+    "answer": "sliding door",
+    "options": [
+      "schuifdeur",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘schuifdeur’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘sliding door’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 9; original example written for this app.",
+    "sourceTerm": "schuifdeur",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 9",
+      "Dutch_supermarket.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.schuifdeur",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-sportdrank-4083c0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "sportdrank",
+    "answer": "sports drink",
+    "options": [
+      "sportdrank",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "Kun je het woord ‘sportdrank’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘sports drink’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 9; original example written for this app.",
+    "sourceTerm": "sportdrank",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 9"
+    ],
+    "targetKey": "a2.vocab.source.sportdrank",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-winkelbalie-7ecfa2",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "winkelbalie",
+    "answer": "store counter",
+    "options": [
+      "winkelbalie",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘winkelbalie’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘store counter’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 9; original example written for this app.",
+    "sourceTerm": "winkelbalie",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 9"
+    ],
+    "targetKey": "a2.vocab.source.winkelbalie",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-frisdrank-00c416",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "frisdrank",
+    "answer": "soda",
+    "options": [
+      "frisdrank",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘frisdrank’.",
+    "exampleTranslation": "Today I practise the word ‘soda’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 9; original example written for this app.",
+    "sourceTerm": "frisdrank",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 9",
+      "Dutch_movietheater.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.frisdrank",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-rietjesdispenser-aabb86",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "rietjesdispenser",
+    "answer": "straw dispenser",
+    "options": [
+      "rietjesdispenser",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘rietjesdispenser’.",
+    "exampleTranslation": "Today I practise the word ‘straw dispenser’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 9; original example written for this app.",
+    "sourceTerm": "rietjesdispenser",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 9"
+    ],
+    "targetKey": "a2.vocab.source.rietjesdispenser",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-soda-machine-a6347a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "soda machine",
+    "answer": "soda fountain machine",
+    "options": [
+      "soda machine",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘soda machine’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘soda fountain machine’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 9; original example written for this app.",
+    "sourceTerm": "soda machine",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 9"
+    ],
+    "targetKey": "a2.vocab.source.soda-machine",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-zonnebrillenrek-ded11f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "zonnebrillenrek",
+    "answer": "sunglasses rack",
+    "options": [
+      "zonnebrillenrek",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "De docent legt het woord ‘zonnebrillenrek’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘sunglasses rack’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 9; original example written for this app.",
+    "sourceTerm": "zonnebrillenrek",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 9"
+    ],
+    "targetKey": "a2.vocab.source.zonnebrillenrek",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-lepel-0200fd",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "lepel",
+    "answer": "spoon",
+    "options": [
+      "lepel",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "De docent legt het woord ‘lepel’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘spoon’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 9; original example written for this app.",
+    "sourceTerm": "lepel",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 9"
+    ],
+    "targetKey": "a2.vocab.source.lepel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-zonnebrand-e1ba76",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "zonnebrand",
+    "answer": "sunscreen",
+    "options": [
+      "zonnebrand",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘zonnebrand’.",
+    "exampleTranslation": "Today I practise the word ‘sunscreen’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 9; original example written for this app.",
+    "sourceTerm": "zonnebrand",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 9"
+    ],
+    "targetKey": "a2.vocab.source.zonnebrand",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-telefoonboek-9f017a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "telefoonboek",
+    "answer": "telephone book",
+    "options": [
+      "telefoonboek",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "Kun je het woord ‘telefoonboek’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘telephone book’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 11; original example written for this app.",
+    "sourceTerm": "telefoonboek",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 11"
+    ],
+    "targetKey": "a2.vocab.source.telefoonboek",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-ruitenwisser-0d5922",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "ruitenwisser",
+    "answer": "windshield wipers",
+    "options": [
+      "ruitenwisser",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘ruitenwisser’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘windshield wipers’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 11; original example written for this app.",
+    "sourceTerm": "ruitenwisser",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 11"
+    ],
+    "targetKey": "a2.vocab.source.ruitenwisser",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-damestoilet-886306",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "damestoilet",
+    "answer": "women's restroom",
+    "options": [
+      "damestoilet",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘damestoilet’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘women's restroom’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 11; original example written for this app.",
+    "sourceTerm": "damestoilet",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 11",
+      "Dutch_gymnasium.pdf, page 5",
+      "Dutch_school.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.damestoilet",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-conveniencestore-yoghurt-b3c3f0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "grocery",
+    "topic": "Convenience store",
+    "objective": "Recognize and use a Dutch term related to convenience store.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "yoghurt",
+    "answer": "yogurt",
+    "options": [
+      "yoghurt",
+      "geldautomaat",
+      "kassa",
+      "batterij"
+    ],
+    "exampleSentence": "Kun je het woord ‘yoghurt’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘yogurt’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_conveniencestore.pdf, page 11; original example written for this app.",
+    "sourceTerm": "yoghurt",
+    "sourceLocations": [
+      "Dutch_conveniencestore.pdf, page 11"
+    ],
+    "targetKey": "a2.vocab.source.yoghurt",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

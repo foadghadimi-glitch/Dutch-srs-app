@@ -1,0 +1,716 @@
+[
+  {
+    "id": "dutchpod-bakingsupplies-bakpoeder-b65a7a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Baking supplies",
+    "objective": "Recognize and use a Dutch term related to baking supplies.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "bakpoeder",
+    "answer": "baking powder",
+    "options": [
+      "bakpoeder",
+      "cacao",
+      "zuiveringszout",
+      "cooking olie"
+    ],
+    "exampleSentence": "De docent legt het woord ‘bakpoeder’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘baking powder’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bakingsupplies.pdf, page 1; original example written for this app.",
+    "sourceTerm": "bakpoeder",
+    "sourceLocations": [
+      "Dutch_bakingsupplies.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bakpoeder",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bakingsupplies-cacao-676d1d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Baking supplies",
+    "objective": "Recognize and use a Dutch term related to baking supplies.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "cacao",
+    "answer": "cocoa",
+    "options": [
+      "cacao",
+      "bakpoeder",
+      "zuiveringszout",
+      "cooking olie"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘cacao’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘cocoa’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bakingsupplies.pdf, page 1; original example written for this app.",
+    "sourceTerm": "cacao",
+    "sourceLocations": [
+      "Dutch_bakingsupplies.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.cacao",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bakingsupplies-zuiveringszout-947691",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Baking supplies",
+    "objective": "Recognize and use a Dutch term related to baking supplies.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "zuiveringszout",
+    "answer": "baking soda",
+    "options": [
+      "zuiveringszout",
+      "bakpoeder",
+      "cacao",
+      "cooking olie"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘zuiveringszout’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘baking soda’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bakingsupplies.pdf, page 1; original example written for this app.",
+    "sourceTerm": "zuiveringszout",
+    "sourceLocations": [
+      "Dutch_bakingsupplies.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.zuiveringszout",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bakingsupplies-cooking-olie-b9b4ec",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Baking supplies",
+    "objective": "Recognize and use a Dutch term related to baking supplies.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "kookolie",
+    "answer": "cooking oil",
+    "options": [
+      "kookolie",
+      "bakpoeder",
+      "cacao",
+      "zuiveringszout"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘kookolie’.",
+    "exampleTranslation": "Today I practise the word ‘cooking oil’.",
+    "grammarNote": "",
+    "note": "The source mixes English and Dutch; kookolie is the Dutch form.",
+    "sourceReference": "Dutch_bakingsupplies.pdf, page 1; original example written for this app.",
+    "sourceTerm": "cooking olie",
+    "sourceLocations": [
+      "Dutch_bakingsupplies.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kookolie",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bakingsupplies-bruine-suiker-e6f117",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Baking supplies",
+    "objective": "Recognize and use a Dutch term related to baking supplies.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "bruine suiker",
+    "answer": "brown sugar",
+    "options": [
+      "bruine suiker",
+      "bakpoeder",
+      "cacao",
+      "zuiveringszout"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘bruine suiker’.",
+    "exampleTranslation": "Today I practise the word ‘brown sugar’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bakingsupplies.pdf, page 1; original example written for this app.",
+    "sourceTerm": "bruine suiker",
+    "sourceLocations": [
+      "Dutch_bakingsupplies.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bruine-suiker",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bakingsupplies-meel-744df1",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Baking supplies",
+    "objective": "Recognize and use a Dutch term related to baking supplies.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "meel",
+    "answer": "flour",
+    "options": [
+      "meel",
+      "bakpoeder",
+      "cacao",
+      "zuiveringszout"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘meel’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘flour’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bakingsupplies.pdf, page 1; original example written for this app.",
+    "sourceTerm": "meel",
+    "sourceLocations": [
+      "Dutch_bakingsupplies.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.meel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bakingsupplies-boter-5fe216",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Baking supplies",
+    "objective": "Recognize and use a Dutch term related to baking supplies.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "boter",
+    "answer": "butter",
+    "options": [
+      "boter",
+      "bakpoeder",
+      "cacao",
+      "zuiveringszout"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘boter’.",
+    "exampleTranslation": "Today I practise the word ‘butter’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bakingsupplies.pdf, page 1; original example written for this app.",
+    "sourceTerm": "boter",
+    "sourceLocations": [
+      "Dutch_bakingsupplies.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.boter",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bakingsupplies-azo-kleurstof-273e7b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Baking supplies",
+    "objective": "Recognize and use a Dutch term related to baking supplies.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "azo-kleurstof",
+    "answer": "food coloring",
+    "options": [
+      "azo-kleurstof",
+      "bakpoeder",
+      "cacao",
+      "zuiveringszout"
+    ],
+    "exampleSentence": "Kun je het woord ‘azo-kleurstof’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘food coloring’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bakingsupplies.pdf, page 1; original example written for this app.",
+    "sourceTerm": "azo-kleurstof",
+    "sourceLocations": [
+      "Dutch_bakingsupplies.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.azo-kleurstof",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bakingsupplies-chocoladechips-8bba83",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Baking supplies",
+    "objective": "Recognize and use a Dutch term related to baking supplies.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "chocoladechips",
+    "answer": "chocolate chips",
+    "options": [
+      "chocoladechips",
+      "bakpoeder",
+      "cacao",
+      "zuiveringszout"
+    ],
+    "exampleSentence": "Kun je het woord ‘chocoladechips’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘chocolate chips’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bakingsupplies.pdf, page 1; original example written for this app.",
+    "sourceTerm": "chocoladechips",
+    "sourceLocations": [
+      "Dutch_bakingsupplies.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.chocoladechips",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bakingsupplies-citroensap-ecc9d7",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Baking supplies",
+    "objective": "Recognize and use a Dutch term related to baking supplies.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "citroensap",
+    "answer": "lemon juice",
+    "options": [
+      "citroensap",
+      "bakpoeder",
+      "cacao",
+      "zuiveringszout"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘citroensap’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘lemon juice’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bakingsupplies.pdf, page 1; original example written for this app.",
+    "sourceTerm": "citroensap",
+    "sourceLocations": [
+      "Dutch_bakingsupplies.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.citroensap",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bakingsupplies-melasse-85ecc6",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Baking supplies",
+    "objective": "Recognize and use a Dutch term related to baking supplies.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "melasse",
+    "answer": "molasses",
+    "options": [
+      "melasse",
+      "bakpoeder",
+      "cacao",
+      "zuiveringszout"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘melasse’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘molasses’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bakingsupplies.pdf, page 3; original example written for this app.",
+    "sourceTerm": "melasse",
+    "sourceLocations": [
+      "Dutch_bakingsupplies.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.melasse",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bakingsupplies-shortening-5ecca4",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Baking supplies",
+    "objective": "Recognize and use a Dutch term related to baking supplies.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "shortening",
+    "answer": "shortening",
+    "options": [
+      "shortening",
+      "bakpoeder",
+      "cacao",
+      "zuiveringszout"
+    ],
+    "exampleSentence": "Kun je het woord ‘shortening’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘shortening’?",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_bakingsupplies.pdf, page 3; original example written for this app.",
+    "sourceTerm": "shortening",
+    "sourceLocations": [
+      "Dutch_bakingsupplies.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.shortening",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bakingsupplies-olijfolie-06a6f9",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Baking supplies",
+    "objective": "Recognize and use a Dutch term related to baking supplies.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "olijfolie",
+    "answer": "olive oil",
+    "options": [
+      "olijfolie",
+      "bakpoeder",
+      "cacao",
+      "zuiveringszout"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘olijfolie’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘olive oil’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bakingsupplies.pdf, page 3; original example written for this app.",
+    "sourceTerm": "olijfolie",
+    "sourceLocations": [
+      "Dutch_bakingsupplies.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.olijfolie",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bakingsupplies-suiker-df24db",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Baking supplies",
+    "objective": "Recognize and use a Dutch term related to baking supplies.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "suiker",
+    "answer": "sugar",
+    "options": [
+      "suiker",
+      "bakpoeder",
+      "cacao",
+      "zuiveringszout"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘suiker’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘sugar’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bakingsupplies.pdf, page 3; original example written for this app.",
+    "sourceTerm": "suiker",
+    "sourceLocations": [
+      "Dutch_bakingsupplies.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.suiker",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bakingsupplies-melkpoeder-73d87a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Baking supplies",
+    "objective": "Recognize and use a Dutch term related to baking supplies.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "melkpoeder",
+    "answer": "powdered milk",
+    "options": [
+      "melkpoeder",
+      "bakpoeder",
+      "cacao",
+      "zuiveringszout"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘melkpoeder’.",
+    "exampleTranslation": "Today I practise the word ‘powdered milk’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bakingsupplies.pdf, page 3; original example written for this app.",
+    "sourceTerm": "melkpoeder",
+    "sourceLocations": [
+      "Dutch_bakingsupplies.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.melkpoeder",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bakingsupplies-tomatensaus-5ce5db",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Baking supplies",
+    "objective": "Recognize and use a Dutch term related to baking supplies.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "tomatensaus",
+    "answer": "tomato paste",
+    "options": [
+      "tomatensaus",
+      "bakpoeder",
+      "cacao",
+      "zuiveringszout"
+    ],
+    "exampleSentence": "De docent legt het woord ‘tomatensaus’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘tomato paste’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bakingsupplies.pdf, page 3; original example written for this app.",
+    "sourceTerm": "tomatensaus",
+    "sourceLocations": [
+      "Dutch_bakingsupplies.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.tomatensaus",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bakingsupplies-poedersuiker-70d9fd",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Baking supplies",
+    "objective": "Recognize and use a Dutch term related to baking supplies.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "poedersuiker",
+    "answer": "powdered sugar",
+    "options": [
+      "poedersuiker",
+      "bakpoeder",
+      "cacao",
+      "zuiveringszout"
+    ],
+    "exampleSentence": "De docent legt het woord ‘poedersuiker’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘powdered sugar’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bakingsupplies.pdf, page 3; original example written for this app.",
+    "sourceTerm": "poedersuiker",
+    "sourceLocations": [
+      "Dutch_bakingsupplies.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.poedersuiker",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bakingsupplies-vanille-fd89c8",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Baking supplies",
+    "objective": "Recognize and use a Dutch term related to baking supplies.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "vanille",
+    "answer": "vanilla",
+    "options": [
+      "vanille",
+      "bakpoeder",
+      "cacao",
+      "zuiveringszout"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘vanille’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘vanilla’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bakingsupplies.pdf, page 3; original example written for this app.",
+    "sourceTerm": "vanille",
+    "sourceLocations": [
+      "Dutch_bakingsupplies.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.vanille",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bakingsupplies-sesamolie-1bb338",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Baking supplies",
+    "objective": "Recognize and use a Dutch term related to baking supplies.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "sesamolie",
+    "answer": "sesame oil",
+    "options": [
+      "sesamolie",
+      "bakpoeder",
+      "cacao",
+      "zuiveringszout"
+    ],
+    "exampleSentence": "De docent legt het woord ‘sesamolie’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘sesame oil’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bakingsupplies.pdf, page 3; original example written for this app.",
+    "sourceTerm": "sesamolie",
+    "sourceLocations": [
+      "Dutch_bakingsupplies.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.sesamolie",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bakingsupplies-plantaardige-olie-63bc84",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Baking supplies",
+    "objective": "Recognize and use a Dutch term related to baking supplies.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "plantaardige olie",
+    "answer": "vegetable oil",
+    "options": [
+      "plantaardige olie",
+      "bakpoeder",
+      "cacao",
+      "zuiveringszout"
+    ],
+    "exampleSentence": "Kun je het woord ‘plantaardige olie’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘vegetable oil’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bakingsupplies.pdf, page 3; original example written for this app.",
+    "sourceTerm": "plantaardige olie",
+    "sourceLocations": [
+      "Dutch_bakingsupplies.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.plantaardige-olie",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bakingsupplies-gist-33e433",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Baking supplies",
+    "objective": "Recognize and use a Dutch term related to baking supplies.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "gist",
+    "answer": "yeast",
+    "options": [
+      "gist",
+      "bakpoeder",
+      "cacao",
+      "zuiveringszout"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘gist’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘yeast’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bakingsupplies.pdf, page 5; original example written for this app.",
+    "sourceTerm": "gist",
+    "sourceLocations": [
+      "Dutch_bakingsupplies.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.gist",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

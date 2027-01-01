@@ -1,0 +1,206 @@
+[
+  {
+    "id": "dutchpod-livingroom-entertainment-set-f68e3f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Living room",
+    "objective": "Recognize and use a Dutch term related to living room.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "entertainment set",
+    "answer": "entertainment center",
+    "options": [
+      "entertainment set",
+      "boekenplank",
+      "gordijnen",
+      "kaars"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘entertainment set’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘entertainment center’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_livingroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "entertainment set",
+    "sourceLocations": [
+      "Dutch_livingroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.entertainment-set",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-livingroom-schoorsteenmantel-3dd236",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Living room",
+    "objective": "Recognize and use a Dutch term related to living room.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "schoorsteenmantel",
+    "answer": "mantel",
+    "options": [
+      "schoorsteenmantel",
+      "boekenplank",
+      "gordijnen",
+      "kaars"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘schoorsteenmantel’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘mantel’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_livingroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "schoorsteenmantel",
+    "sourceLocations": [
+      "Dutch_livingroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.schoorsteenmantel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-livingroom-stereoset-f7a74d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Living room",
+    "objective": "Recognize and use a Dutch term related to living room.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "stereoset",
+    "answer": "stereo system",
+    "options": [
+      "stereoset",
+      "boekenplank",
+      "gordijnen",
+      "kaars"
+    ],
+    "exampleSentence": "De docent legt het woord ‘stereoset’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘stereo system’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_livingroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "stereoset",
+    "sourceLocations": [
+      "Dutch_livingroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.stereoset",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-livingroom-afstandsbediening-a05eb2",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Living room",
+    "objective": "Recognize and use a Dutch term related to living room.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "afstandsbediening",
+    "answer": "remote control",
+    "options": [
+      "afstandsbediening",
+      "boekenplank",
+      "gordijnen",
+      "kaars"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘afstandsbediening’.",
+    "exampleTranslation": "Today I practise the word ‘remote control’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_livingroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "afstandsbediening",
+    "sourceLocations": [
+      "Dutch_livingroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.afstandsbediening",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-livingroom-videospel-1d98ab",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Living room",
+    "objective": "Recognize and use a Dutch term related to living room.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "videospel",
+    "answer": "video game",
+    "options": [
+      "videospel",
+      "boekenplank",
+      "gordijnen",
+      "kaars"
+    ],
+    "exampleSentence": "Kun je het woord ‘videospel’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘video game’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_livingroom.pdf, page 5; original example written for this app.",
+    "sourceTerm": "videospel",
+    "sourceLocations": [
+      "Dutch_livingroom.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.videospel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-livingroom-spelcomputer-7aa345",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Living room",
+    "objective": "Recognize and use a Dutch term related to living room.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "spelcomputer",
+    "answer": "video game system",
+    "options": [
+      "spelcomputer",
+      "boekenplank",
+      "gordijnen",
+      "kaars"
+    ],
+    "exampleSentence": "De docent legt het woord ‘spelcomputer’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘video game system’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_livingroom.pdf, page 5; original example written for this app.",
+    "sourceTerm": "spelcomputer",
+    "sourceLocations": [
+      "Dutch_livingroom.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.spelcomputer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

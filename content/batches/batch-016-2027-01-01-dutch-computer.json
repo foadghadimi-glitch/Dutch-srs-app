@@ -1,0 +1,943 @@
+[
+  {
+    "id": "dutchpod-computer-cd-034778",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Computer",
+    "objective": "Recognize and use a Dutch term related to computer.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "CD",
+    "answer": "CD",
+    "options": [
+      "CD",
+      "computertoren",
+      "cd-rom drive",
+      "case fan"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘CD’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘CD’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_computer.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "CD",
+    "sourceLocations": [
+      "Dutch_computer.pdf, page 1",
+      "Dutch_library.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.cd",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795368148.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795368148.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Ik heb mijn favoriete album op een cd gebrand zodat ik het altijd kan luisteren.",
+        "translation": "I burned my favorite album onto a cd so I can always listen to it.",
+        "sourceNoteId": "1722795368148",
+        "meaning": "(initialism), (abbreviation) the abbreviation for compact disc, a round and flat medium for storing digital audio and data",
+        "imageUrl": "assets/nederlanki/note-1722795368148.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795368148.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795368148"
+    ],
+    "additionalMeanings": [
+      "(initialism), (abbreviation) the abbreviation for compact disc, a round and flat medium for storing digital audio and data"
+    ]
+  },
+  {
+    "id": "dutchpod-computer-computertoren-f08c2f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Computer",
+    "objective": "Recognize and use a Dutch term related to computer.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "computertoren",
+    "answer": "computer tower",
+    "options": [
+      "computertoren",
+      "CD",
+      "cd-rom drive",
+      "case fan"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘computertoren’.",
+    "exampleTranslation": "Today I practise the word ‘computer tower’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_computer.pdf, page 1; original example written for this app.",
+    "sourceTerm": "computertoren",
+    "sourceLocations": [
+      "Dutch_computer.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.computertoren",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-computer-cd-rom-drive-bff102",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Computer",
+    "objective": "Recognize and use a Dutch term related to computer.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "cd-rom drive",
+    "answer": "CD drive",
+    "options": [
+      "cd-rom drive",
+      "CD",
+      "computertoren",
+      "case fan"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘cd-rom drive’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘CD drive’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_computer.pdf, page 1; original example written for this app.",
+    "sourceTerm": "cd-rom drive",
+    "sourceLocations": [
+      "Dutch_computer.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.cd-rom-drive",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-computer-case-fan-e27a63",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Computer",
+    "objective": "Recognize and use a Dutch term related to computer.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "case fan",
+    "answer": "cooling fan",
+    "options": [
+      "case fan",
+      "CD",
+      "computertoren",
+      "cd-rom drive"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘case fan’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘cooling fan’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_computer.pdf, page 1; original example written for this app.",
+    "sourceTerm": "case fan",
+    "sourceLocations": [
+      "Dutch_computer.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.case-fan",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-computer-processor-8eab5a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Computer",
+    "objective": "Recognize and use a Dutch term related to computer.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "processor",
+    "answer": "central processing unit",
+    "options": [
+      "processor",
+      "CD",
+      "computertoren",
+      "cd-rom drive"
+    ],
+    "exampleSentence": "De docent legt het woord ‘processor’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘central processing unit’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_computer.pdf, page 1; original example written for this app.",
+    "sourceTerm": "processor",
+    "sourceLocations": [
+      "Dutch_computer.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.processor",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-computer-ethernetkabel-7a16aa",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Computer",
+    "objective": "Recognize and use a Dutch term related to computer.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "ethernetkabel",
+    "answer": "ethernet cable",
+    "options": [
+      "ethernetkabel",
+      "CD",
+      "computertoren",
+      "cd-rom drive"
+    ],
+    "exampleSentence": "De docent legt het woord ‘ethernetkabel’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘ethernet cable’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_computer.pdf, page 1; original example written for this app.",
+    "sourceTerm": "ethernetkabel",
+    "sourceLocations": [
+      "Dutch_computer.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.ethernetkabel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-computer-computerscherm-31190c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Computer",
+    "objective": "Recognize and use a Dutch term related to computer.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "computerscherm",
+    "answer": "computer monitor",
+    "options": [
+      "computerscherm",
+      "CD",
+      "computertoren",
+      "cd-rom drive"
+    ],
+    "exampleSentence": "Kun je het woord ‘computerscherm’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘computer monitor’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_computer.pdf, page 1; original example written for this app.",
+    "sourceTerm": "computerscherm",
+    "sourceLocations": [
+      "Dutch_computer.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.computerscherm",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-computer-externe-harde-schijf-2544f3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Computer",
+    "objective": "Recognize and use a Dutch term related to computer.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "externe harde schijf",
+    "answer": "external hard drive",
+    "options": [
+      "externe harde schijf",
+      "CD",
+      "computertoren",
+      "cd-rom drive"
+    ],
+    "exampleSentence": "De docent legt het woord ‘externe harde schijf’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘external hard drive’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_computer.pdf, page 1; original example written for this app.",
+    "sourceTerm": "externe harde schijf",
+    "sourceLocations": [
+      "Dutch_computer.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.externe-harde-schijf",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-computer-muis-0c968d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Computer",
+    "objective": "Recognize and use a Dutch term related to computer.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "muis",
+    "answer": "computer mouse",
+    "options": [
+      "muis",
+      "CD",
+      "computertoren",
+      "cd-rom drive"
+    ],
+    "exampleSentence": "De docent legt het woord ‘muis’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘computer mouse’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_computer.pdf, page 1; original example written for this app.",
+    "sourceTerm": "muis",
+    "sourceLocations": [
+      "Dutch_computer.pdf, page 1",
+      "Dutch_petstore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.muis",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-computer-firewire-kabel-5eb3d1",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Computer",
+    "objective": "Recognize and use a Dutch term related to computer.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "firewire kabel",
+    "answer": "firewire cable",
+    "options": [
+      "firewire kabel",
+      "CD",
+      "computertoren",
+      "cd-rom drive"
+    ],
+    "exampleSentence": "Kun je het woord ‘firewire kabel’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘firewire cable’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_computer.pdf, page 1; original example written for this app.",
+    "sourceTerm": "firewire kabel",
+    "sourceLocations": [
+      "Dutch_computer.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.firewire-kabel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-computer-grafische-kaart-a930d1",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Computer",
+    "objective": "Recognize and use a Dutch term related to computer.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "grafische kaart",
+    "answer": "graphics card",
+    "options": [
+      "grafische kaart",
+      "CD",
+      "computertoren",
+      "cd-rom drive"
+    ],
+    "exampleSentence": "Kun je het woord ‘grafische kaart’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘graphics card’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_computer.pdf, page 3; original example written for this app.",
+    "sourceTerm": "grafische kaart",
+    "sourceLocations": [
+      "Dutch_computer.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.grafische-kaart",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-computer-cardreader-eee88c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Computer",
+    "objective": "Recognize and use a Dutch term related to computer.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "cardreader",
+    "answer": "memory card reader",
+    "options": [
+      "cardreader",
+      "CD",
+      "computertoren",
+      "cd-rom drive"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘cardreader’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘memory card reader’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_computer.pdf, page 3; original example written for this app.",
+    "sourceTerm": "cardreader",
+    "sourceLocations": [
+      "Dutch_computer.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.cardreader",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-computer-harde-schijf-27ab8b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Computer",
+    "objective": "Recognize and use a Dutch term related to computer.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "harde schijf",
+    "answer": "hard drive",
+    "options": [
+      "harde schijf",
+      "CD",
+      "computertoren",
+      "cd-rom drive"
+    ],
+    "exampleSentence": "Kun je het woord ‘harde schijf’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘hard drive’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_computer.pdf, page 3; original example written for this app.",
+    "sourceTerm": "harde schijf",
+    "sourceLocations": [
+      "Dutch_computer.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.harde-schijf",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-computer-modem-fde689",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Computer",
+    "objective": "Recognize and use a Dutch term related to computer.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "modem",
+    "answer": "modem",
+    "options": [
+      "modem",
+      "CD",
+      "computertoren",
+      "cd-rom drive"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘modem’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘modem’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_computer.pdf, page 3; original example written for this app.",
+    "sourceTerm": "modem",
+    "sourceLocations": [
+      "Dutch_computer.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.modem",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-computer-moederbord-892dda",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Computer",
+    "objective": "Recognize and use a Dutch term related to computer.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "moederbord",
+    "answer": "motherboard",
+    "options": [
+      "moederbord",
+      "CD",
+      "computertoren",
+      "cd-rom drive"
+    ],
+    "exampleSentence": "De docent legt het woord ‘moederbord’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘motherboard’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_computer.pdf, page 3; original example written for this app.",
+    "sourceTerm": "moederbord",
+    "sourceLocations": [
+      "Dutch_computer.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.moederbord",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-computer-toetsenbord-a328f0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Computer",
+    "objective": "Recognize and use a Dutch term related to computer.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "toetsenbord",
+    "answer": "keyboard",
+    "options": [
+      "toetsenbord",
+      "CD",
+      "computertoren",
+      "cd-rom drive"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘toetsenbord’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘keyboard’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_computer.pdf, page 3; original example written for this app.",
+    "sourceTerm": "toetsenbord",
+    "sourceLocations": [
+      "Dutch_computer.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.toetsenbord",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-computer-stroomvoorziening-424961",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Computer",
+    "objective": "Recognize and use a Dutch term related to computer.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "stroomvoorziening",
+    "answer": "power supply",
+    "options": [
+      "stroomvoorziening",
+      "CD",
+      "computertoren",
+      "cd-rom drive"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘stroomvoorziening’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘power supply’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_computer.pdf, page 3; original example written for this app.",
+    "sourceTerm": "stroomvoorziening",
+    "sourceLocations": [
+      "Dutch_computer.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.stroomvoorziening",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-computer-geheugenkaart-87c8c0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Computer",
+    "objective": "Recognize and use a Dutch term related to computer.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "geheugenkaart",
+    "answer": "memory card",
+    "options": [
+      "geheugenkaart",
+      "CD",
+      "computertoren",
+      "cd-rom drive"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘geheugenkaart’.",
+    "exampleTranslation": "Today I practise the word ‘memory card’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_computer.pdf, page 3; original example written for this app.",
+    "sourceTerm": "geheugenkaart",
+    "sourceLocations": [
+      "Dutch_computer.pdf, page 3",
+      "Dutch_electronicsstore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.geheugenkaart",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-computer-printer-3d3221",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Computer",
+    "objective": "Recognize and use a Dutch term related to computer.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "printer",
+    "answer": "printer",
+    "options": [
+      "printer",
+      "CD",
+      "computertoren",
+      "cd-rom drive"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘printer’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘printer’ in my notebook.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_computer.pdf, page 3; original example written for this app.",
+    "sourceTerm": "printer",
+    "sourceLocations": [
+      "Dutch_computer.pdf, page 3",
+      "Dutch_electronicsstore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.printer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-computer-random-access-memory-ram-a213eb",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Computer",
+    "objective": "Recognize and use a Dutch term related to computer.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "Random Access Memory (RAM)",
+    "answer": "random access memory (RAM)",
+    "options": [
+      "Random Access Memory (RAM)",
+      "CD",
+      "computertoren",
+      "cd-rom drive"
+    ],
+    "exampleSentence": "De docent legt het woord ‘Random Access Memory (RAM)’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘random access memory (RAM)’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_computer.pdf, page 5; original example written for this app.",
+    "sourceTerm": "Random Access Memory (RAM)",
+    "sourceLocations": [
+      "Dutch_computer.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.random-access-memory-ram",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-computer-speakers-c2a951",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Computer",
+    "objective": "Recognize and use a Dutch term related to computer.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "speakers",
+    "answer": "speakers",
+    "options": [
+      "speakers",
+      "CD",
+      "computertoren",
+      "cd-rom drive"
+    ],
+    "exampleSentence": "Kun je het woord ‘speakers’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘speakers’?",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_computer.pdf, page 5; original example written for this app.",
+    "sourceTerm": "speakers",
+    "sourceLocations": [
+      "Dutch_computer.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.speakers",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-computer-router-77eb1d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Computer",
+    "objective": "Recognize and use a Dutch term related to computer.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "router",
+    "answer": "router",
+    "options": [
+      "router",
+      "CD",
+      "computertoren",
+      "cd-rom drive"
+    ],
+    "exampleSentence": "Kun je het woord ‘router’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘router’?",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_computer.pdf, page 5; original example written for this app.",
+    "sourceTerm": "router",
+    "sourceLocations": [
+      "Dutch_computer.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.router",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-computer-usb-kabel-c57342",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Computer",
+    "objective": "Recognize and use a Dutch term related to computer.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "USB-kabel",
+    "answer": "USB cable",
+    "options": [
+      "USB-kabel",
+      "CD",
+      "computertoren",
+      "cd-rom drive"
+    ],
+    "exampleSentence": "De docent legt het woord ‘USB-kabel’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘USB cable’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_computer.pdf, page 5; original example written for this app.",
+    "sourceTerm": "USB-kabel",
+    "sourceLocations": [
+      "Dutch_computer.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.usb-kabel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-computer-scanner-1605dc",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Computer",
+    "objective": "Recognize and use a Dutch term related to computer.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "scanner",
+    "answer": "scanner",
+    "options": [
+      "scanner",
+      "CD",
+      "computertoren",
+      "cd-rom drive"
+    ],
+    "exampleSentence": "De docent legt het woord ‘scanner’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘scanner’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_computer.pdf, page 5; original example written for this app.",
+    "sourceTerm": "scanner",
+    "sourceLocations": [
+      "Dutch_computer.pdf, page 5",
+      "Dutch_electronicsstore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.scanner",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-computer-webcam-75f554",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Computer",
+    "objective": "Recognize and use a Dutch term related to computer.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "webcam",
+    "answer": "webcam",
+    "options": [
+      "webcam",
+      "CD",
+      "computertoren",
+      "cd-rom drive"
+    ],
+    "exampleSentence": "De docent legt het woord ‘webcam’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘webcam’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_computer.pdf, page 5; original example written for this app.",
+    "sourceTerm": "webcam",
+    "sourceLocations": [
+      "Dutch_computer.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.webcam",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-computer-software-c981d1",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Computer",
+    "objective": "Recognize and use a Dutch term related to computer.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "software",
+    "answer": "software",
+    "options": [
+      "software",
+      "CD",
+      "computertoren",
+      "cd-rom drive"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘software’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘software’ in my notebook.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_computer.pdf, page 5; original example written for this app.",
+    "sourceTerm": "software",
+    "sourceLocations": [
+      "Dutch_computer.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.software",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-computer-geluidskaart-4d4cc0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Computer",
+    "objective": "Recognize and use a Dutch term related to computer.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "geluidskaart",
+    "answer": "sound card",
+    "options": [
+      "geluidskaart",
+      "CD",
+      "computertoren",
+      "cd-rom drive"
+    ],
+    "exampleSentence": "De docent legt het woord ‘geluidskaart’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘sound card’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_computer.pdf, page 5; original example written for this app.",
+    "sourceTerm": "geluidskaart",
+    "sourceLocations": [
+      "Dutch_computer.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.geluidskaart",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

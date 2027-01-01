@@ -1,0 +1,484 @@
+[
+  {
+    "id": "dutchpod-library-boek-19ca03",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Library",
+    "objective": "Recognize and use a Dutch term related to library.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "boek",
+    "answer": "book",
+    "options": [
+      "boek",
+      "fauteuil",
+      "CD",
+      "stoel"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘boek’.",
+    "exampleTranslation": "Today I practise the word ‘book’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_library.pdf, page 1; original example written for this app.",
+    "sourceTerm": "boek",
+    "sourceLocations": [
+      "Dutch_library.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.boek",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-library-boekenplank-a8778d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Library",
+    "objective": "Recognize and use a Dutch term related to library.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "boekenplank",
+    "answer": "bookshelf",
+    "options": [
+      "boekenplank",
+      "fauteuil",
+      "CD",
+      "boek"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘boekenplank’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘bookshelf’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_library.pdf, page 1; original example written for this app.",
+    "sourceTerm": "boekenplank",
+    "sourceLocations": [
+      "Dutch_library.pdf, page 1",
+      "Dutch_livingroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.boekenplank",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-library-informatiebalie-5971fc",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Library",
+    "objective": "Recognize and use a Dutch term related to library.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "informatiebalie",
+    "answer": "circulation desk",
+    "options": [
+      "informatiebalie",
+      "fauteuil",
+      "CD",
+      "boek"
+    ],
+    "exampleSentence": "Kun je het woord ‘informatiebalie’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘circulation desk’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_library.pdf, page 1; original example written for this app.",
+    "sourceTerm": "informatiebalie",
+    "sourceLocations": [
+      "Dutch_library.pdf, page 1",
+      "Dutch_library.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.informatiebalie",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-library-visitekaartjeshouder-16670d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Library",
+    "objective": "Recognize and use a Dutch term related to library.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "visitekaartjeshouder",
+    "answer": "business card holder",
+    "options": [
+      "visitekaartjeshouder",
+      "fauteuil",
+      "CD",
+      "boek"
+    ],
+    "exampleSentence": "De docent legt het woord ‘visitekaartjeshouder’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘business card holder’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_library.pdf, page 1; original example written for this app.",
+    "sourceTerm": "visitekaartjeshouder",
+    "sourceLocations": [
+      "Dutch_library.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.visitekaartjeshouder",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-library-tapijt-7b4db0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Library",
+    "objective": "Recognize and use a Dutch term related to library.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "tapijt",
+    "answer": "carpet",
+    "options": [
+      "tapijt",
+      "fauteuil",
+      "CD",
+      "boek"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘tapijt’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘carpet’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_library.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "tapijt",
+    "sourceLocations": [
+      "Dutch_library.pdf, page 1",
+      "Dutch_office.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.tapijt",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795272655.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795272655.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Het nieuwe tapijt in de woonkamer voelt heerlijk zacht aan onder de voeten en geeft de kamer een warme uitstraling.",
+        "translation": "The new carpet in the living room feels wonderfully soft underfoot and gives the room a warm appearance.",
+        "sourceNoteId": "1722795272655",
+        "meaning": "(textile industry), (household) a floor covering made of textile, consisting of a base made of jute or plastic on which a top layer, the pile, is applied. This pile is made of loose threads or loops from materials such as wool, synthetic fibers, cotton, or sisal",
+        "imageUrl": "assets/nederlanki/note-1722795272655.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795272655.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795272655"
+    ],
+    "additionalMeanings": [
+      "(textile industry), (household) a floor covering made of textile, consisting of a base made of jute or plastic on which a top layer, the pile, is applied. This pile is made of loose threads or loops from materials such as wool, synthetic fibers, cotton, or sisal"
+    ]
+  },
+  {
+    "id": "dutchpod-library-kopieermachine-d445a3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Library",
+    "objective": "Recognize and use a Dutch term related to library.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "kopieermachine",
+    "answer": "copy machine",
+    "options": [
+      "kopieermachine",
+      "fauteuil",
+      "CD",
+      "boek"
+    ],
+    "exampleSentence": "De docent legt het woord ‘kopieermachine’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘copy machine’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_library.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kopieermachine",
+    "sourceLocations": [
+      "Dutch_library.pdf, page 1",
+      "Dutch_office.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kopieermachine",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-library-woordenboek-e2e9e7",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Library",
+    "objective": "Recognize and use a Dutch term related to library.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "woordenboek",
+    "answer": "dictionary",
+    "options": [
+      "woordenboek",
+      "fauteuil",
+      "CD",
+      "boek"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘woordenboek’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘dictionary’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_library.pdf, page 3; original example written for this app.",
+    "sourceTerm": "woordenboek",
+    "sourceLocations": [
+      "Dutch_library.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.woordenboek",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-library-dvd-a61906",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Library",
+    "objective": "Recognize and use a Dutch term related to library.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "DVD",
+    "answer": "DVD",
+    "options": [
+      "DVD",
+      "fauteuil",
+      "CD",
+      "boek"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘DVD’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘DVD’ in my notebook.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_library.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "DVD",
+    "sourceLocations": [
+      "Dutch_library.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.dvd",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795372130.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795372130.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Ik heb mijn favoriete film op dvd gekocht zodat ik hem altijd kan bekijken.",
+        "translation": "I bought my favorite movie on DVD so I can watch it anytime.",
+        "sourceNoteId": "1722795372130",
+        "meaning": "(initial word), (abbreviation) the abbreviation for digital versatile disc, a round flat medium for storage of digital video and data",
+        "imageUrl": "assets/nederlanki/note-1722795372130.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795372130.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795372130"
+    ],
+    "additionalMeanings": [
+      "(initial word), (abbreviation) the abbreviation for digital versatile disc, a round flat medium for storage of digital video and data"
+    ]
+  },
+  {
+    "id": "dutchpod-library-wereldbol-3a6a25",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Library",
+    "objective": "Recognize and use a Dutch term related to library.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "wereldbol",
+    "answer": "globe",
+    "options": [
+      "wereldbol",
+      "fauteuil",
+      "CD",
+      "boek"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘wereldbol’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘globe’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_library.pdf, page 3; original example written for this app.",
+    "sourceTerm": "wereldbol",
+    "sourceLocations": [
+      "Dutch_library.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.wereldbol",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-library-krantenrek-dfb552",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Library",
+    "objective": "Recognize and use a Dutch term related to library.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "krantenrek",
+    "answer": "newspaper rack",
+    "options": [
+      "krantenrek",
+      "fauteuil",
+      "CD",
+      "boek"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘krantenrek’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘newspaper rack’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_library.pdf, page 3; original example written for this app.",
+    "sourceTerm": "krantenrek",
+    "sourceLocations": [
+      "Dutch_library.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.krantenrek",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-library-zelfstudie-bureau-0be19d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Library",
+    "objective": "Recognize and use a Dutch term related to library.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "zelfstudie bureau",
+    "answer": "private study desk",
+    "options": [
+      "zelfstudie bureau",
+      "fauteuil",
+      "CD",
+      "boek"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘zelfstudie bureau’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘private study desk’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_library.pdf, page 5; original example written for this app.",
+    "sourceTerm": "zelfstudie bureau",
+    "sourceLocations": [
+      "Dutch_library.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.zelfstudie-bureau",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-library-brievenbus-voor-retour-20d984",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Library",
+    "objective": "Recognize and use a Dutch term related to library.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "brievenbus voor retour",
+    "answer": "return slot",
+    "options": [
+      "brievenbus voor retour",
+      "fauteuil",
+      "CD",
+      "boek"
+    ],
+    "exampleSentence": "De docent legt het woord ‘brievenbus voor retour’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘return slot’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_library.pdf, page 5; original example written for this app.",
+    "sourceTerm": "brievenbus voor retour",
+    "sourceLocations": [
+      "Dutch_library.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.brievenbus-voor-retour",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-library-bureaustoel-849f03",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Library",
+    "objective": "Recognize and use a Dutch term related to library.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "bureaustoel",
+    "answer": "rolling chair",
+    "options": [
+      "bureaustoel",
+      "fauteuil",
+      "CD",
+      "boek"
+    ],
+    "exampleSentence": "De docent legt het woord ‘bureaustoel’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘rolling chair’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_library.pdf, page 5; original example written for this app.",
+    "sourceTerm": "bureaustoel",
+    "sourceLocations": [
+      "Dutch_library.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.bureaustoel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

@@ -1,0 +1,529 @@
+[
+  {
+    "id": "dutchpod-kidsroom-bal-5c9d88",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Children's room",
+    "objective": "Recognize and use a Dutch term related to children's room.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "bal",
+    "answer": "ball",
+    "options": [
+      "bal",
+      "gum",
+      "stapelbed",
+      "houten vloer"
+    ],
+    "exampleSentence": "De docent legt het woord ‘bal’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘ball’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_kidsroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "bal",
+    "sourceLocations": [
+      "Dutch_kidsroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bal",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-kidsroom-gum-db4517",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Children's room",
+    "objective": "Recognize and use a Dutch term related to children's room.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "gum",
+    "answer": "eraser",
+    "options": [
+      "gum",
+      "bal",
+      "stapelbed",
+      "houten vloer"
+    ],
+    "exampleSentence": "Kun je het woord ‘gum’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘eraser’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_kidsroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "gum",
+    "sourceLocations": [
+      "Dutch_kidsroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.gum",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-kidsroom-stapelbed-695a51",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Children's room",
+    "objective": "Recognize and use a Dutch term related to children's room.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "stapelbed",
+    "answer": "bunk beds",
+    "options": [
+      "stapelbed",
+      "bal",
+      "gum",
+      "houten vloer"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘stapelbed’.",
+    "exampleTranslation": "Today I practise the word ‘bunk beds’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_kidsroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "stapelbed",
+    "sourceLocations": [
+      "Dutch_kidsroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.stapelbed",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-kidsroom-vulpotlood-21c50c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Children's room",
+    "objective": "Recognize and use a Dutch term related to children's room.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "vulpotlood",
+    "answer": "mechanical pencil",
+    "options": [
+      "vulpotlood",
+      "bal",
+      "gum",
+      "stapelbed"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘vulpotlood’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘mechanical pencil’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_kidsroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "vulpotlood",
+    "sourceLocations": [
+      "Dutch_kidsroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.vulpotlood",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-kidsroom-ledikant-c30a3f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Children's room",
+    "objective": "Recognize and use a Dutch term related to children's room.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "ledikant",
+    "answer": "crib",
+    "options": [
+      "ledikant",
+      "bal",
+      "gum",
+      "stapelbed"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘ledikant’.",
+    "exampleTranslation": "Today I practise the word ‘crib’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_kidsroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "ledikant",
+    "sourceLocations": [
+      "Dutch_kidsroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.ledikant",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-kidsroom-mobiel-ba73e0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Children's room",
+    "objective": "Recognize and use a Dutch term related to children's room.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "mobiel",
+    "answer": "mobile",
+    "options": [
+      "mobiel",
+      "bal",
+      "gum",
+      "stapelbed"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘mobiel’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘mobile’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_kidsroom.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "mobiel",
+    "sourceLocations": [
+      "Dutch_kidsroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.mobiel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795226929.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795226929.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Mijn oma is nog steeds heel mobiel ondanks haar leeftijd.",
+        "translation": "My grandmother is still very mobile despite her age.",
+        "sourceNoteId": "1722795226929",
+        "meaning": "able to move with ease",
+        "imageUrl": "assets/nederlanki/note-1722795226929.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795226929.mp3"
+      },
+      {
+        "sentence": "Ik kan je nu bereiken via mijn nieuwe mobiel.",
+        "translation": "I can reach you now via my new mobile phone.",
+        "sourceNoteId": "1722795226954",
+        "imageUrl": "assets/nederlanki/note-1722795226954.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795226954.mp3",
+        "meaning": "a mobile phone"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795226929",
+      "1722795226954"
+    ],
+    "additionalMeanings": [
+      "able to move with ease",
+      "a mobile phone"
+    ]
+  },
+  {
+    "id": "dutchpod-kidsroom-bureau-fe22b5",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Children's room",
+    "objective": "Recognize and use a Dutch term related to children's room.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "bureau",
+    "answer": "desk",
+    "options": [
+      "bureau",
+      "bal",
+      "gum",
+      "stapelbed"
+    ],
+    "exampleSentence": "Kun je het woord ‘bureau’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘desk’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_kidsroom.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "bureau",
+    "sourceLocations": [
+      "Dutch_kidsroom.pdf, page 1",
+      "Dutch_library.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.bureau",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795322385.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795322385.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Marie heeft een nieuw bureau gekocht om haar werkkamer in te richten.",
+        "translation": "Marie bought a new desk to furnish her study room.",
+        "sourceNoteId": "1722795322385",
+        "meaning": "(furniture) a desk used for administrative and study work",
+        "imageUrl": "assets/nederlanki/note-1722795322385.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795322385.mp3"
+      },
+      {
+        "sentence": "De verdachte werd meegenomen naar het bureau voor ondervraging.",
+        "translation": "The suspect was taken to the police office for interrogation.",
+        "sourceNoteId": "1722795322402",
+        "imageUrl": "assets/nederlanki/note-1722795322402.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795322402.mp3",
+        "meaning": "an (police) office"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795322385",
+      "1722795322402"
+    ],
+    "additionalMeanings": [
+      "(furniture) a desk used for administrative and study work",
+      "an (police) office"
+    ]
+  },
+  {
+    "id": "dutchpod-kidsroom-modelvliegtuig-f81612",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Children's room",
+    "objective": "Recognize and use a Dutch term related to children's room.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "modelvliegtuig",
+    "answer": "model airplane",
+    "options": [
+      "modelvliegtuig",
+      "bal",
+      "gum",
+      "stapelbed"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘modelvliegtuig’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘model airplane’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_kidsroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "modelvliegtuig",
+    "sourceLocations": [
+      "Dutch_kidsroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.modelvliegtuig",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-kidsroom-papier-cd6c39",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Children's room",
+    "objective": "Recognize and use a Dutch term related to children's room.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "papier",
+    "answer": "paper",
+    "options": [
+      "papier",
+      "bal",
+      "gum",
+      "stapelbed"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘papier’.",
+    "exampleTranslation": "Today I practise the word ‘paper’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_kidsroom.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "papier",
+    "sourceLocations": [
+      "Dutch_kidsroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.papier",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795227829.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795227829.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Hij scheurde een stuk papier van het notitieblok om een briefje te schrijven.",
+        "translation": "He tore a piece of paper from the notepad to write a note.",
+        "sourceNoteId": "1722795227829",
+        "meaning": "(materials science) a thin fibrous material that can be written on",
+        "imageUrl": "assets/nederlanki/note-1722795227829.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795227829.mp3"
+      },
+      {
+        "sentence": "Het papier werd voorgelegd aan de rechter als officieel bewijsstuk in de zaak.",
+        "translation": "The document was presented to the judge as an official piece of evidence in the case.",
+        "sourceNoteId": "1722795227853",
+        "imageUrl": "assets/nederlanki/note-1722795227853.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795227853.mp3",
+        "meaning": "(legal), (pregnant) official document"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795227829",
+      "1722795227853"
+    ],
+    "additionalMeanings": [
+      "(materials science) a thin fibrous material that can be written on",
+      "(legal), (pregnant) official document"
+    ]
+  },
+  {
+    "id": "dutchpod-kidsroom-liniaal-6371cf",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Children's room",
+    "objective": "Recognize and use a Dutch term related to children's room.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "liniaal",
+    "answer": "ruler",
+    "options": [
+      "liniaal",
+      "bal",
+      "gum",
+      "stapelbed"
+    ],
+    "exampleSentence": "Kun je het woord ‘liniaal’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘ruler’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_kidsroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "liniaal",
+    "sourceLocations": [
+      "Dutch_kidsroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.liniaal",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-kidsroom-speelgoedkist-a05f63",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Children's room",
+    "objective": "Recognize and use a Dutch term related to children's room.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "speelgoedkist",
+    "answer": "toy chest",
+    "options": [
+      "speelgoedkist",
+      "bal",
+      "gum",
+      "stapelbed"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘speelgoedkist’.",
+    "exampleTranslation": "Today I practise the word ‘toy chest’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_kidsroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "speelgoedkist",
+    "sourceLocations": [
+      "Dutch_kidsroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.speelgoedkist",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-kidsroom-babybox-835784",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Children's room",
+    "objective": "Recognize and use a Dutch term related to children's room.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "babybox",
+    "answer": "playpen",
+    "options": [
+      "babybox",
+      "bal",
+      "gum",
+      "stapelbed"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘babybox’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘playpen’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_kidsroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "babybox",
+    "sourceLocations": [
+      "Dutch_kidsroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.babybox",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-kidsroom-behang-e884ba",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Children's room",
+    "objective": "Recognize and use a Dutch term related to children's room.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "behang",
+    "answer": "wallpaper",
+    "options": [
+      "behang",
+      "bal",
+      "gum",
+      "stapelbed"
+    ],
+    "exampleSentence": "De docent legt het woord ‘behang’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘wallpaper’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_kidsroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "behang",
+    "sourceLocations": [
+      "Dutch_kidsroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.behang",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

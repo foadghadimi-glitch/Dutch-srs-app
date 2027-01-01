@@ -1,0 +1,351 @@
+[
+  {
+    "id": "a2-vocab-016",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Giving instructions",
+    "objective": "Use a separable verb to pass information to another person.",
+    "prompt": "Doe de boodschap door op de ___.",
+    "targetDutch": "kassa",
+    "hint": "De kassa is de plaats waar je betaalt.",
+    "answer": "till",
+    "options": [
+      "kassa",
+      "balie",
+      "automaat",
+      "portier"
+    ],
+    "exampleSentence": "Doe de boodschap door op de kassa.",
+    "exampleTranslation": "Pass the message to the till.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Original example written for this app.",
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "targetKey": "a2.vocab.work.instruction",
+    "moduleRefs": [
+      "zg-1.2"
+    ]
+  },
+  {
+    "id": "a2-vocab-017",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Ordering a drink",
+    "objective": "Recognise the word for a common Belgian Dutch drink.",
+    "prompt": "Ik zou graag een ___ nemen.",
+    "targetDutch": "koffie",
+    "hint": "Koffie is de meest gedrinkte warme drank in België.",
+    "answer": "coffee",
+    "options": [
+      "koffie",
+      "thee",
+      "sap",
+      "smoothie"
+    ],
+    "exampleSentence": "Ik zou graag een koffie nemen.",
+    "exampleTranslation": "I would like to have a coffee.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "targetKey": "a2.vocab.food.coffee",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "imageUrl": "assets/nederlanki/note-1722795347458.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795347458.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Elke ochtend begint voor mij met een vers gezette kop koffie om goed wakker te worden.",
+        "translation": "Every morning starts for me with a freshly brewed cup of coffee to wake up properly.",
+        "sourceNoteId": "1722795347458",
+        "meaning": "(drink) a usually warm beverage prepared by pouring hot water over ground and roasted coffee beans",
+        "imageUrl": "assets/nederlanki/note-1722795347458.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795347458.mp3"
+      },
+      {
+        "sentence": "Elke ochtend start ik mijn dag met een vers gezet kopje koffie.",
+        "translation": "Every morning I start my day with a freshly brewed cup of coffee.",
+        "sourceNoteId": "1722795347475",
+        "imageUrl": "assets/nederlanki/note-1722795347475.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795347475.mp3",
+        "meaning": "ground roasted coffee beans used to prepare the drink mentioned under [1]"
+      },
+      {
+        "sentence": "De koffie groeit goed in het tropische klimaat en begint overvloedig koffiebonen te produceren.",
+        "translation": "The coffee plant thrives in the tropical climate and starts producing abundant coffee beans.",
+        "sourceNoteId": "1722795347507",
+        "imageUrl": "assets/nederlanki/note-1722795347507.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795347507.mp3",
+        "meaning": "(botany) Coffea arabica, a shrub from which coffee beans grow, coffee plant"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795347458",
+      "1722795347475",
+      "1722795347507"
+    ],
+    "additionalMeanings": [
+      "(drink) a usually warm beverage prepared by pouring hot water over ground and roasted coffee beans",
+      "ground roasted coffee beans used to prepare the drink mentioned under [1]",
+      "(botany) Coffea arabica, a shrub from which coffee beans grow, coffee plant"
+    ]
+  },
+  {
+    "id": "a2-vocab-018",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Rental document",
+    "objective": "Understand a common document used when renting a home.",
+    "prompt": "Lees het ___ aandachtig door voordat je tekent.",
+    "targetDutch": "huurcontract",
+    "hint": "Een huurcontract is het schriftelijke akkoord over het huren van een woning.",
+    "answer": "rental agreement; lease",
+    "options": [
+      "huurcontract",
+      "arbeidscontract",
+      "verzekering",
+      "aanvraag"
+    ],
+    "exampleSentence": "Lees het huurcontract aandachtig door voordat je tekent.",
+    "exampleTranslation": "Read the rental agreement carefully before you sign.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Original example written for this app.",
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "targetKey": "a2.vocab.housing.huurcontract",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "imageUrl": null,
+    "audioUrl": null
+  },
+  {
+    "id": "a2-grammar-007",
+    "level": "A2",
+    "type": "grammar",
+    "category": "transport",
+    "topic": "Word order after a time expression",
+    "objective": "Use inversion when a time expression starts a main clause.",
+    "prompt": "___ ga ik met de trein naar Antwerpen.",
+    "answer": "Morgen",
+    "acceptedAnswers": [],
+    "exampleSentence": "Morgen ga ik met de trein naar Antwerpen.",
+    "exampleTranslation": "Tomorrow I am going to Antwerp by train.",
+    "grammarNote": "When a time expression comes first, the finite verb comes before the subject: Morgen ga ik.",
+    "note": "",
+    "sourceReference": "Original example written for this app.",
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "targetKey": "a2.grammar.wordorder.time",
+    "moduleRefs": [
+      "zg-1.2"
+    ]
+  },
+  {
+    "id": "a2-grammar-008",
+    "level": "A2",
+    "type": "grammar",
+    "category": "public services",
+    "topic": "Separable verbs (invullen)",
+    "objective": "Place the prefix of invullen at the end of a main clause.",
+    "prompt": "Je ___ het formulier online in.",
+    "answer": "vul",
+    "acceptedAnswers": [],
+    "exampleSentence": "Ik vul het formulier online in.",
+    "exampleTranslation": "I fill in the form online.",
+    "grammarNote": "In a main clause, invullen separates: the finite verb vul comes second and in goes to the end.",
+    "note": "",
+    "sourceReference": "Original example written for this app.",
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "targetKey": "a2.grammar.separate.invullen",
+    "moduleRefs": [
+      "zg-1.2"
+    ]
+  },
+  {
+    "id": "a2-grammar-009",
+    "level": "A2",
+    "type": "grammar",
+    "category": "healthcare",
+    "topic": "Perfect tense (hebben)",
+    "objective": "Choose the auxiliary hebben for a completed action.",
+    "prompt": "Wij ___ de afspraak al bevestigd.",
+    "answer": "hebben",
+    "acceptedAnswers": [],
+    "exampleSentence": "We hebben de afspraak al bevestigd.",
+    "exampleTranslation": "We have already confirmed the appointment.",
+    "grammarNote": "The perfect tense here uses hebben + the past participle bevestigd.",
+    "note": "",
+    "sourceReference": "Original example written for this app.",
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "targetKey": "a2.grammar.perfect.hebben",
+    "moduleRefs": [
+      "zg-1.2"
+    ]
+  },
+  {
+    "id": "a2-grammar-010",
+    "level": "A2",
+    "type": "grammar",
+    "category": "public services",
+    "topic": "Articles (e‑mail)",
+    "objective": "Use the correct article with e-mail.",
+    "prompt": "De gemeente heeft ___ e-mail verstuurd.",
+    "answer": "de",
+    "acceptedAnswers": [],
+    "exampleSentence": "De gemeente heeft de e‑mail verstuurd.",
+    "exampleTranslation": "The municipality sent the email.",
+    "grammarNote": "E‑mail is a de‑word: de e‑mail.",
+    "note": "",
+    "sourceReference": "Original example written for this app.",
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "targetKey": "a2.grammar.article.email",
+    "moduleRefs": [
+      "zg-1.2"
+    ]
+  },
+  {
+    "id": "a2-grammar-011",
+    "level": "A2",
+    "type": "grammar",
+    "category": "work",
+    "topic": "Modal verbs (moeten)",
+    "objective": "Use an infinitive after a modal verb.",
+    "prompt": "De medewerker moet het formulier vandaag ___.",
+    "answer": "invullen",
+    "acceptedAnswers": [],
+    "exampleSentence": "De medewerker moet het formulier vandaag invullen.",
+    "exampleTranslation": "The employee must fill in the form today.",
+    "grammarNote": "A modal verb such as moeten is followed by an infinitive at the end of the clause.",
+    "note": "",
+    "sourceReference": "Original example written for this app.",
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "targetKey": "a2.grammar.modal.moeten",
+    "moduleRefs": [
+      "zg-1.2"
+    ]
+  },
+  {
+    "id": "a2-grammar-012",
+    "level": "A2",
+    "type": "grammar",
+    "category": "daily routine",
+    "topic": "Word order in subordinate clauses (want/ omdat)",
+    "objective": "Put the finite verb at the end after omdat.",
+    "prompt": "Ik blijf thuis, ___ ik ziek ben.",
+    "answer": "omdat",
+    "acceptedAnswers": [],
+    "exampleSentence": "Ik blijf thuis omdat ik ziek ben.",
+    "exampleTranslation": "I am staying home because I am ill.",
+    "grammarNote": "In a subordinate clause introduced by omdat, the finite verb goes to the end.",
+    "note": "",
+    "sourceReference": "Original example written for this app.",
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "targetKey": "a2.grammar.subord.want",
+    "moduleRefs": [
+      "zg-1.2"
+    ]
+  },
+  {
+    "id": "a2-grammar-013",
+    "level": "A2",
+    "type": "grammar",
+    "category": "transport",
+    "topic": "Word order after a location phrase",
+    "objective": "Place the verb after a prepositional phrase.",
+    "prompt": "Vanmorgen ___ ik de trein naar Utrecht.",
+    "answer": "neem",
+    "acceptedAnswers": [],
+    "exampleSentence": "Vanmorgen neem ik de trein naar Utrecht.",
+    "exampleTranslation": "This morning I take the train to Utrecht.",
+    "grammarNote": "When a phrase of time/place starts the clause, the verb follows after the phrase.",
+    "note": "",
+    "sourceReference": "Original example written for this app.",
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "targetKey": "a2.grammar.wordorder.location",
+    "moduleRefs": [
+      "zg-1.2"
+    ]
+  },
+  {
+    "id": "a2-grammar-014",
+    "level": "A2",
+    "type": "grammar",
+    "category": "social",
+    "topic": "Question formation (waar)",
+    "objective": "Form a simple question with ‘waar’.",
+    "prompt": "Waar ___ je het boek?",
+    "answer": "koop",
+    "acceptedAnswers": [],
+    "exampleSentence": "Waar koop je het boek?",
+    "exampleTranslation": "Where do you buy the book?",
+    "grammarNote": "In a question, waar asks for the location and the finite verb follows waar.",
+    "note": "",
+    "sourceReference": "Original example written for this app.",
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "targetKey": "a2.grammar.question.waar",
+    "moduleRefs": [
+      "zg-1.2"
+    ]
+  },
+  {
+    "id": "a2-grammar-015",
+    "level": "A2",
+    "type": "grammar",
+    "category": "housing",
+    "topic": "Perfect participle (hebben)",
+    "objective": "Use the perfect participle after ‘hebben’.",
+    "prompt": "Heb je al ___ dat boek gelezen?",
+    "answer": "gelezen",
+    "acceptedAnswers": [],
+    "exampleSentence": "Heb je al dat boek gelezen?",
+    "exampleTranslation": "Have you read that book?",
+    "grammarNote": "Hebben + deelwoord.",
+    "note": "",
+    "sourceReference": "Original example written for this app.",
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "targetKey": "a2.grammar.perfect.participle",
+    "moduleRefs": [
+      "zg-1.2"
+    ]
+  }
+]

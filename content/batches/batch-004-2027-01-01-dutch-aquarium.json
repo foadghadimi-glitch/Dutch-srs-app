@@ -1,0 +1,860 @@
+[
+  {
+    "id": "dutchpod-aquarium-engelvis-0e234d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aquarium",
+    "objective": "Recognize and use a Dutch term related to aquarium.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "engelvis",
+    "answer": "angelfish",
+    "options": [
+      "engelvis",
+      "dolfijnenjong",
+      "karper",
+      "aquarium"
+    ],
+    "exampleSentence": "Kun je het woord ‘engelvis’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘angelfish’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aquarium.pdf, page 1; original example written for this app.",
+    "sourceTerm": "engelvis",
+    "sourceLocations": [
+      "Dutch_aquarium.pdf, page 1",
+      "Dutch_beach.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.engelvis",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aquarium-dolfijnenjong-b6af8b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aquarium",
+    "objective": "Recognize and use a Dutch term related to aquarium.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "dolfijnenjong",
+    "answer": "dolphin pup",
+    "options": [
+      "dolfijnenjong",
+      "engelvis",
+      "karper",
+      "aquarium"
+    ],
+    "exampleSentence": "De docent legt het woord ‘dolfijnenjong’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘dolphin pup’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aquarium.pdf, page 1; original example written for this app.",
+    "sourceTerm": "dolfijnenjong",
+    "sourceLocations": [
+      "Dutch_aquarium.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.dolfijnenjong",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aquarium-karper-836fe9",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aquarium",
+    "objective": "Recognize and use a Dutch term related to aquarium.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "karper",
+    "answer": "carp",
+    "options": [
+      "karper",
+      "engelvis",
+      "dolfijnenjong",
+      "aquarium"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘karper’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘carp’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aquarium.pdf, page 1; original example written for this app.",
+    "sourceTerm": "karper",
+    "sourceLocations": [
+      "Dutch_aquarium.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.karper",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aquarium-aquarium-52087d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aquarium",
+    "objective": "Recognize and use a Dutch term related to aquarium.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "aquarium",
+    "answer": "fish tank",
+    "options": [
+      "aquarium",
+      "engelvis",
+      "dolfijnenjong",
+      "karper"
+    ],
+    "exampleSentence": "De docent legt het woord ‘aquarium’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘fish tank’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aquarium.pdf, page 1; original example written for this app.",
+    "sourceTerm": "aquarium",
+    "sourceLocations": [
+      "Dutch_aquarium.pdf, page 1",
+      "Dutch_zoo.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.aquarium",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aquarium-zeewolf-d4fa53",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aquarium",
+    "objective": "Recognize and use a Dutch term related to aquarium.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "zeewolf",
+    "answer": "catfish",
+    "options": [
+      "zeewolf",
+      "engelvis",
+      "dolfijnenjong",
+      "karper"
+    ],
+    "exampleSentence": "De docent legt het woord ‘zeewolf’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘catfish’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aquarium.pdf, page 1; original example written for this app.",
+    "sourceTerm": "zeewolf",
+    "sourceLocations": [
+      "Dutch_aquarium.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.zeewolf",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aquarium-kwal-22a42a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aquarium",
+    "objective": "Recognize and use a Dutch term related to aquarium.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "kwal",
+    "answer": "jellyfish",
+    "options": [
+      "kwal",
+      "engelvis",
+      "dolfijnenjong",
+      "karper"
+    ],
+    "exampleSentence": "Kun je het woord ‘kwal’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘jellyfish’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aquarium.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kwal",
+    "sourceLocations": [
+      "Dutch_aquarium.pdf, page 1",
+      "Dutch_beach.pdf, page 3",
+      "Dutch_ocean.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kwal",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aquarium-krab-a1cf34",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aquarium",
+    "objective": "Recognize and use a Dutch term related to aquarium.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "krab",
+    "answer": "crab",
+    "options": [
+      "krab",
+      "engelvis",
+      "dolfijnenjong",
+      "karper"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘krab’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘crab’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aquarium.pdf, page 1; original example written for this app.",
+    "sourceTerm": "krab",
+    "sourceLocations": [
+      "Dutch_aquarium.pdf, page 1",
+      "Dutch_beach.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.krab",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aquarium-kreeft-9c5682",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aquarium",
+    "objective": "Recognize and use a Dutch term related to aquarium.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "kreeft",
+    "answer": "lobster",
+    "options": [
+      "kreeft",
+      "engelvis",
+      "dolfijnenjong",
+      "karper"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘kreeft’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘lobster’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aquarium.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kreeft",
+    "sourceLocations": [
+      "Dutch_aquarium.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kreeft",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aquarium-dolfijn-e41d4c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aquarium",
+    "objective": "Recognize and use a Dutch term related to aquarium.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "dolfijn",
+    "answer": "dolphin",
+    "options": [
+      "dolfijn",
+      "engelvis",
+      "dolfijnenjong",
+      "karper"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘dolfijn’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘dolphin’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aquarium.pdf, page 1; original example written for this app.",
+    "sourceTerm": "dolfijn",
+    "sourceLocations": [
+      "Dutch_aquarium.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.dolfijn",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aquarium-reuzenmanta-9b8935",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aquarium",
+    "objective": "Recognize and use a Dutch term related to aquarium.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "reuzenmanta",
+    "answer": "manta ray",
+    "options": [
+      "reuzenmanta",
+      "engelvis",
+      "dolfijnenjong",
+      "karper"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘reuzenmanta’.",
+    "exampleTranslation": "Today I practise the word ‘manta ray’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aquarium.pdf, page 1; original example written for this app.",
+    "sourceTerm": "reuzenmanta",
+    "sourceLocations": [
+      "Dutch_aquarium.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.reuzenmanta",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aquarium-octopus-460b8d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aquarium",
+    "objective": "Recognize and use a Dutch term related to aquarium.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "octopus",
+    "answer": "octopus",
+    "options": [
+      "octopus",
+      "engelvis",
+      "dolfijnenjong",
+      "karper"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘octopus’.",
+    "exampleTranslation": "Today I practise the word ‘octopus’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_aquarium.pdf, page 3; original example written for this app.",
+    "sourceTerm": "octopus",
+    "sourceLocations": [
+      "Dutch_aquarium.pdf, page 3",
+      "Dutch_ocean.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.octopus",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aquarium-zeehond-7686b3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aquarium",
+    "objective": "Recognize and use a Dutch term related to aquarium.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "zeehond",
+    "answer": "seal",
+    "options": [
+      "zeehond",
+      "engelvis",
+      "dolfijnenjong",
+      "karper"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘zeehond’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘seal’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aquarium.pdf, page 3; original example written for this app.",
+    "sourceTerm": "zeehond",
+    "sourceLocations": [
+      "Dutch_aquarium.pdf, page 3",
+      "Dutch_ocean.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.zeehond",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aquarium-pinguin-1f0a0b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aquarium",
+    "objective": "Recognize and use a Dutch term related to aquarium.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "pinguïn",
+    "answer": "penguin",
+    "options": [
+      "pinguïn",
+      "engelvis",
+      "dolfijnenjong",
+      "karper"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘pinguïn’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘penguin’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aquarium.pdf, page 3; original example written for this app.",
+    "sourceTerm": "pinguïn",
+    "sourceLocations": [
+      "Dutch_aquarium.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.pinguïn",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aquarium-zeehondenjong-a5dfed",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aquarium",
+    "objective": "Recognize and use a Dutch term related to aquarium.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "zeehondenjong",
+    "answer": "seal pup",
+    "options": [
+      "zeehondenjong",
+      "engelvis",
+      "dolfijnenjong",
+      "karper"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘zeehondenjong’.",
+    "exampleTranslation": "Today I practise the word ‘seal pup’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aquarium.pdf, page 3; original example written for this app.",
+    "sourceTerm": "zeehondenjong",
+    "sourceLocations": [
+      "Dutch_aquarium.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.zeehondenjong",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aquarium-pinguin-kuiken-89aaa0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aquarium",
+    "objective": "Recognize and use a Dutch term related to aquarium.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "pinguïn kuiken",
+    "answer": "penguin chick",
+    "options": [
+      "pinguïn kuiken",
+      "engelvis",
+      "dolfijnenjong",
+      "karper"
+    ],
+    "exampleSentence": "De docent legt het woord ‘pinguïn kuiken’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘penguin chick’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aquarium.pdf, page 3; original example written for this app.",
+    "sourceTerm": "pinguïn kuiken",
+    "sourceLocations": [
+      "Dutch_aquarium.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.pinguïn-kuiken",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aquarium-haai-cce3e7",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aquarium",
+    "objective": "Recognize and use a Dutch term related to aquarium.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "haai",
+    "answer": "shark",
+    "options": [
+      "haai",
+      "engelvis",
+      "dolfijnenjong",
+      "karper"
+    ],
+    "exampleSentence": "Kun je het woord ‘haai’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘shark’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aquarium.pdf, page 3; original example written for this app.",
+    "sourceTerm": "haai",
+    "sourceLocations": [
+      "Dutch_aquarium.pdf, page 3",
+      "Dutch_ocean.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.haai",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aquarium-zalm-237b6d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aquarium",
+    "objective": "Recognize and use a Dutch term related to aquarium.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "zalm",
+    "answer": "salmon",
+    "options": [
+      "zalm",
+      "engelvis",
+      "dolfijnenjong",
+      "karper"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘zalm’.",
+    "exampleTranslation": "Today I practise the word ‘salmon’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aquarium.pdf, page 3; original example written for this app.",
+    "sourceTerm": "zalm",
+    "sourceLocations": [
+      "Dutch_aquarium.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.zalm",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aquarium-haaienjong-dd877e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aquarium",
+    "objective": "Recognize and use a Dutch term related to aquarium.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "haaienjong",
+    "answer": "shark pup",
+    "options": [
+      "haaienjong",
+      "engelvis",
+      "dolfijnenjong",
+      "karper"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘haaienjong’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘shark pup’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aquarium.pdf, page 3; original example written for this app.",
+    "sourceTerm": "haaienjong",
+    "sourceLocations": [
+      "Dutch_aquarium.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.haaienjong",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aquarium-zeepaard-5fc0fa",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aquarium",
+    "objective": "Recognize and use a Dutch term related to aquarium.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "zeepaard",
+    "answer": "seahorse",
+    "options": [
+      "zeepaard",
+      "engelvis",
+      "dolfijnenjong",
+      "karper"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘zeepaard’.",
+    "exampleTranslation": "Today I practise the word ‘seahorse’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aquarium.pdf, page 3; original example written for this app.",
+    "sourceTerm": "zeepaard",
+    "sourceLocations": [
+      "Dutch_aquarium.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.zeepaard",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aquarium-inktvis-6cb8e6",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aquarium",
+    "objective": "Recognize and use a Dutch term related to aquarium.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "inktvis",
+    "answer": "squid",
+    "options": [
+      "inktvis",
+      "engelvis",
+      "dolfijnenjong",
+      "karper"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘inktvis’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘squid’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aquarium.pdf, page 3; original example written for this app.",
+    "sourceTerm": "inktvis",
+    "sourceLocations": [
+      "Dutch_aquarium.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.inktvis",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aquarium-zeester-04c991",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aquarium",
+    "objective": "Recognize and use a Dutch term related to aquarium.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "zeester",
+    "answer": "starfish",
+    "options": [
+      "zeester",
+      "engelvis",
+      "dolfijnenjong",
+      "karper"
+    ],
+    "exampleSentence": "Kun je het woord ‘zeester’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘starfish’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aquarium.pdf, page 5; original example written for this app.",
+    "sourceTerm": "zeester",
+    "sourceLocations": [
+      "Dutch_aquarium.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.zeester",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aquarium-zwaardvis-1b34b7",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aquarium",
+    "objective": "Recognize and use a Dutch term related to aquarium.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "zwaardvis",
+    "answer": "swordfish",
+    "options": [
+      "zwaardvis",
+      "engelvis",
+      "dolfijnenjong",
+      "karper"
+    ],
+    "exampleSentence": "De docent legt het woord ‘zwaardvis’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘swordfish’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aquarium.pdf, page 5; original example written for this app.",
+    "sourceTerm": "zwaardvis",
+    "sourceLocations": [
+      "Dutch_aquarium.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.zwaardvis",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aquarium-tonijn-d37dbc",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aquarium",
+    "objective": "Recognize and use a Dutch term related to aquarium.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "tonijn",
+    "answer": "tuna fish",
+    "options": [
+      "tonijn",
+      "engelvis",
+      "dolfijnenjong",
+      "karper"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘tonijn’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘tuna fish’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aquarium.pdf, page 5; original example written for this app.",
+    "sourceTerm": "tonijn",
+    "sourceLocations": [
+      "Dutch_aquarium.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.tonijn",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aquarium-walrus-3f4d0d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aquarium",
+    "objective": "Recognize and use a Dutch term related to aquarium.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "walrus",
+    "answer": "walrus",
+    "options": [
+      "walrus",
+      "engelvis",
+      "dolfijnenjong",
+      "karper"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘walrus’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘walrus’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_aquarium.pdf, page 5; original example written for this app.",
+    "sourceTerm": "walrus",
+    "sourceLocations": [
+      "Dutch_aquarium.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.walrus",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-aquarium-walrusjong-7c484b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Aquarium",
+    "objective": "Recognize and use a Dutch term related to aquarium.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "walrusjong",
+    "answer": "walrus pup",
+    "options": [
+      "walrusjong",
+      "engelvis",
+      "dolfijnenjong",
+      "karper"
+    ],
+    "exampleSentence": "Kun je het woord ‘walrusjong’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘walrus pup’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_aquarium.pdf, page 5; original example written for this app.",
+    "sourceTerm": "walrusjong",
+    "sourceLocations": [
+      "Dutch_aquarium.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.walrusjong",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

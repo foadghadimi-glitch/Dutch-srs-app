@@ -1,0 +1,2425 @@
+[
+  {
+    "id": "nederlanki-cc93b4ba9b66",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De ___ vroeg de weg naar het dichtstbijzijnde treinstation.",
+    "targetDutch": "vreemdeling",
+    "answer": "someone who comes from a different region or country than where they are currently residing",
+    "options": [
+      "vreemdeling",
+      "anti",
+      "offeren",
+      "biggen"
+    ],
+    "exampleSentence": "De vreemdeling vroeg de weg naar het dichtstbijzijnde treinstation.",
+    "exampleTranslation": "The stranger asked for directions to the nearest train station.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vreemdeling",
+    "targetKey": "b1.vocab.nederlanki.cc93b4ba9b66",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795241380.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795241380.mp3",
+    "sourceNoteIds": [
+      "1722795241380",
+      "1722795241404"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Als vreemdeling in de wereld van cryptovaluta, had hij nog veel te leren.",
+        "translation": "As a stranger in the world of cryptocurrencies, he still had a lot to learn.",
+        "imageUrl": "assets/nederlanki/note-1722795241404.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795241404.mp3",
+        "sourceNoteId": "1722795241404",
+        "meaning": "(figuratively) someone who does not yet know much about a subject or is still unfamiliar in a certain area"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "(figuratively) someone who does not yet know much about a subject or is still unfamiliar in a certain area"
+    ]
+  },
+  {
+    "id": "nederlanki-88756f6e7bab",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijvoeglijk naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Ze vond iets ___ in haar tas na de wandeling in het bos.",
+    "targetDutch": "vreemds",
+    "answer": "partitive form of the positive degree of strange",
+    "options": [
+      "vreemds",
+      "duimen",
+      "snelheid",
+      "freaken"
+    ],
+    "exampleSentence": "Ze vond iets vreemds in haar tas na de wandeling in het bos.",
+    "exampleTranslation": "She found something strange in her bag after the walk in the forest.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vreemds",
+    "targetKey": "b1.vocab.nederlanki.88756f6e7bab",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795252555.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795252555.mp3",
+    "sourceNoteIds": [
+      "1722795252555"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-b15ceed60b8b",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijvoeglijk naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De storm was ___, met harde winden en bliksemschichten die de hele nacht duurden.",
+    "targetDutch": "vreselijk",
+    "answer": "particularly awful, terrifying, horrible",
+    "options": [
+      "vreselijk",
+      "zoon",
+      "miljard",
+      "as"
+    ],
+    "exampleSentence": "De storm was vreselijk, met harde winden en bliksemschichten die de hele nacht duurden.",
+    "exampleTranslation": "The storm was terrible, with strong winds and lightning strikes that lasted all night.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vreselijk",
+    "targetKey": "b1.vocab.nederlanki.b15ceed60b8b",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795324202.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795324202.mp3",
+    "sourceNoteIds": [
+      "1722795324202",
+      "1722795324234",
+      "1722795324252"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "De film was zo vreselijk dat ik mijn ogen niet durfde te openen.",
+        "translation": "The movie was so terrifying that I didn't dare to open my eyes.",
+        "imageUrl": "assets/nederlanki/note-1722795324234.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795324234.mp3",
+        "sourceNoteId": "1722795324234",
+        "meaning": "terrifying"
+      },
+      {
+        "sentence": "Hij was vreselijk teleurgesteld toen hij het nieuws hoorde.",
+        "translation": "He was terribly disappointed when he heard the news.",
+        "imageUrl": "assets/nederlanki/note-1722795324252.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795324252.mp3",
+        "sourceNoteId": "1722795324252",
+        "meaning": "to a very high degree, extremely, very, very much"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "terrifying",
+      "to a very high degree, extremely, very, very much"
+    ]
+  },
+  {
+    "id": "nederlanki-d38b0e25eae9",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijvoeglijk naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De ___ storm veroorzaakte veel schade aan de kust.",
+    "targetDutch": "vreselijke",
+    "answer": "inflected form of the positive degree of \"terrible\"",
+    "options": [
+      "vreselijke",
+      "nogmaals",
+      "bewaren",
+      "pa"
+    ],
+    "exampleSentence": "De vreselijke storm veroorzaakte veel schade aan de kust.",
+    "exampleTranslation": "The terrible storm caused a lot of damage to the coast.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vreselijke",
+    "targetKey": "b1.vocab.nederlanki.d38b0e25eae9",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795236253.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795236253.mp3",
+    "sourceNoteIds": [
+      "1722795236253"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-62586f67a8ce",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "social · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De ___ op hun gezichten tijdens het feest was onbetaalbaar.",
+    "targetDutch": "vreugde",
+    "answer": "a feeling of joy",
+    "options": [
+      "vreugde",
+      "ticket",
+      "hebben",
+      "verbinding"
+    ],
+    "exampleSentence": "De vreugde op hun gezichten tijdens het feest was onbetaalbaar.",
+    "exampleTranslation": "The joy on their faces during the party was priceless.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vreugde",
+    "targetKey": "a2.vocab.nederlanki.62586f67a8ce",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795319257.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795319257.mp3",
+    "sourceNoteIds": [
+      "1722795319257"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "medium"
+  },
+  {
+    "id": "nederlanki-e36f042429e5",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De mensen in het dorp ___ de grote storm die eraan komt.",
+    "targetDutch": "vrezen",
+    "answer": "to fear, to be afraid of",
+    "options": [
+      "vrezen",
+      "muziek",
+      "belofte",
+      "opgeven"
+    ],
+    "exampleSentence": "De mensen in het dorp vrezen de grote storm die eraan komt.",
+    "exampleTranslation": "The people in the village fear the big storm that is coming.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vrezen",
+    "targetKey": "a2.vocab.nederlanki.e36f042429e5",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795327832.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795327832.mp3",
+    "sourceNoteIds": [
+      "1722795327832"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-45a9d89d4697",
+    "level": "A1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Mijn beste ___ en ik gaan elk jaar samen op vakantie.",
+    "targetDutch": "vriend",
+    "answer": "a person with whom you have a special, friendly, personal bond",
+    "options": [
+      "vriend",
+      "moeilijker",
+      "bedoeling",
+      "ons"
+    ],
+    "exampleSentence": "Mijn beste vriend en ik gaan elk jaar samen op vakantie.",
+    "exampleTranslation": "My best friend and I go on vacation together every year.",
+    "grammarNote": "",
+    "note": "Provisional A1 estimate (core-word-list); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vriend",
+    "targetKey": "a1.vocab.nederlanki.45a9d89d4697",
+    "moduleRefs": [
+      "zg-1.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795222580.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795222580.mp3",
+    "sourceNoteIds": [
+      "1722795222580",
+      "1722795222607",
+      "1722795222629"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Mijn vriend en ik gingen samen op vakantie naar Italië en beleefden een geweldige tijd.",
+        "translation": "My boyfriend and I went on vacation to Italy together and had a wonderful time.",
+        "imageUrl": "assets/nederlanki/note-1722795222607.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795222607.mp3",
+        "sourceNoteId": "1722795222607",
+        "meaning": "(sociology) the male person with whom you have a romantic relationship; the male person with whom you have a loving relationship"
+      },
+      {
+        "sentence": "Nou, vriend, ik zie dat je weer eens te laat bent gekomen.",
+        "translation": "Well, 'friend', I see you've arrived late once again.",
+        "imageUrl": "assets/nederlanki/note-1722795222629.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795222629.mp3",
+        "sourceNoteId": "1722795222629",
+        "meaning": "(informal), (pejorative) ironic way of addressing someone with whom one is not on good terms"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "core-word-list",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "(sociology) the male person with whom you have a romantic relationship; the male person with whom you have a loving relationship",
+      "(informal), (pejorative) ironic way of addressing someone with whom one is not on good terms"
+    ]
+  },
+  {
+    "id": "nederlanki-a69beca35ccc",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijvoeglijk naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Ik oefen vandaag het woord ‘___’.",
+    "targetDutch": "vriendelijk",
+    "answer": "with sympathy and respect, as appropriate for someone you know well",
+    "options": [
+      "vriendelijk",
+      "stoten",
+      "gezellig",
+      "tussen"
+    ],
+    "exampleSentence": "De vriendelijke leraar gaf elke leerling een compliment voor hun harde werk.",
+    "exampleTranslation": "The friendly teacher gave each student a compliment for their hard work.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vriendelijk",
+    "targetKey": "b1.vocab.nederlanki.a69beca35ccc",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795254704.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795254704.mp3",
+    "sourceNoteIds": [
+      "1722795254704"
+    ],
+    "promptKind": "meaning",
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-0504921dd219",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Mijn ___ en ik gaan al jaren samen op vakantie.",
+    "targetDutch": "vriendin",
+    "answer": "a female person with whom you have a special personal bond",
+    "options": [
+      "vriendin",
+      "versterking",
+      "kiezen",
+      "wedstrijd"
+    ],
+    "exampleSentence": "Mijn vriendin en ik gaan al jaren samen op vakantie.",
+    "exampleTranslation": "My girlfriend and I have been going on vacation together for years.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vriendin",
+    "targetKey": "b1.vocab.nederlanki.0504921dd219",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795350582.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795350582.mp3",
+    "sourceNoteIds": [
+      "1722795350582",
+      "1722795350601"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Jasper heeft sinds twee jaar een vriendin.",
+        "translation": "Jasper has had a girlfriend for two years.",
+        "imageUrl": "assets/nederlanki/note-1722795350601.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795350601.mp3",
+        "sourceNoteId": "1722795350601",
+        "meaning": "the female person with whom you are romantically involved"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "the female person with whom you are romantically involved"
+    ]
+  },
+  {
+    "id": "nederlanki-a9fe3ab3c88a",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Mijn kleine broer heeft altijd zijn ___ bij zich als hij naar het park gaat.",
+    "targetDutch": "vriendje",
+    "answer": "diminutive singular form of the noun vriend (friend)",
+    "options": [
+      "vriendje",
+      "snelheid",
+      "freaken",
+      "tenen"
+    ],
+    "exampleSentence": "Mijn kleine broer heeft altijd zijn vriendje bij zich als hij naar het park gaat.",
+    "exampleTranslation": "My little brother always has his little friend with him when he goes to the park.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vriendje",
+    "targetKey": "b1.vocab.nederlanki.a9fe3ab3c88a",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795270359.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795270359.mp3",
+    "sourceNoteIds": [
+      "1722795270359"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-7c17d10e48d5",
+    "level": "B1",
+    "type": "vocab",
+    "category": "social",
+    "topic": "social · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "___ is een kostbaar iets dat wederzijds respect, vertrouwen en steun vereist.",
+    "targetDutch": "vriendschap",
+    "answer": "(sociology) an equitable relationship between persons who are mutually fond of each other and can have a similar relationship simultaneously with others",
+    "options": [
+      "vriendschap",
+      "figuur",
+      "teef",
+      "griet"
+    ],
+    "exampleSentence": "Vriendschap is een kostbaar iets dat wederzijds respect, vertrouwen en steun vereist.",
+    "exampleTranslation": "Friendship is a precious thing that requires mutual respect, trust, and support.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vriendschap",
+    "targetKey": "b1.vocab.nederlanki.7c17d10e48d5",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795213154.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795213154.mp3",
+    "sourceNoteIds": [
+      "1722795213154"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "medium"
+  },
+  {
+    "id": "nederlanki-adf26f345851",
+    "level": "A1",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "daily routine · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Op ___ ga ik vaak naar de markt om verse groenten en fruit te kopen.",
+    "targetDutch": "vrijdag",
+    "answer": "(timekeeping), (day) day of the week that comes after Thursday and before Saturday",
+    "options": [
+      "vrijdag",
+      "au",
+      "omlaag",
+      "blanke"
+    ],
+    "exampleSentence": "Op vrijdag ga ik vaak naar de markt om verse groenten en fruit te kopen.",
+    "exampleTranslation": "On Fridays, I often go to the market to buy fresh vegetables and fruits.",
+    "grammarNote": "",
+    "note": "Provisional A1 estimate (core-word-list); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vrijdag",
+    "targetKey": "a1.vocab.nederlanki.adf26f345851",
+    "moduleRefs": [
+      "zg-1.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795248452.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795248452.mp3",
+    "sourceNoteIds": [
+      "1722795248452"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "core-word-list",
+    "categoryConfidence": "medium"
+  },
+  {
+    "id": "nederlanki-552c3eb9d392",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijvoeglijk naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "In de ___ natuur voelen veel dieren zich het meest thuis.",
+    "targetDutch": "vrije",
+    "answer": "inflected form of the positive degree of free",
+    "options": [
+      "vrije",
+      "koningin",
+      "winst",
+      "maatschappij"
+    ],
+    "exampleSentence": "In de vrije natuur voelen veel dieren zich het meest thuis.",
+    "exampleTranslation": "In the wild, many animals feel most at home.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vrije",
+    "targetKey": "b1.vocab.nederlanki.552c3eb9d392",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795344735.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795344735.mp3",
+    "sourceNoteIds": [
+      "1722795344735"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-60787e28087e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Ze besloten om een rustige avond samen door te brengen en te ___ op de bank.",
+    "targetDutch": "vrijen",
+    "answer": "interactively cuddling and kissing",
+    "options": [
+      "vrijen",
+      "gras",
+      "uurtje",
+      "idioot"
+    ],
+    "exampleSentence": "Ze besloten om een rustige avond samen door te brengen en te vrijen op de bank.",
+    "exampleTranslation": "They decided to spend a quiet evening together and cuddle and kiss on the couch.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vrijen",
+    "targetKey": "a2.vocab.nederlanki.60787e28087e",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795248532.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795248532.mp3",
+    "sourceNoteIds": [
+      "1722795248532"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-b638dca9a962",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Hij is al vijf jaar een gelukkige ___ die geniet van zijn vrijheid.",
+    "targetDutch": "vrijgezel",
+    "answer": "an unmarried man or woman",
+    "options": [
+      "vrijgezel",
+      "keren",
+      "warren",
+      "lied"
+    ],
+    "exampleSentence": "Hij is al vijf jaar een gelukkige vrijgezel die geniet van zijn vrijheid.",
+    "exampleTranslation": "He has been a happy bachelor for five years, enjoying his freedom.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vrijgezel",
+    "targetKey": "b1.vocab.nederlanki.b638dca9a962",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795288306.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795288306.mp3",
+    "sourceNoteIds": [
+      "1722795288306",
+      "1722795288332"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Hij voelt zich vaak eenzaam als vrijgezel, vooral tijdens de feestdagen.",
+        "translation": "He often feels lonely as a bachelor, especially during the holidays.",
+        "imageUrl": "assets/nederlanki/note-1722795288332.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795288332.mp3",
+        "sourceNoteId": "1722795288332",
+        "meaning": "without a life partner"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "without a life partner"
+    ]
+  },
+  {
+    "id": "nederlanki-759109626673",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "In een democratie is ___ van meningsuiting een fundamenteel recht.",
+    "targetDutch": "vrijheid",
+    "answer": "being free",
+    "options": [
+      "vrijheid",
+      "voorbij",
+      "kraken",
+      "zaal"
+    ],
+    "exampleSentence": "In een democratie is vrijheid van meningsuiting een fundamenteel recht.",
+    "exampleTranslation": "In a democracy, freedom of speech is a fundamental right.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vrijheid",
+    "targetKey": "b1.vocab.nederlanki.759109626673",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795255479.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795255479.mp3",
+    "sourceNoteIds": [
+      "1722795255479",
+      "1722795255505",
+      "1722795255531",
+      "1722795255554"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Vrijheid is een waardevol privilege dat niet voor iedereen vanzelfsprekend is.",
+        "translation": "Freedom is a valuable privilege that is not self-evident for everyone.",
+        "imageUrl": "assets/nederlanki/note-1722795255505.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795255505.mp3",
+        "sourceNoteId": "1722795255505",
+        "meaning": "a privilege"
+      },
+      {
+        "sentence": "Tijdens de race ontdekte Pierre hoe goed zijn vrijheid presteerde ten opzichte van de andere boten.",
+        "translation": "During the race, Pierre discovered how well his 'vrijheid' performed compared to the other boats.",
+        "imageUrl": "assets/nederlanki/note-1722795255531.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795255531.mp3",
+        "sourceNoteId": "1722795255531",
+        "meaning": "(sport) a small sailboat, built according to the specifications of the one-design class"
+      },
+      {
+        "sentence": "In de middeleeuwen genoot de stad een zekere vrijheid, hoewel het ontbrak aan volledige stadsrechten.",
+        "translation": "In the Middle Ages, the city enjoyed a certain degree of freedom, although it lacked full city rights.",
+        "imageUrl": "assets/nederlanki/note-1722795255554.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795255554.mp3",
+        "sourceNoteId": "1722795255554",
+        "meaning": "(the territory of a) free city without full city rights (medieval terminology)"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "a privilege",
+      "(sport) a small sailboat, built according to the specifications of the one-design class",
+      "(the territory of a) free city without full city rights (medieval terminology)"
+    ]
+  },
+  {
+    "id": "nederlanki-41a507471feb",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijvoeglijk naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Hij koos ervoor om ___ extra werk te verrichten om het team te helpen.",
+    "targetDutch": "vrijwillig",
+    "answer": "not forced",
+    "options": [
+      "vrijwillig",
+      "persoonlijke",
+      "daarnet",
+      "rots"
+    ],
+    "exampleSentence": "Hij koos ervoor om vrijwillig extra werk te verrichten om het team te helpen.",
+    "exampleTranslation": "He chose to do extra work voluntarily to help the team.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vrijwillig",
+    "targetKey": "a2.vocab.nederlanki.41a507471feb",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795350175.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795350175.mp3",
+    "sourceNoteIds": [
+      "1722795350175"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-1495593966c5",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijvoeglijk naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "___ vogels staan vaak eerder op dan andere dieren.",
+    "targetDutch": "vroeger",
+    "answer": "uninflected form of the comparative of early",
+    "options": [
+      "vroeger",
+      "hebben",
+      "verbinding",
+      "jaloers"
+    ],
+    "exampleSentence": "Vroeger vogels staan vaak eerder op dan andere dieren.",
+    "exampleTranslation": "Earlier birds often get up earlier than other animals.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vroeger",
+    "targetKey": "b1.vocab.nederlanki.1495593966c5",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795214057.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795214057.mp3",
+    "sourceNoteIds": [
+      "1722795214057",
+      "1722795214081"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Vroeger speelden kinderen vaak buiten zonder technologie.",
+        "translation": "In the past, children often played outside without technology.",
+        "imageUrl": "assets/nederlanki/note-1722795214081.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795214081.mp3",
+        "sourceNoteId": "1722795214081",
+        "meaning": "(like) in the past"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "(like) in the past"
+    ]
+  },
+  {
+    "id": "nederlanki-ec5ffcd67ee4",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijvoeglijk naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De kinderen waren erg ___ na het winnen van de wedstrijd.",
+    "targetDutch": "vrolijk",
+    "answer": "in good spirits",
+    "options": [
+      "vrolijk",
+      "klokken",
+      "werken",
+      "loser"
+    ],
+    "exampleSentence": "De kinderen waren erg vrolijk na het winnen van de wedstrijd.",
+    "exampleTranslation": "The children were very cheerful after winning the match.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vrolijk",
+    "targetKey": "a2.vocab.nederlanki.ec5ffcd67ee4",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795307158.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795307158.mp3",
+    "sourceNoteIds": [
+      "1722795307158",
+      "1722795307178"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Zij danste vrolijk door de kamer toen ze het goede nieuws hoorde.",
+        "translation": "She danced happily through the room when she heard the good news.",
+        "imageUrl": "assets/nederlanki/note-1722795307178.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795307178.mp3",
+        "sourceNoteId": "1722795307178",
+        "meaning": "in good spirits"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-809400ee66d0",
+    "level": "A1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Elke ___ heeft het recht om in vrijheid en veiligheid te leven.",
+    "targetDutch": "vrouw",
+    "answer": "(biology) adult human of the female sex",
+    "options": [
+      "vrouw",
+      "wijken",
+      "lunchen",
+      "achterkant"
+    ],
+    "exampleSentence": "Elke vrouw heeft het recht om in vrijheid en veiligheid te leven.",
+    "exampleTranslation": "Every woman has the right to live in freedom and safety.",
+    "grammarNote": "",
+    "note": "Provisional A1 estimate (core-word-list); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vrouw",
+    "targetKey": "a1.vocab.nederlanki.809400ee66d0",
+    "moduleRefs": [
+      "zg-1.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795374305.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795374305.mp3",
+    "sourceNoteIds": [
+      "1722795374305",
+      "1722795374333",
+      "1722795374350"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Mijn vrouw en ik zijn twintig jaar getrouwd en verwachten ons vierde kind.",
+        "translation": "My wife and I have been married for twenty years and are expecting our fourth child.",
+        "imageUrl": "assets/nederlanki/note-1722795374333.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795374333.mp3",
+        "sourceNoteId": "1722795374333",
+        "meaning": "(pregnant), (family), (legal) female partner in a lasting relationship"
+      },
+      {
+        "sentence": "In veel kaartspellen is de vrouw minder punten waard dan de koning.",
+        "translation": "In many card games, the queen is worth fewer points than the king.",
+        "imageUrl": "assets/nederlanki/note-1722795374350.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795374350.mp3",
+        "sourceNoteId": "1722795374350",
+        "meaning": "(card game) playing card depicting a female figure (often a queen)"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "core-word-list",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "(pregnant), (family), (legal) female partner in a lasting relationship",
+      "(card game) playing card depicting a female figure (often a queen)"
+    ]
+  },
+  {
+    "id": "nederlanki-4f04f4984218",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "In de middeleeuwen werd de ___ van het kasteel met groot respect behandeld.",
+    "targetDutch": "vrouwe",
+    "answer": "a distinguished (noble) lady",
+    "options": [
+      "vrouwe",
+      "korporaal",
+      "wolk",
+      "mailen"
+    ],
+    "exampleSentence": "In de middeleeuwen werd de vrouwe van het kasteel met groot respect behandeld.",
+    "exampleTranslation": "In the Middle Ages, the lady of the castle was treated with great respect.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vrouwe",
+    "targetKey": "a2.vocab.nederlanki.4f04f4984218",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795334857.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795334857.mp3",
+    "sourceNoteIds": [
+      "1722795334857"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-6aeed0e54376",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijvoeglijk naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De ___ aanpak van het probleem bracht een nieuw perspectief.",
+    "targetDutch": "vrouwelijke",
+    "answer": "inflected form of the positive degree of feminine",
+    "options": [
+      "vrouwelijke",
+      "rollen",
+      "echtgenoot",
+      "speciale"
+    ],
+    "exampleSentence": "De vrouwelijke aanpak van het probleem bracht een nieuw perspectief.",
+    "exampleTranslation": "The feminine approach to the problem brought a new perspective.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vrouwelijke",
+    "targetKey": "b1.vocab.nederlanki.6aeed0e54376",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795327800.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795327800.mp3",
+    "sourceNoteIds": [
+      "1722795327800"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-94da2773af2c",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Het ___ van de eend zorgde goed voor haar kuikens.",
+    "targetDutch": "vrouwtje",
+    "answer": "diminutive singular form of the noun woman",
+    "options": [
+      "vrouwtje",
+      "achtergrond",
+      "muizen",
+      "belangrijks"
+    ],
+    "exampleSentence": "Het vrouwtje van de eend zorgde goed voor haar kuikens.",
+    "exampleTranslation": "The duck’s female took good care of her ducklings.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vrouwtje",
+    "targetKey": "b1.vocab.nederlanki.94da2773af2c",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795233257.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795233257.mp3",
+    "sourceNoteIds": [
+      "1722795233257"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-f130559f0e7f",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Eigennaam",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De ___ is een groot en divers land met een rijke geschiedenis en tal van bezienswaardigheden.",
+    "targetDutch": "VS",
+    "answer": "(toponym: country) country that occupies part of the North American continent",
+    "options": [
+      "VS",
+      "bezitten",
+      "papieren",
+      "concert"
+    ],
+    "exampleSentence": "De VS is een groot en divers land met een rijke geschiedenis en tal van bezienswaardigheden.",
+    "exampleTranslation": "The USA is a large and diverse country with a rich history and numerous attractions.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "VS",
+    "targetKey": "b1.vocab.nederlanki.f130559f0e7f",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795292007.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795292007.mp3",
+    "sourceNoteIds": [
+      "1722795292007"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-a492fd25cc59",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijvoeglijk naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De ___ vloer moest dringend schoongemaakt worden.",
+    "targetDutch": "vuile",
+    "answer": "inflected form of the positive degree of dirty",
+    "options": [
+      "vuile",
+      "nummeren",
+      "bezwaren",
+      "pardon"
+    ],
+    "exampleSentence": "De vuile vloer moest dringend schoongemaakt worden.",
+    "exampleTranslation": "The dirty floor needed to be cleaned urgently.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vuile",
+    "targetKey": "b1.vocab.nederlanki.a492fd25cc59",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795216183.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795216183.mp3",
+    "sourceNoteIds": [
+      "1722795216183"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-829ba8b91adf",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Hij besloot de fles met water te ___ voordat hij naar de bergen ging wandelen.",
+    "targetDutch": "vullen",
+    "answer": "transitive verb to fill",
+    "options": [
+      "vullen",
+      "honderd",
+      "verslaan",
+      "kerst"
+    ],
+    "exampleSentence": "Hij besloot de fles met water te vullen voordat hij naar de bergen ging wandelen.",
+    "exampleTranslation": "He decided to fill the bottle with water before going hiking in the mountains.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vullen",
+    "targetKey": "b1.vocab.nederlanki.829ba8b91adf",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795229180.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795229180.mp3",
+    "sourceNoteIds": [
+      "1722795229180",
+      "1722795229205"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Ik moet de waterfles vullen voordat we gaan wandelen.",
+        "translation": "I need to fill up the water bottle before we go for a walk.",
+        "imageUrl": "assets/nederlanki/note-1722795229205.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795229205.mp3",
+        "sourceNoteId": "1722795229205",
+        "meaning": "to fill up"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "to fill up"
+    ]
+  },
+  {
+    "id": "nederlanki-7bb22d4f895d",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De soldaten begonnen te ___ toen ze het bevel kregen.",
+    "targetDutch": "vuren",
+    "answer": "intransitively discharge shots",
+    "options": [
+      "vuren",
+      "blijven",
+      "piano",
+      "daarvoor"
+    ],
+    "exampleSentence": "De soldaten begonnen te vuren toen ze het bevel kregen.",
+    "exampleTranslation": "The soldiers began to fire when they received the order.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vuren",
+    "targetKey": "b1.vocab.nederlanki.7bb22d4f895d",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795321852.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795321852.mp3",
+    "sourceNoteIds": [
+      "1722795321852",
+      "1722795321874"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "De vuren kast heeft een natuurlijke uitstraling en past perfect in een rustieke kamer.",
+        "translation": "The fir wood cabinet has a natural appearance and fits perfectly in a rustic room.",
+        "imageUrl": "assets/nederlanki/note-1722795321874.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795321874.mp3",
+        "sourceNoteId": "1722795321874",
+        "meaning": "made of fir wood"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "made of fir wood"
+    ]
+  },
+  {
+    "id": "nederlanki-a40bbad9bb02",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Voorzetsel",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Hij koos voor een appel ___ hij de peren zag.",
+    "targetDutch": "vóór",
+    "answer": "before, with emphasis on the contrast with another part of the sentence or a previous statement",
+    "options": [
+      "vóór",
+      "half",
+      "varken",
+      "insect"
+    ],
+    "exampleSentence": "Hij koos voor een appel vóór hij de peren zag.",
+    "exampleTranslation": "He chose an apple before he saw the pears.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vóór",
+    "targetKey": "b1.vocab.nederlanki.a40bbad9bb02",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795318303.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795318303.mp3",
+    "sourceNoteIds": [
+      "1722795318303",
+      "1722795318334",
+      "1722795318350",
+      "1722795318385",
+      "1722795318405"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Zorg dat je vóór middernacht thuis bent, want daarna gaan de deuren op slot.",
+        "translation": "Make sure you are home before midnight, because the doors will be locked after that.",
+        "imageUrl": "assets/nederlanki/note-1722795318334.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795318334.mp3",
+        "sourceNoteId": "1722795318334",
+        "meaning": "As \"before\" but emphasized, to exclude any other possible unemphasized meaning of \"before\""
+      },
+      {
+        "sentence": "Hij besloot zijn huiswerk af te maken vóór hij naar de film ging, om duidelijk te maken dat zijn studies prioriteit hebben.",
+        "translation": "He decided to finish his homework before going to the movies, to make it clear that his studies are a priority.",
+        "imageUrl": "assets/nederlanki/note-1722795318350.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795318350.mp3",
+        "sourceNoteId": "1722795318350",
+        "meaning": "Before, with emphasis on the distinction between the two coordinated clauses"
+      },
+      {
+        "sentence": "Hij was vóór het idee om vroeg te vertrekken, anders dan zij, die liever later wilde gaan.",
+        "translation": "He was in favor of the idea to leave early, unlike her, who preferred to go later.",
+        "imageUrl": "assets/nederlanki/note-1722795318385.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795318385.mp3",
+        "sourceNoteId": "1722795318385",
+        "meaning": "before, emphasizing contrast with another part of the sentence or a prior statement"
+      },
+      {
+        "sentence": "Zorg ervoor dat je vóór de deadline je werk afkrijgt.",
+        "translation": "Make sure you finish your work before the deadline.",
+        "imageUrl": "assets/nederlanki/note-1722795318405.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795318405.mp3",
+        "sourceNoteId": "1722795318405",
+        "meaning": "before, emphatically, to exclude another possible meaning of \"before\" that is never stressed"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "As \"before\" but emphasized, to exclude any other possible unemphasized meaning of \"before\"",
+      "Before, with emphasis on the distinction between the two coordinated clauses",
+      "before, emphasizing contrast with another part of the sentence or a prior statement",
+      "before, emphatically, to exclude another possible meaning of \"before\" that is never stressed"
+    ]
+  },
+  {
+    "id": "nederlanki-8324ad9cc29e",
+    "level": "B1",
+    "type": "vocab",
+    "category": "healthcare",
+    "topic": "healthcare · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De patiënt werd gediagnosticeerd met ___ na maanden van hallucinaties en onsamenhangende spraak.",
+    "targetDutch": "waanzin",
+    "answer": "(medical) suffering from a mental disorder, insanity",
+    "options": [
+      "waanzin",
+      "bed",
+      "onlangs",
+      "boos"
+    ],
+    "exampleSentence": "De patiënt werd gediagnosticeerd met waanzin na maanden van hallucinaties en onsamenhangende spraak.",
+    "exampleTranslation": "The patient was diagnosed with insanity after months of hallucinations and incoherent speech.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "waanzin",
+    "targetKey": "b1.vocab.nederlanki.8324ad9cc29e",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795270009.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795270009.mp3",
+    "sourceNoteIds": [
+      "1722795270009",
+      "1722795270028"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Het idee dat je een week zonder slaap kunt werken is pure waanzin.",
+        "translation": "The idea that you can work a week without sleep is pure nonsense.",
+        "imageUrl": "assets/nederlanki/note-1722795270028.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795270028.mp3",
+        "sourceNoteId": "1722795270028",
+        "meaning": "nonsense, impossible"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "medium",
+    "additionalMeanings": [
+      "nonsense, impossible"
+    ]
+  },
+  {
+    "id": "nederlanki-9bfdb88ad243",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Voornaamwoordelijk bijwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "___ hebben jullie dat mooie kunstwerk precies gewerkt?",
+    "targetDutch": "waaraan",
+    "answer": "(interrogative) to what?, to which?",
+    "options": [
+      "waaraan",
+      "kwalijk",
+      "zelden",
+      "materiaal"
+    ],
+    "exampleSentence": "Waaraan hebben jullie dat mooie kunstwerk precies gewerkt?",
+    "exampleTranslation": "To what exactly have you been working on to create that beautiful piece of art?",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "waaraan",
+    "targetKey": "b1.vocab.nederlanki.9bfdb88ad243",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795265308.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795265308.mp3",
+    "sourceNoteIds": [
+      "1722795265308",
+      "1722795265329"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Het is een probleem waaraan we veel aandacht moeten besteden.",
+        "translation": "It is a problem to which we must pay a lot of attention.",
+        "imageUrl": "assets/nederlanki/note-1722795265329.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795265329.mp3",
+        "sourceNoteId": "1722795265329",
+        "meaning": "(relative) to what, to which"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "(relative) to what, to which"
+    ]
+  },
+  {
+    "id": "nederlanki-313941e05f0a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Voornaamwoordelijk bijwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "___ heb je deze sleutel gevonden?",
+    "targetDutch": "waarbij",
+    "answer": "questioning: with what?, with which?",
+    "options": [
+      "waarbij",
+      "doodgaan",
+      "showen",
+      "fantasie"
+    ],
+    "exampleSentence": "Waarbij heb je deze sleutel gevonden?",
+    "exampleTranslation": "With what did you find this key?",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "waarbij",
+    "targetKey": "a2.vocab.nederlanki.313941e05f0a",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795246702.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795246702.mp3",
+    "sourceNoteIds": [
+      "1722795246702"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-8461254b7c8c",
+    "level": "B1",
+    "type": "vocab",
+    "category": "work",
+    "topic": "work · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De ___ verwelkomde de reizigers hartelijk in zijn gezellige taveerne.",
+    "targetDutch": "waard",
+    "answer": "male (profession) the manager of an inn or a tavern",
+    "options": [
+      "waard",
+      "alvast",
+      "noord",
+      "bewijzen"
+    ],
+    "exampleSentence": "De waard verwelkomde de reizigers hartelijk in zijn gezellige taveerne.",
+    "exampleTranslation": "The landlord warmly welcomed the travelers into his cozy tavern.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "waard",
+    "targetKey": "b1.vocab.nederlanki.8461254b7c8c",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795315876.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795315876.mp3",
+    "sourceNoteIds": [
+      "1722795315876",
+      "1722795315906",
+      "1722795315925",
+      "1722795315961",
+      "1722795315979"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "De koeien graasden vredig op de waard tussen de rivier en de dijk.",
+        "translation": "The cows grazed peacefully on the floodplain between the river and the dike.",
+        "imageUrl": "assets/nederlanki/note-1722795315906.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795315906.mp3",
+        "sourceNoteId": "1722795315906",
+        "meaning": "(geography) flat land in a river area, (floodplain)"
+      },
+      {
+        "sentence": "De waard zorgde ervoor dat de eenden in de vijver gezond en wel waren.",
+        "translation": "The drake ensured that the ducks in the pond were healthy and well.",
+        "imageUrl": "assets/nederlanki/note-1722795315925.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795315925.mp3",
+        "sourceNoteId": "1722795315925",
+        "meaning": "m (zoology) alternative form of \"drake\" male duck"
+      },
+      {
+        "sentence": "De oude schilderijen zijn duizenden euro\"s waard.",
+        "translation": "The old paintings are worth thousands of euros.",
+        "imageUrl": "assets/nederlanki/note-1722795315961.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795315961.mp3",
+        "sourceNoteId": "1722795315961",
+        "meaning": "predicative: being expressible in money"
+      },
+      {
+        "sentence": "Hij is een zeer waard collega vanwege zijn harde werk en toewijding.",
+        "translation": "He is a very esteemed colleague due to his hard work and dedication.",
+        "imageUrl": "assets/nederlanki/note-1722795315979.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795315979.mp3",
+        "sourceNoteId": "1722795315979",
+        "meaning": "esteemed, best"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "medium",
+    "additionalMeanings": [
+      "(geography) flat land in a river area, (floodplain)",
+      "m (zoology) alternative form of \"drake\" male duck",
+      "predicative: being expressible in money",
+      "esteemed, best"
+    ]
+  },
+  {
+    "id": "nederlanki-b74e2a1cb99b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijvoeglijk naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De televisie die ik onlangs gekocht heb, is ___ en werkte na een week al niet meer.",
+    "targetDutch": "waardeloos",
+    "answer": "having no value",
+    "options": [
+      "waardeloos",
+      "order",
+      "ceremonie",
+      "rapport"
+    ],
+    "exampleSentence": "De televisie die ik onlangs gekocht heb, is waardeloos en werkte na een week al niet meer.",
+    "exampleTranslation": "The television I recently bought is worthless and stopped working after just a week.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "waardeloos",
+    "targetKey": "a2.vocab.nederlanki.b74e2a1cb99b",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795311058.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795311058.mp3",
+    "sourceNoteIds": [
+      "1722795311058",
+      "1722795311080"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "De service in het restaurant was echt waardeloos, ik ga daar nooit meer eten.",
+        "translation": "The service at the restaurant was really worthless, I will never eat there again.",
+        "imageUrl": "assets/nederlanki/note-1722795311080.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795311080.mp3",
+        "sourceNoteId": "1722795311080",
+        "meaning": "particularly bad, reprehensible"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "particularly bad, reprehensible"
+    ]
+  },
+  {
+    "id": "nederlanki-acb1e963b124",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijvoeglijk naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Na vele jaren in de schuur te hebben gestaan, beschouwde hij de oude meubels als ___ voorwerpen.",
+    "targetDutch": "waardeloze",
+    "answer": "inflected form of the positive degree of worthless",
+    "options": [
+      "waardeloze",
+      "bewaren",
+      "pa",
+      "commissaris"
+    ],
+    "exampleSentence": "Na vele jaren in de schuur te hebben gestaan, beschouwde hij de oude meubels als waardeloze voorwerpen.",
+    "exampleTranslation": "After many years of being stored in the shed, he considered the old furniture as worthless objects.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "waardeloze",
+    "targetKey": "b1.vocab.nederlanki.acb1e963b124",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795319775.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795319775.mp3",
+    "sourceNoteIds": [
+      "1722795319775"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-fcdfe8818064",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Ik oefen vandaag het woord ‘___’.",
+    "targetDutch": "waarderen",
+    "answer": "to appreciate, to value (transitive verb)",
+    "options": [
+      "waarderen",
+      "pure",
+      "document",
+      "sector"
+    ],
+    "exampleSentence": "Ik waardeer de inzet van mijn collega\"s tijdens dit project.",
+    "exampleTranslation": "I appreciate the effort of my colleagues during this project.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "waarderen",
+    "targetKey": "b1.vocab.nederlanki.fcdfe8818064",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795235457.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795235457.mp3",
+    "sourceNoteIds": [
+      "1722795235457",
+      "1722795235479"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Ik waardeer het echt dat je me hebt geholpen met dit project.",
+        "translation": "I really appreciate that you helped me with this project.",
+        "imageUrl": "assets/nederlanki/note-1722795235479.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795235479.mp3",
+        "sourceNoteId": "1722795235479",
+        "meaning": "to appreciate, to value"
+      }
+    ],
+    "promptKind": "meaning",
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "to appreciate, to value"
+    ]
+  },
+  {
+    "id": "nederlanki-709f5dda810d",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Voornaamwoordelijk bijwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "___ is de auto kapot gegaan?",
+    "targetDutch": "waardoor",
+    "answer": "QUESTIONING: by what? by which?",
+    "options": [
+      "waardoor",
+      "netten",
+      "betalen",
+      "overal"
+    ],
+    "exampleSentence": "Waardoor is de auto kapot gegaan?",
+    "exampleTranslation": "By what cause did the car break down?",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "waardoor",
+    "targetKey": "b1.vocab.nederlanki.709f5dda810d",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795236007.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795236007.mp3",
+    "sourceNoteIds": [
+      "1722795236007",
+      "1722795236028"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Hij legde uit waardoor de machine was gestopt met werken.",
+        "translation": "He explained by what the machine had stopped working.",
+        "imageUrl": "assets/nederlanki/note-1722795236028.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795236028.mp3",
+        "sourceNoteId": "1722795236028",
+        "meaning": "relative pronoun: by what, by which:"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "relative pronoun: by what, by which:"
+    ]
+  },
+  {
+    "id": "nederlanki-59508fbf2855",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Voornaamwoordelijk bijwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "___ ga je met zo\"n haast?",
+    "targetDutch": "waarheen",
+    "answer": "questioning: in which direction?",
+    "options": [
+      "waarheen",
+      "hopen",
+      "vervangen",
+      "kissen"
+    ],
+    "exampleSentence": "Waarheen ga je met zo\"n haast?",
+    "exampleTranslation": "Where are you going in such a hurry?",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "waarheen",
+    "targetKey": "b1.vocab.nederlanki.59508fbf2855",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795255431.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795255431.mp3",
+    "sourceNoteIds": [
+      "1722795255431",
+      "1722795255455"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Waarheen gaat deze trein?",
+        "translation": "In which direction is this train going?",
+        "imageUrl": "assets/nederlanki/note-1722795255455.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795255455.mp3",
+        "sourceNoteId": "1722795255455",
+        "meaning": "relative: in which direction"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "relative: in which direction"
+    ]
+  },
+  {
+    "id": "nederlanki-dfef13755aab",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De ___ is soms moeilijk te accepteren, maar het is altijd belangrijk om eerlijk te zijn.",
+    "targetDutch": "waarheid",
+    "answer": "that which is a true fact",
+    "options": [
+      "waarheid",
+      "oudste",
+      "cheque",
+      "Rebecca"
+    ],
+    "exampleSentence": "De waarheid is soms moeilijk te accepteren, maar het is altijd belangrijk om eerlijk te zijn.",
+    "exampleTranslation": "The truth is sometimes hard to accept, but it is always important to be honest.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "waarheid",
+    "targetKey": "b1.vocab.nederlanki.dfef13755aab",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795247279.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795247279.mp3",
+    "sourceNoteIds": [
+      "1722795247279",
+      "1722795247304"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "De waarheid kan soms subjectief zijn, afhankelijk van iemands perspectief en ervaring.",
+        "translation": "The truth can sometimes be subjective, depending on one’s perspective and experience.",
+        "imageUrl": "assets/nederlanki/note-1722795247304.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795247304.mp3",
+        "sourceNoteId": "1722795247304",
+        "meaning": "that which is considered true by a person or group"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "that which is considered true by a person or group"
+    ]
+  },
+  {
+    "id": "nederlanki-adf099305a78",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Voornaamwoordelijk bijwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "In welke doos heb je de sleutel gestopt? Ik zie niet ___ hij zit.",
+    "targetDutch": "waarin",
+    "answer": "interrogative: in+what? in+which?",
+    "options": [
+      "waarin",
+      "techniek",
+      "gratis",
+      "uwe"
+    ],
+    "exampleSentence": "In welke doos heb je de sleutel gestopt? Ik zie niet waarin hij zit.",
+    "exampleTranslation": "In which box did you put the key? I can’t see in which one it is.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "waarin",
+    "targetKey": "b1.vocab.nederlanki.adf099305a78",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795280009.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795280009.mp3",
+    "sourceNoteIds": [
+      "1722795280009",
+      "1722795280030"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Dit is het boek waarin hij al zijn geheimen heeft geschreven.",
+        "translation": "This is the book in which he has written all his secrets.",
+        "imageUrl": "assets/nederlanki/note-1722795280030.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795280030.mp3",
+        "sourceNoteId": "1722795280030",
+        "meaning": "relative: in+what in+which"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "relative: in+what in+which"
+    ]
+  },
+  {
+    "id": "nederlanki-bcb6e8520be2",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Voornaamwoordelijk bijwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "___ kunnen we het beste de muur repareren?",
+    "targetDutch": "waarmee",
+    "answer": "questioning with what?, with which?",
+    "options": [
+      "waarmee",
+      "strategie",
+      "gisteren",
+      "typen"
+    ],
+    "exampleSentence": "Waarmee kunnen we het beste de muur repareren?",
+    "exampleTranslation": "With what can we best repair the wall?",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "waarmee",
+    "targetKey": "b1.vocab.nederlanki.bcb6e8520be2",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795362106.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795362106.mp3",
+    "sourceNoteIds": [
+      "1722795362106",
+      "1722795362123"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Dit is het gereedschap waarmee hij de machine repareerde.",
+        "translation": "This is the tool with which he repaired the machine.",
+        "imageUrl": "assets/nederlanki/note-1722795362123.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795362123.mp3",
+        "sourceNoteId": "1722795362123",
+        "meaning": "relative with what, with which"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "relative with what, with which"
+    ]
+  },
+  {
+    "id": "nederlanki-9d94dd930ecc",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Voornaamwoordelijk bijwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "___ heb je vandaag niet op tijd geantwoord?",
+    "targetDutch": "waarom",
+    "answer": "for what reason?",
+    "options": [
+      "waarom",
+      "ruziën",
+      "eigendom",
+      "stand"
+    ],
+    "exampleSentence": "Waarom heb je vandaag niet op tijd geantwoord?",
+    "exampleTranslation": "Why did you not respond on time today?",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "waarom",
+    "targetKey": "a2.vocab.nederlanki.9d94dd930ecc",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795227732.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795227732.mp3",
+    "sourceNoteIds": [
+      "1722795227732",
+      "1722795227755"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Waarom moet ik deze taak vandaag voltooien?",
+        "translation": "For what purpose do I need to complete this task today?",
+        "imageUrl": "assets/nederlanki/note-1722795227755.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795227755.mp3",
+        "sourceNoteId": "1722795227755",
+        "meaning": "for what purpose?"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "for what purpose?"
+    ]
+  },
+  {
+    "id": "nederlanki-5750e8f17795",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Voornaamwoordelijk bijwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De tafel ___ het boek ligt, is van mijn grootmoeder.",
+    "targetDutch": "waarop",
+    "answer": "relative to what, on which",
+    "options": [
+      "waarop",
+      "komaan",
+      "winden",
+      "maandag"
+    ],
+    "exampleSentence": "De tafel waarop het boek ligt, is van mijn grootmoeder.",
+    "exampleTranslation": "The table on which the book lies is from my grandmother.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "waarop",
+    "targetKey": "a2.vocab.nederlanki.5750e8f17795",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795256279.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795256279.mp3",
+    "sourceNoteIds": [
+      "1722795256279"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-3aa6ec295228",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Voornaamwoordelijk bijwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Ik weet niet precies ___ ze praatten tijdens die vergadering.",
+    "targetDutch": "waarover",
+    "answer": "relatively about what, about which",
+    "options": [
+      "waarover",
+      "lesje",
+      "zoon",
+      "miljard"
+    ],
+    "exampleSentence": "Ik weet niet precies waarover ze praatten tijdens die vergadering.",
+    "exampleTranslation": "I don't know exactly what they were talking about during that meeting.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "waarover",
+    "targetKey": "a2.vocab.nederlanki.3aa6ec295228",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795239981.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795239981.mp3",
+    "sourceNoteIds": [
+      "1722795239981"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-f435604afc1a",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijvoeglijk naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Het is ___ dat het morgen gaat regenen, gezien de donkere wolken vandaag.",
+    "targetDutch": "waarschijnlijk",
+    "answer": "probable, something that is likely the case",
+    "options": [
+      "waarschijnlijk",
+      "voedsel",
+      "koning",
+      "winnen"
+    ],
+    "exampleSentence": "Het is waarschijnlijk dat het morgen gaat regenen, gezien de donkere wolken vandaag.",
+    "exampleTranslation": "It is probable that it will rain tomorrow, given the dark clouds today.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "waarschijnlijk",
+    "targetKey": "b1.vocab.nederlanki.f435604afc1a",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795291107.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795291107.mp3",
+    "sourceNoteIds": [
+      "1722795291107",
+      "1722795291129"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Het is waarschijnlijk dat het morgen gaat regenen.",
+        "translation": "It is likely that it will rain tomorrow.",
+        "imageUrl": "assets/nederlanki/note-1722795291129.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795291129.mp3",
+        "sourceNoteId": "1722795291129",
+        "meaning": "having a significant chance"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "having a significant chance"
+    ]
+  },
+  {
+    "id": "nederlanki-a3cfcb82415d",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De leraar moest de kinderen ___ voor het gevaar van het drukke verkeer wanneer ze de straat oversteken.",
+    "targetDutch": "waarschuwen",
+    "answer": "transitive verb to warn someone that there are potential dangers, problems, or consequences",
+    "options": [
+      "waarschuwen",
+      "allemaal",
+      "noden",
+      "bevriezen"
+    ],
+    "exampleSentence": "De leraar moest de kinderen waarschuwen voor het gevaar van het drukke verkeer wanneer ze de straat oversteken.",
+    "exampleTranslation": "The teacher had to warn the children about the danger of heavy traffic when they cross the street.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "waarschuwen",
+    "targetKey": "b1.vocab.nederlanki.a3cfcb82415d",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795265208.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795265208.mp3",
+    "sourceNoteIds": [
+      "1722795265208"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-d52e5bb1cb87",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Na de derde ___ besloot de leraar strengere maatregelen te nemen.",
+    "targetDutch": "waarschuwing",
+    "answer": "a notification that unpleasant or dangerous consequences are imminent",
+    "options": [
+      "waarschuwing",
+      "correct",
+      "ringen",
+      "durven"
+    ],
+    "exampleSentence": "Na de derde waarschuwing besloot de leraar strengere maatregelen te nemen.",
+    "exampleTranslation": "After the third warning, the teacher decided to take stricter measures.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "waarschuwing",
+    "targetKey": "b1.vocab.nederlanki.d52e5bb1cb87",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795321284.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795321284.mp3",
+    "sourceNoteIds": [
+      "1722795321284"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-2da76d35f31a",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Voornaamwoordelijk bijwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "___ is deze stof gemaakt?",
+    "targetDutch": "waarvan",
+    "answer": "questioning of what?, of which?",
+    "options": [
+      "waarvan",
+      "vergunning",
+      "jouwen",
+      "vroeger"
+    ],
+    "exampleSentence": "Waarvan is deze stof gemaakt?",
+    "exampleTranslation": "Of what is this fabric made?",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "waarvan",
+    "targetKey": "b1.vocab.nederlanki.2da76d35f31a",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795240255.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795240255.mp3",
+    "sourceNoteIds": [
+      "1722795240255",
+      "1722795240281"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Het boek waarvan je de titel noemde, staat op de lijst van bestsellers.",
+        "translation": "The book of which you mentioned the title is on the bestseller list.",
+        "imageUrl": "assets/nederlanki/note-1722795240281.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795240281.mp3",
+        "sourceNoteId": "1722795240281",
+        "meaning": "relative of what, of which"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "relative of what, of which"
+    ]
+  },
+  {
+    "id": "nederlanki-2cb1bab6a514",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Voornaamwoordelijk bijwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "___ gebruik je die oude gereedschappen nog?",
+    "targetDutch": "waarvoor",
+    "answer": "interrogative: for what?",
+    "options": [
+      "waarvoor",
+      "verbergen",
+      "jachten",
+      "vooruitgang"
+    ],
+    "exampleSentence": "Waarvoor gebruik je die oude gereedschappen nog?",
+    "exampleTranslation": "For what purpose do you still use those old tools?",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "waarvoor",
+    "targetKey": "b1.vocab.nederlanki.2cb1bab6a514",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795291207.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795291207.mp3",
+    "sourceNoteIds": [
+      "1722795291207",
+      "1722795291230"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Hij wist niet waarvoor hij al die moeite had gedaan.",
+        "translation": "He didn't know what he had gone to all that trouble for.",
+        "imageUrl": "assets/nederlanki/note-1722795291230.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795291230.mp3",
+        "sourceNoteId": "1722795291230",
+        "meaning": "relative: for+what for+which"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "relative: for+what for+which"
+    ]
+  },
+  {
+    "id": "nederlanki-ea0a3561ce57",
+    "level": "A1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Wij bleven ___ op het station tot de laatste trein arriveerde.",
+    "targetDutch": "wachten",
+    "answer": "to remain in the same place or in the same situation until someone arrives or something happens",
+    "options": [
+      "wachten",
+      "antwoorden",
+      "officieel",
+      "bij"
+    ],
+    "exampleSentence": "Wij bleven wachten op het station tot de laatste trein arriveerde.",
+    "exampleTranslation": "We kept waiting at the station until the last train arrived.",
+    "grammarNote": "",
+    "note": "Provisional A1 estimate (core-word-list); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "wachten",
+    "targetKey": "a1.vocab.nederlanki.ea0a3561ce57",
+    "moduleRefs": [
+      "zg-1.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795347531.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795347531.mp3",
+    "sourceNoteIds": [
+      "1722795347531"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "core-word-list",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-dc00c903852b",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Om toegang te krijgen tot de website, moet je je ___ invoeren.",
+    "targetDutch": "wachtwoord",
+    "answer": "(informatics) a secret word that one must produce to be admitted somewhere",
+    "options": [
+      "wachtwoord",
+      "naam",
+      "beneden",
+      "oplossen"
+    ],
+    "exampleSentence": "Om toegang te krijgen tot de website, moet je je wachtwoord invoeren.",
+    "exampleTranslation": "To gain access to the website, you must enter your password.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "wachtwoord",
+    "targetKey": "b1.vocab.nederlanki.dc00c903852b",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795314532.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795314532.mp3",
+    "sourceNoteIds": [
+      "1722795314532"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  }
+]

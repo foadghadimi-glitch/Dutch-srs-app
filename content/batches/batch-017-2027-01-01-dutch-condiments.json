@@ -1,0 +1,738 @@
+[
+  {
+    "id": "dutchpod-condiments-basilicum-a95f46",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Condiments",
+    "objective": "Recognize and use a Dutch term related to condiments.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "basilicum",
+    "answer": "basil",
+    "options": [
+      "basilicum",
+      "hete saus",
+      "barbecue saus",
+      "gelei"
+    ],
+    "exampleSentence": "Kun je het woord ‘basilicum’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘basil’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_condiments.pdf, page 1; original example written for this app.",
+    "sourceTerm": "basilicum",
+    "sourceLocations": [
+      "Dutch_condiments.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.basilicum",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-condiments-hete-saus-8027d8",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Condiments",
+    "objective": "Recognize and use a Dutch term related to condiments.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "hete saus",
+    "answer": "hot sauce",
+    "options": [
+      "hete saus",
+      "basilicum",
+      "barbecue saus",
+      "gelei"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘hete saus’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘hot sauce’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_condiments.pdf, page 1; original example written for this app.",
+    "sourceTerm": "hete saus",
+    "sourceLocations": [
+      "Dutch_condiments.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.hete-saus",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-condiments-barbecue-saus-1064c1",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Condiments",
+    "objective": "Recognize and use a Dutch term related to condiments.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "barbecue saus",
+    "answer": "BBQ sauce",
+    "options": [
+      "barbecue saus",
+      "basilicum",
+      "hete saus",
+      "gelei"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘barbecue saus’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘BBQ sauce’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_condiments.pdf, page 1; original example written for this app.",
+    "sourceTerm": "barbecue saus",
+    "sourceLocations": [
+      "Dutch_condiments.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.barbecue-saus",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-condiments-gelei-47d333",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Condiments",
+    "objective": "Recognize and use a Dutch term related to condiments.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "gelei",
+    "answer": "jelly",
+    "options": [
+      "gelei",
+      "basilicum",
+      "hete saus",
+      "barbecue saus"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘gelei’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘jelly’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_condiments.pdf, page 1; original example written for this app.",
+    "sourceTerm": "gelei",
+    "sourceLocations": [
+      "Dutch_condiments.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.gelei",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-condiments-chilipeper-5a67e8",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Condiments",
+    "objective": "Recognize and use a Dutch term related to condiments.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "chilipeper",
+    "answer": "chili pepper",
+    "options": [
+      "chilipeper",
+      "basilicum",
+      "hete saus",
+      "barbecue saus"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘chilipeper’.",
+    "exampleTranslation": "Today I practise the word ‘chili pepper’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_condiments.pdf, page 1; original example written for this app.",
+    "sourceTerm": "chilipeper",
+    "sourceLocations": [
+      "Dutch_condiments.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.chilipeper",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-condiments-ketchup-1c5f73",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Condiments",
+    "objective": "Recognize and use a Dutch term related to condiments.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "ketchup",
+    "answer": "ketchup",
+    "options": [
+      "ketchup",
+      "basilicum",
+      "hete saus",
+      "barbecue saus"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘ketchup’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘ketchup’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_condiments.pdf, page 1; original example written for this app.",
+    "sourceTerm": "ketchup",
+    "sourceLocations": [
+      "Dutch_condiments.pdf, page 1",
+      "Dutch_conveniencestore.pdf, page 5",
+      "Dutch_restaurant.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.ketchup",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-condiments-kaneel-f20854",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Condiments",
+    "objective": "Recognize and use a Dutch term related to condiments.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "kaneel",
+    "answer": "cinnamon",
+    "options": [
+      "kaneel",
+      "basilicum",
+      "hete saus",
+      "barbecue saus"
+    ],
+    "exampleSentence": "De docent legt het woord ‘kaneel’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘cinnamon’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_condiments.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kaneel",
+    "sourceLocations": [
+      "Dutch_condiments.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kaneel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-condiments-mayonaise-afd487",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Condiments",
+    "objective": "Recognize and use a Dutch term related to condiments.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "mayonaise",
+    "answer": "mayonnaise",
+    "options": [
+      "mayonaise",
+      "basilicum",
+      "hete saus",
+      "barbecue saus"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘mayonaise’.",
+    "exampleTranslation": "Today I practise the word ‘mayonnaise’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_condiments.pdf, page 1; original example written for this app.",
+    "sourceTerm": "mayonaise",
+    "sourceLocations": [
+      "Dutch_condiments.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.mayonaise",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-condiments-honing-9e47c7",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Condiments",
+    "objective": "Recognize and use a Dutch term related to condiments.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "honing",
+    "answer": "honey",
+    "options": [
+      "honing",
+      "basilicum",
+      "hete saus",
+      "barbecue saus"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘honing’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘honey’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_condiments.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "honing",
+    "sourceLocations": [
+      "Dutch_condiments.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.honing",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795238930.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795238930.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De imker verzamelde verse honing uit de bijenkorf om te verkopen op de markt.",
+        "translation": "The beekeeper collected fresh honey from the beehive to sell at the market.",
+        "sourceNoteId": "1722795238930",
+        "meaning": "(beekeeping), (food) a sweet substance produced by bees and some other insects from flower nectar, which is then consumed by humans among others",
+        "imageUrl": "assets/nederlanki/note-1722795238930.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795238930.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795238930"
+    ],
+    "additionalMeanings": [
+      "(beekeeping), (food) a sweet substance produced by bees and some other insects from flower nectar, which is then consumed by humans among others"
+    ]
+  },
+  {
+    "id": "dutchpod-condiments-mosterd-3fa880",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Condiments",
+    "objective": "Recognize and use a Dutch term related to condiments.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "mosterd",
+    "answer": "mustard",
+    "options": [
+      "mosterd",
+      "basilicum",
+      "hete saus",
+      "barbecue saus"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘mosterd’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘mustard’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_condiments.pdf, page 1; original example written for this app.",
+    "sourceTerm": "mosterd",
+    "sourceLocations": [
+      "Dutch_condiments.pdf, page 1",
+      "Dutch_conveniencestore.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.mosterd",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-condiments-pindakaas-d678e1",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Condiments",
+    "objective": "Recognize and use a Dutch term related to condiments.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "pindakaas",
+    "answer": "peanut butter",
+    "options": [
+      "pindakaas",
+      "basilicum",
+      "hete saus",
+      "barbecue saus"
+    ],
+    "exampleSentence": "Kun je het woord ‘pindakaas’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘peanut butter’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_condiments.pdf, page 3; original example written for this app.",
+    "sourceTerm": "pindakaas",
+    "sourceLocations": [
+      "Dutch_condiments.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.pindakaas",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-condiments-zout-2ce402",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Condiments",
+    "objective": "Recognize and use a Dutch term related to condiments.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "zout",
+    "answer": "salt",
+    "options": [
+      "zout",
+      "basilicum",
+      "hete saus",
+      "barbecue saus"
+    ],
+    "exampleSentence": "Kun je het woord ‘zout’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘salt’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_condiments.pdf, page 3; original example written for this app.",
+    "sourceTerm": "zout",
+    "sourceLocations": [
+      "Dutch_condiments.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.zout",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-condiments-peper-704e7d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Condiments",
+    "objective": "Recognize and use a Dutch term related to condiments.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "peper",
+    "answer": "pepper",
+    "options": [
+      "peper",
+      "basilicum",
+      "hete saus",
+      "barbecue saus"
+    ],
+    "exampleSentence": "De docent legt het woord ‘peper’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘pepper’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_condiments.pdf, page 3; original example written for this app.",
+    "sourceTerm": "peper",
+    "sourceLocations": [
+      "Dutch_condiments.pdf, page 3",
+      "Dutch_producesection.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.peper",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-condiments-saus-fb285e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Condiments",
+    "objective": "Recognize and use a Dutch term related to condiments.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "saus",
+    "answer": "sauce",
+    "options": [
+      "saus",
+      "basilicum",
+      "hete saus",
+      "barbecue saus"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘saus’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘sauce’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_condiments.pdf, page 3; original example written for this app.",
+    "sourceTerm": "saus",
+    "sourceLocations": [
+      "Dutch_condiments.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.saus",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-condiments-relish-120adf",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Condiments",
+    "objective": "Recognize and use a Dutch term related to condiments.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "relish",
+    "answer": "relish",
+    "options": [
+      "relish",
+      "basilicum",
+      "hete saus",
+      "barbecue saus"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘relish’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘relish’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_condiments.pdf, page 3; original example written for this app.",
+    "sourceTerm": "relish",
+    "sourceLocations": [
+      "Dutch_condiments.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.relish",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-condiments-sojasaus-c760d1",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Condiments",
+    "objective": "Recognize and use a Dutch term related to condiments.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "sojasaus",
+    "answer": "soy sauce",
+    "options": [
+      "sojasaus",
+      "basilicum",
+      "hete saus",
+      "barbecue saus"
+    ],
+    "exampleSentence": "Kun je het woord ‘sojasaus’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘soy sauce’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_condiments.pdf, page 3; original example written for this app.",
+    "sourceTerm": "sojasaus",
+    "sourceLocations": [
+      "Dutch_condiments.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.sojasaus",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-condiments-saladedressing-f30055",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Condiments",
+    "objective": "Recognize and use a Dutch term related to condiments.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "saladedressing",
+    "answer": "salad dressing",
+    "options": [
+      "saladedressing",
+      "basilicum",
+      "hete saus",
+      "barbecue saus"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘saladedressing’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘salad dressing’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_condiments.pdf, page 3; original example written for this app.",
+    "sourceTerm": "saladedressing",
+    "sourceLocations": [
+      "Dutch_condiments.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.saladedressing",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-condiments-biefstuksaus-855f2a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Condiments",
+    "objective": "Recognize and use a Dutch term related to condiments.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "biefstuksaus",
+    "answer": "steak sauce",
+    "options": [
+      "biefstuksaus",
+      "basilicum",
+      "hete saus",
+      "barbecue saus"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘biefstuksaus’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘steak sauce’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_condiments.pdf, page 3; original example written for this app.",
+    "sourceTerm": "biefstuksaus",
+    "sourceLocations": [
+      "Dutch_condiments.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.biefstuksaus",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-condiments-salsa-saus-b37e83",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Condiments",
+    "objective": "Recognize and use a Dutch term related to condiments.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "salsa-saus",
+    "answer": "salsa",
+    "options": [
+      "salsa-saus",
+      "basilicum",
+      "hete saus",
+      "barbecue saus"
+    ],
+    "exampleSentence": "Kun je het woord ‘salsa-saus’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘salsa’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_condiments.pdf, page 3; original example written for this app.",
+    "sourceTerm": "salsa-saus",
+    "sourceLocations": [
+      "Dutch_condiments.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.salsa-saus",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-condiments-tabascosaus-cdcde1",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Condiments",
+    "objective": "Recognize and use a Dutch term related to condiments.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "tabascosaus",
+    "answer": "Tabasco sauce",
+    "options": [
+      "tabascosaus",
+      "basilicum",
+      "hete saus",
+      "barbecue saus"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘tabascosaus’.",
+    "exampleTranslation": "Today I practise the word ‘Tabasco sauce’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_condiments.pdf, page 3; original example written for this app.",
+    "sourceTerm": "tabascosaus",
+    "sourceLocations": [
+      "Dutch_condiments.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.tabascosaus",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-condiments-azijn-844e2e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "Condiments",
+    "objective": "Recognize and use a Dutch term related to condiments.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "azijn",
+    "answer": "vinegar",
+    "options": [
+      "azijn",
+      "basilicum",
+      "hete saus",
+      "barbecue saus"
+    ],
+    "exampleSentence": "De docent legt het woord ‘azijn’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘vinegar’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_condiments.pdf, page 5; original example written for this app.",
+    "sourceTerm": "azijn",
+    "sourceLocations": [
+      "Dutch_condiments.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.azijn",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

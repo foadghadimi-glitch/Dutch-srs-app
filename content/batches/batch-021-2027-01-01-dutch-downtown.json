@@ -1,0 +1,1308 @@
+[
+  {
+    "id": "dutchpod-downtown-bank-bdd240",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Downtown",
+    "objective": "Recognize and use a Dutch term related to downtown.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "bank",
+    "answer": "bank",
+    "options": [
+      "bank",
+      "kerk",
+      "bar",
+      "gemeentehuis"
+    ],
+    "exampleSentence": "Kun je het woord ‘bank’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘bank’?",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_downtown.pdf, page 1; original example written for this app.",
+    "sourceTerm": "bank",
+    "sourceLocations": [
+      "Dutch_downtown.pdf, page 1",
+      "Dutch_hotel.pdf, page 3",
+      "Dutch_intersection.pdf, page 1",
+      "Dutch_library.pdf, page 3",
+      "Dutch_livingroom.pdf, page 1",
+      "Dutch_mall.pdf, page 1",
+      "Dutch_office.pdf, page 1",
+      "Dutch_park.pdf, page 1",
+      "Dutch_subway.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bank",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-downtown-kerk-499af7",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Downtown",
+    "objective": "Recognize and use a Dutch term related to downtown.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "kerk",
+    "answer": "church",
+    "options": [
+      "kerk",
+      "bank",
+      "bar",
+      "gemeentehuis"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘kerk’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘church’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_downtown.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "kerk",
+    "sourceLocations": [
+      "Dutch_downtown.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kerk",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795343733.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795343733.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Elke zondag bezoeken we de kerk in ons dorp voor de ochtenddienst.",
+        "translation": "Every Sunday, we visit the church in our village for the morning service.",
+        "sourceNoteId": "1722795343733",
+        "meaning": "(religion) (architecture) public building for religious acts or gatherings",
+        "imageUrl": "assets/nederlanki/note-1722795343733.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795343733.mp3"
+      },
+      {
+        "sentence": "De Lutherse kerk is een protestantse religieuze stroming die in de 16e eeuw ontstond.",
+        "translation": "The Lutheran church is a Protestant religious denomination that emerged in the 16th century.",
+        "sourceNoteId": "1722795343751",
+        "imageUrl": "assets/nederlanki/note-1722795343751.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795343751.mp3",
+        "meaning": "(religion) religious denomination"
+      },
+      {
+        "sentence": "De kerk speelt een cruciale rol in het verspreiden van christelijke leer en gemeenschapszin onder haar leden.",
+        "translation": "The church plays a crucial role in spreading Christian doctrine and a sense of community among its members.",
+        "sourceNoteId": "1722795343783",
+        "imageUrl": "assets/nederlanki/note-1722795343783.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795343783.mp3",
+        "meaning": "(religion) organized group that adheres to certain religious, particularly Christian, viewpoints (e.g., Catholic Church, Reformed Church, etc.)"
+      },
+      {
+        "sentence": "De kerk speelt een centrale rol in de spirituele beleving van vele mensen over de hele wereld.",
+        "translation": "The church plays a central role in the spiritual experience of many people around the world.",
+        "sourceNoteId": "1722795343801",
+        "imageUrl": "assets/nederlanki/note-1722795343801.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795343801.mp3",
+        "meaning": "(religion) (in a narrower sense) the community of all Christians"
+      },
+      {
+        "sentence": "De kerk kwam bijeen om te bidden voor de zieken in de gemeenschap.",
+        "translation": "The church gathered to pray for the sick in the community.",
+        "sourceNoteId": "1722795343830",
+        "imageUrl": "assets/nederlanki/note-1722795343830.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795343830.mp3",
+        "meaning": "(metonymic) a group of believers as such"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795343733",
+      "1722795343751",
+      "1722795343783",
+      "1722795343801",
+      "1722795343830"
+    ],
+    "additionalMeanings": [
+      "(religion) (architecture) public building for religious acts or gatherings",
+      "(religion) religious denomination",
+      "(religion) organized group that adheres to certain religious, particularly Christian, viewpoints (e.g., Catholic Church, Reformed Church, etc.)",
+      "(religion) (in a narrower sense) the community of all Christians",
+      "(metonymic) a group of believers as such"
+    ]
+  },
+  {
+    "id": "dutchpod-downtown-bar-62cdb7",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Downtown",
+    "objective": "Recognize and use a Dutch term related to downtown.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "bar",
+    "answer": "bar",
+    "options": [
+      "bar",
+      "bank",
+      "kerk",
+      "gemeentehuis"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘bar’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘bar’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_downtown.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "bar",
+    "sourceLocations": [
+      "Dutch_downtown.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bar",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795224954.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795224954.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "We hebben afgesproken om vanavond in de nieuwe bar in het centrum te ontmoeten.",
+        "translation": "We agreed to meet tonight at the new bar in the city center.",
+        "sourceNoteId": "1722795224954",
+        "meaning": "bar, pub, café",
+        "imageUrl": "assets/nederlanki/note-1722795224954.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795224954.mp3"
+      },
+      {
+        "sentence": "De druk in de duikfles wordt gemeten in bar om de veiligheid van de duiker te garanderen.",
+        "translation": "The pressure in the diving tank is measured in bars to ensure the diver’s safety.",
+        "sourceNoteId": "1722795224981",
+        "imageUrl": "assets/nederlanki/note-1722795224981.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795224981.mp3",
+        "meaning": "(physics), (technology) unit of pressure (approximately 1 atmosphere), denoted with the symbol bar"
+      },
+      {
+        "sentence": "Tijdens de Bar Mitswa wordt de jongvolwassen zoon, of bar, verwelkomd in de religieuze gemeenschap.",
+        "translation": "During the Bar Mitzvah, the young adult son, or bar, is welcomed into the religious community.",
+        "sourceNoteId": "1722795225006",
+        "imageUrl": "assets/nederlanki/note-1722795225006.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795225006.mp3",
+        "meaning": "(Yiddish-Hebrew) son"
+      },
+      {
+        "sentence": "De barcode op het product bestaat uit een reeks zwarte en witte strepen die door een scanner gelezen kunnen worden.",
+        "translation": "The barcode on the product consists of a series of black and white stripes that can be read by a scanner.",
+        "sourceNoteId": "1722795225031",
+        "imageUrl": "assets/nederlanki/note-1722795225031.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795225031.mp3",
+        "meaning": "stripe, bar (from the English -> barcode, candybar)"
+      },
+      {
+        "sentence": "De winter in Nederland kan soms erg bar zijn met temperaturen ver onder nul.",
+        "translation": "The winter in the Netherlands can sometimes be very harsh with temperatures well below zero.",
+        "sourceNoteId": "1722795225053",
+        "imageUrl": "assets/nederlanki/note-1722795225053.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795225053.mp3",
+        "meaning": "terrible, for example extremely cold"
+      },
+      {
+        "sentence": "Het was bar koud buiten, we moesten snel naar binnen.",
+        "translation": "It was very cold outside, we had to go inside quickly.",
+        "sourceNoteId": "1722795225079",
+        "imageUrl": "assets/nederlanki/note-1722795225079.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795225079.mp3",
+        "meaning": "very, to a high degree (especially in combination with something unfavorable)"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795224954",
+      "1722795224981",
+      "1722795225006",
+      "1722795225031",
+      "1722795225053",
+      "1722795225079"
+    ],
+    "additionalMeanings": [
+      "bar, pub, café",
+      "(physics), (technology) unit of pressure (approximately 1 atmosphere), denoted with the symbol bar",
+      "(Yiddish-Hebrew) son",
+      "stripe, bar (from the English -> barcode, candybar)",
+      "terrible, for example extremely cold",
+      "very, to a high degree (especially in combination with something unfavorable)"
+    ]
+  },
+  {
+    "id": "dutchpod-downtown-gemeentehuis-a9c3db",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Downtown",
+    "objective": "Recognize and use a Dutch term related to downtown.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "gemeentehuis",
+    "answer": "city hall",
+    "options": [
+      "gemeentehuis",
+      "bank",
+      "kerk",
+      "bar"
+    ],
+    "exampleSentence": "Kun je het woord ‘gemeentehuis’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘city hall’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_downtown.pdf, page 1; original example written for this app.",
+    "sourceTerm": "gemeentehuis",
+    "sourceLocations": [
+      "Dutch_downtown.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.gemeentehuis",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-downtown-basketbalveld-bb3d4f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Downtown",
+    "objective": "Recognize and use a Dutch term related to downtown.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "basketbalveld",
+    "answer": "basketball court",
+    "options": [
+      "basketbalveld",
+      "bank",
+      "kerk",
+      "bar"
+    ],
+    "exampleSentence": "De docent legt het woord ‘basketbalveld’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘basketball court’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_downtown.pdf, page 1; original example written for this app.",
+    "sourceTerm": "basketbalveld",
+    "sourceLocations": [
+      "Dutch_downtown.pdf, page 1",
+      "Dutch_gymnasium.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.basketbalveld",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-downtown-kliniek-630862",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Downtown",
+    "objective": "Recognize and use a Dutch term related to downtown.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "kliniek",
+    "answer": "clinic",
+    "options": [
+      "kliniek",
+      "bank",
+      "kerk",
+      "bar"
+    ],
+    "exampleSentence": "Kun je het woord ‘kliniek’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘clinic’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_downtown.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "kliniek",
+    "sourceLocations": [
+      "Dutch_downtown.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kliniek",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795240831.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795240831.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De nieuwe kliniek in het centrum heeft uitstekende faciliteiten voor de zorg van patiënten.",
+        "translation": "The new clinic in the center has excellent facilities for patient care.",
+        "sourceNoteId": "1722795240831",
+        "meaning": "(medical) facility where patients receive medical care and are nursed",
+        "imageUrl": "assets/nederlanki/note-1722795240831.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795240831.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795240831"
+    ],
+    "additionalMeanings": [
+      "(medical) facility where patients receive medical care and are nursed"
+    ]
+  },
+  {
+    "id": "dutchpod-downtown-gebouw-b6a613",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Downtown",
+    "objective": "Recognize and use a Dutch term related to downtown.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "gebouw",
+    "answer": "building",
+    "options": [
+      "gebouw",
+      "bank",
+      "kerk",
+      "bar"
+    ],
+    "exampleSentence": "De docent legt het woord ‘gebouw’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘building’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_downtown.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "gebouw",
+    "sourceLocations": [
+      "Dutch_downtown.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.gebouw",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795295634.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795295634.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Het oude gebouw in het centrum van de stad is nu een cultureel erfgoed.",
+        "translation": "The old building in the center of the city is now a cultural heritage site.",
+        "sourceNoteId": "1722795295634",
+        "meaning": "(architecture) a construction of some size that is attached to the ground and in which people can live or work",
+        "imageUrl": "assets/nederlanki/note-1722795295634.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795295634.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795295634"
+    ],
+    "additionalMeanings": [
+      "(architecture) a construction of some size that is attached to the ground and in which people can live or work"
+    ]
+  },
+  {
+    "id": "dutchpod-downtown-cafe-f42445",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Downtown",
+    "objective": "Recognize and use a Dutch term related to downtown.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "café",
+    "answer": "coffee shop",
+    "options": [
+      "café",
+      "bank",
+      "kerk",
+      "bar"
+    ],
+    "exampleSentence": "Kun je het woord ‘café’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘coffee shop’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_downtown.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "café",
+    "sourceLocations": [
+      "Dutch_downtown.pdf, page 1",
+      "Dutch_intersection.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.café",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795229605.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795229605.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Na het werk gingen we naar het café om een biertje te drinken.",
+        "translation": "After work, we went to the café to have a beer.",
+        "sourceNoteId": "1722795229605",
+        "meaning": "(hospitality) an establishment where people mainly consume drinks",
+        "imageUrl": "assets/nederlanki/note-1722795229605.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795229605.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795229605"
+    ],
+    "additionalMeanings": [
+      "(hospitality) an establishment where people mainly consume drinks"
+    ]
+  },
+  {
+    "id": "dutchpod-downtown-bushalte-a3de97",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Downtown",
+    "objective": "Recognize and use a Dutch term related to downtown.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "bushalte",
+    "answer": "bus stop",
+    "options": [
+      "bushalte",
+      "bank",
+      "kerk",
+      "bar"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘bushalte’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘bus stop’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_downtown.pdf, page 1; original example written for this app.",
+    "sourceTerm": "bushalte",
+    "sourceLocations": [
+      "Dutch_downtown.pdf, page 1",
+      "Dutch_intersection.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bushalte",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-downtown-gemakswinkel-eb8f2a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Downtown",
+    "objective": "Recognize and use a Dutch term related to downtown.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "gemakswinkel",
+    "answer": "convenience store",
+    "options": [
+      "gemakswinkel",
+      "bank",
+      "kerk",
+      "bar"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘gemakswinkel’.",
+    "exampleTranslation": "Today I practise the word ‘convenience store’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_downtown.pdf, page 1; original example written for this app.",
+    "sourceTerm": "gemakswinkel",
+    "sourceLocations": [
+      "Dutch_downtown.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.gemakswinkel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-downtown-rechtbank-c02920",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Downtown",
+    "objective": "Recognize and use a Dutch term related to downtown.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "rechtbank",
+    "answer": "courthouse",
+    "options": [
+      "rechtbank",
+      "bank",
+      "kerk",
+      "bar"
+    ],
+    "exampleSentence": "De docent legt het woord ‘rechtbank’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘courthouse’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_downtown.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "rechtbank",
+    "sourceLocations": [
+      "Dutch_downtown.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.rechtbank",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795257103.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795257103.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De verdachte moest voor de rechtbank verschijnen om zich te verdedigen tegen de aanklachten.",
+        "translation": "The suspect had to appear in court to defend against the charges.",
+        "sourceNoteId": "1722795257103",
+        "meaning": "a (legal) institution where justice is administered",
+        "imageUrl": "assets/nederlanki/note-1722795257103.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795257103.mp3"
+      },
+      {
+        "sentence": "De advocaten verzamelden zich in de rechtbank voor de belangrijke zitting.",
+        "translation": "The lawyers gathered in the courthouse for the important hearing.",
+        "sourceNoteId": "1722795257126",
+        "imageUrl": "assets/nederlanki/note-1722795257126.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795257126.mp3",
+        "meaning": "courthouse"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795257103",
+      "1722795257126"
+    ],
+    "additionalMeanings": [
+      "a (legal) institution where justice is administered"
+    ]
+  },
+  {
+    "id": "dutchpod-downtown-hotel-14e833",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Downtown",
+    "objective": "Recognize and use a Dutch term related to downtown.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "hotel",
+    "answer": "hotel",
+    "options": [
+      "hotel",
+      "bank",
+      "kerk",
+      "bar"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘hotel’.",
+    "exampleTranslation": "Today I practise the word ‘hotel’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_downtown.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "hotel",
+    "sourceLocations": [
+      "Dutch_downtown.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.hotel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795215233.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795215233.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Tijdens onze vakantie verbleven we in een prachtig hotel met uitzicht op de zee.",
+        "translation": "During our vacation, we stayed in a beautiful hotel with a view of the sea.",
+        "sourceNoteId": "1722795215233",
+        "meaning": "(hospitality) (tourism) building where you can eat and stay overnight for a fee, usually larger, more expensive, and more luxurious than, for example, an inn or hostel",
+        "imageUrl": "assets/nederlanki/note-1722795215233.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795215233.mp3"
+      },
+      {
+        "sentence": "Wanneer wij op vakantie gaan, verblijft onze hond in een gezellig hotel voor huisdieren.",
+        "translation": "When we go on vacation, our dog stays in a cozy pet hotel.",
+        "sourceNoteId": "1722795215253",
+        "imageUrl": "assets/nederlanki/note-1722795215253.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795215253.mp3",
+        "meaning": "(by extension) temporary accommodation for (house) animals, such as when their owners are away; pet boarding facility"
+      },
+      {
+        "sentence": "In de ITU/NAVO-spellingalfabet spellen we de letter h als 'hotel'.",
+        "translation": "In the ITU/NATO phonetic alphabet, we spell the letter h as 'hotel'.",
+        "sourceNoteId": "1722795215278",
+        "imageUrl": "assets/nederlanki/note-1722795215278.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795215278.mp3",
+        "meaning": "word used in the ITU/NATO phonetic alphabet for the letter h"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795215233",
+      "1722795215253",
+      "1722795215278"
+    ],
+    "additionalMeanings": [
+      "(hospitality) (tourism) building where you can eat and stay overnight for a fee, usually larger, more expensive, and more luxurious than, for example, an inn or hostel",
+      "(by extension) temporary accommodation for (house) animals, such as when their owners are away; pet boarding facility",
+      "word used in the ITU/NATO phonetic alphabet for the letter h"
+    ]
+  },
+  {
+    "id": "dutchpod-downtown-voertuiginformatie-en-documentatie-d32027",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Downtown",
+    "objective": "Recognize and use a Dutch term related to downtown.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "Voertuiginformatie en -documentatie",
+    "answer": "Department of Motor Vehicles",
+    "options": [
+      "Voertuiginformatie en -documentatie",
+      "bank",
+      "kerk",
+      "bar"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘Voertuiginformatie en -documentatie’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘Department of Motor Vehicles’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_downtown.pdf, page 3; original example written for this app.",
+    "sourceTerm": "Voertuiginformatie en -documentatie",
+    "sourceLocations": [
+      "Dutch_downtown.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.voertuiginformatie-en-documentatie",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-downtown-kruispunt-d32d36",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Downtown",
+    "objective": "Recognize and use a Dutch term related to downtown.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "kruispunt",
+    "answer": "intersection",
+    "options": [
+      "kruispunt",
+      "bank",
+      "kerk",
+      "bar"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘kruispunt’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘intersection’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_downtown.pdf, page 3; original example written for this app.",
+    "sourceTerm": "kruispunt",
+    "sourceLocations": [
+      "Dutch_downtown.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.kruispunt",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-downtown-kazerne-f7d7f2",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Downtown",
+    "objective": "Recognize and use a Dutch term related to downtown.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "kazerne",
+    "answer": "fire station",
+    "options": [
+      "kazerne",
+      "bank",
+      "kerk",
+      "bar"
+    ],
+    "exampleSentence": "De docent legt het woord ‘kazerne’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘fire station’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_downtown.pdf, page 3; original example written for this app.",
+    "sourceTerm": "kazerne",
+    "sourceLocations": [
+      "Dutch_downtown.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.kazerne",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-downtown-pompstation-b2f552",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Downtown",
+    "objective": "Recognize and use a Dutch term related to downtown.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "pompstation",
+    "answer": "gas station",
+    "options": [
+      "pompstation",
+      "bank",
+      "kerk",
+      "bar"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘pompstation’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘gas station’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_downtown.pdf, page 3; original example written for this app.",
+    "sourceTerm": "pompstation",
+    "sourceLocations": [
+      "Dutch_downtown.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.pompstation",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-downtown-filmtheater-d7c9fd",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Downtown",
+    "objective": "Recognize and use a Dutch term related to downtown.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "filmtheater",
+    "answer": "movie theater",
+    "options": [
+      "filmtheater",
+      "bank",
+      "kerk",
+      "bar"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘filmtheater’.",
+    "exampleTranslation": "Today I practise the word ‘movie theater’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_downtown.pdf, page 3; original example written for this app.",
+    "sourceTerm": "filmtheater",
+    "sourceLocations": [
+      "Dutch_downtown.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.filmtheater",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-downtown-ziekenhuis-afc80d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Downtown",
+    "objective": "Recognize and use a Dutch term related to downtown.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "ziekenhuis",
+    "answer": "hospital",
+    "options": [
+      "ziekenhuis",
+      "bank",
+      "kerk",
+      "bar"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘ziekenhuis’.",
+    "exampleTranslation": "Today I practise the word ‘hospital’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_downtown.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "ziekenhuis",
+    "sourceLocations": [
+      "Dutch_downtown.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.ziekenhuis",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795285985.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795285985.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Het nieuwe ziekenhuis in het centrum biedt uitstekende zorg en moderne faciliteiten voor patiënten.",
+        "translation": "The new hospital in the city center offers excellent care and modern facilities for patients.",
+        "sourceNoteId": "1722795285985",
+        "meaning": "(medical) institution for research, treatment, and care of the sick",
+        "imageUrl": "assets/nederlanki/note-1722795285985.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795285985.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795285985"
+    ],
+    "additionalMeanings": [
+      "(medical) institution for research, treatment, and care of the sick"
+    ]
+  },
+  {
+    "id": "dutchpod-downtown-museum-5019ba",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Downtown",
+    "objective": "Recognize and use a Dutch term related to downtown.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "museum",
+    "answer": "museum",
+    "options": [
+      "museum",
+      "bank",
+      "kerk",
+      "bar"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘museum’.",
+    "exampleTranslation": "Today I practise the word ‘museum’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_downtown.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "museum",
+    "sourceLocations": [
+      "Dutch_downtown.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.museum",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795250504.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795250504.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Het Rijksmuseum in Amsterdam is een van de meest beroemde musea ter wereld.",
+        "translation": "The Rijksmuseum in Amsterdam is one of the most famous museums in the world.",
+        "sourceNoteId": "1722795250504",
+        "meaning": "a building where objects of cultural value are exhibited",
+        "imageUrl": "assets/nederlanki/note-1722795250504.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795250504.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795250504"
+    ],
+    "additionalMeanings": [
+      "a building where objects of cultural value are exhibited"
+    ]
+  },
+  {
+    "id": "dutchpod-downtown-kantoorgebouw-4e9e55",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Downtown",
+    "objective": "Recognize and use a Dutch term related to downtown.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "kantoorgebouw",
+    "answer": "office building",
+    "options": [
+      "kantoorgebouw",
+      "bank",
+      "kerk",
+      "bar"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘kantoorgebouw’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘office building’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_downtown.pdf, page 5; original example written for this app.",
+    "sourceTerm": "kantoorgebouw",
+    "sourceLocations": [
+      "Dutch_downtown.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.kantoorgebouw",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-downtown-restaurant-32ac99",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Downtown",
+    "objective": "Recognize and use a Dutch term related to downtown.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "restaurant",
+    "answer": "restaurant",
+    "options": [
+      "restaurant",
+      "bank",
+      "kerk",
+      "bar"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘restaurant’.",
+    "exampleTranslation": "Today I practise the word ‘restaurant’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_downtown.pdf, page 5; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "restaurant",
+    "sourceLocations": [
+      "Dutch_downtown.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.restaurant",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795240704.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795240704.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Gisteren zijn we naar een nieuw restaurant in de stad gegaan om hun beroemde pasta te proberen.",
+        "translation": "Yesterday we went to a new restaurant in the city to try their famous pasta.",
+        "sourceNoteId": "1722795240704",
+        "meaning": "a venue where one can eat a meal and drink for a fee",
+        "imageUrl": "assets/nederlanki/note-1722795240704.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795240704.mp3"
+      },
+      {
+        "sentence": "Het restaurant biedt een verscheidenheid aan versterkende voeding voor gezondheidsbewuste klanten.",
+        "translation": "The restaurant offers a variety of strengthening foods for health-conscious customers.",
+        "sourceNoteId": "1722795240730",
+        "imageUrl": "assets/nederlanki/note-1722795240730.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795240730.mp3",
+        "meaning": "(nutrition) strengthening food or other means"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795240704",
+      "1722795240730"
+    ],
+    "additionalMeanings": [
+      "a venue where one can eat a meal and drink for a fee",
+      "(nutrition) strengthening food or other means"
+    ]
+  },
+  {
+    "id": "dutchpod-downtown-park-ce4151",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Downtown",
+    "objective": "Recognize and use a Dutch term related to downtown.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "park",
+    "answer": "park",
+    "options": [
+      "park",
+      "bank",
+      "kerk",
+      "bar"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘park’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘park’ in my notebook.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_downtown.pdf, page 5; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "park",
+    "sourceLocations": [
+      "Dutch_downtown.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.park",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795298851.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795298851.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "In het weekend gaan we vaak naar het park om te wandelen en van de natuur te genieten.",
+        "translation": "On weekends, we often go to the park to walk and enjoy the nature.",
+        "sourceNoteId": "1722795298851",
+        "meaning": "green area intended for recreation or nature conservation",
+        "imageUrl": "assets/nederlanki/note-1722795298851.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795298851.mp3"
+      },
+      {
+        "sentence": "In het industriële park stonden verschillende dezelfde machines opgesteld.",
+        "translation": "In the industrial park, various similar machines were set up.",
+        "sourceNoteId": "1722795298875",
+        "imageUrl": "assets/nederlanki/note-1722795298875.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795298875.mp3",
+        "meaning": "collection of similar devices or goods"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795298851",
+      "1722795298875"
+    ],
+    "additionalMeanings": [
+      "green area intended for recreation or nature conservation",
+      "collection of similar devices or goods"
+    ]
+  },
+  {
+    "id": "dutchpod-downtown-weg-4c0473",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Downtown",
+    "objective": "Recognize and use a Dutch term related to downtown.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "weg",
+    "answer": "road",
+    "options": [
+      "weg",
+      "bank",
+      "kerk",
+      "bar"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘weg’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘road’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_downtown.pdf, page 5; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "weg",
+    "sourceLocations": [
+      "Dutch_downtown.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.weg",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795296184.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795296184.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De auto was snel weg na het horen van het noodsignaal.",
+        "translation": "The car was quickly gone after hearing the emergency signal.",
+        "sourceNoteId": "1722795296184",
+        "meaning": "removed from the current location",
+        "imageUrl": "assets/nederlanki/note-1722795296184.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795296184.mp3"
+      },
+      {
+        "sentence": "Mijn sleutel is weg, ik kan hem nergens vinden.",
+        "translation": "My key is lost, I cannot find it anywhere.",
+        "sourceNoteId": "1722795296201",
+        "imageUrl": "assets/nederlanki/note-1722795296201.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795296201.mp3",
+        "meaning": "lost, untraceable"
+      },
+      {
+        "sentence": "Hij is al lang weg naar zijn nieuwe baan.",
+        "translation": "He has been gone for a long time to his new job.",
+        "sourceNoteId": "1722795296234",
+        "imageUrl": "assets/nederlanki/note-1722795296234.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795296234.mp3",
+        "meaning": "expressing advancement or progress"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795296184",
+      "1722795296201",
+      "1722795296234"
+    ],
+    "additionalMeanings": [
+      "removed from the current location",
+      "lost, untraceable",
+      "expressing advancement or progress"
+    ]
+  },
+  {
+    "id": "dutchpod-downtown-politiebureau-380ff1",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Downtown",
+    "objective": "Recognize and use a Dutch term related to downtown.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "politiebureau",
+    "answer": "police station",
+    "options": [
+      "politiebureau",
+      "bank",
+      "kerk",
+      "bar"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘politiebureau’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘police station’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_downtown.pdf, page 5; original example written for this app.",
+    "sourceTerm": "politiebureau",
+    "sourceLocations": [
+      "Dutch_downtown.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.politiebureau",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-downtown-school-655f83",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Downtown",
+    "objective": "Recognize and use a Dutch term related to downtown.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "school",
+    "answer": "school",
+    "options": [
+      "school",
+      "bank",
+      "kerk",
+      "bar"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘school’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘school’ in my notebook.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_downtown.pdf, page 5; original example written for this app.",
+    "sourceTerm": "school",
+    "sourceLocations": [
+      "Dutch_downtown.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.school",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-downtown-metrostation-fe0aa6",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Downtown",
+    "objective": "Recognize and use a Dutch term related to downtown.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "metrostation",
+    "answer": "subway entrance",
+    "options": [
+      "metrostation",
+      "bank",
+      "kerk",
+      "bar"
+    ],
+    "exampleSentence": "Kun je het woord ‘metrostation’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘subway entrance’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_downtown.pdf, page 5; original example written for this app.",
+    "sourceTerm": "metrostation",
+    "sourceLocations": [
+      "Dutch_downtown.pdf, page 5",
+      "Dutch_intersection.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.metrostation",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-downtown-kroeg-5df482",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "Downtown",
+    "objective": "Recognize and use a Dutch term related to downtown.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "kroeg",
+    "answer": "pub",
+    "options": [
+      "kroeg",
+      "bank",
+      "kerk",
+      "bar"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘kroeg’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘pub’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_downtown.pdf, page 5; original example written for this app.",
+    "sourceTerm": "kroeg",
+    "sourceLocations": [
+      "Dutch_downtown.pdf, page 5",
+      "Dutch_intersection.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.kroeg",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

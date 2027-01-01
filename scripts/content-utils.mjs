@@ -2,7 +2,8 @@ import {readFile} from "node:fs/promises";
 
 export const CATEGORIES = new Set([
   "work", "grocery", "food", "transport", "daily routine", "social",
-  "healthcare", "housing", "public services"
+  "healthcare", "housing", "public services", "animals", "nature",
+  "education", "clothing", "general vocabulary"
 ]);
 export const LEVELS = new Set(["A1", "A2", "B1", "B2"]);
 export const TYPES = new Set(["vocab", "grammar"]);
@@ -61,12 +62,36 @@ function checkCard(card, label, strict, moduleIds, errors) {
   for (const field of ["topic", "objective", "prompt", "answer", "exampleSentence", "exampleTranslation", "grammarNote", "note", "sourceReference"]) {
     if (typeof card[field] !== "string") errors.push(`${label}: ${field} must be a string`);
   }
+  for (const field of ["imageUrl", "audioUrl"]) {
+    const extension = field === "imageUrl" ? "(?:png|jpe?g)" : "mp3";
+    if (card[field] != null && (typeof card[field] !== "string" || !new RegExp(`^assets/nederlanki/[a-zA-Z0-9._-]+\\.${extension}$`).test(card[field]))) {
+      errors.push(`${label}: ${field} must be a local Nederlanki asset path`);
+    }
+  }
+  if (card.relatedCategories !== undefined && (!Array.isArray(card.relatedCategories) ||
+      card.relatedCategories.some(category => !CATEGORIES.has(category) || category === card.category))) {
+    errors.push(`${label}: relatedCategories must contain valid categories other than the primary category`);
+  }
+  if (card.additionalMeanings !== undefined && (!Array.isArray(card.additionalMeanings) ||
+      card.additionalMeanings.some(meaning => typeof meaning !== "string" || !meaning.trim()))) {
+    errors.push(`${label}: additionalMeanings must contain non-empty strings`);
+  }
+  if (card.additionalExamples !== undefined && (!Array.isArray(card.additionalExamples) || card.additionalExamples.some(example =>
+    !example || typeof example.sentence !== "string" || typeof example.translation !== "string" ||
+    (example.meaning !== undefined && typeof example.meaning !== "string") ||
+    (example.imageUrl != null && (typeof example.imageUrl !== "string" || !/^assets\/nederlanki\/[a-zA-Z0-9._-]+\.(?:png|jpe?g)$/.test(example.imageUrl))) ||
+    (example.audioUrl != null && (typeof example.audioUrl !== "string" || !/^assets\/nederlanki\/[a-zA-Z0-9._-]+\.mp3$/.test(example.audioUrl)))
+  ))) errors.push(`${label}: additionalExamples must contain sentences and local media paths`);
   if (!String(card.prompt || "").trim()) errors.push(`${label}: prompt is empty`);
   if (!String(card.answer || "").trim()) errors.push(`${label}: answer is empty`);
   if (!Number.isInteger(card.interval) || card.interval < 0) errors.push(`${label}: interval must be a non-negative integer`);
   if (typeof card.easeFactor !== "number" || card.easeFactor < 1.3) errors.push(`${label}: invalid easeFactor`);
   if (!Number.isInteger(card.repetitions) || card.repetitions < 0) errors.push(`${label}: repetitions must be a non-negative integer`);
   if (typeof card.dueDate !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(card.dueDate)) errors.push(`${label}: dueDate must use YYYY-MM-DD`);
+  if (card.promptKind !== undefined && card.promptKind !== "meaning") errors.push(`${label}: promptKind must be meaning when provided`);
+  if (card.promptKind === "meaning" && (card.type !== "vocab" || typeof card.targetDutch !== "string")) {
+    errors.push(`${label}: meaning prompts require a Dutch vocabulary target`);
+  }
 
   if (strict) {
     if (typeof card.targetKey !== "string" || !normalize(card.targetKey)) errors.push(`${label}: new cards require targetKey`);

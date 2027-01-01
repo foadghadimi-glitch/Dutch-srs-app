@@ -2,58 +2,101 @@
 <html lang="nl" data-theme="light">
 <head>
   <meta charset="UTF-8">
-  <title>Dutch SRS – Belgian Dutch</title>
+  <title>Dutch SRS — Belgian Dutch</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="styles.css?v=2">
+  <meta name="theme-color" content="#172d4a">
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
   <div class="app">
-    <!-- Top bar + filters -->
     <header class="toolbar">
-      <h1>🇧🇪 Dutch SRS</h1>
-      <div class="filters">
-        <label>Level:
-          <select id="levelFilter"><option value="All">All</option><option value="A1">A1</option><option value="A2">A2</option><option value="B1">B1</option><option value="B2">B2</option></select>
-        </label>
-        <label>Type:
-          <select id="typeFilter"><option value="All">All</option><option value="vocab">Vocab</option><option value="grammar">Grammar</option></select>
-        </label>
-        <label>Category:
-          <select id="categoryFilter">
-            <option value="All">All</option><option value="work">Work</option><option value="grocery">Grocery</option>
-            <option value="food">Food</option><option value="transport">Transport</option>
-            <option value="daily routine">Daily routine</option><option value="social">Social</option>
-            <option value="healthcare">Healthcare</option><option value="housing">Housing</option>
-            <option value="public services">Public services</option>
-          </select>
-        </label>
-      </div>
-      <div class="stats">
-        <span class="due-summary"><span id="dueToday">0</span> due today</span>
-        <progress id="progressBar" max="10" value="0" aria-label="Daily review goal progress"></progress>
-        <span id="streak">Streak: 0</span>
+      <a class="brand" href="./" aria-label="Dutch SRS home">
+        <span class="brand-mark" aria-hidden="true">NL</span>
+        <span><strong>Dutch SRS</strong><small>Belgian Dutch · your practice space</small></span>
+      </a>
+      <div class="stats" aria-label="Daily practice">
+        <span class="due-summary"><strong id="dueToday">0</strong><span>due today</span></span>
+        <div class="goal-progress"><progress id="progressBar" max="10" value="0" aria-label="Daily review goal progress"></progress><span>Daily goal</span></div>
+        <span id="streak">0 day streak</span>
       </div>
     </header>
 
     <nav class="view-nav" aria-label="Main navigation">
-      <button type="button" data-panel="review" aria-pressed="true">Review</button>
+      <button type="button" data-panel="overview" aria-pressed="true">Overview</button>
+      <button type="button" data-panel="review" aria-pressed="false">Review</button>
       <button type="button" data-panel="manage" aria-pressed="false">Manage</button>
     </nav>
 
     <main class="panels">
-      <section id="review" class="panel">
-        <h2 id="reviewTitle">Review</h2>
+      <section id="overview" class="panel overview-panel">
+        <div class="welcome-card">
+          <div class="welcome-copy">
+            <p class="eyebrow">A little practice, a stronger foundation</p>
+            <h1>Your Dutch, one card at a time.</h1>
+            <p>Build a steady rhythm with focused reviews, and see how your deck spans levels, skills, and everyday topics.</p>
+            <div class="welcome-actions">
+              <button type="button" class="button-primary" data-panel="review">Start reviewing <span aria-hidden="true">→</span></button>
+              <button type="button" class="button-secondary" data-panel="manage">Add or import cards</button>
+            </div>
+          </div>
+          <div class="welcome-aside" aria-label="Deck at a glance">
+            <span class="aside-icon" aria-hidden="true">Aa</span>
+            <strong id="overviewTotal">0</strong>
+            <span>cards in your deck</span>
+            <span class="aside-divider"></span>
+            <span><strong id="overviewDue">0</strong> ready to review today</span>
+          </div>
+        </div>
+
+        <section class="coverage-section" aria-labelledby="coverageTitle">
+          <div class="section-heading">
+            <div><p class="eyebrow">Your collection</p><h2 id="coverageTitle">Explore your deck</h2></div>
+            <p>Choose any group to review just those cards.</p>
+          </div>
+          <div class="coverage-grid">
+            <section class="coverage-card" aria-labelledby="levelCoverageTitle">
+              <div class="coverage-card-heading"><span class="coverage-icon level-icon" aria-hidden="true">A</span><div><h3 id="levelCoverageTitle">By level</h3><p>CEFR levels in your deck</p></div></div>
+              <div id="levelCoverage" class="coverage-list"></div>
+            </section>
+            <section class="coverage-card" aria-labelledby="typeCoverageTitle">
+              <div class="coverage-card-heading"><span class="coverage-icon type-icon" aria-hidden="true">✦</span><div><h3 id="typeCoverageTitle">By skill</h3><p>Card types in your deck</p></div></div>
+              <div id="typeCoverage" class="coverage-list"></div>
+            </section>
+            <section class="coverage-card category-coverage" aria-labelledby="categoryCoverageTitle">
+              <div class="coverage-card-heading"><span class="coverage-icon category-icon" aria-hidden="true">⌖</span><div><h3 id="categoryCoverageTitle">By topic</h3><p>Everyday themes covered</p></div></div>
+              <div id="categoryCoverage" class="coverage-list"></div>
+            </section>
+          </div>
+          <p class="coverage-note">Counts reflect the cards currently in your saved deck. They update when you add or import cards.</p>
+        </section>
+      </section>
+
+      <section id="review" class="panel" hidden>
+        <div class="panel-heading">
+          <div><p class="eyebrow">Your study session</p><h2 id="reviewTitle">Review</h2></div>
+          <div class="filters" aria-label="Filter cards">
+            <label>Level
+              <select id="levelFilter"><option value="All">All levels</option><option value="A1">A1</option><option value="A2">A2</option><option value="B1">B1</option><option value="B2">B2</option></select>
+            </label>
+            <label>Type
+              <select id="typeFilter"><option value="All">All types</option><option value="vocab">Vocabulary</option><option value="grammar">Grammar</option></select>
+            </label>
+            <label>Category
+              <select id="categoryFilter"><option value="All">All topics</option></select>
+            </label>
+          </div>
+        </div>
         <div id="cardContainer"></div>
         <div id="buttons"></div>
       </section>
 
       <section id="manage" class="panel" hidden>
-        <h2>Add or import cards</h2>
+        <div class="panel-heading"><div><p class="eyebrow">Keep your deck personal</p><h2>Add or import cards</h2></div></div>
         <form id="addCardForm">
           <label>Level: <select id="newLevel"><option value="A1">A1</option><option value="A2">A2</option><option value="B1">B1</option><option value="B2">B2</option></select></label>
           <label>Type: <select id="newType"><option value="vocab">Vocab</option><option value="grammar">Grammar</option></select></label>
           <label>Category:
-            <select id="newCategory"><option value="work">Work</option><option value="grocery">Grocery</option><option value="food">Food</option><option value="transport">Transport</option><option value="daily routine">Daily routine</option><option value="social">Social</option><option value="healthcare">Healthcare</option><option value="housing">Housing</option><option value="public services">Public services</option></select>
+            <select id="newCategory"><option value="work">Work</option><option value="grocery">Grocery</option><option value="food">Food</option><option value="transport">Transport</option><option value="daily routine">Daily routine</option><option value="social">Social</option><option value="healthcare">Healthcare</option><option value="housing">Housing</option><option value="public services">Public services</option><option value="animals">Animals</option><option value="nature">Nature</option><option value="education">Education</option><option value="clothing">Clothing</option><option value="general vocabulary">General vocabulary</option></select>
           </label>
           <label>Prompt: <input type="text" id="newPrompt" required></label>
           <label>Answer: <input type="text" id="newAnswer" required></label>

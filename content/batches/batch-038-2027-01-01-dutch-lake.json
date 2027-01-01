@@ -1,0 +1,849 @@
+[
+  {
+    "id": "dutchpod-lake-eikel-b83b81",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Lake",
+    "objective": "Recognize and use a Dutch term related to lake.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "eikel",
+    "answer": "acorn",
+    "options": [
+      "eikel",
+      "veldfles",
+      "snoekmakreel",
+      "dok"
+    ],
+    "exampleSentence": "Kun je het woord ‘eikel’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘acorn’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_lake.pdf, page 1; original example written for this app.",
+    "sourceTerm": "eikel",
+    "sourceLocations": [
+      "Dutch_lake.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.eikel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-lake-veldfles-25036e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Lake",
+    "objective": "Recognize and use a Dutch term related to lake.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "veldfles",
+    "answer": "canteen",
+    "options": [
+      "veldfles",
+      "eikel",
+      "snoekmakreel",
+      "dok"
+    ],
+    "exampleSentence": "De docent legt het woord ‘veldfles’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘canteen’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_lake.pdf, page 1; original example written for this app.",
+    "sourceTerm": "veldfles",
+    "sourceLocations": [
+      "Dutch_lake.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.veldfles",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-lake-snoekmakreel-57e843",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Lake",
+    "objective": "Recognize and use a Dutch term related to lake.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "snoekmakreel",
+    "answer": "barracouta",
+    "options": [
+      "snoekmakreel",
+      "eikel",
+      "veldfles",
+      "dok"
+    ],
+    "exampleSentence": "De docent legt het woord ‘snoekmakreel’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘barracouta’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_lake.pdf, page 1; original example written for this app.",
+    "sourceTerm": "snoekmakreel",
+    "sourceLocations": [
+      "Dutch_lake.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.snoekmakreel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-lake-baars-37dc9c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Lake",
+    "objective": "Recognize and use a Dutch term related to lake.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "baars",
+    "answer": "bass",
+    "options": [
+      "baars",
+      "eikel",
+      "veldfles",
+      "snoekmakreel"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘baars’.",
+    "exampleTranslation": "Today I practise the word ‘bass’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_lake.pdf, page 1; original example written for this app.",
+    "sourceTerm": "baars",
+    "sourceLocations": [
+      "Dutch_lake.pdf, page 1",
+      "Dutch_lake.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.baars",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-lake-drijfhout-3b9605",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Lake",
+    "objective": "Recognize and use a Dutch term related to lake.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "drijfhout",
+    "answer": "driftwood",
+    "options": [
+      "drijfhout",
+      "eikel",
+      "veldfles",
+      "snoekmakreel"
+    ],
+    "exampleSentence": "Kun je het woord ‘drijfhout’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘driftwood’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_lake.pdf, page 1; original example written for this app.",
+    "sourceTerm": "drijfhout",
+    "sourceLocations": [
+      "Dutch_lake.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.drijfhout",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-lake-bever-02e645",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Lake",
+    "objective": "Recognize and use a Dutch term related to lake.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "bever",
+    "answer": "beaver",
+    "options": [
+      "bever",
+      "eikel",
+      "veldfles",
+      "snoekmakreel"
+    ],
+    "exampleSentence": "De docent legt het woord ‘bever’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘beaver’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_lake.pdf, page 1; original example written for this app.",
+    "sourceTerm": "bever",
+    "sourceLocations": [
+      "Dutch_lake.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bever",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-lake-vuurplaats-2981ec",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Lake",
+    "objective": "Recognize and use a Dutch term related to lake.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "vuurplaats",
+    "answer": "fire pit",
+    "options": [
+      "vuurplaats",
+      "eikel",
+      "veldfles",
+      "snoekmakreel"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘vuurplaats’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘fire pit’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_lake.pdf, page 1; original example written for this app.",
+    "sourceTerm": "vuurplaats",
+    "sourceLocations": [
+      "Dutch_lake.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.vuurplaats",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-lake-kano-3eef87",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Lake",
+    "objective": "Recognize and use a Dutch term related to lake.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "kano",
+    "answer": "canoe",
+    "options": [
+      "kano",
+      "eikel",
+      "veldfles",
+      "snoekmakreel"
+    ],
+    "exampleSentence": "De docent legt het woord ‘kano’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘canoe’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_lake.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kano",
+    "sourceLocations": [
+      "Dutch_lake.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kano",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-lake-brandhout-1d29cd",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Lake",
+    "objective": "Recognize and use a Dutch term related to lake.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "brandhout",
+    "answer": "firewood",
+    "options": [
+      "brandhout",
+      "eikel",
+      "veldfles",
+      "snoekmakreel"
+    ],
+    "exampleSentence": "Kun je het woord ‘brandhout’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘firewood’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_lake.pdf, page 1; original example written for this app.",
+    "sourceTerm": "brandhout",
+    "sourceLocations": [
+      "Dutch_lake.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.brandhout",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-lake-vissersboot-144a0c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Lake",
+    "objective": "Recognize and use a Dutch term related to lake.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "vissersboot",
+    "answer": "fishing boat",
+    "options": [
+      "vissersboot",
+      "eikel",
+      "veldfles",
+      "snoekmakreel"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘vissersboot’.",
+    "exampleTranslation": "Today I practise the word ‘fishing boat’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_lake.pdf, page 3; original example written for this app.",
+    "sourceTerm": "vissersboot",
+    "sourceLocations": [
+      "Dutch_lake.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.vissersboot",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-lake-blokhut-c7303e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Lake",
+    "objective": "Recognize and use a Dutch term related to lake.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "blokhut",
+    "answer": "log cabin",
+    "options": [
+      "blokhut",
+      "eikel",
+      "veldfles",
+      "snoekmakreel"
+    ],
+    "exampleSentence": "Kun je het woord ‘blokhut’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘log cabin’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_lake.pdf, page 3; original example written for this app.",
+    "sourceTerm": "blokhut",
+    "sourceLocations": [
+      "Dutch_lake.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.blokhut",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-lake-wandelpad-a989c1",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Lake",
+    "objective": "Recognize and use a Dutch term related to lake.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "wandelpad",
+    "answer": "hiking trail",
+    "options": [
+      "wandelpad",
+      "eikel",
+      "veldfles",
+      "snoekmakreel"
+    ],
+    "exampleSentence": "Kun je het woord ‘wandelpad’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘hiking trail’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_lake.pdf, page 3; original example written for this app.",
+    "sourceTerm": "wandelpad",
+    "sourceLocations": [
+      "Dutch_lake.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.wandelpad",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-lake-luciferdoosje-17406f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Lake",
+    "objective": "Recognize and use a Dutch term related to lake.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "luciferdoosje",
+    "answer": "matchbox",
+    "options": [
+      "luciferdoosje",
+      "eikel",
+      "veldfles",
+      "snoekmakreel"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘luciferdoosje’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘matchbox’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_lake.pdf, page 3; original example written for this app.",
+    "sourceTerm": "luciferdoosje",
+    "sourceLocations": [
+      "Dutch_lake.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.luciferdoosje",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-lake-wandelpadbord-115e7b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Lake",
+    "objective": "Recognize and use a Dutch term related to lake.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "wandelpadbord",
+    "answer": "hiking trail sign",
+    "options": [
+      "wandelpadbord",
+      "eikel",
+      "veldfles",
+      "snoekmakreel"
+    ],
+    "exampleSentence": "De docent legt het woord ‘wandelpadbord’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘hiking trail sign’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_lake.pdf, page 3; original example written for this app.",
+    "sourceTerm": "wandelpadbord",
+    "sourceLocations": [
+      "Dutch_lake.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.wandelpadbord",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-lake-roeispaan-4bf561",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Lake",
+    "objective": "Recognize and use a Dutch term related to lake.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "roeispaan",
+    "answer": "oar",
+    "options": [
+      "roeispaan",
+      "eikel",
+      "veldfles",
+      "snoekmakreel"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘roeispaan’.",
+    "exampleTranslation": "Today I practise the word ‘oar’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_lake.pdf, page 3; original example written for this app.",
+    "sourceTerm": "roeispaan",
+    "sourceLocations": [
+      "Dutch_lake.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.roeispaan",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-lake-lantaarn-cf419c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Lake",
+    "objective": "Recognize and use a Dutch term related to lake.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "lantaarn",
+    "answer": "lantern",
+    "options": [
+      "lantaarn",
+      "eikel",
+      "veldfles",
+      "snoekmakreel"
+    ],
+    "exampleSentence": "De docent legt het woord ‘lantaarn’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘lantern’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_lake.pdf, page 3; original example written for this app.",
+    "sourceTerm": "lantaarn",
+    "sourceLocations": [
+      "Dutch_lake.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.lantaarn",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-lake-houtblok-747843",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Lake",
+    "objective": "Recognize and use a Dutch term related to lake.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "houtblok",
+    "answer": "log",
+    "options": [
+      "houtblok",
+      "eikel",
+      "veldfles",
+      "snoekmakreel"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘houtblok’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘log’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_lake.pdf, page 3; original example written for this app.",
+    "sourceTerm": "houtblok",
+    "sourceLocations": [
+      "Dutch_lake.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.houtblok",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-lake-picknicktafel-fb3fb3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Lake",
+    "objective": "Recognize and use a Dutch term related to lake.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "picknicktafel",
+    "answer": "picnic table",
+    "options": [
+      "picknicktafel",
+      "eikel",
+      "veldfles",
+      "snoekmakreel"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘picknicktafel’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘picnic table’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_lake.pdf, page 3; original example written for this app.",
+    "sourceTerm": "picknicktafel",
+    "sourceLocations": [
+      "Dutch_lake.pdf, page 3",
+      "Dutch_park.pdf, page 3",
+      "Dutch_subdivision.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.picknicktafel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-lake-giftige-kikker-8e7f90",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Lake",
+    "objective": "Recognize and use a Dutch term related to lake.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "giftige kikker",
+    "answer": "poisonous frog",
+    "options": [
+      "giftige kikker",
+      "eikel",
+      "veldfles",
+      "snoekmakreel"
+    ],
+    "exampleSentence": "De docent legt het woord ‘giftige kikker’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘poisonous frog’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_lake.pdf, page 5; original example written for this app.",
+    "sourceTerm": "giftige kikker",
+    "sourceLocations": [
+      "Dutch_lake.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.giftige-kikker",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-lake-tent-899343",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Lake",
+    "objective": "Recognize and use a Dutch term related to lake.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "tent",
+    "answer": "tent",
+    "options": [
+      "tent",
+      "eikel",
+      "veldfles",
+      "snoekmakreel"
+    ],
+    "exampleSentence": "De docent legt het woord ‘tent’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘tent’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_lake.pdf, page 5; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "tent",
+    "sourceLocations": [
+      "Dutch_lake.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.tent",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795227531.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795227531.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Tijdens ons kampeeravontuur in het bos hebben we de hele nacht in een tent doorgebracht.",
+        "translation": "During our camping adventure in the forest, we spent the entire night in a tent.",
+        "sourceNoteId": "1722795227531",
+        "meaning": "portable structure made of fabric stretched over poles or tubes, serving as (temporary) shelter during camping",
+        "imageUrl": "assets/nederlanki/note-1722795227531.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795227531.mp3"
+      },
+      {
+        "sentence": "We gaan vanavond naar die nieuwe tent in het centrum om te eten.",
+        "translation": "We are going to that new place in the city center to eat tonight.",
+        "sourceNoteId": "1722795227554",
+        "imageUrl": "assets/nederlanki/note-1722795227554.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795227554.mp3",
+        "meaning": "(informal) public place (e.g., a café or restaurant) or other public venue; by extension, also a certain living space in general"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795227531",
+      "1722795227554"
+    ],
+    "additionalMeanings": [
+      "portable structure made of fabric stretched over poles or tubes, serving as (temporary) shelter during camping",
+      "(informal) public place (e.g., a café or restaurant) or other public venue; by extension, also a certain living space in general"
+    ]
+  },
+  {
+    "id": "dutchpod-lake-prairiehond-95e0a5",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Lake",
+    "objective": "Recognize and use a Dutch term related to lake.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "prairiehond",
+    "answer": "prairie dog",
+    "options": [
+      "prairiehond",
+      "eikel",
+      "veldfles",
+      "snoekmakreel"
+    ],
+    "exampleSentence": "Kun je het woord ‘prairiehond’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘prairie dog’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_lake.pdf, page 5; original example written for this app.",
+    "sourceTerm": "prairiehond",
+    "sourceLocations": [
+      "Dutch_lake.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.prairiehond",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-lake-regenboogforel-d148bb",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Lake",
+    "objective": "Recognize and use a Dutch term related to lake.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "regenboogforel",
+    "answer": "rainbow trout",
+    "options": [
+      "regenboogforel",
+      "eikel",
+      "veldfles",
+      "snoekmakreel"
+    ],
+    "exampleSentence": "Kun je het woord ‘regenboogforel’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘rainbow trout’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_lake.pdf, page 5; original example written for this app.",
+    "sourceTerm": "regenboogforel",
+    "sourceLocations": [
+      "Dutch_lake.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.regenboogforel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-lake-camper-58885d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Lake",
+    "objective": "Recognize and use a Dutch term related to lake.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "camper",
+    "answer": "RV",
+    "options": [
+      "camper",
+      "eikel",
+      "veldfles",
+      "snoekmakreel"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘camper’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘RV’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_lake.pdf, page 5; original example written for this app.",
+    "sourceTerm": "camper",
+    "sourceLocations": [
+      "Dutch_lake.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.camper",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-lake-slaapzak-8bf70a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Lake",
+    "objective": "Recognize and use a Dutch term related to lake.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "slaapzak",
+    "answer": "sleeping bag",
+    "options": [
+      "slaapzak",
+      "eikel",
+      "veldfles",
+      "snoekmakreel"
+    ],
+    "exampleSentence": "Kun je het woord ‘slaapzak’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘sleeping bag’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_lake.pdf, page 5; original example written for this app.",
+    "sourceTerm": "slaapzak",
+    "sourceLocations": [
+      "Dutch_lake.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.slaapzak",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

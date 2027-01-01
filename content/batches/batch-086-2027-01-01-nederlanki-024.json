@@ -1,0 +1,2324 @@
+[
+  {
+    "id": "nederlanki-3e2c109d465c",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Vaste voorzetsels",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De leraar heeft veel ___ op de ontwikkeling van zijn studenten.",
+    "targetDutch": "invloed",
+    "answer": "to have influence on",
+    "options": [
+      "invloed",
+      "schakelen",
+      "elf",
+      "stellen"
+    ],
+    "exampleSentence": "De leraar heeft veel invloed op de ontwikkeling van zijn studenten.",
+    "exampleTranslation": "The teacher has a lot of influence on the development of his students.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "invloed",
+    "targetKey": "b1.vocab.nederlanki.3e2c109d465c",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795245929.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795245929.mp3",
+    "sourceNoteIds": [
+      "1722795245929",
+      "1722795245954",
+      "1722795245981"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "De invloed van goede onderwijzers op hun studenten kan levensveranderend zijn.",
+        "translation": "The influence of good teachers on their students can be life-changing.",
+        "imageUrl": "assets/nederlanki/note-1722795245954.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795245954.mp3",
+        "sourceNoteId": "1722795245954",
+        "meaning": "the impact of a person, thing, or circumstance on another"
+      },
+      {
+        "sentence": "De invloed van sociale media op het gedrag van tieners is enorm.",
+        "translation": "The influence of social media on the behavior of teenagers is enormous.",
+        "imageUrl": "assets/nederlanki/note-1722795245981.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795245981.mp3",
+        "sourceNoteId": "1722795245981",
+        "meaning": "the ability to affect something or others"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "the impact of a person, thing, or circumstance on another",
+      "the ability to affect something or others"
+    ]
+  },
+  {
+    "id": "nederlanki-2a8733a39cf3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Ik oefen vandaag het woord ‘___’.",
+    "targetDutch": "inwikkelen",
+    "answer": "to wrap something in a covering",
+    "options": [
+      "inwikkelen",
+      "appartement",
+      "ogenblik",
+      "bijna"
+    ],
+    "exampleSentence": "Voor haar verjaardag besloot hij het cadeau zorgvuldig in te wikkelen in kleurrijk papier.",
+    "exampleTranslation": "For her birthday, he decided to carefully wrap the gift in colorful paper.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "inwikkelen",
+    "targetKey": "a2.vocab.nederlanki.2a8733a39cf3",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795352875.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795352875.mp3",
+    "sourceNoteIds": [
+      "1722795352875"
+    ],
+    "promptKind": "meaning",
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-fc5b4d96d557",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Elke ___ moet zich inschrijven bij het gemeentehuis.",
+    "targetDutch": "inwoner",
+    "answer": "person who lives in a certain place or country",
+    "options": [
+      "inwoner",
+      "oversturen",
+      "cola",
+      "regering"
+    ],
+    "exampleSentence": "Elke inwoner moet zich inschrijven bij het gemeentehuis.",
+    "exampleTranslation": "Every resident must register at the town hall.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "inwoner",
+    "targetKey": "b1.vocab.nederlanki.fc5b4d96d557",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795280654.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795280654.mp3",
+    "sourceNoteIds": [
+      "1722795280654"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-e247d48f0bf4",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Eigennaam",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "___ heeft een zeer oude beschaving die teruggaat op de tijden van Mesopotamië.",
+    "targetDutch": "Irak",
+    "answer": "(toponym: country) a country in the Middle East that is largely located in and around the basin of the rivers Euphrates and Tigris",
+    "options": [
+      "Irak",
+      "zwangeren",
+      "misverstand",
+      "band"
+    ],
+    "exampleSentence": "Irak heeft een zeer oude beschaving die teruggaat op de tijden van Mesopotamië.",
+    "exampleTranslation": "Iraq has a very ancient civilization that dates back to the times of Mesopotamia.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "Irak",
+    "targetKey": "b1.vocab.nederlanki.e247d48f0bf4",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795353034.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795353034.mp3",
+    "sourceNoteIds": [
+      "1722795353034"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-fa51fd49abf6",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Hij ___ thuis na een lange werkdag.",
+    "targetDutch": "is",
+    "answer": "third person singular present tense of to be",
+    "options": [
+      "is",
+      "hierop",
+      "vermogen",
+      "kalm"
+    ],
+    "exampleSentence": "Hij is thuis na een lange werkdag.",
+    "exampleTranslation": "He is at home after a long day at work.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "is",
+    "targetKey": "b1.vocab.nederlanki.fa51fd49abf6",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795330875.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795330875.mp3",
+    "sourceNoteIds": [
+      "1722795330875"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-996e9b4c0750",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Mijn grootmoeder leerde mij basis ___ toen ik een kind was, zodat ik kon communiceren met onze familie in Italië.",
+    "targetDutch": "Italiaans",
+    "answer": "(language) a Romance language that is spoken in Italy, San Marino, Vatican City, Slovenia, and Switzerland",
+    "options": [
+      "Italiaans",
+      "clown",
+      "redelijk",
+      "dr."
+    ],
+    "exampleSentence": "Mijn grootmoeder leerde mij basis Italiaans toen ik een kind was, zodat ik kon communiceren met onze familie in Italië.",
+    "exampleTranslation": "My grandmother taught me basic Italian when I was a child so that I could communicate with our family in Italy.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "Italiaans",
+    "targetKey": "b1.vocab.nederlanki.996e9b4c0750",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795319153.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795319153.mp3",
+    "sourceNoteIds": [
+      "1722795319153",
+      "1722795319181"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Het Italiaans restaurant om de hoek serveert de beste pasta van de stad.",
+        "translation": "The Italian restaurant around the corner serves the best pasta in town.",
+        "imageUrl": "assets/nederlanki/note-1722795319181.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795319181.mp3",
+        "sourceNoteId": "1722795319181",
+        "meaning": "(demonym) relating to Italy or Italian"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "(demonym) relating to Italy or Italian"
+    ]
+  },
+  {
+    "id": "nederlanki-9fca90e7c2bb",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De ___ heeft ons geleerd hoe we echte Italiaanse pasta kunnen maken.",
+    "targetDutch": "Italiaanse",
+    "answer": "(demonym) female person who comes from Italy",
+    "options": [
+      "Italiaanse",
+      "metaal",
+      "amper",
+      "nutteloos"
+    ],
+    "exampleSentence": "De Italiaanse heeft ons geleerd hoe we echte Italiaanse pasta kunnen maken.",
+    "exampleTranslation": "The Italian woman taught us how to make real Italian pasta.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "Italiaanse",
+    "targetKey": "b1.vocab.nederlanki.9fca90e7c2bb",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795245630.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795245630.mp3",
+    "sourceNoteIds": [
+      "1722795245630",
+      "1722795245654"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "De Italiaanse keuken staat bekend om haar heerlijke pastagerechten.",
+        "translation": "The Italian cuisine is known for its delicious pasta dishes.",
+        "imageUrl": "assets/nederlanki/note-1722795245654.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795245654.mp3",
+        "sourceNoteId": "1722795245654",
+        "meaning": "inflected form of the positive degree of Italian"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "inflected form of the positive degree of Italian"
+    ]
+  },
+  {
+    "id": "nederlanki-77d7c079ad29",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Eigennaam",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "___ staat bekend om zijn rijke geschiedenis, prachtige kunst en heerlijke keuken.",
+    "targetDutch": "Italië",
+    "answer": "(toponym: country) a country in Southern Europe, bordering France, Switzerland, Austria, and Slovenia, the official language is Italian",
+    "options": [
+      "Italië",
+      "mysterie",
+      "belofte",
+      "opgroeien"
+    ],
+    "exampleSentence": "Italië staat bekend om zijn rijke geschiedenis, prachtige kunst en heerlijke keuken.",
+    "exampleTranslation": "Italy is known for its rich history, beautiful art, and delicious cuisine.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "Italië",
+    "targetKey": "b1.vocab.nederlanki.77d7c079ad29",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795216433.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795216433.mp3",
+    "sourceNoteIds": [
+      "1722795216433"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-3702fc186663",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Toen hem gevraagd werd of hij wat extra werk kon overnemen, antwoordde hij met een snelle '___'.",
+    "targetDutch": "ja",
+    "answer": "indicates affirmation, agreement, consent, compliance or concession",
+    "options": [
+      "ja",
+      "bliksemen",
+      "pikken",
+      "dader"
+    ],
+    "exampleSentence": "Toen hem gevraagd werd of hij wat extra werk kon overnemen, antwoordde hij met een snelle 'ja'.",
+    "exampleTranslation": "When asked if he could take on some extra work, he quickly replied with a 'yes'.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "ja",
+    "targetKey": "b1.vocab.nederlanki.3702fc186663",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795318953.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795318953.mp3",
+    "sourceNoteIds": [
+      "1722795318953",
+      "1722795318984",
+      "1722795319003"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Toen hij het nieuws hoorde, kon hij alleen maar 'ja!' roepen van vreugde.",
+        "translation": "When he heard the news, all he could do was shout 'yes!' in joy.",
+        "imageUrl": "assets/nederlanki/note-1722795318984.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795318984.mp3",
+        "sourceNoteId": "1722795318984",
+        "meaning": "cry of excitement"
+      },
+      {
+        "sentence": "Toen hem gevraagd werd of hij naar het feest zou komen, was zijn snelle antwoord een duidelijk 'ja'.",
+        "translation": "When asked if he would come to the party, his quick response was a clear 'yes'.",
+        "imageUrl": "assets/nederlanki/note-1722795319003.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795319003.mp3",
+        "sourceNoteId": "1722795319003",
+        "meaning": "affirmative or agreeing answer"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "cry of excitement",
+      "affirmative or agreeing answer"
+    ]
+  },
+  {
+    "id": "nederlanki-363351ce7cdb",
+    "level": "A1",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "daily routine · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Elk ___ vieren we op 31 december het einde van een jaar en het begin van een nieuw jaar.",
+    "targetDutch": "jaar",
+    "answer": "(timekeeping), (unit) the duration of one orbit of the earth around the sun of approximately 365 days",
+    "options": [
+      "jaar",
+      "spoedig",
+      "gehele",
+      "tijgeren"
+    ],
+    "exampleSentence": "Elk jaar vieren we op 31 december het einde van een jaar en het begin van een nieuw jaar.",
+    "exampleTranslation": "Every year, we celebrate the end of a year and the beginning of a new year on December 31st.",
+    "grammarNote": "",
+    "note": "Provisional A1 estimate (core-word-list); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "jaar",
+    "targetKey": "a1.vocab.nederlanki.363351ce7cdb",
+    "moduleRefs": [
+      "zg-1.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795304901.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795304901.mp3",
+    "sourceNoteIds": [
+      "1722795304901"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "core-word-list",
+    "categoryConfidence": "medium"
+  },
+  {
+    "id": "nederlanki-a411ae2c2c85",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Tijdens de spits zie je veel mensen door het station ___ om hun trein te halen.",
+    "targetDutch": "jachten",
+    "answer": "to act hurriedly and under time pressure",
+    "options": [
+      "jachten",
+      "vertrekken",
+      "kindje",
+      "wegen"
+    ],
+    "exampleSentence": "Tijdens de spits zie je veel mensen door het station jachten om hun trein te halen.",
+    "exampleTranslation": "During rush hour, you see many people hurrying through the station to catch their train.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "jachten",
+    "targetKey": "b1.vocab.nederlanki.a411ae2c2c85",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795241853.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795241853.mp3",
+    "sourceNoteIds": [
+      "1722795241853"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-31611159e7e6",
+    "level": "A2",
+    "type": "vocab",
+    "category": "clothing",
+    "topic": "clothing · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Tijdens de herfst draagt hij graag een ___ met veel zakken.",
+    "targetDutch": "jack",
+    "answer": "(clothing) a type of (sporty) jacket",
+    "options": [
+      "jack",
+      "tegelijk",
+      "grijzen",
+      "vakantie"
+    ],
+    "exampleSentence": "Tijdens de herfst draagt hij graag een jack met veel zakken.",
+    "exampleTranslation": "During the fall, he likes to wear a jacket with many pockets.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "jack",
+    "targetKey": "a2.vocab.nederlanki.31611159e7e6",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795321356.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795321356.mp3",
+    "sourceNoteIds": [
+      "1722795321356"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "medium"
+  },
+  {
+    "id": "nederlanki-4948304582cd",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Tijdens het herfstseizoen gaat hij vaak in het bos ___ op herten.",
+    "targetDutch": "jagen",
+    "answer": "to attempt to catch moving creatures (e.g., animals)",
+    "options": [
+      "jagen",
+      "misdrijven",
+      "baby",
+      "ondervragen"
+    ],
+    "exampleSentence": "Tijdens het herfstseizoen gaat hij vaak in het bos jagen op herten.",
+    "exampleTranslation": "During the autumn season, he often goes hunting for deer in the forest.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "jagen",
+    "targetKey": "b1.vocab.nederlanki.4948304582cd",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795213453.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795213453.mp3",
+    "sourceNoteIds": [
+      "1722795213453",
+      "1722795213480"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "De wind begon te jagen door de straten van de stad, waardoor iedereen snel naar binnen rende.",
+        "translation": "The wind began to rush through the streets of the city, causing everyone to quickly run inside.",
+        "imageUrl": "assets/nederlanki/note-1722795213480.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795213480.mp3",
+        "sourceNoteId": "1722795213480",
+        "meaning": "to proceed quickly without being hindered"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "to proceed quickly without being hindered"
+    ]
+  },
+  {
+    "id": "nederlanki-87fd142b754b",
+    "level": "B1",
+    "type": "vocab",
+    "category": "work",
+    "topic": "work · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De ___ trok diep het bos in op zoek naar wild.",
+    "targetDutch": "jager",
+    "answer": "(profession) someone who goes hunting",
+    "options": [
+      "jager",
+      "data",
+      "samenwerken",
+      "einde"
+    ],
+    "exampleSentence": "De jager trok diep het bos in op zoek naar wild.",
+    "exampleTranslation": "The hunter ventured deep into the forest in search of game.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "jager",
+    "targetKey": "b1.vocab.nederlanki.87fd142b754b",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795223730.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795223730.mp3",
+    "sourceNoteIds": [
+      "1722795223730",
+      "1722795223756",
+      "1722795223782",
+      "1722795223805",
+      "1722795223831",
+      "1722795223856"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "De jager steeg snel op om een vijandelijk vliegtuig te onderscheppen dat het luchtruim binnendrong.",
+        "translation": "The fighter jet quickly took off to intercept an enemy aircraft that was entering the airspace.",
+        "imageUrl": "assets/nederlanki/note-1722795223756.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795223756.mp3",
+        "sourceNoteId": "1722795223756",
+        "meaning": "military aircraft primarily designed to destroy enemy aircraft and anti-aircraft defenses"
+      },
+      {
+        "sentence": "De jager patrouilleerde langs de kust om vijandelijke schepen te onderscheppen.",
+        "translation": "The frigate patrolled the coast to intercept enemy ships.",
+        "imageUrl": "assets/nederlanki/note-1722795223782.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795223782.mp3",
+        "sourceNoteId": "1722795223782",
+        "meaning": "A type of military ship in the navy"
+      },
+      {
+        "sentence": "De jager trok moedig door het dichtbeboste gebied op zoek naar vijandelijke troepen.",
+        "translation": "The hunter advanced bravely through the densely wooded area in search of enemy troops.",
+        "imageUrl": "assets/nederlanki/note-1722795223805.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795223805.mp3",
+        "sourceNoteId": "1722795223805",
+        "meaning": "(military) infantry soldier of a hunter battalion"
+      },
+      {
+        "sentence": "De jager zweefde majestueus boven de zee, op zoek naar een onoplettende prooi.",
+        "translation": "The skua soared majestically above the sea, searching for an unwary prey.",
+        "imageUrl": "assets/nederlanki/note-1722795223831.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795223831.mp3",
+        "sourceNoteId": "1722795223831",
+        "meaning": "(shorebirds) name for skuas, belonging to the family Stercorariidae"
+      },
+      {
+        "sentence": "De kapitein beval de matrozen om de jager te hijsen voordat de storm aanwakkerde.",
+        "translation": "The captain ordered the sailors to hoist the jager before the storm intensified.",
+        "imageUrl": "assets/nederlanki/note-1722795223856.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795223856.mp3",
+        "sourceNoteId": "1722795223856",
+        "meaning": "(nautical) triangular sail at the front"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "medium",
+    "additionalMeanings": [
+      "military aircraft primarily designed to destroy enemy aircraft and anti-aircraft defenses",
+      "A type of military ship in the navy",
+      "(military) infantry soldier of a hunter battalion",
+      "(shorebirds) name for skuas, belonging to the family Stercorariidae",
+      "(nautical) triangular sail at the front"
+    ]
+  },
+  {
+    "id": "nederlanki-11bca373470e",
+    "level": "B1",
+    "type": "vocab",
+    "category": "social",
+    "topic": "social · Bijvoeglijk naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Hij was ___ op zijn collega die een promotie had gekregen.",
+    "targetDutch": "jaloers",
+    "answer": "a negative feeling caused by someone having or being able to get something that you also want to have or already have",
+    "options": [
+      "jaloers",
+      "doei",
+      "senator",
+      "ex"
+    ],
+    "exampleSentence": "Hij was jaloers op zijn collega die een promotie had gekregen.",
+    "exampleTranslation": "He was jealous of his colleague who had received a promotion.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "jaloers",
+    "targetKey": "b1.vocab.nederlanki.11bca373470e",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795234957.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795234957.mp3",
+    "sourceNoteIds": [
+      "1722795234957"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "medium"
+  },
+  {
+    "id": "nederlanki-119c9ae6f9ca",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Eigennaam",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "___ is onlangs begonnen aan zijn nieuwe school en heeft al veel nieuwe vrienden gemaakt.",
+    "targetDutch": "James",
+    "answer": "(male name) boy\"s name",
+    "options": [
+      "James",
+      "rotzooien",
+      "eenzame",
+      "spoken"
+    ],
+    "exampleSentence": "James is onlangs begonnen aan zijn nieuwe school en heeft al veel nieuwe vrienden gemaakt.",
+    "exampleTranslation": "James recently started at his new school and has already made many new friends.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "James",
+    "targetKey": "a2.vocab.nederlanki.119c9ae6f9ca",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795273030.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795273030.mp3",
+    "sourceNoteIds": [
+      "1722795273030"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-2c0d78afbefa",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Het kind bleef de hele nacht ___ omdat het tandjes kreeg.",
+    "targetDutch": "jammeren",
+    "answer": "to make plaintive, crying sounds in an intransitive manner",
+    "options": [
+      "jammeren",
+      "ertoe",
+      "strategie",
+      "gisteravond"
+    ],
+    "exampleSentence": "Het kind bleef de hele nacht jammeren omdat het tandjes kreeg.",
+    "exampleTranslation": "The child kept wailing all night because it was teething.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "jammeren",
+    "targetKey": "b1.vocab.nederlanki.2c0d78afbefa",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795276028.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795276028.mp3",
+    "sourceNoteIds": [
+      "1722795276028"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-59ae856cd788",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Eigennaam",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "___ staat bekend om zijn rijke cultuur, geavanceerde technologie en prachtige landschappen.",
+    "targetDutch": "Japan",
+    "answer": "(toponym: country) a country in East Asia",
+    "options": [
+      "Japan",
+      "klussen",
+      "westen",
+      "loyaliteit"
+    ],
+    "exampleSentence": "Japan staat bekend om zijn rijke cultuur, geavanceerde technologie en prachtige landschappen.",
+    "exampleTranslation": "Japan is known for its rich culture, advanced technology, and beautiful landscapes.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "Japan",
+    "targetKey": "a2.vocab.nederlanki.59ae856cd788",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795344400.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795344400.mp3",
+    "sourceNoteIds": [
+      "1722795344400"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-6f6a7866465d",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De ___ toerist bewonderde de tulpenvelden in Nederland.",
+    "targetDutch": "Japanse",
+    "answer": "(demonym) a woman from Japan",
+    "options": [
+      "Japanse",
+      "sterken",
+      "gespan",
+      "trainen"
+    ],
+    "exampleSentence": "De Japanse toerist bewonderde de tulpenvelden in Nederland.",
+    "exampleTranslation": "The Japanese tourist admired the tulip fields in the Netherlands.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "Japanse",
+    "targetKey": "b1.vocab.nederlanki.6f6a7866465d",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795222008.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795222008.mp3",
+    "sourceNoteIds": [
+      "1722795222008",
+      "1722795222029"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "De Japanse tuin in het park trekt veel bezoekers.",
+        "translation": "The Japanese garden in the park attracts many visitors.",
+        "imageUrl": "assets/nederlanki/note-1722795222029.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795222029.mp3",
+        "sourceNoteId": "1722795222029",
+        "meaning": "inflected form of the positive degree of Japanese"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "inflected form of the positive degree of Japanese"
+    ]
+  },
+  {
+    "id": "nederlanki-33f379c9b075",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijvoeglijk naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Vandaag is mijn broer ___ en we hebben een groot feest georganiseerd.",
+    "targetDutch": "jarig",
+    "answer": "someone is having their birthday on their birthday",
+    "options": [
+      "jarig",
+      "tijdelijk",
+      "heelal",
+      "verbreken"
+    ],
+    "exampleSentence": "Vandaag is mijn broer jarig en we hebben een groot feest georganiseerd.",
+    "exampleTranslation": "Today is my brother's birthday and we have organized a big party.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "jarig",
+    "targetKey": "b1.vocab.nederlanki.33f379c9b075",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795307526.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795307526.mp3",
+    "sourceNoteIds": [
+      "1722795307526",
+      "1722795307558"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Vandaag ben ik jarig en word ik 25 jaar oud!",
+        "translation": "Today is my birthday, and I am turning 25 years old!",
+        "imageUrl": "assets/nederlanki/note-1722795307558.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795307558.mp3",
+        "sourceNoteId": "1722795307558",
+        "meaning": "someone with an age of ... years"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "someone with an age of ... years"
+    ]
+  },
+  {
+    "id": "nederlanki-6401133027ed",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Vandaag is de ___ job, en we hebben een groot feest voor haar georganiseerd.",
+    "targetDutch": "jarige",
+    "answer": "someone who is celebrating their birthday",
+    "options": [
+      "jarige",
+      "toevallig",
+      "herhalen",
+      "vergissen"
+    ],
+    "exampleSentence": "Vandaag is de jarige job, en we hebben een groot feest voor haar georganiseerd.",
+    "exampleTranslation": "Today is the birthday person, and we have organized a big party for her.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "jarige",
+    "targetKey": "b1.vocab.nederlanki.6401133027ed",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795302983.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795302983.mp3",
+    "sourceNoteIds": [
+      "1722795302983",
+      "1722795303001",
+      "1722795303026"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "De jarige werd verrast met een groot feest en veel cadeaus.",
+        "translation": "The birthday person was surprised with a big party and many gifts.",
+        "imageUrl": "assets/nederlanki/note-1722795303001.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795303001.mp3",
+        "sourceNoteId": "1722795303001",
+        "meaning": "someone who is a certain age"
+      },
+      {
+        "sentence": "De jarige kreeg veel cadeautjes op zijn verjaardag.",
+        "translation": "The birthday person received many gifts on his birthday.",
+        "imageUrl": "assets/nederlanki/note-1722795303026.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795303026.mp3",
+        "sourceNoteId": "1722795303026",
+        "meaning": "inflected form of the positive degree of jarig"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "someone who is a certain age",
+      "inflected form of the positive degree of jarig"
+    ]
+  },
+  {
+    "id": "nederlanki-a6642b50bec2",
+    "level": "B1",
+    "type": "vocab",
+    "category": "clothing",
+    "topic": "clothing · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Het ___ dat hij droeg, was perfect voor de frisse lentedag.",
+    "targetDutch": "jasje",
+    "answer": "diminutive singular form of the noun \"jas\" (coat or jacket)",
+    "options": [
+      "jasje",
+      "vrije",
+      "langs",
+      "zij"
+    ],
+    "exampleSentence": "Het jasje dat hij droeg, was perfect voor de frisse lentedag.",
+    "exampleTranslation": "The little jacket he wore was perfect for the cool spring day.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "jasje",
+    "targetKey": "b1.vocab.nederlanki.a6642b50bec2",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795276709.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795276709.mp3",
+    "sourceNoteIds": [
+      "1722795276709",
+      "1722795276728"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Hij trok zijn nieuwe jasje aan voordat hij naar het feest ging.",
+        "translation": "He put on his new jacket before going to the party.",
+        "imageUrl": "assets/nederlanki/note-1722795276728.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795276728.mp3",
+        "sourceNoteId": "1722795276728",
+        "meaning": "A small clothing item that covers the torso and arms, is fastened with buttons in the front, and is worn over other garments."
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "medium",
+    "additionalMeanings": [
+      "A small clothing item that covers the torso and arms, is fastened with buttons in the front, and is worn over other garments."
+    ]
+  },
+  {
+    "id": "nederlanki-06b9a6eacd7a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Eigennaam",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "___ speelt graag voetbal met zijn vrienden na school.",
+    "targetDutch": "Jason",
+    "answer": "(male name) boy’s name",
+    "options": [
+      "Jason",
+      "Italiaans",
+      "voort",
+      "kunne"
+    ],
+    "exampleSentence": "Jason speelt graag voetbal met zijn vrienden na school.",
+    "exampleTranslation": "Jason likes to play soccer with his friends after school.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "Jason",
+    "targetKey": "a2.vocab.nederlanki.06b9a6eacd7a",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795273635.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795273635.mp3",
+    "sourceNoteIds": [
+      "1722795273635"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-5306bddb4c95",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Hij moest het rapport voor de vergadering nog even ___.",
+    "targetDutch": "jassen",
+    "answer": "transitive, (informal) to work something through quickly and usually carelessly",
+    "options": [
+      "jassen",
+      "komen",
+      "winden",
+      "maar"
+    ],
+    "exampleSentence": "Hij moest het rapport voor de vergadering nog even jassen.",
+    "exampleTranslation": "He had to rush through the report before the meeting.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "jassen",
+    "targetKey": "b1.vocab.nederlanki.5306bddb4c95",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795357729.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795357729.mp3",
+    "sourceNoteIds": [
+      "1722795357729",
+      "1722795357751",
+      "1722795357782",
+      "1722795357798"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Hij heeft al zijn spaargeld gejast aan onnodige gadgets.",
+        "translation": "He has wasted all his savings on unnecessary gadgets.",
+        "imageUrl": "assets/nederlanki/note-1722795357751.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795357751.mp3",
+        "sourceNoteId": "1722795357751",
+        "meaning": "transitive, (informal) to use something up quickly and wastefully"
+      },
+      {
+        "sentence": "Na het grote schandaal besloot de directie om de betrokken manager eruit te jassen.",
+        "translation": "After the major scandal, the management decided to kick out the involved manager.",
+        "imageUrl": "assets/nederlanki/note-1722795357782.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795357782.mp3",
+        "sourceNoteId": "1722795357782",
+        "meaning": "transitive, (informal) to remove something or someone from a place, to work someone out the door"
+      },
+      {
+        "sentence": "Tijdens het koken besloot Joost de aardappels snel te jassen voordat hij ze kookte.",
+        "translation": "During cooking, Joost decided to quickly peel the potatoes before boiling them.",
+        "imageUrl": "assets/nederlanki/note-1722795357798.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795357798.mp3",
+        "sourceNoteId": "1722795357798",
+        "meaning": "transitive, (informal), (culinary) to peel (potatoes)"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "transitive, (informal) to use something up quickly and wastefully",
+      "transitive, (informal) to remove something or someone from a place, to work someone out the door",
+      "transitive, (informal), (culinary) to peel (potatoes)"
+    ]
+  },
+  {
+    "id": "nederlanki-10f9f0ff83a0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Heb je niet gegeten? ___, ik heb net geluncht.",
+    "targetDutch": "jawel",
+    "answer": "yes, answering a negative question",
+    "options": [
+      "jawel",
+      "opvallen",
+      "casino",
+      "raden"
+    ],
+    "exampleSentence": "Heb je niet gegeten? Jawel, ik heb net geluncht.",
+    "exampleTranslation": "Haven’t you eaten? Yes, I just had lunch.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "jawel",
+    "targetKey": "a2.vocab.nederlanki.10f9f0ff83a0",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795247130.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795247130.mp3",
+    "sourceNoteIds": [
+      "1722795247130"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-04a900ab1f63",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Tussenwerpsel",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "___, ik zal morgen op tijd op het werk zijn.",
+    "targetDutch": "jazeker",
+    "answer": "a confirmation that denies all uncertainty",
+    "options": [
+      "jazeker",
+      "radio",
+      "dog",
+      "serieus"
+    ],
+    "exampleSentence": "Jazeker, ik zal morgen op tijd op het werk zijn.",
+    "exampleTranslation": "Absolutely, I will be on time for work tomorrow.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "jazeker",
+    "targetKey": "a2.vocab.nederlanki.04a900ab1f63",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795242430.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795242430.mp3",
+    "sourceNoteIds": [
+      "1722795242430"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-9e507a6dfbf9",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Persoonlijk voornaamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Als ___ hard werkt, krijg je goede resultaten.",
+    "targetDutch": "je",
+    "answer": "unstressed form of you",
+    "options": [
+      "je",
+      "uiterlijk",
+      "hoogheid",
+      "vertaling"
+    ],
+    "exampleSentence": "Als je hard werkt, krijg je goede resultaten.",
+    "exampleTranslation": "If you work hard, you get good results.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "je",
+    "targetKey": "b1.vocab.nederlanki.9e507a6dfbf9",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795284931.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795284931.mp3",
+    "sourceNoteIds": [
+      "1722795284931",
+      "1722795284957",
+      "1722795284975"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Zorg ervoor dat je je huiswerk op tijd maakt.",
+        "translation": "Make sure you do your homework on time.",
+        "imageUrl": "assets/nederlanki/note-1722795284957.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795284957.mp3",
+        "sourceNoteId": "1722795284957",
+        "meaning": "unstressed form of you."
+      },
+      {
+        "sentence": "Als je hard werkt, kun je veel bereiken.",
+        "translation": "If you work hard, you can achieve a lot.",
+        "imageUrl": "assets/nederlanki/note-1722795284975.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795284975.mp3",
+        "sourceNoteId": "1722795284975",
+        "meaning": "informal for indefinite one/you"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "informal for indefinite one/you"
+    ]
+  },
+  {
+    "id": "nederlanki-4fee1dbead18",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Tussenwerpsel",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "___, ik kan niet geloven dat ik mijn sleutels weer ben vergeten!",
+    "targetDutch": "jee",
+    "answer": "exclamation expressing slight dismay",
+    "options": [
+      "jee",
+      "vallen",
+      "illegale",
+      "vliegtuig"
+    ],
+    "exampleSentence": "Jee, ik kan niet geloven dat ik mijn sleutels weer ben vergeten!",
+    "exampleTranslation": "Jee, I can’t believe I forgot my keys again!",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "jee",
+    "targetKey": "a2.vocab.nederlanki.4fee1dbead18",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795270079.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795270079.mp3",
+    "sourceNoteIds": [
+      "1722795270079"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-abf2bc816dd6",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Tussenwerpsel",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "___, ik had niet verwacht dat hij dat zou zeggen!",
+    "targetDutch": "jeetje",
+    "answer": "an expression of mild dismay and surprise",
+    "options": [
+      "jeetje",
+      "valse",
+      "inbreken",
+      "vlieten"
+    ],
+    "exampleSentence": "Jeetje, ik had niet verwacht dat hij dat zou zeggen!",
+    "exampleTranslation": "Gee, I didn't expect him to say that!",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "jeetje",
+    "targetKey": "b1.vocab.nederlanki.abf2bc816dd6",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795364506.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795364506.mp3",
+    "sourceNoteIds": [
+      "1722795364506"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-3f2e23b2ee19",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Eigennaam",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "___ speelde elke zaterdag voetbal met zijn vrienden in het park.",
+    "targetDutch": "Jesse",
+    "answer": "(male name) boy\"s name",
+    "options": [
+      "Jesse",
+      "goedenavond",
+      "uitputten",
+      "hout"
+    ],
+    "exampleSentence": "Jesse speelde elke zaterdag voetbal met zijn vrienden in het park.",
+    "exampleTranslation": "Jesse played football with his friends in the park every Saturday.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "Jesse",
+    "targetKey": "a2.vocab.nederlanki.3f2e23b2ee19",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795234479.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795234479.mp3",
+    "sourceNoteIds": [
+      "1722795234479"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-e1fc45f7880e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Eigennaam",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "___ vierde haar achtste verjaardag met al haar vriendinnen in het park.",
+    "targetDutch": "Jessica",
+    "answer": "female name, girl\"s name",
+    "options": [
+      "Jessica",
+      "arme",
+      "olifant",
+      "bijzonder"
+    ],
+    "exampleSentence": "Jessica vierde haar achtste verjaardag met al haar vriendinnen in het park.",
+    "exampleTranslation": "Jessica celebrated her eighth birthday with all her friends in the park.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "Jessica",
+    "targetKey": "a2.vocab.nederlanki.e1fc45f7880e",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795219879.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795219879.mp3",
+    "sourceNoteIds": [
+      "1722795219879"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-56d7d3888851",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Tijdens zijn ___ bracht hij veel tijd door met zijn grootouders op het platteland.",
+    "targetDutch": "jeugd",
+    "answer": "the time in someone\"s life when someone is still young",
+    "options": [
+      "jeugd",
+      "belangrijker",
+      "openbaren",
+      "brug"
+    ],
+    "exampleSentence": "Tijdens zijn jeugd bracht hij veel tijd door met zijn grootouders op het platteland.",
+    "exampleTranslation": "During his youth, he spent a lot of time with his grandparents in the countryside.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "jeugd",
+    "targetKey": "b1.vocab.nederlanki.56d7d3888851",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795312026.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795312026.mp3",
+    "sourceNoteIds": [
+      "1722795312026",
+      "1722795312058"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "De jeugd van vandaag heeft veel mogelijkheden dankzij technologische vooruitgang.",
+        "translation": "The youth of today has many opportunities thanks to technological advancements.",
+        "imageUrl": "assets/nederlanki/note-1722795312058.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795312058.mp3",
+        "sourceNoteId": "1722795312058",
+        "meaning": "the youth of a society"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "the youth of a society"
+    ]
+  },
+  {
+    "id": "nederlanki-f71030e4c05e",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Persoonlijk voornaamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Het is belangrijk om goed voor ___ te zorgen.",
+    "targetDutch": "jezelf",
+    "answer": "second person singular, emphatic form of you",
+    "options": [
+      "jezelf",
+      "paniek",
+      "complex",
+      "resten"
+    ],
+    "exampleSentence": "Het is belangrijk om goed voor jezelf te zorgen.",
+    "exampleTranslation": "It is important to take good care of yourself.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "jezelf",
+    "targetKey": "b1.vocab.nederlanki.f71030e4c05e",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795234828.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795234828.mp3",
+    "sourceNoteIds": [
+      "1722795234828"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-0cf70f0d97dc",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Eigennaam",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "___ wordt beschouwd als de Messias in het christendom en heeft talloze volgelingen over de hele wereld.",
+    "targetDutch": "Jezus",
+    "answer": "central figure in the New Testament",
+    "options": [
+      "Jezus",
+      "luitenant",
+      "achteren",
+      "muizen"
+    ],
+    "exampleSentence": "Jezus wordt beschouwd als de Messias in het christendom en heeft talloze volgelingen over de hele wereld.",
+    "exampleTranslation": "Jesus is considered the Messiah in Christianity and has countless followers around the world.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "Jezus",
+    "targetKey": "b1.vocab.nederlanki.0cf70f0d97dc",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795269645.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795269645.mp3",
+    "sourceNoteIds": [
+      "1722795269645",
+      "1722795269680"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Jezus is een voornaam die vaak wordt geassocieerd met religieuze contexten.",
+        "translation": "Jesus is a first name that is often associated with religious contexts.",
+        "imageUrl": "assets/nederlanki/note-1722795269680.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795269680.mp3",
+        "sourceNoteId": "1722795269680",
+        "meaning": "a first name"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "a first name"
+    ]
+  },
+  {
+    "id": "nederlanki-c07ad1ed0069",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "In informele situaties vinden veel mensen het prettiger als je hen gaat ___ in plaats van u te zeggen.",
+    "targetDutch": "jijen",
+    "answer": "to address someone using 'jij' and 'jou' instead of 'u'",
+    "options": [
+      "jijen",
+      "missen",
+      "balans",
+      "onderzoeken"
+    ],
+    "exampleSentence": "In informele situaties vinden veel mensen het prettiger als je hen gaat jijen in plaats van u te zeggen.",
+    "exampleTranslation": "In informal situations, many people prefer if you start addressing them using 'jij' and 'jou' instead of 'u'.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "jijen",
+    "targetKey": "b1.vocab.nederlanki.c07ad1ed0069",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795319856.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795319856.mp3",
+    "sourceNoteIds": [
+      "1722795319856"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-608b632c60be",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Veel studenten kiezen ervoor om te ___ in de zomer om wat extra geld te verdienen.",
+    "targetDutch": "jobben",
+    "answer": "to earn extra income through work without an employment contract",
+    "options": [
+      "jobben",
+      "vrouwe",
+      "lawaaien",
+      "zinloos"
+    ],
+    "exampleSentence": "Veel studenten kiezen ervoor om te jobben in de zomer om wat extra geld te verdienen.",
+    "exampleTranslation": "Many students choose to job during the summer to earn some extra money.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "jobben",
+    "targetKey": "b1.vocab.nederlanki.608b632c60be",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795324502.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795324502.mp3",
+    "sourceNoteIds": [
+      "1722795324502"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-da472ba2a50c",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Dat ___ speelt elke dag voetbal op het plein met zijn vrienden.",
+    "targetDutch": "joch",
+    "answer": "(informal) young man in the time around puberty",
+    "options": [
+      "joch",
+      "sheriff",
+      "extreem",
+      "systeem"
+    ],
+    "exampleSentence": "Dat joch speelt elke dag voetbal op het plein met zijn vrienden.",
+    "exampleTranslation": "That young man plays soccer on the square with his friends every day.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "joch",
+    "targetKey": "b1.vocab.nederlanki.da472ba2a50c",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795313175.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795313175.mp3",
+    "sourceNoteIds": [
+      "1722795313175"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-38351eb8bfe9",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Het ___ speelde vrolijk in de tuin met zijn nieuwe bal.",
+    "targetDutch": "jochie",
+    "answer": "diminutive singular form of the noun \"joch\" (boy or lad)",
+    "options": [
+      "jochie",
+      "bergen",
+      "opruimen",
+      "cake"
+    ],
+    "exampleSentence": "Het jochie speelde vrolijk in de tuin met zijn nieuwe bal.",
+    "exampleTranslation": "The little boy played happily in the garden with his new ball.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "jochie",
+    "targetKey": "b1.vocab.nederlanki.38351eb8bfe9",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795283103.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795283103.mp3",
+    "sourceNoteIds": [
+      "1722795283103"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-72de79b8f73d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De ___ in de bibliotheek sprak met zoveel beleefdheid dat iedereen gecharmeerd was.",
+    "targetDutch": "jongedame",
+    "answer": "a young woman of considerable refinement",
+    "options": [
+      "jongedame",
+      "trekken",
+      "hij",
+      "Veronica"
+    ],
+    "exampleSentence": "De jongedame in de bibliotheek sprak met zoveel beleefdheid dat iedereen gecharmeerd was.",
+    "exampleTranslation": "The young lady in the library spoke with such politeness that everyone was charmed.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "jongedame",
+    "targetKey": "a2.vocab.nederlanki.72de79b8f73d",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795349482.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795349482.mp3",
+    "sourceNoteIds": [
+      "1722795349482"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-26ec8948852e",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De ___ hielp de oude vrouw haar boodschappen naar de auto te dragen.",
+    "targetDutch": "jongeman",
+    "answer": "a young person of the male gender",
+    "options": [
+      "jongeman",
+      "klere",
+      "wennen",
+      "Londen"
+    ],
+    "exampleSentence": "De jongeman hielp de oude vrouw haar boodschappen naar de auto te dragen.",
+    "exampleTranslation": "The young man helped the old woman carry her groceries to the car.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "jongeman",
+    "targetKey": "b1.vocab.nederlanki.26ec8948852e",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795338200.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795338200.mp3",
+    "sourceNoteIds": [
+      "1722795338200"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-5ad9ce750a0f",
+    "level": "A1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De ___ probeerde indruk te maken op zijn vrienden door een gewaagde stunt uit te voeren.",
+    "targetDutch": "jongen",
+    "answer": "immature male",
+    "options": [
+      "jongen",
+      "verlangen",
+      "jury",
+      "vuren"
+    ],
+    "exampleSentence": "De jongen probeerde indruk te maken op zijn vrienden door een gewaagde stunt uit te voeren.",
+    "exampleTranslation": "The boy tried to impress his friends by performing a daring stunt.",
+    "grammarNote": "",
+    "note": "Provisional A1 estimate (core-word-list); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "jongen",
+    "targetKey": "a1.vocab.nederlanki.5ad9ce750a0f",
+    "moduleRefs": [
+      "zg-1.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795328601.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795328601.mp3",
+    "sourceNoteIds": [
+      "1722795328601",
+      "1722795328633"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "In het voorjaar jongen de vossen van het bos.",
+        "translation": "In the spring, the foxes of the forest give birth.",
+        "imageUrl": "assets/nederlanki/note-1722795328633.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795328633.mp3",
+        "sourceNoteId": "1722795328633",
+        "meaning": "intransitive (of animals) to give birth to offspring"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "core-word-list",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "intransitive (of animals) to give birth to offspring"
+    ]
+  },
+  {
+    "id": "nederlanki-6393663076cf",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Het ___ speelt vrolijk in de tuin met zijn bal.",
+    "targetDutch": "jongetje",
+    "answer": "Diminutive singular form of the noun jongen (boy)",
+    "options": [
+      "jongetje",
+      "beschikbaar",
+      "opwinden",
+      "cel"
+    ],
+    "exampleSentence": "Het jongetje speelt vrolijk in de tuin met zijn bal.",
+    "exampleTranslation": "The little boy plays happily in the garden with his ball.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "jongetje",
+    "targetKey": "b1.vocab.nederlanki.6393663076cf",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795228206.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795228206.mp3",
+    "sourceNoteIds": [
+      "1722795228206"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-aff9360d5e8d",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "In informele gesprekken begon hij te ___, hoewel het formeel gezien beleefder was om 'u' te gebruiken.",
+    "targetDutch": "jouen",
+    "answer": "To use 'jij' and 'jou' as forms of address (while 'u' might be more appropriate)",
+    "options": [
+      "jouen",
+      "herinneren",
+      "vergissing",
+      "journalist"
+    ],
+    "exampleSentence": "In informele gesprekken begon hij te jouen, hoewel het formeel gezien beleefder was om 'u' te gebruiken.",
+    "exampleTranslation": "In informal conversations, he began to use 'jij' and 'jou' although formally it was more polite to use 'u'.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "jouen",
+    "targetKey": "b1.vocab.nederlanki.aff9360d5e8d",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795358582.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795358582.mp3",
+    "sourceNoteIds": [
+      "1722795358582"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-563773f188ec",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "work · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De ___ onderzocht zorgvuldig alle feiten voordat hij het artikel publiceerde.",
+    "targetDutch": "journalist",
+    "answer": "(profession) (media) reporter, someone who publishes news facts",
+    "options": [
+      "journalist",
+      "succes",
+      "goedemorgen",
+      "uitnodigen"
+    ],
+    "exampleSentence": "De journalist onderzocht zorgvuldig alle feiten voordat hij het artikel publiceerde.",
+    "exampleTranslation": "The journalist carefully investigated all the facts before publishing the article.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "journalist",
+    "targetKey": "a2.vocab.nederlanki.563773f188ec",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795357957.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795357957.mp3",
+    "sourceNoteIds": [
+      "1722795357957"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "medium"
+  },
+  {
+    "id": "nederlanki-e6722b126605",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Tijdens het debat begonnen sommige toeschouwers te ___ toen ze het niet eens waren met de spreker.",
+    "targetDutch": "jouwen",
+    "answer": "to express disapproval and contempt loudly and vocally",
+    "options": [
+      "jouwen",
+      "boerderij",
+      "plechtig",
+      "dapper"
+    ],
+    "exampleSentence": "Tijdens het debat begonnen sommige toeschouwers te jouwen toen ze het niet eens waren met de spreker.",
+    "exampleTranslation": "During the debate, some spectators began to jeer loudly when they disagreed with the speaker.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "jouwen",
+    "targetKey": "b1.vocab.nederlanki.e6722b126605",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795361151.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795361151.mp3",
+    "sourceNoteIds": [
+      "1722795361151"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-3d8d5dbcba03",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De ___ in de bloemenwinkel hielp me vriendelijk met mijn aankoop.",
+    "targetDutch": "juffrouw",
+    "answer": "young, usually unmarried, woman",
+    "options": [
+      "juffrouw",
+      "activeren",
+      "naam",
+      "bende"
+    ],
+    "exampleSentence": "De juffrouw in de bloemenwinkel hielp me vriendelijk met mijn aankoop.",
+    "exampleTranslation": "The young lady in the flower shop kindly helped me with my purchase.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "juffrouw",
+    "targetKey": "b1.vocab.nederlanki.3d8d5dbcba03",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795214604.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795214604.mp3",
+    "sourceNoteIds": [
+      "1722795214604",
+      "1722795214630"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "De juffrouw leest een spannend verhaal voor aan de kinderen in de klas.",
+        "translation": "The teacher reads an exciting story to the children in the classroom.",
+        "imageUrl": "assets/nederlanki/note-1722795214630.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795214630.mp3",
+        "sourceNoteId": "1722795214630",
+        "meaning": "(children\"s language) teacher, schoolmistress, miss"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "(children\"s language) teacher, schoolmistress, miss"
+    ]
+  },
+  {
+    "id": "nederlanki-b2338ebb683e",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijvoeglijk naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Het is altijd belangrijk om de ___ antwoorden te geven tijdens een examen.",
+    "targetDutch": "juist",
+    "answer": "as it should be, correct",
+    "options": [
+      "juist",
+      "standaard",
+      "gemakkelijk",
+      "toevallen"
+    ],
+    "exampleSentence": "Het is altijd belangrijk om de juist antwoorden te geven tijdens een examen.",
+    "exampleTranslation": "It is always important to give the correct answers during an exam.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "juist",
+    "targetKey": "b1.vocab.nederlanki.b2338ebb683e",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795249532.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795249532.mp3",
+    "sourceNoteIds": [
+      "1722795249532",
+      "1722795249553",
+      "1722795249579"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Ik heb juist de deur gesloten toen je aankwam.",
+        "translation": "I just closed the door when you arrived.",
+        "imageUrl": "assets/nederlanki/note-1722795249553.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795249553.mp3",
+        "sourceNoteId": "1722795249553",
+        "meaning": "just now, a moment ago, recently, just, a little while ago, just now, just now"
+      },
+      {
+        "sentence": "Hij dacht dat het moeilijk zou zijn, maar juist het tegenovergestelde bleek waar te zijn.",
+        "translation": "He thought it would be difficult, but in fact, the opposite turned out to be true.",
+        "imageUrl": "assets/nederlanki/note-1722795249579.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795249579.mp3",
+        "sourceNoteId": "1722795249579",
+        "meaning": "in contrast to what was previously mentioned"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "just now, a moment ago, recently, just, a little while ago, just now, just now",
+      "in contrast to what was previously mentioned"
+    ]
+  },
+  {
+    "id": "nederlanki-ee7b092d6fb4",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijvoeglijk naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Hij koos de ___ sleutel voor het slot.",
+    "targetDutch": "juiste",
+    "answer": "inflected form of the positive degree of correct",
+    "options": [
+      "juiste",
+      "broek",
+      "prima",
+      "diamanten"
+    ],
+    "exampleSentence": "Hij koos de juiste sleutel voor het slot.",
+    "exampleTranslation": "He chose the correct key for the lock.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "juiste",
+    "targetKey": "b1.vocab.nederlanki.ee7b092d6fb4",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795347654.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795347654.mp3",
+    "sourceNoteIds": [
+      "1722795347654"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-eba744c8533d",
+    "level": "B1",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "daily routine · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "In ___ genieten veel mensen van hun zomervakantie en bezoeken ze prachtige stranden.",
+    "targetDutch": "juli",
+    "answer": "(timekeeping) the seventh month of the year according to the Gregorian calendar",
+    "options": [
+      "juli",
+      "drankje",
+      "slimme",
+      "flikkeren"
+    ],
+    "exampleSentence": "In juli genieten veel mensen van hun zomervakantie en bezoeken ze prachtige stranden.",
+    "exampleTranslation": "In July, many people enjoy their summer vacation and visit beautiful beaches.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "juli",
+    "targetKey": "b1.vocab.nederlanki.eba744c8533d",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795319501.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795319501.mp3",
+    "sourceNoteIds": [
+      "1722795319501"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "medium"
+  },
+  {
+    "id": "nederlanki-3885921bd547",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Persoonlijk voornaamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "___ gaan morgen naar het museum voor een educatieve excursie.",
+    "targetDutch": "jullie",
+    "answer": "nominative (subject)",
+    "options": [
+      "jullie",
+      "privacy",
+      "dichterbij",
+      "schoonheid"
+    ],
+    "exampleSentence": "Jullie gaan morgen naar het museum voor een educatieve excursie.",
+    "exampleTranslation": "You all are going to the museum tomorrow for an educational excursion.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "jullie",
+    "targetKey": "a2.vocab.nederlanki.3885921bd547",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795241204.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795241204.mp3",
+    "sourceNoteIds": [
+      "1722795241204",
+      "1722795241231",
+      "1722795241253"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Ik heb een cadeautje voor jullie gekocht.",
+        "translation": "I bought a gift for you (all).",
+        "imageUrl": "assets/nederlanki/note-1722795241231.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795241231.mp3",
+        "sourceNoteId": "1722795241231",
+        "meaning": "dative (indirect object)"
+      },
+      {
+        "sentence": "Ik heb jullie gezien in het park gisteren.",
+        "translation": "I saw you all in the park yesterday.",
+        "imageUrl": "assets/nederlanki/note-1722795241253.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795241253.mp3",
+        "sourceNoteId": "1722795241253",
+        "meaning": "accusative (direct object)"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "dative (indirect object)",
+      "accusative (direct object)"
+    ]
+  }
+]

@@ -1,0 +1,2179 @@
+[
+  {
+    "id": "anki-ce1d-in-de-buurt-0fe33c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "public services",
+    "topic": "aankopen en diensten · diensten",
+    "objective": "Understand and use a Dutch term from the source theme “aankopen en diensten”.",
+    "prompt": "Ik woon ___ van het station.",
+    "targetDutch": "in de buurt",
+    "answer": "neighborhood",
+    "options": [
+      "in de buurt",
+      "het postkantoor",
+      "uitleggen",
+      "de gemeente"
+    ],
+    "exampleSentence": "Ik woon in de buurt van het station.",
+    "exampleTranslation": "I live near the station.",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: aankopen en diensten; subtheme: diensten. Original Dutch example written for this app.",
+    "sourceTerm": "in de buurt",
+    "targetKey": "a2.vocab.anki.ce1d.in.de.buurt",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "anki-ce1d-uitleggen-8cf77a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "public services",
+    "topic": "aankopen en diensten · diensten",
+    "objective": "Understand and use a Dutch term from the source theme “aankopen en diensten”.",
+    "prompt": "Kunt u ___ waar het loket is?",
+    "targetDutch": "uitleggen",
+    "answer": "to explain",
+    "options": [
+      "uitleggen",
+      "in de buurt",
+      "het postkantoor",
+      "de gemeente"
+    ],
+    "exampleSentence": "Kunt u uitleggen waar het loket is?",
+    "exampleTranslation": "Can you explain where the counter is?",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: aankopen en diensten; subtheme: diensten. Original Dutch example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "uitleggen",
+    "targetKey": "a2.vocab.anki.ce1d.uitleggen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795285252.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795285252.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De leraar nam de tijd om de moeilijke wiskundeformule aan de leerlingen uit te leggen.",
+        "translation": "The teacher took the time to explain the difficult math formula to the students.",
+        "sourceNoteId": "1722795285252",
+        "meaning": "ditransitive, to make something understood; to explain something; to make something comprehensible",
+        "imageUrl": "assets/nederlanki/note-1722795285252.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795285252.mp3"
+      },
+      {
+        "sentence": "De leraar nam de tijd om de complexe wiskundige theorie aan de leerlingen uit te leggen.",
+        "translation": "The teacher took the time to explain the complex mathematical theory to the students.",
+        "sourceNoteId": "1722795285280",
+        "imageUrl": "assets/nederlanki/note-1722795285280.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795285280.mp3",
+        "meaning": "to explain or clarify something using words or actions"
+      },
+      {
+        "sentence": "De leraar probeert elke dag de complexe wiskundeformules aan de studenten uit te leggen.",
+        "translation": "The teacher tries to explain the complex math formulas to the students every day.",
+        "sourceNoteId": "1722795285303",
+        "imageUrl": "assets/nederlanki/note-1722795285303.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795285303.mp3",
+        "meaning": "transitive verb to lay something out or explain"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795285252",
+      "1722795285280",
+      "1722795285303"
+    ],
+    "additionalMeanings": [
+      "ditransitive, to make something understood; to explain something; to make something comprehensible",
+      "to explain or clarify something using words or actions",
+      "transitive verb to lay something out or explain"
+    ]
+  },
+  {
+    "id": "anki-ce1d-en-094b0f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "conjonctions de coordination · -",
+    "objective": "Understand and use a Dutch term from the source theme “conjonctions de coordination”.",
+    "prompt": "Ik koop brood ___ kaas.",
+    "targetDutch": "en",
+    "answer": "and",
+    "options": [
+      "en",
+      "of",
+      "maar",
+      "wat?"
+    ],
+    "exampleSentence": "Ik koop brood ___ kaas.",
+    "exampleTranslation": "I buy bread and cheese.",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: conjonctions de coordination; subtheme: -. Original Dutch example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "en",
+    "targetKey": "a2.vocab.anki.ce1d.en",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795328175.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795328175.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Ik wil appels en sinaasappels kopen.",
+        "translation": "I want to buy apples and oranges.",
+        "sourceNoteId": "1722795328175",
+        "meaning": "is used to connect clauses or concepts together",
+        "imageUrl": "assets/nederlanki/note-1722795328175.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795328175.mp3"
+      },
+      {
+        "sentence": "Ik heb appels, peren en bananen gekocht.",
+        "translation": "I bought apples, pears, and bananas.",
+        "sourceNoteId": "1722795328205",
+        "imageUrl": "assets/nederlanki/note-1722795328205.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795328205.mp3",
+        "meaning": "used between the last words of a listing"
+      },
+      {
+        "sentence": "Twee en twee is vier.",
+        "translation": "Two and two is four.",
+        "sourceNoteId": "1722795328231",
+        "imageUrl": "assets/nederlanki/note-1722795328231.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795328231.mp3",
+        "meaning": "used as a synonym for the mathematical operation plus"
+      },
+      {
+        "sentence": "In formele systemen wordt 'en' gebruikt om een verbinding tussen twee proposities aan te duiden.",
+        "translation": "In formal systems, 'en' is used to indicate a connection between two propositions.",
+        "sourceNoteId": "1722795328251",
+        "imageUrl": "assets/nederlanki/note-1722795328251.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795328251.mp3",
+        "meaning": "(in logic) as a shorthand for a conjunction."
+      },
+      {
+        "sentence": "Hij is geslaagd voor zowel fysica en wiskunde als chemie.",
+        "translation": "He has passed both physics and mathematics as well as chemistry.",
+        "sourceNoteId": "1722795328283",
+        "imageUrl": "assets/nederlanki/note-1722795328283.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795328283.mp3",
+        "meaning": "in (only in the following connections)"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795328175",
+      "1722795328205",
+      "1722795328231",
+      "1722795328251",
+      "1722795328283"
+    ],
+    "additionalMeanings": [
+      "is used to connect clauses or concepts together",
+      "used between the last words of a listing",
+      "used as a synonym for the mathematical operation plus",
+      "(in logic) as a shorthand for a conjunction.",
+      "in (only in the following connections)"
+    ]
+  },
+  {
+    "id": "anki-ce1d-of-de04fa",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "conjonctions de coordination · -",
+    "objective": "Understand and use a Dutch term from the source theme “conjonctions de coordination”.",
+    "prompt": "Wil je thee ___ koffie?",
+    "targetDutch": "of",
+    "answer": "or",
+    "options": [
+      "of",
+      "en",
+      "maar",
+      "wat?"
+    ],
+    "exampleSentence": "Wil je thee of koffie?",
+    "exampleTranslation": "Would you like tea or coffee?",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: conjonctions de coordination; subtheme: -. Original Dutch example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "of",
+    "targetKey": "a2.vocab.anki.ce1d.of",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795232705.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795232705.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Wil je koffie of thee bij het ontbijt?",
+        "translation": "Do you want coffee or tea with breakfast?",
+        "sourceNoteId": "1722795232705",
+        "meaning": "and else (coordinating): used to indicate a choice, where all options are explicitly mentioned",
+        "imageUrl": "assets/nederlanki/note-1722795232705.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795232705.mp3"
+      },
+      {
+        "sentence": "Ik weet niet zeker of ik naar het feest kan komen.",
+        "translation": "I am not sure whether or not I can come to the party.",
+        "sourceNoteId": "1722795232728",
+        "imageUrl": "assets/nederlanki/note-1722795232728.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795232728.mp3",
+        "meaning": "whether or not (subordinating): introduction of a clause to indicate uncertainty"
+      },
+      {
+        "sentence": "Hij is moe, of hij heeft gewoon geen zin meer.",
+        "translation": "He is tired, in other words, he just does not feel like it anymore.",
+        "sourceNoteId": "1722795232757",
+        "imageUrl": "assets/nederlanki/note-1722795232757.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795232757.mp3",
+        "meaning": "in other words (explanatory)"
+      },
+      {
+        "sentence": "Het duurt of vijf of tien minuten om daar te komen.",
+        "translation": "It takes approximately five or ten minutes to get there.",
+        "sourceNoteId": "1722795232778",
+        "imageUrl": "assets/nederlanki/note-1722795232778.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795232778.mp3",
+        "meaning": "approximately (estimating)"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795232705",
+      "1722795232728",
+      "1722795232757",
+      "1722795232778"
+    ],
+    "additionalMeanings": [
+      "and else (coordinating): used to indicate a choice, where all options are explicitly mentioned",
+      "whether or not (subordinating): introduction of a clause to indicate uncertainty",
+      "in other words (explanatory)",
+      "approximately (estimating)"
+    ]
+  },
+  {
+    "id": "anki-ce1d-maar-4fecc5",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "conjonctions de coordination · -",
+    "objective": "Understand and use a Dutch term from the source theme “conjonctions de coordination”.",
+    "prompt": "Ik wil wandelen, ___ het regent.",
+    "targetDutch": "maar",
+    "answer": "but",
+    "options": [
+      "maar",
+      "en",
+      "of",
+      "wat?"
+    ],
+    "exampleSentence": "Ik wil wandelen, ___ het regent.",
+    "exampleTranslation": "I want to walk, but it is raining.",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: conjonctions de coordination; subtheme: -. Original Dutch example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "maar",
+    "targetKey": "a2.vocab.anki.ce1d.maar",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795350755.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795350755.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Het was een mooie dag, maar plotseling begon het te regenen.",
+        "translation": "It was a beautiful day, but suddenly it started to rain.",
+        "sourceNoteId": "1722795350755",
+        "meaning": "A coordinating conjunction that introduces an objection, it introduces a clause or part of a sentence that contradicts or is in content contrast with the previous clause or part of a sentence",
+        "imageUrl": "assets/nederlanki/note-1722795350755.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795350755.mp3"
+      },
+      {
+        "sentence": "Zijn maar tegen het plan was dat het te veel kosten zou meebrengen.",
+        "translation": "His objection to the plan was that it would incur too much cost.",
+        "sourceNoteId": "1722795350777",
+        "imageUrl": "assets/nederlanki/note-1722795350777.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795350777.mp3",
+        "meaning": "objection, argument"
+      },
+      {
+        "sentence": "De maar in de Eifel is ontstaan door een explosieve geologische gebeurtenis miljoenen jaren geleden.",
+        "translation": "The maar in the Eifel was formed by an explosive geological event millions of years ago.",
+        "sourceNoteId": "1722795350807",
+        "imageUrl": "assets/nederlanki/note-1722795350807.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795350807.mp3",
+        "meaning": "(geography) a maar (a bowl-shaped depression in non-volcanic rock)"
+      },
+      {
+        "sentence": "Ik wil maar één stuk taart, niet meer.",
+        "translation": "I want only one piece of cake, no more.",
+        "sourceNoteId": "1722795350826",
+        "imageUrl": "assets/nederlanki/note-1722795350826.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795350826.mp3",
+        "meaning": "only"
+      },
+      {
+        "sentence": "Ik ben maar naar de film gegaan, want ik wist echt niet wat anders te doen vanavond.",
+        "translation": "I just went to the movie because I really didn't know what else to do tonight.",
+        "sourceNoteId": "1722795350856",
+        "imageUrl": "assets/nederlanki/note-1722795350856.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795350856.mp3",
+        "meaning": "for lack of better, not knowing what else to do"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795350755",
+      "1722795350777",
+      "1722795350807",
+      "1722795350826",
+      "1722795350856"
+    ],
+    "additionalMeanings": [
+      "A coordinating conjunction that introduces an objection, it introduces a clause or part of a sentence that contradicts or is in content contrast with the previous clause or part of a sentence",
+      "objection, argument",
+      "(geography) a maar (a bowl-shaped depression in non-volcanic rock)",
+      "only",
+      "for lack of better, not knowing what else to do"
+    ]
+  },
+  {
+    "id": "anki-ce1d-op-school-8457ff",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "dagelijks leven · op school",
+    "objective": "Understand and use a Dutch term from the source theme “dagelijks leven”.",
+    "prompt": "___ leer ik nieuwe woorden.",
+    "targetDutch": "op school",
+    "answer": "at school",
+    "options": [
+      "op school",
+      "voor school werken",
+      "mijn huiswerk voor wiskunde maken",
+      "nul"
+    ],
+    "exampleSentence": "Op school leer ik nieuwe woorden.",
+    "exampleTranslation": "At school, I learn new words.",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: dagelijks leven; subtheme: op school. Original Dutch example written for this app.",
+    "sourceTerm": "op school",
+    "targetKey": "a2.vocab.anki.ce1d.op.school",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "anki-ce1d-voor-school-werken-e47087",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "dagelijks leven · op school",
+    "objective": "Understand and use a Dutch term from the source theme “dagelijks leven”.",
+    "prompt": "Vanavond moet ik nog ___.",
+    "targetDutch": "voor school werken",
+    "answer": "to do schoolwork",
+    "options": [
+      "voor school werken",
+      "op school",
+      "mijn huiswerk voor wiskunde maken",
+      "nul"
+    ],
+    "exampleSentence": "Vanavond moet ik nog voor school werken.",
+    "exampleTranslation": "Tonight I still have to do schoolwork.",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: dagelijks leven; subtheme: op school. Original Dutch example written for this app.",
+    "sourceTerm": "voor school werken",
+    "targetKey": "a2.vocab.anki.ce1d.voor.school.werken",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "anki-ce1d-mijn-huiswerk-voor-wiskunde-maken-a03c79",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "dagelijks leven · op school",
+    "objective": "Understand and use a Dutch term from the source theme “dagelijks leven”.",
+    "prompt": "Ik moet vanavond ___.",
+    "targetDutch": "mijn huiswerk voor wiskunde maken",
+    "answer": "to do my math homework",
+    "options": [
+      "mijn huiswerk voor wiskunde maken",
+      "op school",
+      "voor school werken",
+      "nul"
+    ],
+    "exampleSentence": "Ik moet vanavond mijn huiswerk voor wiskunde maken.",
+    "exampleTranslation": "I have to do my math homework tonight.",
+    "grammarNote": "",
+    "note": "The source wording is awkward; this example uses the natural phrase mijn huiswerk voor wiskunde maken. Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: dagelijks leven; subtheme: op school. Original Dutch example written for this app.",
+    "sourceTerm": "mijn huistaak wiskunde maken",
+    "targetKey": "a2.vocab.anki.ce1d.mijn.huiswerk.voor.wiskunde.maken",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "anki-ce1d-nul-d97929",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "de getallen · -",
+    "objective": "Understand and use a Dutch term from the source theme “de getallen”.",
+    "prompt": "Ik heb ___ euro in mijn portemonnee.",
+    "targetDutch": "nul",
+    "answer": "zero",
+    "options": [
+      "nul",
+      "op school",
+      "voor school werken",
+      "mijn huiswerk voor wiskunde maken"
+    ],
+    "exampleSentence": "Ik heb nul euro in mijn portemonnee.",
+    "exampleTranslation": "I have zero euros in my wallet.",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: de getallen; subtheme: -. Original Dutch example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "nul",
+    "targetKey": "a2.vocab.anki.ce1d.nul",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795260780.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795260780.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Het aantal fouten in zijn antwoord was nul.",
+        "translation": "The number of errors in his answer was zero.",
+        "sourceNoteId": "1722795260780",
+        "meaning": "0, one less than one",
+        "imageUrl": "assets/nederlanki/note-1722795260780.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795260780.mp3"
+      },
+      {
+        "sentence": "In de wiskunde staat nul voor het getal dat de afwezigheid van waarde betekent.",
+        "translation": "In mathematics, zero represents the number signifying the absence of value.",
+        "sourceNoteId": "1722795260809",
+        "imageUrl": "assets/nederlanki/note-1722795260809.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795260809.mp3",
+        "meaning": "nothing, the absence of something"
+      },
+      {
+        "sentence": "Hij is echt een nul; hij kan zelfs de makkelijkste taken niet uitvoeren.",
+        "translation": "He is truly a zero; he can’t even perform the simplest tasks.",
+        "sourceNoteId": "1722795260829",
+        "imageUrl": "assets/nederlanki/note-1722795260829.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795260829.mp3",
+        "meaning": "(insult) someone who is good for nothing"
+      },
+      {
+        "sentence": "In de wiskundeles leerde de kinderen dat nul het enige getal is dat geen waarde vertegenwoordigt.",
+        "translation": "In the math class, the children learned that zero is the only number that represents no value.",
+        "sourceNoteId": "1722795260859",
+        "imageUrl": "assets/nederlanki/note-1722795260859.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795260859.mp3",
+        "meaning": "(mathematics) the digit zero"
+      },
+      {
+        "sentence": "Onze verdediging was zo sterk dat de tegenstanders op nul bleven staan tijdens de hele wedstrijd.",
+        "translation": "Our defense was so strong that the opponents remained scoreless throughout the entire match.",
+        "sourceNoteId": "1722795260879",
+        "imageUrl": "assets/nederlanki/note-1722795260879.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795260879.mp3",
+        "meaning": "(sport) condition in which the opponent has not been able to score in a match"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795260780",
+      "1722795260809",
+      "1722795260829",
+      "1722795260859",
+      "1722795260879"
+    ],
+    "additionalMeanings": [
+      "0, one less than one",
+      "nothing, the absence of something",
+      "(insult) someone who is good for nothing",
+      "(mathematics) the digit zero",
+      "(sport) condition in which the opponent has not been able to score in a match"
+    ]
+  },
+  {
+    "id": "anki-ce1d-een-312130",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "de getallen · -",
+    "objective": "Understand and use a Dutch term from the source theme “de getallen”.",
+    "prompt": "Ik koop ___ kaartje voor de bus.",
+    "targetDutch": "een",
+    "answer": "one",
+    "options": [
+      "een",
+      "op school",
+      "voor school werken",
+      "mijn huiswerk voor wiskunde maken"
+    ],
+    "exampleSentence": "Ik koop een kaartje voor de bus.",
+    "exampleTranslation": "I buy one bus ticket.",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: de getallen; subtheme: -. Original Dutch example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "een",
+    "targetKey": "a2.vocab.anki.ce1d.een",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795235230.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795235230.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Een balans zoeken in je leven is een belangrijke stap naar geluk.",
+        "translation": "Finding a balance in your life is an important step toward happiness.",
+        "sourceNoteId": "1722795235230",
+        "meaning": "one forming a whole",
+        "imageUrl": "assets/nederlanki/note-1722795235230.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795235230.mp3"
+      },
+      {
+        "sentence": "Hij eindigde als een in de wedstrijd, wat betekende dat hij de eerste plaats behaalde.",
+        "translation": "He finished as one in the competition, meaning he secured the first place.",
+        "sourceNoteId": "1722795235257",
+        "imageUrl": "assets/nederlanki/note-1722795235257.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795235257.mp3",
+        "meaning": "that which is designated with 1 in an (rank) ordering"
+      },
+      {
+        "sentence": "In de klas schreef de leraar een groot cijfer een op het bord.",
+        "translation": "In the classroom, the teacher wrote a big number one on the board.",
+        "sourceNoteId": "1722795235280",
+        "imageUrl": "assets/nederlanki/note-1722795235280.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795235280.mp3",
+        "meaning": "the number 1"
+      },
+      {
+        "sentence": "Een appel per dag houdt de dokter weg.",
+        "translation": "An apple a day keeps the doctor away.",
+        "sourceNoteId": "1722795235308",
+        "imageUrl": "assets/nederlanki/note-1722795235308.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795235308.mp3",
+        "meaning": "a single thing or person (as opposed to multiple)"
+      },
+      {
+        "sentence": "De nieuwe multifunctionele tafel is een combinatie van een bureau, plank en kast in één.",
+        "translation": "The new multifunctional table is a combination of a desk, shelf, and cabinet in one.",
+        "sourceNoteId": "1722795235328",
+        "imageUrl": "assets/nederlanki/note-1722795235328.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795235328.mp3",
+        "meaning": "different items that are so interconnected that they have essentially become a single object"
+      },
+      {
+        "sentence": "Hij was een en al enthousiasme toen hij het goede nieuws hoorde.",
+        "translation": "He was wholly enthusiastic when he heard the good news.",
+        "sourceNoteId": "1722795235358",
+        "imageUrl": "assets/nederlanki/note-1722795235358.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795235358.mp3",
+        "meaning": "wholly, entirely"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795235230",
+      "1722795235257",
+      "1722795235280",
+      "1722795235308",
+      "1722795235328",
+      "1722795235358"
+    ],
+    "additionalMeanings": [
+      "one forming a whole",
+      "that which is designated with 1 in an (rank) ordering",
+      "the number 1",
+      "a single thing or person (as opposed to multiple)",
+      "different items that are so interconnected that they have essentially become a single object",
+      "wholly, entirely"
+    ]
+  },
+  {
+    "id": "anki-ce1d-twee-ddb75f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "de getallen · -",
+    "objective": "Understand and use a Dutch term from the source theme “de getallen”.",
+    "prompt": "Er staan ___ stoelen bij de tafel.",
+    "targetDutch": "twee",
+    "answer": "two",
+    "options": [
+      "twee",
+      "op school",
+      "voor school werken",
+      "mijn huiswerk voor wiskunde maken"
+    ],
+    "exampleSentence": "Er staan twee stoelen bij de tafel.",
+    "exampleTranslation": "There are two chairs by the table.",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: de getallen; subtheme: -. Original Dutch example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "twee",
+    "targetKey": "a2.vocab.anki.ce1d.twee",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795239230.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795239230.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Hij heeft twee katten die altijd in de tuin spelen.",
+        "translation": "He has two cats that always play in the garden.",
+        "sourceNoteId": "1722795239230",
+        "meaning": "the number two",
+        "imageUrl": "assets/nederlanki/note-1722795239230.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795239230.mp3"
+      },
+      {
+        "sentence": "Ik heb twee appels gekocht bij de markt.",
+        "translation": "I bought two apples at the market.",
+        "sourceNoteId": "1722795239257",
+        "imageUrl": "assets/nederlanki/note-1722795239257.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795239257.mp3",
+        "meaning": "that which is indicated with 2 in a (rank) order"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795239230",
+      "1722795239257"
+    ],
+    "additionalMeanings": [
+      "the number two",
+      "that which is indicated with 2 in a (rank) order"
+    ]
+  },
+  {
+    "id": "anki-ce1d-hoe-laat-is-het-7970a0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "de tijd · -",
+    "objective": "Understand and use a Dutch term from the source theme “de tijd”.",
+    "prompt": "___ De trein vertrekt zo.",
+    "targetDutch": "Hoe laat is het?",
+    "answer": "What time is it?",
+    "options": [
+      "Hoe laat is het?",
+      "op school",
+      "voor school werken",
+      "mijn huiswerk voor wiskunde maken"
+    ],
+    "exampleSentence": "Hoe laat is het? De trein vertrekt zo.",
+    "exampleTranslation": "What time is it? The train leaves soon.",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: de tijd; subtheme: -. Original Dutch example written for this app.",
+    "sourceTerm": "Hoe laat is het ?",
+    "targetKey": "a2.vocab.anki.ce1d.hoe.laat.is.het",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "anki-ce1d-het-is-twee-uur-b759c5",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "de tijd · -",
+    "objective": "Understand and use a Dutch term from the source theme “de tijd”.",
+    "prompt": "___; de les begint nu.",
+    "targetDutch": "Het is twee uur",
+    "answer": "It is two o’clock",
+    "options": [
+      "Het is twee uur",
+      "op school",
+      "voor school werken",
+      "mijn huiswerk voor wiskunde maken"
+    ],
+    "exampleSentence": "Het is twee uur; de les begint nu.",
+    "exampleTranslation": "It is two o’clock; the lesson starts now.",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: de tijd; subtheme: -. Original Dutch example written for this app.",
+    "sourceTerm": "Het is twee uur",
+    "targetKey": "a2.vocab.anki.ce1d.het.is.twee.uur",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "anki-ce1d-eten-27995d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "eten en drinken · basis woorden",
+    "objective": "Understand and use a Dutch term from the source theme “eten en drinken”.",
+    "prompt": "We ___ samen om zes uur.",
+    "targetDutch": "eten",
+    "answer": "to eat",
+    "options": [
+      "eten",
+      "lusten",
+      "het lievelingsgerecht",
+      "brood"
+    ],
+    "exampleSentence": "We eten samen om zes uur.",
+    "exampleTranslation": "We eat together at six o’clock.",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: eten en drinken; subtheme: basis woorden. Original Dutch example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "eten",
+    "targetKey": "a2.vocab.anki.ce1d.eten",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795279758.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795279758.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Elke avond gaat hij naar zijn favoriete restaurant om daar te eten.",
+        "translation": "Every evening he goes to his favorite restaurant to eat there.",
+        "sourceNoteId": "1722795279758",
+        "meaning": "transitive verb for the consumption of food",
+        "imageUrl": "assets/nederlanki/note-1722795279758.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795279758.mp3"
+      },
+      {
+        "sentence": "Divers voedsel is essentieel omdat goed eten helpt om je gezond en energiek te houden.",
+        "translation": "Diverse food is essential because eating well helps to keep you healthy and energetic.",
+        "sourceNoteId": "1722795279779",
+        "imageUrl": "assets/nederlanki/note-1722795279779.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795279779.mp3",
+        "meaning": "that which a person consumes to sustain their metabolism"
+      },
+      {
+        "sentence": "Het avondeten bestaat vanavond uit een driegangenmaaltijd.",
+        "translation": "Tonight\"s dinner consists of a three-course meal.",
+        "sourceNoteId": "1722795279809",
+        "imageUrl": "assets/nederlanki/note-1722795279809.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795279809.mp3",
+        "meaning": "the meal"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795279758",
+      "1722795279779",
+      "1722795279809"
+    ],
+    "additionalMeanings": [
+      "transitive verb for the consumption of food",
+      "that which a person consumes to sustain their metabolism",
+      "the meal"
+    ]
+  },
+  {
+    "id": "anki-ce1d-lusten-ca3784",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "eten en drinken · basis woorden",
+    "objective": "Understand and use a Dutch term from the source theme “eten en drinken”.",
+    "prompt": "Ik leer hoe je het werkwoord ‘___’ gebruikt.",
+    "targetDutch": "lusten",
+    "answer": "to like (food)",
+    "options": [
+      "lusten",
+      "eten",
+      "het lievelingsgerecht",
+      "brood"
+    ],
+    "exampleSentence": "Ik leer hoe je het werkwoord ‘lusten’ gebruikt.",
+    "exampleTranslation": "I am learning how to use the verb “to like (food)”.",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: eten en drinken; subtheme: basis woorden. Original Dutch example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "lusten",
+    "targetKey": "a2.vocab.anki.ce1d.lusten",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795270760.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795270760.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Hoewel hij vis meestal niet lust, maakte hij een uitzondering voor sushi.",
+        "translation": "Although he usually doesn't like fish, he made an exception for sushi.",
+        "sourceNoteId": "1722795270760",
+        "meaning": "transitive (figuratively), to find something pleasant or someone nice, but mainly used in a negative sense",
+        "imageUrl": "assets/nederlanki/note-1722795270760.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795270760.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795270760"
+    ],
+    "additionalMeanings": [
+      "transitive (figuratively), to find something pleasant or someone nice, but mainly used in a negative sense"
+    ]
+  },
+  {
+    "id": "anki-ce1d-het-lievelingsgerecht-e29d88",
+    "level": "A2",
+    "type": "vocab",
+    "category": "food",
+    "topic": "eten en drinken · basis woorden",
+    "objective": "Understand and use a Dutch term from the source theme “eten en drinken”.",
+    "prompt": "Dit is ___ van mijn oma.",
+    "targetDutch": "het lievelingsgerecht",
+    "answer": "favorite dish",
+    "options": [
+      "het lievelingsgerecht",
+      "eten",
+      "lusten",
+      "brood"
+    ],
+    "exampleSentence": "Dit is het lievelingsgerecht van mijn oma.",
+    "exampleTranslation": "This is my grandmother’s favorite dish.",
+    "grammarNote": "",
+    "note": "The source gives a parenthetical variant; this card uses het lievelingsgerecht. Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: eten en drinken; subtheme: basis woorden. Original Dutch example written for this app.",
+    "sourceTerm": "het (lievelings)gerecht",
+    "targetKey": "a2.vocab.anki.ce1d.het.lievelingsgerecht",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "anki-ce1d-wat-a3bbe1",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "nuttige woorden · -",
+    "objective": "Understand and use a Dutch term from the source theme “nuttige woorden”.",
+    "prompt": "___ wil je vandaag drinken?",
+    "targetDutch": "wat",
+    "answer": "what?",
+    "options": [
+      "wat",
+      "en",
+      "of",
+      "maar"
+    ],
+    "exampleSentence": "Wat wil je vandaag drinken?",
+    "exampleTranslation": "What would you like to drink today?",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: nuttige woorden; subtheme: -. Original Dutch example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "wat?",
+    "targetKey": "a2.vocab.anki.ce1d.wat",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795272479.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795272479.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Ik heb wat tijd nodig om deze taak af te maken.",
+        "translation": "I need some time to complete this task.",
+        "sourceNoteId": "1722795272479",
+        "meaning": "something, a little bit",
+        "imageUrl": "assets/nederlanki/note-1722795272479.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795272479.mp3"
+      },
+      {
+        "sentence": "Hij voelde zich wat beter na een goede nachtrust.",
+        "translation": "He felt somewhat better after a good night\"s sleep.",
+        "sourceNoteId": "1722795272506",
+        "imageUrl": "assets/nederlanki/note-1722795272506.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795272506.mp3",
+        "meaning": "somewhat"
+      },
+      {
+        "sentence": "Wat is jouw favoriete kleur?",
+        "translation": "What is your favorite color?",
+        "sourceNoteId": "1722795272531",
+        "imageUrl": "assets/nederlanki/note-1722795272531.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795272531.mp3",
+        "meaning": "to ask about one or more things."
+      },
+      {
+        "sentence": "Hij vroeg haar om alles te vertellen wat ze wist over het incident.",
+        "translation": "He asked her to tell everything that she knew about the incident.",
+        "sourceNoteId": "1722795272558",
+        "imageUrl": "assets/nederlanki/note-1722795272558.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795272558.mp3",
+        "meaning": "after everything, something, nothing, that which"
+      },
+      {
+        "sentence": "De film, wat iedereen leuk vond, was een groot succes.",
+        "translation": "The movie, which everyone liked, was a big success.",
+        "sourceNoteId": "1722795272577",
+        "imageUrl": "assets/nederlanki/note-1722795272577.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795272577.mp3",
+        "meaning": "including antecedent: that which"
+      },
+      {
+        "sentence": "Hij vertelde me alles wat hij gezien had op zijn reis naar Japan.",
+        "translation": "He told me everything that he had seen on his trip to Japan.",
+        "sourceNoteId": "1722795272609",
+        "imageUrl": "assets/nederlanki/note-1722795272609.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795272609.mp3",
+        "meaning": "referring back to an entire sentence"
+      },
+      {
+        "sentence": "Wat een prachtige zonsondergang!",
+        "translation": "What a beautiful sunset!",
+        "sourceNoteId": "1722795272636",
+        "imageUrl": "assets/nederlanki/note-1722795272636.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795272636.mp3",
+        "meaning": "very, much, really"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795272479",
+      "1722795272506",
+      "1722795272531",
+      "1722795272558",
+      "1722795272577",
+      "1722795272609",
+      "1722795272636"
+    ],
+    "additionalMeanings": [
+      "something, a little bit",
+      "somewhat",
+      "to ask about one or more things.",
+      "after everything, something, nothing, that which",
+      "including antecedent: that which",
+      "referring back to an entire sentence",
+      "very, much, really"
+    ]
+  },
+  {
+    "id": "anki-ce1d-veel-5365fc",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "nuttige woorden · -",
+    "objective": "Understand and use a Dutch term from the source theme “nuttige woorden”.",
+    "prompt": "Er staan ___ fietsen bij het station.",
+    "targetDutch": "veel",
+    "answer": "a lot; many",
+    "options": [
+      "veel",
+      "en",
+      "of",
+      "maar"
+    ],
+    "exampleSentence": "Er staan veel fietsen bij het station.",
+    "exampleTranslation": "There are many bicycles at the station.",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: nuttige woorden; subtheme: -. Original Dutch example written for this app.",
+    "sourceTerm": "veel",
+    "targetKey": "a2.vocab.anki.ce1d.veel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "anki-ce1d-ook-bc573a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "nuttige woorden · -",
+    "objective": "Understand and use a Dutch term from the source theme “nuttige woorden”.",
+    "prompt": "Mijn broer komt ___ naar het feest.",
+    "targetDutch": "ook",
+    "answer": "also; too",
+    "options": [
+      "ook",
+      "en",
+      "of",
+      "maar"
+    ],
+    "exampleSentence": "Mijn broer komt ook naar het feest.",
+    "exampleTranslation": "My brother is coming to the party too.",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: nuttige woorden; subtheme: -. Original Dutch example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "ook",
+    "targetKey": "a2.vocab.anki.ce1d.ook",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795372229.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795372229.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Ik wil graag thee, en ik wil ook een koekje.",
+        "translation": "I would like some tea, and I would also like a cookie.",
+        "sourceNoteId": "1722795372229",
+        "meaning": "in addition; further; also",
+        "imageUrl": "assets/nederlanki/note-1722795372229.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795372229.mp3"
+      },
+      {
+        "sentence": "Hij wil ook meegaan, net als de anderen.",
+        "translation": "He wants to go along, just like the others.",
+        "sourceNoteId": "1722795372250",
+        "imageUrl": "assets/nederlanki/note-1722795372250.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795372250.mp3",
+        "meaning": "just like the others"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795372229",
+      "1722795372250"
+    ],
+    "additionalMeanings": [
+      "in addition; further; also",
+      "just like the others"
+    ]
+  },
+  {
+    "id": "anki-ce1d-ik-heb-oorpijn-70db86",
+    "level": "A2",
+    "type": "vocab",
+    "category": "healthcare",
+    "topic": "gezondheid · de ziekten",
+    "objective": "Understand and use a Dutch term from the source theme “gezondheid”.",
+    "prompt": "___ en maak een afspraak bij de dokter.",
+    "targetDutch": "Ik heb oorpijn",
+    "answer": "I have an earache",
+    "options": [
+      "Ik heb oorpijn",
+      "zich voelen",
+      "Ik heb keelpijn",
+      "dokter"
+    ],
+    "exampleSentence": "Ik heb oorpijn en maak een afspraak bij de dokter.",
+    "exampleTranslation": "I have an earache and am making an appointment with the doctor.",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: gezondheid; subtheme: de ziekten. Original Dutch example written for this app.",
+    "sourceTerm": "Ik heb oorpijn",
+    "targetKey": "a2.vocab.anki.ce1d.ik.heb.oorpijn",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "anki-ce1d-zich-voelen-e2b845",
+    "level": "A2",
+    "type": "vocab",
+    "category": "healthcare",
+    "topic": "gezondheid · de ziekten",
+    "objective": "Understand and use a Dutch term from the source theme “gezondheid”.",
+    "prompt": "Na de pauze wil ik me beter ___.",
+    "targetDutch": "voelen",
+    "answer": "to feel",
+    "options": [
+      "voelen",
+      "Ik heb oorpijn",
+      "Ik heb keelpijn",
+      "dokter"
+    ],
+    "exampleSentence": "Na de pauze wil ik me beter voelen.",
+    "exampleTranslation": "After the break, I want to feel better.",
+    "grammarNote": "",
+    "note": "The source phrase is zich voelen; the example uses the infinitive voelen in context. Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: gezondheid; subtheme: de ziekten. Original Dutch example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "zich voelen",
+    "targetKey": "a2.vocab.anki.ce1d.voelen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795276279.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795276279.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Ze kon de warmte van de zon op haar huid voelen.",
+        "translation": "She could feel the warmth of the sun on her skin.",
+        "sourceNoteId": "1722795276279",
+        "meaning": "transitive perception by touch, usually regarding temperature or pressure",
+        "imageUrl": "assets/nederlanki/note-1722795276279.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795276279.mp3"
+      },
+      {
+        "sentence": "Ik kan het verdriet van anderen voelen, zelfs zonder dat ze iets zeggen.",
+        "translation": "I can feel the sorrow of others, even without them saying anything.",
+        "sourceNoteId": "1722795276308",
+        "imageUrl": "assets/nederlanki/note-1722795276308.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795276308.mp3",
+        "meaning": "to perceive with the mind (figuratively)"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795276279",
+      "1722795276308"
+    ],
+    "additionalMeanings": [
+      "transitive perception by touch, usually regarding temperature or pressure",
+      "to perceive with the mind (figuratively)"
+    ]
+  },
+  {
+    "id": "anki-ce1d-ik-heb-keelpijn-762155",
+    "level": "A2",
+    "type": "vocab",
+    "category": "healthcare",
+    "topic": "gezondheid · de ziekten",
+    "objective": "Understand and use a Dutch term from the source theme “gezondheid”.",
+    "prompt": "___ en drink warme thee.",
+    "targetDutch": "Ik heb keelpijn",
+    "answer": "I have a sore throat",
+    "options": [
+      "Ik heb keelpijn",
+      "Ik heb oorpijn",
+      "zich voelen",
+      "dokter"
+    ],
+    "exampleSentence": "Ik heb keelpijn en drink warme thee.",
+    "exampleTranslation": "I have a sore throat and drink warm tea.",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: gezondheid; subtheme: de ziekten. Original Dutch example written for this app.",
+    "sourceTerm": "Ik heb keelpijn",
+    "targetKey": "a2.vocab.anki.ce1d.ik.heb.keelpijn",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "anki-ce1d-de-stad-d45af6",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "habitat/ environnement · de buurt",
+    "objective": "Understand and use a Dutch term from the source theme “habitat/ environnement”.",
+    "prompt": "___ heeft een groot centraal station.",
+    "targetDutch": "de stad",
+    "answer": "city",
+    "options": [
+      "de stad",
+      "het dorp",
+      "de wijk",
+      "huis"
+    ],
+    "exampleSentence": "De stad heeft een groot centraal station.",
+    "exampleTranslation": "The city has a large central station.",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: habitat/ environnement; subtheme: de buurt. Original Dutch example written for this app.; Dutch_earth.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "de stad",
+    "targetKey": "a2.vocab.anki.ce1d.de.stad",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "relatedCategories": [
+      "nature"
+    ],
+    "sourceNoteIds": [
+      "1722795294204",
+      "1722795294228"
+    ],
+    "sourceTerms": [
+      "stad"
+    ],
+    "imageUrl": "assets/nederlanki/note-1722795294204.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795294204.mp3",
+    "additionalMeanings": [
+      "place where very many people live and there are a large number of amenities",
+      "(history) place with city rights"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Vandaag oefen ik het woord ‘stad’.",
+        "translation": "Today I practise the word ‘city’.",
+        "meaning": "place where very many people live and there are a large number of amenities"
+      },
+      {
+        "sentence": "In de middeleeuwen was een stad een plaats die stadsrechten had gekregen van de vorst.",
+        "translation": "In the Middle Ages, a city was a place that had been granted city rights by the sovereign.",
+        "sourceNoteId": "1722795294228",
+        "meaning": "(history) place with city rights",
+        "imageUrl": "assets/nederlanki/note-1722795294228.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795294228.mp3"
+      },
+      {
+        "sentence": "Amsterdam is een prachtige stad met veel historische gebouwen en musea.",
+        "translation": "Amsterdam is a beautiful city with many historic buildings and museums.",
+        "meaning": "place where very many people live and there are a large number of amenities",
+        "imageUrl": "assets/nederlanki/note-1722795294204.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795294204.mp3",
+        "sourceNoteId": "1722795294204"
+      }
+    ]
+  },
+  {
+    "id": "anki-ce1d-de-wijk-33ae2a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "habitat/ environnement · de buurt",
+    "objective": "Understand and use a Dutch term from the source theme “habitat/ environnement”.",
+    "prompt": "___ heeft een rustige bibliotheek.",
+    "targetDutch": "de wijk",
+    "answer": "neighborhood; district",
+    "options": [
+      "de wijk",
+      "de stad",
+      "het dorp",
+      "huis"
+    ],
+    "exampleSentence": "De wijk heeft een rustige bibliotheek.",
+    "exampleTranslation": "The neighborhood has a quiet library.",
+    "grammarNote": "",
+    "note": "The source lists two related forms; this card uses de wijk. Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: habitat/ environnement; subtheme: de buurt. Original Dutch example written for this app.",
+    "sourceTerm": "de stadswijk / de wijk",
+    "targetKey": "a2.vocab.anki.ce1d.de.wijk",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "anki-ce1d-het-is-mooi-weer-571a3f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "het weer · -",
+    "objective": "Understand and use a Dutch term from the source theme “het weer”.",
+    "prompt": "___ om naar het park te fietsen.",
+    "targetDutch": "Het is mooi weer",
+    "answer": "The weather is nice",
+    "options": [
+      "Het is mooi weer",
+      "schijnen",
+      "de hemel",
+      "zon"
+    ],
+    "exampleSentence": "Het is mooi weer om naar het park te fietsen.",
+    "exampleTranslation": "The weather is nice for cycling to the park.",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: het weer; subtheme: -. Original Dutch example written for this app.",
+    "sourceTerm": "Het is mooi weer",
+    "targetKey": "a2.vocab.anki.ce1d.het.is.mooi.weer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "anki-ce1d-schijnen-e6afad",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "het weer · -",
+    "objective": "Understand and use a Dutch term from the source theme “het weer”.",
+    "prompt": "De zon kan in de zomer lang ___.",
+    "targetDutch": "schijnen",
+    "answer": "to shine",
+    "options": [
+      "schijnen",
+      "Het is mooi weer",
+      "de hemel",
+      "zon"
+    ],
+    "exampleSentence": "De zon kan in de zomer lang schijnen.",
+    "exampleTranslation": "The sun can shine for a long time in summer.",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: het weer; subtheme: -. Original Dutch example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "Schijnen",
+    "targetKey": "a2.vocab.anki.ce1d.schijnen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795289256.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795289256.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Hij schijnt altijd gelukkig te zijn, maar in werkelijkheid is hij erg somber.",
+        "translation": "He always appears to be happy, but in reality, he is very somber.",
+        "sourceNoteId": "1722795289256",
+        "meaning": "copulative verb to appear, often deceptively",
+        "imageUrl": "assets/nederlanki/note-1722795289256.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795289256.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795289256"
+    ],
+    "additionalMeanings": [
+      "copulative verb to appear, often deceptively"
+    ]
+  },
+  {
+    "id": "anki-ce1d-de-hemel-3cca8d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "het weer · -",
+    "objective": "Understand and use a Dutch term from the source theme “het weer”.",
+    "prompt": "___ is helder na de regen.",
+    "targetDutch": "de hemel",
+    "answer": "sky",
+    "options": [
+      "de hemel",
+      "Het is mooi weer",
+      "schijnen",
+      "zon"
+    ],
+    "exampleSentence": "De hemel is helder na de regen.",
+    "exampleTranslation": "The sky is clear after the rain.",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: het weer; subtheme: -. Original Dutch example written for this app.",
+    "sourceTerm": "De hemel",
+    "targetKey": "a2.vocab.anki.ce1d.de.hemel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "anki-ce1d-de-gemeente-d7b5e8",
+    "level": "A2",
+    "type": "vocab",
+    "category": "public services",
+    "topic": "persoonlijke kenmerken · adress, telefoon, nationaliteit",
+    "objective": "Understand and use a Dutch term from the source theme “persoonlijke kenmerken”.",
+    "prompt": "Ik moet mijn adres aan ___ doorgeven.",
+    "targetDutch": "de gemeente",
+    "answer": "municipality",
+    "options": [
+      "de gemeente",
+      "in de buurt",
+      "het postkantoor",
+      "uitleggen"
+    ],
+    "exampleSentence": "Ik moet mijn adres aan de gemeente doorgeven.",
+    "exampleTranslation": "I have to give my address to the municipality.",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: persoonlijke kenmerken; subtheme: adress, telefoon, nationaliteit. Original Dutch example written for this app.",
+    "sourceTerm": "de gemeente",
+    "targetKey": "a2.vocab.anki.ce1d.de.gemeente",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "anki-ce1d-het-e-mailadres-7b37ab",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "persoonlijke kenmerken · adress, telefoon, nationaliteit",
+    "objective": "Understand and use a Dutch term from the source theme “persoonlijke kenmerken”.",
+    "prompt": "Wat is ___ van de school?",
+    "targetDutch": "het e-mailadres",
+    "answer": "email address",
+    "options": [
+      "het e-mailadres",
+      "op school",
+      "voor school werken",
+      "mijn huiswerk voor wiskunde maken"
+    ],
+    "exampleSentence": "Wat is het e-mailadres van de school?",
+    "exampleTranslation": "What is the school’s email address?",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: persoonlijke kenmerken; subtheme: adress, telefoon, nationaliteit. Original Dutch example written for this app.",
+    "sourceTerm": "het e-mail adres",
+    "targetKey": "a2.vocab.anki.ce1d.het.e.mailadres",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "anki-ce1d-meekomen-180fb9",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "werkwoorden · -",
+    "objective": "Understand and use a Dutch term from the source theme “werkwoorden”.",
+    "prompt": "Wil je morgen met ons ___?",
+    "targetDutch": "meekomen",
+    "answer": "to come along",
+    "options": [
+      "meekomen",
+      "op school",
+      "voor school werken",
+      "mijn huiswerk voor wiskunde maken"
+    ],
+    "exampleSentence": "Wil je morgen met ons meekomen?",
+    "exampleTranslation": "Would you like to come along with us tomorrow?",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: werkwoorden; subtheme: -. Original Dutch example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "meekomen",
+    "targetKey": "a2.vocab.anki.ce1d.meekomen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795258481.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795258481.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Hij vroeg of ik mee wilde komen naar de bibliotheek.",
+        "translation": "He asked if I wanted to come along to the library.",
+        "sourceNoteId": "1722795258481",
+        "meaning": "accompany someone to a place",
+        "imageUrl": "assets/nederlanki/note-1722795258481.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795258481.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795258481"
+    ],
+    "additionalMeanings": [
+      "accompany someone to a place"
+    ]
+  },
+  {
+    "id": "anki-ce1d-duren-d49553",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "werkwoorden · -",
+    "objective": "Understand and use a Dutch term from the source theme “werkwoorden”.",
+    "prompt": "De film lijkt langer te ___ dan verwacht.",
+    "targetDutch": "duren",
+    "answer": "to last; to take (time)",
+    "options": [
+      "duren",
+      "op school",
+      "voor school werken",
+      "mijn huiswerk voor wiskunde maken"
+    ],
+    "exampleSentence": "De film lijkt langer te duren dan verwacht.",
+    "exampleTranslation": "The film seems to last longer than expected.",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: werkwoorden; subtheme: -. Original Dutch example written for this app.",
+    "sourceTerm": "duren",
+    "targetKey": "a2.vocab.anki.ce1d.duren",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "anki-ce1d-spellen-77b4b9",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "werkwoorden · -",
+    "objective": "Understand and use a Dutch term from the source theme “werkwoorden”.",
+    "prompt": "Kunt u uw familienaam ___?",
+    "targetDutch": "spellen",
+    "answer": "to spell",
+    "options": [
+      "spellen",
+      "op school",
+      "voor school werken",
+      "mijn huiswerk voor wiskunde maken"
+    ],
+    "exampleSentence": "Kunt u uw familienaam spellen?",
+    "exampleTranslation": "Can you spell your last name?",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: werkwoorden; subtheme: -. Original Dutch example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "spellen",
+    "targetKey": "a2.vocab.anki.ce1d.spellen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795286626.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795286626.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Hij leerde zijn naam spellen voordat hij naar de kleuterschool ging.",
+        "translation": "He learned to spell his name before he went to kindergarten.",
+        "sourceNoteId": "1722795286626",
+        "meaning": "to place letters in the correct order appropriately",
+        "imageUrl": "assets/nederlanki/note-1722795286626.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795286626.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795286626"
+    ],
+    "additionalMeanings": [
+      "to place letters in the correct order appropriately"
+    ]
+  },
+  {
+    "id": "anki-ce1d-hallo-fd4cef",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "relaties · -",
+    "objective": "Understand and use a Dutch term from the source theme “relaties”.",
+    "prompt": "___, hoe gaat het met je?",
+    "targetDutch": "hallo",
+    "answer": "hello",
+    "options": [
+      "hallo",
+      "en",
+      "of",
+      "maar"
+    ],
+    "exampleSentence": "Hallo, hoe gaat het met je?",
+    "exampleTranslation": "Hello, how are you?",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: relaties; subtheme: -. Original Dutch example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "Hallo",
+    "targetKey": "a2.vocab.anki.ce1d.hallo",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795228582.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795228582.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Hallo, hoe gaat het met je vandaag?",
+        "translation": "Hello, how are you today?",
+        "sourceNoteId": "1722795228582",
+        "meaning": "greeting",
+        "imageUrl": "assets/nederlanki/note-1722795228582.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795228582.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795228582"
+    ],
+    "additionalMeanings": [
+      "greeting"
+    ]
+  },
+  {
+    "id": "anki-ce1d-goeiedag-a9774f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "relaties · -",
+    "objective": "Understand and use a Dutch term from the source theme “relaties”.",
+    "prompt": "___, waarmee kan ik u helpen?",
+    "targetDutch": "goeiedag",
+    "answer": "good day; hello",
+    "options": [
+      "goeiedag",
+      "en",
+      "of",
+      "maar"
+    ],
+    "exampleSentence": "Goeiedag, waarmee kan ik u helpen?",
+    "exampleTranslation": "Good day, how can I help you?",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: relaties; subtheme: -. Original Dutch example written for this app.",
+    "sourceTerm": "goeiedag",
+    "targetKey": "a2.vocab.anki.ce1d.goeiedag",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "anki-ce1d-goeiemorgen-b3b1ba",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "relaties · -",
+    "objective": "Understand and use a Dutch term from the source theme “relaties”.",
+    "prompt": "___, de winkel is al open.",
+    "targetDutch": "goeiemorgen",
+    "answer": "good morning",
+    "options": [
+      "goeiemorgen",
+      "en",
+      "of",
+      "maar"
+    ],
+    "exampleSentence": "Goeiemorgen, de winkel is al open.",
+    "exampleTranslation": "Good morning, the shop is already open.",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: relaties; subtheme: -. Original Dutch example written for this app.",
+    "sourceTerm": "goeiemorgen",
+    "targetKey": "a2.vocab.anki.ce1d.goeiemorgen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "anki-ce1d-het-lesrooster-f37a43",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "school · het vak",
+    "objective": "Understand and use a Dutch term from the source theme “school”.",
+    "prompt": "___ voor maandag ligt op tafel.",
+    "targetDutch": "het lesrooster",
+    "answer": "class schedule",
+    "options": [
+      "het lesrooster",
+      "op school",
+      "voor school werken",
+      "mijn huiswerk voor wiskunde maken"
+    ],
+    "exampleSentence": "Het lesrooster voor maandag ligt op tafel.",
+    "exampleTranslation": "The class schedule for Monday is on the table.",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: school; subtheme: het vak. Original Dutch example written for this app.",
+    "sourceTerm": "het lesrooster",
+    "targetKey": "a2.vocab.anki.ce1d.het.lesrooster",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "anki-ce1d-de-godsdienst-870f1b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "school · het vak",
+    "objective": "Understand and use a Dutch term from the source theme “school”.",
+    "prompt": "___ staat op mijn lesrooster.",
+    "targetDutch": "de godsdienst",
+    "answer": "religious education",
+    "options": [
+      "de godsdienst",
+      "op school",
+      "voor school werken",
+      "mijn huiswerk voor wiskunde maken"
+    ],
+    "exampleSentence": "De godsdienst staat op mijn lesrooster.",
+    "exampleTranslation": "Religious education is on my class schedule.",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: school; subtheme: het vak. Original Dutch example written for this app.",
+    "sourceTerm": "de godsdienst",
+    "targetKey": "a2.vocab.anki.ce1d.de.godsdienst",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "anki-ce1d-de-zedenleer-ce6f06",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "school · het vak",
+    "objective": "Understand and use a Dutch term from the source theme “school”.",
+    "prompt": "Ik heb vandaag ___ op school.",
+    "targetDutch": "zedenleer",
+    "answer": "ethics; moral education",
+    "options": [
+      "de zedenleer",
+      "op school",
+      "voor school werken",
+      "zedenleer"
+    ],
+    "exampleSentence": "Ik heb vandaag zedenleer op school.",
+    "exampleTranslation": "I have ethics class at school today.",
+    "grammarNote": "",
+    "note": "The source appears to misspell zedenleer; this card uses the standard spelling. Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: school; subtheme: het vak. Original Dutch example written for this app.",
+    "sourceTerm": "de zedenlee",
+    "targetKey": "a2.vocab.anki.ce1d.de.zedenleer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "anki-ce1d-stoppen-d08e4c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "vervoermiddel en reizen · openbaar vervoer",
+    "objective": "Understand and use a Dutch term from the source theme “vervoermiddel en reizen”.",
+    "prompt": "De bus kan hier ___.",
+    "targetDutch": "stoppen",
+    "answer": "to stop",
+    "options": [
+      "stoppen",
+      "aankomen",
+      "het kaartje",
+      "bus"
+    ],
+    "exampleSentence": "De bus kan hier stoppen.",
+    "exampleTranslation": "The bus can stop here.",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: vervoermiddel en reizen; subtheme: openbaar vervoer. Original Dutch example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "stoppen",
+    "targetKey": "a2.vocab.anki.ce1d.stoppen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795244404.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795244404.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Mijn oma leerde me hoe ik een gat in mijn sokken kan stoppen.",
+        "translation": "My grandmother taught me how to mend a hole in my socks.",
+        "sourceNoteId": "1722795244404",
+        "meaning": "transitive, (textiles) repair (a hole), usually by sewing it closed",
+        "imageUrl": "assets/nederlanki/note-1722795244404.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795244404.mp3"
+      },
+      {
+        "sentence": "Hij moest de lekkende pijp snel stoppen om verdere waterschade te voorkomen.",
+        "translation": "He had to quickly stop the leaking pipe to prevent further water damage.",
+        "sourceNoteId": "1722795244431",
+        "imageUrl": "assets/nederlanki/note-1722795244431.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795244431.mp3",
+        "meaning": "transitive filling (of a pipe)"
+      },
+      {
+        "sentence": "De buschauffeur besloot de bus te stoppen midden in het centrum.",
+        "translation": "The bus driver decided to bring the bus to a halt in the middle of the city center.",
+        "sourceNoteId": "1722795244455",
+        "imageUrl": "assets/nederlanki/note-1722795244455.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795244455.mp3",
+        "meaning": "to bring to a halt transitive"
+      },
+      {
+        "sentence": "De machine zal over een paar minuten stoppen met werken.",
+        "translation": "The machine will stop working in a few minutes.",
+        "sourceNoteId": "1722795244479",
+        "imageUrl": "assets/nederlanki/note-1722795244479.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795244479.mp3",
+        "meaning": "to come to an end impersonally, to cease"
+      },
+      {
+        "sentence": "Het is tijd om met deze discussie te stoppen en een beslissing te nemen.",
+        "translation": "It is time to stop this discussion and make a decision.",
+        "sourceNoteId": "1722795244505",
+        "imageUrl": "assets/nederlanki/note-1722795244505.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795244505.mp3",
+        "meaning": "ergative to no longer continue, to cease"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795244404",
+      "1722795244431",
+      "1722795244455",
+      "1722795244479",
+      "1722795244505"
+    ],
+    "additionalMeanings": [
+      "transitive, (textiles) repair (a hole), usually by sewing it closed",
+      "transitive filling (of a pipe)",
+      "to bring to a halt transitive",
+      "to come to an end impersonally, to cease",
+      "ergative to no longer continue, to cease"
+    ]
+  },
+  {
+    "id": "anki-ce1d-aankomen-0f3b6b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "vervoermiddel en reizen · openbaar vervoer",
+    "objective": "Understand and use a Dutch term from the source theme “vervoermiddel en reizen”.",
+    "prompt": "We willen op tijd ___.",
+    "targetDutch": "aankomen",
+    "answer": "to arrive",
+    "options": [
+      "aankomen",
+      "stoppen",
+      "het kaartje",
+      "bus"
+    ],
+    "exampleSentence": "We willen op tijd aankomen.",
+    "exampleTranslation": "We want to arrive on time.",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: vervoermiddel en reizen; subtheme: openbaar vervoer. Original Dutch example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "aankomen",
+    "targetKey": "a2.vocab.anki.ce1d.aankomen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795323428.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795323428.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Na een lange vlucht kwamen we eindelijk aan in Amsterdam.",
+        "translation": "After a long flight, we finally arrived in Amsterdam.",
+        "sourceNoteId": "1722795323428",
+        "meaning": "ergative to reach a destination",
+        "imageUrl": "assets/nederlanki/note-1722795323428.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795323428.mp3"
+      },
+      {
+        "sentence": "Ik ga morgen bij oma aankomen om te zien hoe het met haar gaat.",
+        "translation": "I will pay a short visit to grandma tomorrow to see how she is doing.",
+        "sourceNoteId": "1722795323457",
+        "imageUrl": "assets/nederlanki/note-1722795323457.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795323457.mp3",
+        "meaning": "to pay a short visit"
+      },
+      {
+        "sentence": "Zij kwamen elkaar toevallig tegen op het station.",
+        "translation": "They happened to meet each other at the station.",
+        "sourceNoteId": "1722795323475",
+        "imageUrl": "assets/nederlanki/note-1722795323475.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795323475.mp3",
+        "meaning": "to meet"
+      },
+      {
+        "sentence": "Tijdens de feestdagen is het niet ongewoon dat mensen een beetje aankomen.",
+        "translation": "During the holidays, it is not uncommon for people to gain a bit of weight.",
+        "sourceNoteId": "1722795323507",
+        "imageUrl": "assets/nederlanki/note-1722795323507.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795323507.mp3",
+        "meaning": "ergative gain weight"
+      },
+      {
+        "sentence": "Zodra je de muziek hoort aankomen, weet je dat het feest is begonnen.",
+        "translation": "As soon as you hear the music coming closer, you know the party has started.",
+        "sourceNoteId": "1722795323530",
+        "imageUrl": "assets/nederlanki/note-1722795323530.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795323530.mp3",
+        "meaning": "to come closer"
+      },
+      {
+        "sentence": "Bij fase één van de workshop zullen alle deelnemers elkaar niet aankomen.",
+        "translation": "In phase one of the workshop, all participants will not touch each other.",
+        "sourceNoteId": "1722795323561",
+        "imageUrl": "assets/nederlanki/note-1722795323561.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795323561.mp3",
+        "meaning": "to touch"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795323428",
+      "1722795323457",
+      "1722795323475",
+      "1722795323507",
+      "1722795323530",
+      "1722795323561"
+    ],
+    "additionalMeanings": [
+      "ergative to reach a destination",
+      "to pay a short visit",
+      "to meet",
+      "ergative gain weight",
+      "to come closer",
+      "to touch"
+    ]
+  },
+  {
+    "id": "anki-ce1d-het-kaartje-4e22f3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "transport",
+    "topic": "vervoermiddel en reizen · openbaar vervoer",
+    "objective": "Understand and use a Dutch term from the source theme “vervoermiddel en reizen”.",
+    "prompt": "___ is voor de trein naar Gent.",
+    "targetDutch": "het kaartje",
+    "answer": "ticket",
+    "options": [
+      "het kaartje",
+      "stoppen",
+      "aankomen",
+      "bus"
+    ],
+    "exampleSentence": "Het kaartje is voor de trein naar Gent.",
+    "exampleTranslation": "The ticket is for the train to Ghent.",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: vervoermiddel en reizen; subtheme: openbaar vervoer. Original Dutch example written for this app.; Dutch_movietheater.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "het kaartje",
+    "targetKey": "a2.vocab.anki.ce1d.het.kaartje",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "relatedCategories": [
+      "social"
+    ],
+    "sourceNoteIds": [
+      "1722795303878"
+    ],
+    "sourceTerms": [
+      "kaartje"
+    ],
+    "imageUrl": "assets/nederlanki/note-1722795303878.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795303878.mp3",
+    "additionalMeanings": [
+      "diminutive singular form of the noun 'kaart' (card)",
+      "movie ticket"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Ik schrijf het woord ‘kaartje’ in mijn notitieboek.",
+        "translation": "I write the word ‘movie ticket’ in my notebook.",
+        "meaning": "diminutive singular form of the noun 'kaart' (card)"
+      },
+      {
+        "sentence": "Ik heb een kaartje gekocht voor het concert van volgende week.",
+        "translation": "I bought a ticket for next week's concert.",
+        "meaning": "diminutive singular form of the noun 'kaart' (card)",
+        "imageUrl": "assets/nederlanki/note-1722795303878.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795303878.mp3",
+        "sourceNoteId": "1722795303878"
+      }
+    ]
+  },
+  {
+    "id": "anki-ce1d-houden-van-4bd50a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "vrije tijd · -",
+    "objective": "Understand and use a Dutch term from the source theme “vrije tijd”.",
+    "prompt": "Ik leer hoe ik ‘___’ in een zin gebruik.",
+    "targetDutch": "houden van",
+    "answer": "to like; to love",
+    "options": [
+      "houden van",
+      "en",
+      "of",
+      "maar"
+    ],
+    "exampleSentence": "Ik leer hoe ik ‘houden van’ in een zin gebruik.",
+    "exampleTranslation": "I am learning how to use “to like” in a sentence.",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: vrije tijd; subtheme: -. Original Dutch example written for this app.",
+    "sourceTerm": "houden van",
+    "targetKey": "a2.vocab.anki.ce1d.houden.van",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "anki-ce1d-naar-de-bioscoop-gaan-64bfe1",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "vrije tijd · hobby's en sport",
+    "objective": "Understand and use a Dutch term from the source theme “vrije tijd”.",
+    "prompt": "‘___’ is ons plan voor vrijdag.",
+    "targetDutch": "naar de bioscoop gaan",
+    "answer": "to go to the cinema",
+    "options": [
+      "naar de bioscoop gaan",
+      "en",
+      "of",
+      "maar"
+    ],
+    "exampleSentence": "‘Naar de bioscoop gaan’ is ons plan voor vrijdag.",
+    "exampleTranslation": "Going to the cinema is our plan for Friday.",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: vrije tijd; subtheme: hobby's en sport. Original Dutch example written for this app.",
+    "sourceTerm": "naar de bioscoop gaan",
+    "targetKey": "a2.vocab.anki.ce1d.naar.de.bioscoop.gaan",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "anki-ce1d-met-vrienden-chatten-af77de",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "vrije tijd · hobby's en sport",
+    "objective": "Understand and use a Dutch term from the source theme “vrije tijd”.",
+    "prompt": "___ is een leuke manier om contact te houden.",
+    "targetDutch": "met vrienden chatten",
+    "answer": "to chat with friends",
+    "options": [
+      "met vrienden chatten",
+      "en",
+      "of",
+      "maar"
+    ],
+    "exampleSentence": "Met vrienden chatten is een leuke manier om contact te houden.",
+    "exampleTranslation": "Chatting with friends is a fun way to stay in touch.",
+    "grammarNote": "",
+    "note": "Working level estimate only; the source deck does not provide CEFR levels.",
+    "sourceReference": "Belgium_BE_Franais_-_Dutch_both_side_-_prparation_CE1D.apkg; theme: vrije tijd; subtheme: hobby's en sport. Original Dutch example written for this app.",
+    "sourceTerm": "met vrienden chatten",
+    "targetKey": "a2.vocab.anki.ce1d.met.vrienden.chatten",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

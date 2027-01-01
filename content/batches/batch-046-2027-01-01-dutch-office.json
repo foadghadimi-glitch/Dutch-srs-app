@@ -1,0 +1,685 @@
+[
+  {
+    "id": "dutchpod-office-prikbord-c361d0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Office",
+    "objective": "Recognize and use a Dutch term related to office.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "prikbord",
+    "answer": "bulletin board",
+    "options": [
+      "prikbord",
+      "fauteuil",
+      "koffieautomaat",
+      "computer"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘prikbord’.",
+    "exampleTranslation": "Today I practise the word ‘bulletin board’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_office.pdf, page 1; original example written for this app.",
+    "sourceTerm": "prikbord",
+    "sourceLocations": [
+      "Dutch_office.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.prikbord",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-office-kalender-aa067d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Office",
+    "objective": "Recognize and use a Dutch term related to office.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "kalender",
+    "answer": "calendar",
+    "options": [
+      "kalender",
+      "fauteuil",
+      "koffieautomaat",
+      "prikbord"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘kalender’.",
+    "exampleTranslation": "Today I practise the word ‘calendar’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_office.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kalender",
+    "sourceLocations": [
+      "Dutch_office.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kalender",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-office-cubicle-ceb64f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Office",
+    "objective": "Recognize and use a Dutch term related to office.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "cubicle",
+    "answer": "cubicle",
+    "options": [
+      "cubicle",
+      "fauteuil",
+      "koffieautomaat",
+      "prikbord"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘cubicle’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘cubicle’ in my notebook.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_office.pdf, page 1; original example written for this app.",
+    "sourceTerm": "cubicle",
+    "sourceLocations": [
+      "Dutch_office.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.cubicle",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-office-document-4f8278",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Office",
+    "objective": "Recognize and use a Dutch term related to office.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "document",
+    "answer": "document",
+    "options": [
+      "document",
+      "fauteuil",
+      "koffieautomaat",
+      "prikbord"
+    ],
+    "exampleSentence": "Kun je het woord ‘document’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘document’?",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_office.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "document",
+    "sourceLocations": [
+      "Dutch_office.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.document",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795224508.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795224508.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Het document bevatte alle details van het historische verdrag waarvan de literaire waarde onmiskenbaar was.",
+        "translation": "The document contained all the details of the historic treaty, whose literary value was unmistakable.",
+        "sourceNoteId": "1722795224508",
+        "meaning": "(literature) a written work containing important information, or to which a certain literary significance is attributed",
+        "imageUrl": "assets/nederlanki/note-1722795224508.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795224508.mp3"
+      },
+      {
+        "sentence": "Ik heb het document op mijn computer opgeslagen om later te bewerken.",
+        "translation": "I saved the document on my computer to edit it later.",
+        "sourceNoteId": "1722795224531",
+        "imageUrl": "assets/nederlanki/note-1722795224531.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795224531.mp3",
+        "meaning": "(computing) a text file"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795224508",
+      "1722795224531"
+    ],
+    "additionalMeanings": [
+      "(literature) a written work containing important information, or to which a certain literary significance is attributed",
+      "(computing) a text file"
+    ]
+  },
+  {
+    "id": "dutchpod-office-kantoorstoel-41ca87",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Office",
+    "objective": "Recognize and use a Dutch term related to office.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "kantoorstoel",
+    "answer": "office chair",
+    "options": [
+      "kantoorstoel",
+      "fauteuil",
+      "koffieautomaat",
+      "prikbord"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘kantoorstoel’.",
+    "exampleTranslation": "Today I practise the word ‘office chair’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_office.pdf, page 3; original example written for this app.",
+    "sourceTerm": "kantoorstoel",
+    "sourceLocations": [
+      "Dutch_office.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.kantoorstoel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-office-documentenkast-377b95",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Office",
+    "objective": "Recognize and use a Dutch term related to office.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "documentenkast",
+    "answer": "filing cabinet",
+    "options": [
+      "documentenkast",
+      "fauteuil",
+      "koffieautomaat",
+      "prikbord"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘documentenkast’.",
+    "exampleTranslation": "Today I practise the word ‘filing cabinet’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_office.pdf, page 3; original example written for this app.",
+    "sourceTerm": "documentenkast",
+    "sourceLocations": [
+      "Dutch_office.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.documentenkast",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-office-kantoor-bureau-7a15ef",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Office",
+    "objective": "Recognize and use a Dutch term related to office.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "kantoor bureau",
+    "answer": "office desk",
+    "options": [
+      "kantoor bureau",
+      "fauteuil",
+      "koffieautomaat",
+      "prikbord"
+    ],
+    "exampleSentence": "De docent legt het woord ‘kantoor bureau’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘office desk’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_office.pdf, page 3; original example written for this app.",
+    "sourceTerm": "kantoor bureau",
+    "sourceLocations": [
+      "Dutch_office.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.kantoor-bureau",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-office-binnenkomende-post-259dbe",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Office",
+    "objective": "Recognize and use a Dutch term related to office.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "binnenkomende post",
+    "answer": "inbox",
+    "options": [
+      "binnenkomende post",
+      "fauteuil",
+      "koffieautomaat",
+      "prikbord"
+    ],
+    "exampleSentence": "De docent legt het woord ‘binnenkomende post’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘inbox’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_office.pdf, page 3; original example written for this app.",
+    "sourceTerm": "binnenkomende post",
+    "sourceLocations": [
+      "Dutch_office.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.binnenkomende-post",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-office-uitgaande-post-6c8147",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Office",
+    "objective": "Recognize and use a Dutch term related to office.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "uitgaande post",
+    "answer": "outbox",
+    "options": [
+      "uitgaande post",
+      "fauteuil",
+      "koffieautomaat",
+      "prikbord"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘uitgaande post’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘outbox’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_office.pdf, page 3; original example written for this app.",
+    "sourceTerm": "uitgaande post",
+    "sourceLocations": [
+      "Dutch_office.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.uitgaande-post",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-office-vergadertafel-b84e72",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Office",
+    "objective": "Recognize and use a Dutch term related to office.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "vergadertafel",
+    "answer": "meeting table",
+    "options": [
+      "vergadertafel",
+      "fauteuil",
+      "koffieautomaat",
+      "prikbord"
+    ],
+    "exampleSentence": "Kun je het woord ‘vergadertafel’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘meeting table’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_office.pdf, page 3; original example written for this app.",
+    "sourceTerm": "vergadertafel",
+    "sourceLocations": [
+      "Dutch_office.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.vergadertafel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-office-paperclip-bde7fd",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Office",
+    "objective": "Recognize and use a Dutch term related to office.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "paperclip",
+    "answer": "paperclip",
+    "options": [
+      "paperclip",
+      "fauteuil",
+      "koffieautomaat",
+      "prikbord"
+    ],
+    "exampleSentence": "Kun je het woord ‘paperclip’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘paperclip’?",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_office.pdf, page 3; original example written for this app.",
+    "sourceTerm": "paperclip",
+    "sourceLocations": [
+      "Dutch_office.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.paperclip",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-office-memobriefje-42d8b3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Office",
+    "objective": "Recognize and use a Dutch term related to office.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "memobriefje",
+    "answer": "sticky note",
+    "options": [
+      "memobriefje",
+      "fauteuil",
+      "koffieautomaat",
+      "prikbord"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘memobriefje’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘sticky note’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_office.pdf, page 5; original example written for this app.",
+    "sourceTerm": "memobriefje",
+    "sourceLocations": [
+      "Dutch_office.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.memobriefje",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-office-prive-kantoor-389148",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Office",
+    "objective": "Recognize and use a Dutch term related to office.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "prive kantoor",
+    "answer": "private office",
+    "options": [
+      "prive kantoor",
+      "fauteuil",
+      "koffieautomaat",
+      "prikbord"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘prive kantoor’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘private office’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_office.pdf, page 5; original example written for this app.",
+    "sourceTerm": "prive kantoor",
+    "sourceLocations": [
+      "Dutch_office.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.prive-kantoor",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-office-plakband-dfd289",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Office",
+    "objective": "Recognize and use a Dutch term related to office.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "plakband",
+    "answer": "tape",
+    "options": [
+      "plakband",
+      "fauteuil",
+      "koffieautomaat",
+      "prikbord"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘plakband’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘tape’.",
+    "grammarNote": "",
+    "note": "The post-office PDF calls this “scotch tape”; the Dutch term plakband is used here.",
+    "sourceReference": "Dutch_office.pdf, page 5; original example written for this app.",
+    "sourceTerm": "plakband",
+    "sourceLocations": [
+      "Dutch_office.pdf, page 5",
+      "Dutch_postoffice.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.plakband",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "sourceTerms": [
+      "plakband",
+      "scotch tape"
+    ]
+  },
+  {
+    "id": "dutchpod-office-receptie-02ab9c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Office",
+    "objective": "Recognize and use a Dutch term related to office.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "receptie",
+    "answer": "reception desk",
+    "options": [
+      "receptie",
+      "fauteuil",
+      "koffieautomaat",
+      "prikbord"
+    ],
+    "exampleSentence": "De docent legt het woord ‘receptie’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘reception desk’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_office.pdf, page 5; original example written for this app.",
+    "sourceTerm": "receptie",
+    "sourceLocations": [
+      "Dutch_office.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.receptie",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-office-telefoon-971dc4",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Office",
+    "objective": "Recognize and use a Dutch term related to office.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "telefoon",
+    "answer": "telephone",
+    "options": [
+      "telefoon",
+      "fauteuil",
+      "koffieautomaat",
+      "prikbord"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘telefoon’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘telephone’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_office.pdf, page 5; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "telefoon",
+    "sourceLocations": [
+      "Dutch_office.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.telefoon",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795366031.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795366031.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Ik gebruikte de telefoon om mijn grootmoeder te bellen en haar te vragen hoe het met haar ging.",
+        "translation": "I used the telephone to call my grandmother and ask her how she was doing.",
+        "sourceNoteId": "1722795366031",
+        "meaning": "(electrotechnology), (telecommunications) a device used to transmit sound through galvanic current, telephone",
+        "imageUrl": "assets/nederlanki/note-1722795366031.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795366031.mp3"
+      },
+      {
+        "sentence": "Mijn nieuwe telefoon heeft niet alleen uitstekende camerafuncties, maar laat mij ook probleemloos mijn e-mails beheren.",
+        "translation": "My new phone not only has excellent camera features, but also lets me manage my emails effortlessly.",
+        "sourceNoteId": "1722795366047",
+        "imageUrl": "assets/nederlanki/note-1722795366047.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795366047.mp3",
+        "meaning": "(electrical engineering), (telecommunications), (informatics) a small portable computer with which one can also make phone calls"
+      },
+      {
+        "sentence": "Ik moet dringend een telefoon plegen om de details van de vergadering te bevestrungeren.",
+        "translation": "I need to make an urgent phone call to confirm the details of the meeting.",
+        "sourceNoteId": "1722795366081",
+        "imageUrl": "assets/nederlanki/note-1722795366081.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795366081.mp3",
+        "meaning": "(communication) phone call or phone conversation"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795366031",
+      "1722795366047",
+      "1722795366081"
+    ],
+    "additionalMeanings": [
+      "(electrotechnology), (telecommunications) a device used to transmit sound through galvanic current, telephone",
+      "(electrical engineering), (telecommunications), (informatics) a small portable computer with which one can also make phone calls",
+      "(communication) phone call or phone conversation"
+    ]
+  },
+  {
+    "id": "dutchpod-office-nietmachine-12ecb0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Office",
+    "objective": "Recognize and use a Dutch term related to office.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "nietmachine",
+    "answer": "stapler",
+    "options": [
+      "nietmachine",
+      "fauteuil",
+      "koffieautomaat",
+      "prikbord"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘nietmachine’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘stapler’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_office.pdf, page 5; original example written for this app.",
+    "sourceTerm": "nietmachine",
+    "sourceLocations": [
+      "Dutch_office.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.nietmachine",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-office-waterkoeler-51ed34",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Office",
+    "objective": "Recognize and use a Dutch term related to office.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "waterkoeler",
+    "answer": "water cooler",
+    "options": [
+      "waterkoeler",
+      "fauteuil",
+      "koffieautomaat",
+      "prikbord"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘waterkoeler’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘water cooler’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_office.pdf, page 5; original example written for this app.",
+    "sourceTerm": "waterkoeler",
+    "sourceLocations": [
+      "Dutch_office.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.waterkoeler",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

@@ -1,0 +1,761 @@
+[
+  {
+    "id": "dutchpod-campus-administratiegebouw-badeca",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Campus",
+    "objective": "Recognize and use a Dutch term related to campus.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "administratiegebouw",
+    "answer": "administrative building",
+    "options": [
+      "administratiegebouw",
+      "torenklok",
+      "tribunes",
+      "studentenhuis"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘administratiegebouw’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘administrative building’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_campus.pdf, page 1; original example written for this app.",
+    "sourceTerm": "administratiegebouw",
+    "sourceLocations": [
+      "Dutch_campus.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.administratiegebouw",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-campus-torenklok-318f4e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Campus",
+    "objective": "Recognize and use a Dutch term related to campus.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "torenklok",
+    "answer": "clock tower",
+    "options": [
+      "torenklok",
+      "administratiegebouw",
+      "tribunes",
+      "studentenhuis"
+    ],
+    "exampleSentence": "Kun je het woord ‘torenklok’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘clock tower’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_campus.pdf, page 1; original example written for this app.",
+    "sourceTerm": "torenklok",
+    "sourceLocations": [
+      "Dutch_campus.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.torenklok",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-campus-tribunes-067568",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Campus",
+    "objective": "Recognize and use a Dutch term related to campus.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "tribunes",
+    "answer": "bleachers",
+    "options": [
+      "tribunes",
+      "administratiegebouw",
+      "torenklok",
+      "studentenhuis"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘tribunes’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘bleachers’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_campus.pdf, page 1; original example written for this app.",
+    "sourceTerm": "tribunes",
+    "sourceLocations": [
+      "Dutch_campus.pdf, page 1",
+      "Dutch_gymnasium.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.tribunes",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-campus-studentenhuis-56b560",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Campus",
+    "objective": "Recognize and use a Dutch term related to campus.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "studentenhuis",
+    "answer": "dormitory",
+    "options": [
+      "studentenhuis",
+      "administratiegebouw",
+      "torenklok",
+      "tribunes"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘studentenhuis’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘dormitory’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_campus.pdf, page 1; original example written for this app.",
+    "sourceTerm": "studentenhuis",
+    "sourceLocations": [
+      "Dutch_campus.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.studentenhuis",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-campus-boekwinkel-bab61f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Campus",
+    "objective": "Recognize and use a Dutch term related to campus.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "boekwinkel",
+    "answer": "bookstore",
+    "options": [
+      "boekwinkel",
+      "administratiegebouw",
+      "torenklok",
+      "tribunes"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘boekwinkel’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘bookstore’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_campus.pdf, page 1; original example written for this app.",
+    "sourceTerm": "boekwinkel",
+    "sourceLocations": [
+      "Dutch_campus.pdf, page 1",
+      "Dutch_mall.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.boekwinkel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-campus-gras-c3f7fa",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Campus",
+    "objective": "Recognize and use a Dutch term related to campus.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "gras",
+    "answer": "grass",
+    "options": [
+      "gras",
+      "administratiegebouw",
+      "torenklok",
+      "tribunes"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘gras’.",
+    "exampleTranslation": "Today I practise the word ‘grass’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_campus.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "gras",
+    "sourceLocations": [
+      "Dutch_campus.pdf, page 1",
+      "Dutch_forest.pdf, page 3",
+      "Dutch_park.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.gras",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795362333.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795362333.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "In de weide groeit niet alleen gras maar ook andere leden van de grasfamilie zoals verschillende graansoorten.",
+        "translation": "Not only grass but also other members of the grass family, such as various types of grain, grow in the meadow.",
+        "sourceNoteId": "1722795362333",
+        "meaning": "(botany) plant family that includes grass (see meaning 2), grain, rice, bamboo",
+        "imageUrl": "assets/nederlanki/note-1722795362333.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795362333.mp3"
+      },
+      {
+        "sentence": "Elke lente maai ik het gras in mijn tuin om het netjes te houden.",
+        "translation": "Every spring, I mow the lawn in my garden to keep it tidy.",
+        "sourceNoteId": "1722795362381",
+        "imageUrl": "assets/nederlanki/note-1722795362381.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795362381.mp3",
+        "meaning": "a specific group of species within that family that is used in gardens, on (sports) fields, in meadows..."
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795362333",
+      "1722795362381"
+    ],
+    "additionalMeanings": [
+      "(botany) plant family that includes grass (see meaning 2), grain, rice, bamboo",
+      "a specific group of species within that family that is used in gardens, on (sports) fields, in meadows..."
+    ]
+  },
+  {
+    "id": "dutchpod-campus-cafetaria-0c1cfc",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Campus",
+    "objective": "Recognize and use a Dutch term related to campus.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "cafetaria",
+    "answer": "cafeteria",
+    "options": [
+      "cafetaria",
+      "administratiegebouw",
+      "torenklok",
+      "tribunes"
+    ],
+    "exampleSentence": "De docent legt het woord ‘cafetaria’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘cafeteria’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_campus.pdf, page 1; original example written for this app.",
+    "sourceTerm": "cafetaria",
+    "sourceLocations": [
+      "Dutch_campus.pdf, page 1",
+      "Dutch_school.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.cafetaria",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-campus-sportcomplex-0b4fc4",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Campus",
+    "objective": "Recognize and use a Dutch term related to campus.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "sportcomplex",
+    "answer": "gymnasium",
+    "options": [
+      "sportcomplex",
+      "administratiegebouw",
+      "torenklok",
+      "tribunes"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘sportcomplex’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘gymnasium’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_campus.pdf, page 1; original example written for this app.",
+    "sourceTerm": "sportcomplex",
+    "sourceLocations": [
+      "Dutch_campus.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.sportcomplex",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-campus-klassengebouw-c3fca4",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Campus",
+    "objective": "Recognize and use a Dutch term related to campus.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "klassengebouw",
+    "answer": "classroom building",
+    "options": [
+      "klassengebouw",
+      "administratiegebouw",
+      "torenklok",
+      "tribunes"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘klassengebouw’.",
+    "exampleTranslation": "Today I practise the word ‘classroom building’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_campus.pdf, page 1; original example written for this app.",
+    "sourceTerm": "klassengebouw",
+    "sourceLocations": [
+      "Dutch_campus.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.klassengebouw",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-campus-collegezaal-f9ef5a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Campus",
+    "objective": "Recognize and use a Dutch term related to campus.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "collegezaal",
+    "answer": "lecture hall",
+    "options": [
+      "collegezaal",
+      "administratiegebouw",
+      "torenklok",
+      "tribunes"
+    ],
+    "exampleSentence": "Kun je het woord ‘collegezaal’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘lecture hall’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_campus.pdf, page 1; original example written for this app.",
+    "sourceTerm": "collegezaal",
+    "sourceLocations": [
+      "Dutch_campus.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.collegezaal",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-campus-sportveld-02dab3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Campus",
+    "objective": "Recognize and use a Dutch term related to campus.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "sportveld",
+    "answer": "sports field",
+    "options": [
+      "sportveld",
+      "administratiegebouw",
+      "torenklok",
+      "tribunes"
+    ],
+    "exampleSentence": "De docent legt het woord ‘sportveld’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘sports field’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_campus.pdf, page 3; original example written for this app.",
+    "sourceTerm": "sportveld",
+    "sourceLocations": [
+      "Dutch_campus.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.sportveld",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-campus-parkeerplaats-c57ba9",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Campus",
+    "objective": "Recognize and use a Dutch term related to campus.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "parkeerplaats",
+    "answer": "parking lot",
+    "options": [
+      "parkeerplaats",
+      "administratiegebouw",
+      "torenklok",
+      "tribunes"
+    ],
+    "exampleSentence": "De docent legt het woord ‘parkeerplaats’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘parking lot’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_campus.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "parkeerplaats",
+    "sourceLocations": [
+      "Dutch_campus.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.parkeerplaats",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795336474.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795336474.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Toen ik eindelijk een parkeerplaats vond in het drukke centrum, was ik opgelucht.",
+        "translation": "When I finally found a parking spot in the busy city center, I was relieved.",
+        "sourceNoteId": "1722795336474",
+        "meaning": "a place where cars or other vehicles can be parked",
+        "imageUrl": "assets/nederlanki/note-1722795336474.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795336474.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795336474"
+    ],
+    "additionalMeanings": [
+      "a place where cars or other vehicles can be parked"
+    ]
+  },
+  {
+    "id": "dutchpod-campus-studentenvakbond-gebouw-ec014c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Campus",
+    "objective": "Recognize and use a Dutch term related to campus.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "studentenvakbond gebouw",
+    "answer": "student union building",
+    "options": [
+      "studentenvakbond gebouw",
+      "administratiegebouw",
+      "torenklok",
+      "tribunes"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘studentenvakbond gebouw’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘student union building’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_campus.pdf, page 3; original example written for this app.",
+    "sourceTerm": "studentenvakbond gebouw",
+    "sourceLocations": [
+      "Dutch_campus.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.studentenvakbond-gebouw",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-campus-pad-51da2d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Campus",
+    "objective": "Recognize and use a Dutch term related to campus.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "pad",
+    "answer": "pathway",
+    "options": [
+      "pad",
+      "administratiegebouw",
+      "torenklok",
+      "tribunes"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘pad’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘pathway’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_campus.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "pad",
+    "sourceLocations": [
+      "Dutch_campus.pdf, page 3",
+      "Dutch_farm.pdf, page 3",
+      "Dutch_park.pdf, page 3",
+      "Dutch_reptilehouse.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.pad",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795223180.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795223180.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Elke ochtend gebruik ik een koffiepad om snel een heerlijk kopje koffie te zetten.",
+        "translation": "Every morning I use a coffee pod to quickly make a delicious cup of coffee.",
+        "sourceNoteId": "1722795223180",
+        "meaning": "coffee pod, a small cushion filled with ground coffee that can be used in a suitable coffee machine to make a small amount of coffee.",
+        "imageUrl": "assets/nederlanki/note-1722795223180.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795223180.mp3"
+      },
+      {
+        "sentence": "Ik gebruik mijn pad elke ochtend om de nieuwsartikelen te lezen.",
+        "translation": "I use my tablet every morning to read the news articles.",
+        "sourceNoteId": "1722795223203",
+        "imageUrl": "assets/nederlanki/note-1722795223203.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795223203.mp3",
+        "meaning": "(electronics) a flat computer that consists almost entirely of a touch screen"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795223180",
+      "1722795223203"
+    ],
+    "additionalMeanings": [
+      "coffee pod, a small cushion filled with ground coffee that can be used in a suitable coffee machine to make a small amount of coffee.",
+      "(electronics) a flat computer that consists almost entirely of a touch screen"
+    ]
+  },
+  {
+    "id": "dutchpod-campus-theater-d19df7",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Campus",
+    "objective": "Recognize and use a Dutch term related to campus.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "theater",
+    "answer": "theater",
+    "options": [
+      "theater",
+      "administratiegebouw",
+      "torenklok",
+      "tribunes"
+    ],
+    "exampleSentence": "Kun je het woord ‘theater’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘theater’?",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_campus.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "theater",
+    "sourceLocations": [
+      "Dutch_campus.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.theater",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795316832.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795316832.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Wij gaan vanavond naar het theater om een nieuwe komedie te zien.",
+        "translation": "We are going to the theater tonight to see a new comedy.",
+        "sourceNoteId": "1722795316832",
+        "meaning": "A venue where theater performances are given",
+        "imageUrl": "assets/nederlanki/note-1722795316832.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795316832.mp3"
+      },
+      {
+        "sentence": "Zijn reactie op het slechte nieuws was puur theater; niemand geloofde echt dat hij zo overstuur was.",
+        "translation": "His reaction to the bad news was pure theater; no one really believed that he was that upset.",
+        "sourceNoteId": "1722795316857",
+        "imageUrl": "assets/nederlanki/note-1722795316857.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795316857.mp3",
+        "meaning": "(psychology) exaggerated and insincere emotional expressions"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795316832",
+      "1722795316857"
+    ],
+    "additionalMeanings": [
+      "A venue where theater performances are given",
+      "(psychology) exaggerated and insincere emotional expressions"
+    ]
+  },
+  {
+    "id": "dutchpod-campus-science-building-1d5c56",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Campus",
+    "objective": "Recognize and use a Dutch term related to campus.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "wetenschapsgebouw",
+    "answer": "science building",
+    "options": [
+      "wetenschapsgebouw",
+      "administratiegebouw",
+      "torenklok",
+      "tribunes"
+    ],
+    "exampleSentence": "Kun je het woord ‘wetenschapsgebouw’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘science building’?",
+    "grammarNote": "",
+    "note": "The source gives the English term on both sides; wetenschapsgebouw is the Dutch equivalent.",
+    "sourceReference": "Dutch_campus.pdf, page 3; original example written for this app.",
+    "sourceTerm": "science building",
+    "sourceLocations": [
+      "Dutch_campus.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.wetenschapsgebouw",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-campus-baan-e2e2d5",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Campus",
+    "objective": "Recognize and use a Dutch term related to campus.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "baan",
+    "answer": "track",
+    "options": [
+      "baan",
+      "administratiegebouw",
+      "torenklok",
+      "tribunes"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘baan’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘track’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_campus.pdf, page 3; original example written for this app.",
+    "sourceTerm": "baan",
+    "sourceLocations": [
+      "Dutch_campus.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.baan",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-campus-beveiliging-gebouw-62acf0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Campus",
+    "objective": "Recognize and use a Dutch term related to campus.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "beveiliging gebouw",
+    "answer": "security building",
+    "options": [
+      "beveiliging gebouw",
+      "administratiegebouw",
+      "torenklok",
+      "tribunes"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘beveiliging gebouw’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘security building’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_campus.pdf, page 3; original example written for this app.",
+    "sourceTerm": "beveiliging gebouw",
+    "sourceLocations": [
+      "Dutch_campus.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.beveiliging-gebouw",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-campus-boom-c53d2f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Campus",
+    "objective": "Recognize and use a Dutch term related to campus.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "boom",
+    "answer": "tree",
+    "options": [
+      "boom",
+      "administratiegebouw",
+      "torenklok",
+      "tribunes"
+    ],
+    "exampleSentence": "De docent legt het woord ‘boom’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘tree’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_campus.pdf, page 3; original example written for this app.",
+    "sourceTerm": "boom",
+    "sourceLocations": [
+      "Dutch_campus.pdf, page 3",
+      "Dutch_house.pdf, page 3",
+      "Dutch_park.pdf, page 5",
+      "Dutch_subdivision.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.boom",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

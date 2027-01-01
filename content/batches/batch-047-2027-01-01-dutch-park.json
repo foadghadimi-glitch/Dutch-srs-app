@@ -1,0 +1,381 @@
+[
+  {
+    "id": "dutchpod-park-bloementuin-d186db",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Park",
+    "objective": "Recognize and use a Dutch term related to park.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "bloementuin",
+    "answer": "flower garden",
+    "options": [
+      "bloementuin",
+      "bank",
+      "struik",
+      "voetgangersbrug"
+    ],
+    "exampleSentence": "Kun je het woord ‘bloementuin’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘flower garden’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_park.pdf, page 1; original example written for this app.",
+    "sourceTerm": "bloementuin",
+    "sourceLocations": [
+      "Dutch_park.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bloementuin",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-park-voetgangersbrug-0c0e22",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Park",
+    "objective": "Recognize and use a Dutch term related to park.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "voetgangersbrug",
+    "answer": "footbridge",
+    "options": [
+      "voetgangersbrug",
+      "bank",
+      "bloementuin",
+      "struik"
+    ],
+    "exampleSentence": "De docent legt het woord ‘voetgangersbrug’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘footbridge’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_park.pdf, page 1; original example written for this app.",
+    "sourceTerm": "voetgangersbrug",
+    "sourceLocations": [
+      "Dutch_park.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.voetgangersbrug",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-park-eend-ab527d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Park",
+    "objective": "Recognize and use a Dutch term related to park.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "eend",
+    "answer": "duck",
+    "options": [
+      "eend",
+      "bank",
+      "bloementuin",
+      "struik"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘eend’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘duck’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_park.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "eend",
+    "sourceLocations": [
+      "Dutch_park.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.eend",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795364583.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795364583.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Een eend zwom sierlijk over de vijver, terwijl het water zachtjes rimpelde.",
+        "translation": "A duck swam gracefully over the pond, while the water gently rippled.",
+        "sourceNoteId": "1722795364583",
+        "meaning": "male (duck birds) term for many waterfowl from the Anatidae family",
+        "imageUrl": "assets/nederlanki/note-1722795364583.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795364583.mp3"
+      },
+      {
+        "sentence": "In het park zagen we een eend rustig zwemmen in de vijver.",
+        "translation": "In the park, we saw a duck calmly swimming in the pond.",
+        "sourceNoteId": "1722795364601",
+        "imageUrl": "assets/nederlanki/note-1722795364601.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795364601.mp3",
+        "meaning": "f (zoology) female of a duck species"
+      },
+      {
+        "sentence": "Hij gedroeg zich als een echte eend toen hij de instructies verkeerd las.",
+        "translation": "He acted like a real fool when he misread the instructions.",
+        "sourceNoteId": "1722795364628",
+        "imageUrl": "assets/nederlanki/note-1722795364628.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795364628.mp3",
+        "meaning": "(slang) stupid person"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795364583",
+      "1722795364601",
+      "1722795364628"
+    ],
+    "additionalMeanings": [
+      "male (duck birds) term for many waterfowl from the Anatidae family",
+      "f (zoology) female of a duck species",
+      "(slang) stupid person"
+    ]
+  },
+  {
+    "id": "dutchpod-park-kikker-587269",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Park",
+    "objective": "Recognize and use a Dutch term related to park.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "kikker",
+    "answer": "frog",
+    "options": [
+      "kikker",
+      "bank",
+      "bloementuin",
+      "struik"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘kikker’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘frog’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_park.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kikker",
+    "sourceLocations": [
+      "Dutch_park.pdf, page 1",
+      "Dutch_reptilehouse.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kikker",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-park-eendje-0458ad",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Park",
+    "objective": "Recognize and use a Dutch term related to park.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "eendje",
+    "answer": "duckling",
+    "options": [
+      "eendje",
+      "bank",
+      "bloementuin",
+      "struik"
+    ],
+    "exampleSentence": "Kun je het woord ‘eendje’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘duckling’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_park.pdf, page 1; original example written for this app.",
+    "sourceTerm": "eendje",
+    "sourceLocations": [
+      "Dutch_park.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.eendje",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-park-tuinhuisje-c54274",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Park",
+    "objective": "Recognize and use a Dutch term related to park.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "tuinhuisje",
+    "answer": "gazebo",
+    "options": [
+      "tuinhuisje",
+      "bank",
+      "bloementuin",
+      "struik"
+    ],
+    "exampleSentence": "De docent legt het woord ‘tuinhuisje’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘gazebo’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_park.pdf, page 1; original example written for this app.",
+    "sourceTerm": "tuinhuisje",
+    "sourceLocations": [
+      "Dutch_park.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.tuinhuisje",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-park-zwaan-2b4da5",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Park",
+    "objective": "Recognize and use a Dutch term related to park.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "zwaan",
+    "answer": "swan",
+    "options": [
+      "zwaan",
+      "bank",
+      "bloementuin",
+      "struik"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘zwaan’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘swan’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_park.pdf, page 3; original example written for this app.",
+    "sourceTerm": "zwaan",
+    "sourceLocations": [
+      "Dutch_park.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.zwaan",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-park-duif-13817c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Park",
+    "objective": "Recognize and use a Dutch term related to park.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "duif",
+    "answer": "pigeon",
+    "options": [
+      "duif",
+      "bank",
+      "bloementuin",
+      "struik"
+    ],
+    "exampleSentence": "Kun je het woord ‘duif’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘pigeon’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_park.pdf, page 3; original example written for this app.",
+    "sourceTerm": "duif",
+    "sourceLocations": [
+      "Dutch_park.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.duif",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-park-vormsnoei-cdf776",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Park",
+    "objective": "Recognize and use a Dutch term related to park.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "vormsnoei",
+    "answer": "topiary",
+    "options": [
+      "vormsnoei",
+      "bank",
+      "bloementuin",
+      "struik"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘vormsnoei’.",
+    "exampleTranslation": "Today I practise the word ‘topiary’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_park.pdf, page 3; original example written for this app.",
+    "sourceTerm": "vormsnoei",
+    "sourceLocations": [
+      "Dutch_park.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.vormsnoei",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-park-windklokkenspel-d9e40c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "Park",
+    "objective": "Recognize and use a Dutch term related to park.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "windklokkenspel",
+    "answer": "wind chime",
+    "options": [
+      "windklokkenspel",
+      "bank",
+      "bloementuin",
+      "struik"
+    ],
+    "exampleSentence": "De docent legt het woord ‘windklokkenspel’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘wind chime’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_park.pdf, page 5; original example written for this app.",
+    "sourceTerm": "windklokkenspel",
+    "sourceLocations": [
+      "Dutch_park.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.windklokkenspel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

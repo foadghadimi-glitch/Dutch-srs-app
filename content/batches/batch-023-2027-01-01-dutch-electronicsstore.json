@@ -1,0 +1,837 @@
+[
+  {
+    "id": "dutchpod-electronicsstore-draadloze-telefoon-4441f3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Electronics store",
+    "objective": "Recognize and use a Dutch term related to electronics store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "draadloze telefoon",
+    "answer": "cordless telephone",
+    "options": [
+      "draadloze telefoon",
+      "wekker",
+      "antwoordapparaat",
+      "digitale camera"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘draadloze telefoon’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘cordless telephone’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_electronicsstore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "draadloze telefoon",
+    "sourceLocations": [
+      "Dutch_electronicsstore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.draadloze-telefoon",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-electronicsstore-antwoordapparaat-897138",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Electronics store",
+    "objective": "Recognize and use a Dutch term related to electronics store.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "antwoordapparaat",
+    "answer": "answering machine",
+    "options": [
+      "antwoordapparaat",
+      "wekker",
+      "draadloze telefoon",
+      "digitale camera"
+    ],
+    "exampleSentence": "De docent legt het woord ‘antwoordapparaat’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘answering machine’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_electronicsstore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "antwoordapparaat",
+    "sourceLocations": [
+      "Dutch_electronicsstore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.antwoordapparaat",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-electronicsstore-digitale-camera-ec7b84",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Electronics store",
+    "objective": "Recognize and use a Dutch term related to electronics store.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "digitale camera",
+    "answer": "digital camera",
+    "options": [
+      "digitale camera",
+      "wekker",
+      "draadloze telefoon",
+      "antwoordapparaat"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘digitale camera’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘digital camera’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_electronicsstore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "digitale camera",
+    "sourceLocations": [
+      "Dutch_electronicsstore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.digitale-camera",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-electronicsstore-receiver-8029e7",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Electronics store",
+    "objective": "Recognize and use a Dutch term related to electronics store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "receiver",
+    "answer": "audio receiver",
+    "options": [
+      "receiver",
+      "wekker",
+      "draadloze telefoon",
+      "antwoordapparaat"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘receiver’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘audio receiver’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_electronicsstore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "receiver",
+    "sourceLocations": [
+      "Dutch_electronicsstore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.receiver",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-electronicsstore-dvd-speler-7065d0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Electronics store",
+    "objective": "Recognize and use a Dutch term related to electronics store.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "DVD-speler",
+    "answer": "DVD player",
+    "options": [
+      "DVD-speler",
+      "wekker",
+      "draadloze telefoon",
+      "antwoordapparaat"
+    ],
+    "exampleSentence": "De docent legt het woord ‘DVD-speler’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘DVD player’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_electronicsstore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "DVD-speler",
+    "sourceLocations": [
+      "Dutch_electronicsstore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.dvd-speler",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-electronicsstore-blu-ray-speler-d4fde0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Electronics store",
+    "objective": "Recognize and use a Dutch term related to electronics store.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "Blu-Ray speler",
+    "answer": "Blu-ray player",
+    "options": [
+      "Blu-Ray speler",
+      "wekker",
+      "draadloze telefoon",
+      "antwoordapparaat"
+    ],
+    "exampleSentence": "De docent legt het woord ‘Blu-Ray speler’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘Blu-ray player’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_electronicsstore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "Blu-Ray speler",
+    "sourceLocations": [
+      "Dutch_electronicsstore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.blu-ray-speler",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-electronicsstore-e-book-reader-2eba08",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Electronics store",
+    "objective": "Recognize and use a Dutch term related to electronics store.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "e-book reader",
+    "answer": "eBook reader",
+    "options": [
+      "e-book reader",
+      "wekker",
+      "draadloze telefoon",
+      "antwoordapparaat"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘e-book reader’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘eBook reader’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_electronicsstore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "e-book reader",
+    "sourceLocations": [
+      "Dutch_electronicsstore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.e-book-reader",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-electronicsstore-cd-speler-5849e3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Electronics store",
+    "objective": "Recognize and use a Dutch term related to electronics store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "cd-speler",
+    "answer": "CD player",
+    "options": [
+      "cd-speler",
+      "wekker",
+      "draadloze telefoon",
+      "antwoordapparaat"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘cd-speler’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘CD player’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_electronicsstore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "cd-speler",
+    "sourceLocations": [
+      "Dutch_electronicsstore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.cd-speler",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-electronicsstore-elektrische-ventilator-694be6",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Electronics store",
+    "objective": "Recognize and use a Dutch term related to electronics store.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "elektrische ventilator",
+    "answer": "electric fan",
+    "options": [
+      "elektrische ventilator",
+      "wekker",
+      "draadloze telefoon",
+      "antwoordapparaat"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘elektrische ventilator’.",
+    "exampleTranslation": "Today I practise the word ‘electric fan’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_electronicsstore.pdf, page 1; original example written for this app.",
+    "sourceTerm": "elektrische ventilator",
+    "sourceLocations": [
+      "Dutch_electronicsstore.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.elektrische-ventilator",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-electronicsstore-vertaalcomputer-b88e4a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Electronics store",
+    "objective": "Recognize and use a Dutch term related to electronics store.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "vertaalcomputer",
+    "answer": "electronic dictionary",
+    "options": [
+      "vertaalcomputer",
+      "wekker",
+      "draadloze telefoon",
+      "antwoordapparaat"
+    ],
+    "exampleSentence": "Kun je het woord ‘vertaalcomputer’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘electronic dictionary’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_electronicsstore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "vertaalcomputer",
+    "sourceLocations": [
+      "Dutch_electronicsstore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.vertaalcomputer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-electronicsstore-fax-da41ab",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Electronics store",
+    "objective": "Recognize and use a Dutch term related to electronics store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "fax",
+    "answer": "fax machine",
+    "options": [
+      "fax",
+      "wekker",
+      "draadloze telefoon",
+      "antwoordapparaat"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘fax’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘fax machine’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_electronicsstore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "fax",
+    "sourceLocations": [
+      "Dutch_electronicsstore.pdf, page 3",
+      "Dutch_office.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.fax",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-electronicsstore-laptop-e06838",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Electronics store",
+    "objective": "Recognize and use a Dutch term related to electronics store.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "laptop",
+    "answer": "laptop computer",
+    "options": [
+      "laptop",
+      "wekker",
+      "draadloze telefoon",
+      "antwoordapparaat"
+    ],
+    "exampleSentence": "Kun je het woord ‘laptop’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘laptop computer’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_electronicsstore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "laptop",
+    "sourceLocations": [
+      "Dutch_electronicsstore.pdf, page 3",
+      "Dutch_hotel.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.laptop",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-electronicsstore-radio-d432c3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Electronics store",
+    "objective": "Recognize and use a Dutch term related to electronics store.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "radio",
+    "answer": "radio",
+    "options": [
+      "radio",
+      "wekker",
+      "draadloze telefoon",
+      "antwoordapparaat"
+    ],
+    "exampleSentence": "De docent legt het woord ‘radio’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘radio’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_electronicsstore.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "radio",
+    "sourceLocations": [
+      "Dutch_electronicsstore.pdf, page 3",
+      "Dutch_kidsroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.radio",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795215660.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795215660.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Elke ochtend zet ik mijn radio aan om naar het nieuws te luisteren terwijl ik ontbijt.",
+        "translation": "Every morning I turn on my radio to listen to the news while I have breakfast.",
+        "sourceNoteId": "1722795215660",
+        "meaning": "(electronics), (media) device that can receive broadcast radio waves and convert them into sound",
+        "imageUrl": "assets/nederlanki/note-1722795215660.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795215660.mp3"
+      },
+      {
+        "sentence": "Elke ochtend luister ik naar het nieuws op de radio voordat ik naar mijn werk ga.",
+        "translation": "Every morning, I listen to the news on the radio before going to work.",
+        "sourceNoteId": "1722795215689",
+        "imageUrl": "assets/nederlanki/note-1722795215689.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795215689.mp3",
+        "meaning": "(communication), (media) (no declension) medium for broadcasting information and entertainment"
+      },
+      {
+        "sentence": "Ik luister elke ochtend naar mijn favoriete radio programma tijdens het ontbijt.",
+        "translation": "I listen to my favorite radio program every morning during breakfast.",
+        "sourceNoteId": "1722795215701",
+        "imageUrl": "assets/nederlanki/note-1722795215701.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795215701.mp3",
+        "meaning": "(media) radio program"
+      },
+      {
+        "sentence": "Elke ochtend luister ik naar het nieuws op de radio terwijl ik ontbijt.",
+        "translation": "Every morning I listen to the news on the radio while having breakfast.",
+        "sourceNoteId": "1722795215723",
+        "imageUrl": "assets/nederlanki/note-1722795215723.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795215723.mp3",
+        "meaning": "wireless telegraphy or telephony"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795215660",
+      "1722795215689",
+      "1722795215701",
+      "1722795215723"
+    ],
+    "additionalMeanings": [
+      "(electronics), (media) device that can receive broadcast radio waves and convert them into sound",
+      "(communication), (media) (no declension) medium for broadcasting information and entertainment",
+      "(media) radio program",
+      "wireless telegraphy or telephony"
+    ]
+  },
+  {
+    "id": "dutchpod-electronicsstore-lcd-tv-29325e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Electronics store",
+    "objective": "Recognize and use a Dutch term related to electronics store.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "lcd tv",
+    "answer": "LCD television",
+    "options": [
+      "lcd tv",
+      "wekker",
+      "draadloze telefoon",
+      "antwoordapparaat"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘lcd tv’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘LCD television’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_electronicsstore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "lcd tv",
+    "sourceLocations": [
+      "Dutch_electronicsstore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.lcd-tv",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-electronicsstore-rijstkokern-dc1c4b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Electronics store",
+    "objective": "Recognize and use a Dutch term related to electronics store.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "rijstkokern",
+    "answer": "rice cooker",
+    "options": [
+      "rijstkokern",
+      "wekker",
+      "draadloze telefoon",
+      "antwoordapparaat"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘rijstkokern’.",
+    "exampleTranslation": "Today I practise the word ‘rice cooker’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_electronicsstore.pdf, page 3; original example written for this app.",
+    "sourceTerm": "rijstkokern",
+    "sourceLocations": [
+      "Dutch_electronicsstore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.rijstkokern",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-electronicsstore-robotstofzuiger-7e0b85",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Electronics store",
+    "objective": "Recognize and use a Dutch term related to electronics store.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "robotstofzuiger",
+    "answer": "robot vacuum",
+    "options": [
+      "robotstofzuiger",
+      "wekker",
+      "draadloze telefoon",
+      "antwoordapparaat"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘robotstofzuiger’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘robot vacuum’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_electronicsstore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "robotstofzuiger",
+    "sourceLocations": [
+      "Dutch_electronicsstore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.robotstofzuiger",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-electronicsstore-tablet-6f4d3f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Electronics store",
+    "objective": "Recognize and use a Dutch term related to electronics store.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "tablet",
+    "answer": "tablet PC",
+    "options": [
+      "tablet",
+      "wekker",
+      "draadloze telefoon",
+      "antwoordapparaat"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘tablet’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘tablet PC’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_electronicsstore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "tablet",
+    "sourceLocations": [
+      "Dutch_electronicsstore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.tablet",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-electronicsstore-stofzuiger-dd76bf",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Electronics store",
+    "objective": "Recognize and use a Dutch term related to electronics store.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "stofzuiger",
+    "answer": "vacuum cleaner",
+    "options": [
+      "stofzuiger",
+      "wekker",
+      "draadloze telefoon",
+      "antwoordapparaat"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘stofzuiger’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘vacuum cleaner’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_electronicsstore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "stofzuiger",
+    "sourceLocations": [
+      "Dutch_electronicsstore.pdf, page 5",
+      "Dutch_factory.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.stofzuiger",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-electronicsstore-spiegelreflexcamera-154935",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Electronics store",
+    "objective": "Recognize and use a Dutch term related to electronics store.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "spiegelreflexcamera",
+    "answer": "SLR camera (SLR = single lens reflex)",
+    "options": [
+      "spiegelreflexcamera",
+      "wekker",
+      "draadloze telefoon",
+      "antwoordapparaat"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘spiegelreflexcamera’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘SLR camera (SLR = single lens reflex)’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_electronicsstore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "spiegelreflexcamera",
+    "sourceLocations": [
+      "Dutch_electronicsstore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.spiegelreflexcamera",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-electronicsstore-videocamera-3c34c0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Electronics store",
+    "objective": "Recognize and use a Dutch term related to electronics store.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "videocamera",
+    "answer": "video camera",
+    "options": [
+      "videocamera",
+      "wekker",
+      "draadloze telefoon",
+      "antwoordapparaat"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘videocamera’.",
+    "exampleTranslation": "Today I practise the word ‘video camera’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_electronicsstore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "videocamera",
+    "sourceLocations": [
+      "Dutch_electronicsstore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.videocamera",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-electronicsstore-speaker-9ee318",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Electronics store",
+    "objective": "Recognize and use a Dutch term related to electronics store.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "speaker",
+    "answer": "speakers",
+    "options": [
+      "speaker",
+      "wekker",
+      "draadloze telefoon",
+      "antwoordapparaat"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘speaker’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘speakers’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_electronicsstore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "speaker",
+    "sourceLocations": [
+      "Dutch_electronicsstore.pdf, page 5",
+      "Dutch_movietheater.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.speaker",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-electronicsstore-walkie-talkie-b1ceb1",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Electronics store",
+    "objective": "Recognize and use a Dutch term related to electronics store.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "walkie-talkie",
+    "answer": "walkie-talkie",
+    "options": [
+      "walkie-talkie",
+      "wekker",
+      "draadloze telefoon",
+      "antwoordapparaat"
+    ],
+    "exampleSentence": "De docent legt het woord ‘walkie-talkie’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘walkie-talkie’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_electronicsstore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "walkie-talkie",
+    "sourceLocations": [
+      "Dutch_electronicsstore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.walkie-talkie",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-electronicsstore-subwoofer-b07cb5",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Electronics store",
+    "objective": "Recognize and use a Dutch term related to electronics store.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "subwoofer",
+    "answer": "subwoofer",
+    "options": [
+      "subwoofer",
+      "wekker",
+      "draadloze telefoon",
+      "antwoordapparaat"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘subwoofer’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘subwoofer’ in my notebook.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_electronicsstore.pdf, page 5; original example written for this app.",
+    "sourceTerm": "subwoofer",
+    "sourceLocations": [
+      "Dutch_electronicsstore.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.subwoofer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

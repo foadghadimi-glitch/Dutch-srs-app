@@ -1,0 +1,294 @@
+[
+  {
+    "id": "dutchpod-movietheater-bioscoop-a4c0a9",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Movie theatre",
+    "objective": "Recognize and use a Dutch term related to movie theatre.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "bioscoop",
+    "answer": "cinema",
+    "options": [
+      "bioscoop",
+      "snoep",
+      "roomijs",
+      "kaartje"
+    ],
+    "exampleSentence": "Kun je het woord ‘bioscoop’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘cinema’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_movietheater.pdf, page 1; original example written for this app.",
+    "sourceTerm": "bioscoop",
+    "sourceLocations": [
+      "Dutch_movietheater.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bioscoop",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-movietheater-concessies-4dfdb3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Movie theatre",
+    "objective": "Recognize and use a Dutch term related to movie theatre.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "concessies",
+    "answer": "concessions",
+    "options": [
+      "concessies",
+      "snoep",
+      "roomijs",
+      "bioscoop"
+    ],
+    "exampleSentence": "De docent legt het woord ‘concessies’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘concessions’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_movietheater.pdf, page 1; original example written for this app.",
+    "sourceTerm": "concessies",
+    "sourceLocations": [
+      "Dutch_movietheater.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.concessies",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-movietheater-hamburger-0428d0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Movie theatre",
+    "objective": "Recognize and use a Dutch term related to movie theatre.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "hamburger",
+    "answer": "hamburger",
+    "options": [
+      "hamburger",
+      "snoep",
+      "roomijs",
+      "bioscoop"
+    ],
+    "exampleSentence": "Kun je het woord ‘hamburger’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘hamburger’?",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_movietheater.pdf, page 1; original example written for this app.",
+    "sourceTerm": "hamburger",
+    "sourceLocations": [
+      "Dutch_movietheater.pdf, page 1",
+      "Dutch_restaurant.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.hamburger",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-movietheater-poster-b6d4f6",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Movie theatre",
+    "objective": "Recognize and use a Dutch term related to movie theatre.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "poster",
+    "answer": "poster",
+    "options": [
+      "poster",
+      "snoep",
+      "roomijs",
+      "bioscoop"
+    ],
+    "exampleSentence": "De docent legt het woord ‘poster’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘poster’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_movietheater.pdf, page 1; original example written for this app.",
+    "sourceTerm": "poster",
+    "sourceLocations": [
+      "Dutch_movietheater.pdf, page 1",
+      "Dutch_office.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.poster",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-movietheater-hot-dog-fe123c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Movie theatre",
+    "objective": "Recognize and use a Dutch term related to movie theatre.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "hot dog",
+    "answer": "hot dog",
+    "options": [
+      "hot dog",
+      "snoep",
+      "roomijs",
+      "bioscoop"
+    ],
+    "exampleSentence": "Kun je het woord ‘hot dog’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘hot dog’?",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_movietheater.pdf, page 1; original example written for this app.",
+    "sourceTerm": "hot dog",
+    "sourceLocations": [
+      "Dutch_movietheater.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.hot-dog",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-movietheater-kaartjesloket-00f4f7",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Movie theatre",
+    "objective": "Recognize and use a Dutch term related to movie theatre.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "kaartjesloket",
+    "answer": "ticket booth",
+    "options": [
+      "kaartjesloket",
+      "snoep",
+      "roomijs",
+      "bioscoop"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘kaartjesloket’.",
+    "exampleTranslation": "Today I practise the word ‘ticket booth’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_movietheater.pdf, page 3; original example written for this app.",
+    "sourceTerm": "kaartjesloket",
+    "sourceLocations": [
+      "Dutch_movietheater.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.kaartjesloket",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-movietheater-stoelen-67daa1",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Movie theatre",
+    "objective": "Recognize and use a Dutch term related to movie theatre.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "stoelen",
+    "answer": "seats",
+    "options": [
+      "stoelen",
+      "snoep",
+      "roomijs",
+      "bioscoop"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘stoelen’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘seats’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_movietheater.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "stoelen",
+    "sourceLocations": [
+      "Dutch_movietheater.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.stoelen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795280127.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795280127.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Het beleid moet stoelen op gedegen onderzoek en feiten.",
+        "translation": "The policy must be based on thorough research and facts.",
+        "sourceNoteId": "1722795280127",
+        "meaning": "ergative ~ to be based on",
+        "imageUrl": "assets/nederlanki/note-1722795280127.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795280127.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795280127"
+    ],
+    "additionalMeanings": [
+      "ergative ~ to be based on"
+    ]
+  },
+  {
+    "id": "dutchpod-movietheater-aanvangstijden-802d91",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "Movie theatre",
+    "objective": "Recognize and use a Dutch term related to movie theatre.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "aanvangstijden",
+    "answer": "showtimes",
+    "options": [
+      "aanvangstijden",
+      "snoep",
+      "roomijs",
+      "bioscoop"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘aanvangstijden’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘showtimes’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_movietheater.pdf, page 3; original example written for this app.",
+    "sourceTerm": "aanvangstijden",
+    "sourceLocations": [
+      "Dutch_movietheater.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.aanvangstijden",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

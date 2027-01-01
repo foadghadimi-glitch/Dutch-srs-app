@@ -1,0 +1,975 @@
+[
+  {
+    "id": "dutchpod-farm-schuur-e3c7d6",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Farm",
+    "objective": "Recognize and use a Dutch term related to farm.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "schuur",
+    "answer": "barn",
+    "options": [
+      "schuur",
+      "kraal",
+      "kalf",
+      "koe"
+    ],
+    "exampleSentence": "De docent legt het woord ‘schuur’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘barn’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_farm.pdf, page 1; original example written for this app.",
+    "sourceTerm": "schuur",
+    "sourceLocations": [
+      "Dutch_farm.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.schuur",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-farm-kraal-85fa5e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Farm",
+    "objective": "Recognize and use a Dutch term related to farm.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "kraal",
+    "answer": "corral",
+    "options": [
+      "kraal",
+      "schuur",
+      "kalf",
+      "koe"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘kraal’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘corral’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_farm.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kraal",
+    "sourceLocations": [
+      "Dutch_farm.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kraal",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-farm-kalf-a4ab7c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Farm",
+    "objective": "Recognize and use a Dutch term related to farm.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "kalf",
+    "answer": "calf",
+    "options": [
+      "kalf",
+      "schuur",
+      "kraal",
+      "koe"
+    ],
+    "exampleSentence": "Kun je het woord ‘kalf’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘calf’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_farm.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kalf",
+    "sourceLocations": [
+      "Dutch_farm.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kalf",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-farm-koe-80e47b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Farm",
+    "objective": "Recognize and use a Dutch term related to farm.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "koe",
+    "answer": "cow",
+    "options": [
+      "koe",
+      "schuur",
+      "kraal",
+      "kalf"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘koe’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘cow’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_farm.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "koe",
+    "sourceLocations": [
+      "Dutch_farm.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.koe",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795331425.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795331425.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De koe in het veld is erg rustig en graast tevreden in de weide.",
+        "translation": "The cow in the field is very calm and grazes contentedly in the meadow.",
+        "sourceNoteId": "1722795331425",
+        "meaning": "(even-toed ungulates) (animal husbandry) female of the domestic cattle and other cattle species",
+        "imageUrl": "assets/nederlanki/note-1722795331425.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795331425.mp3"
+      },
+      {
+        "sentence": "Tijdens onze safari zagen we een koe die samen met haar jong door het dichte woud liep.",
+        "translation": "During our safari, we saw a female elephant walking through the dense forest with her calf.",
+        "sourceNoteId": "1722795331457",
+        "imageUrl": "assets/nederlanki/note-1722795331457.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795331457.mp3",
+        "meaning": "(by extension) female of other large mammals, e.g., whale, rhinoceros, elephant"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795331425",
+      "1722795331457"
+    ],
+    "additionalMeanings": [
+      "(even-toed ungulates) (animal husbandry) female of the domestic cattle and other cattle species",
+      "(by extension) female of other large mammals, e.g., whale, rhinoceros, elephant"
+    ]
+  },
+  {
+    "id": "dutchpod-farm-kuiken-933768",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Farm",
+    "objective": "Recognize and use a Dutch term related to farm.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "kuiken",
+    "answer": "chick",
+    "options": [
+      "kuiken",
+      "schuur",
+      "kraal",
+      "kalf"
+    ],
+    "exampleSentence": "De docent legt het woord ‘kuiken’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘chick’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_farm.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kuiken",
+    "sourceLocations": [
+      "Dutch_farm.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kuiken",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-farm-voedertrog-98f4cd",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Farm",
+    "objective": "Recognize and use a Dutch term related to farm.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "voedertrog",
+    "answer": "feeding trough",
+    "options": [
+      "voedertrog",
+      "schuur",
+      "kraal",
+      "kalf"
+    ],
+    "exampleSentence": "De docent legt het woord ‘voedertrog’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘feeding trough’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_farm.pdf, page 1; original example written for this app.",
+    "sourceTerm": "voedertrog",
+    "sourceLocations": [
+      "Dutch_farm.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.voedertrog",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-farm-kip-e807c6",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Farm",
+    "objective": "Recognize and use a Dutch term related to farm.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "kip",
+    "answer": "chicken",
+    "options": [
+      "kip",
+      "schuur",
+      "kraal",
+      "kalf"
+    ],
+    "exampleSentence": "De docent legt het woord ‘kip’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘chicken’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_farm.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kip",
+    "sourceLocations": [
+      "Dutch_farm.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kip",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-farm-kippenhok-6c7a64",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Farm",
+    "objective": "Recognize and use a Dutch term related to farm.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "kippenhok",
+    "answer": "chicken coop",
+    "options": [
+      "kippenhok",
+      "schuur",
+      "kraal",
+      "kalf"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘kippenhok’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘chicken coop’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_farm.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kippenhok",
+    "sourceLocations": [
+      "Dutch_farm.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kippenhok",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-farm-veld-003fdc",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Farm",
+    "objective": "Recognize and use a Dutch term related to farm.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "veld",
+    "answer": "field",
+    "options": [
+      "veld",
+      "schuur",
+      "kraal",
+      "kalf"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘veld’.",
+    "exampleTranslation": "Today I practise the word ‘field’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_farm.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "veld",
+    "sourceLocations": [
+      "Dutch_farm.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.veld",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795307808.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795307808.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De kinderen speelden de hele middag in het veld achter het huis.",
+        "translation": "The children played all afternoon in the field behind the house.",
+        "sourceNoteId": "1722795307808",
+        "meaning": "an open, non-forested, mostly flat piece of land",
+        "imageUrl": "assets/nederlanki/note-1722795307808.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795307808.mp3"
+      },
+      {
+        "sentence": "Het voetbalteam trainde elke dinsdag op het veld naast de school.",
+        "translation": "The soccer team practiced every Tuesday on the field next to the school.",
+        "sourceNoteId": "1722795307832",
+        "imageUrl": "assets/nederlanki/note-1722795307832.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795307832.mp3",
+        "meaning": "(sport) a piece of land specially prepared for playing a field sport"
+      },
+      {
+        "sentence": "De boer werkte hard op het veld om het klaar te maken voor de volgende oogst.",
+        "translation": "The farmer worked hard in the field to prepare it for the next harvest.",
+        "sourceNoteId": "1722795307851",
+        "imageUrl": "assets/nederlanki/note-1722795307851.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795307851.mp3",
+        "meaning": "field"
+      },
+      {
+        "sentence": "In het elektromagnetische veld worden de geladen deeltjes beïnvloed door de krachten die daarin werken.",
+        "translation": "In the electromagnetic field, the charged particles are influenced by the forces that operate within it.",
+        "sourceNoteId": "1722795307877",
+        "imageUrl": "assets/nederlanki/note-1722795307877.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795307877.mp3",
+        "meaning": "In physics and electrical engineering, a space within which a force or a set of forces operates or can operate"
+      },
+      {
+        "sentence": "In het veld van de geneeskunde zijn er constant nieuwe ontwikkelingen.",
+        "translation": "In the field of medicine, there are constant new developments.",
+        "sourceNoteId": "1722795307903",
+        "imageUrl": "assets/nederlanki/note-1722795307903.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795307903.mp3",
+        "meaning": "field of expertise, work area"
+      },
+      {
+        "sentence": "Het team verzamelde gegevens in het veld om hun wetenschappelijke studie te ondersteunen.",
+        "translation": "The team collected data in the field to support their scientific study.",
+        "sourceNoteId": "1722795307934",
+        "imageUrl": "assets/nederlanki/note-1722795307934.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795307934.mp3",
+        "meaning": "place of research"
+      },
+      {
+        "sentence": "Hij zette zijn pion op het veld naast de startpositie.",
+        "translation": "He placed his pawn on the square next to the starting position.",
+        "sourceNoteId": "1722795307951",
+        "imageUrl": "assets/nederlanki/note-1722795307951.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795307951.mp3",
+        "meaning": "square on a game board"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795307808",
+      "1722795307832",
+      "1722795307851",
+      "1722795307877",
+      "1722795307903",
+      "1722795307934",
+      "1722795307951"
+    ],
+    "additionalMeanings": [
+      "an open, non-forested, mostly flat piece of land",
+      "(sport) a piece of land specially prepared for playing a field sport",
+      "In physics and electrical engineering, a space within which a force or a set of forces operates or can operate",
+      "field of expertise, work area",
+      "place of research",
+      "square on a game board"
+    ]
+  },
+  {
+    "id": "dutchpod-farm-veulen-894ab3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Farm",
+    "objective": "Recognize and use a Dutch term related to farm.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "veulen",
+    "answer": "foal",
+    "options": [
+      "veulen",
+      "schuur",
+      "kraal",
+      "kalf"
+    ],
+    "exampleSentence": "De docent legt het woord ‘veulen’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘foal’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_farm.pdf, page 3; original example written for this app.",
+    "sourceTerm": "veulen",
+    "sourceLocations": [
+      "Dutch_farm.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.veulen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-farm-broeikas-ae06ed",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Farm",
+    "objective": "Recognize and use a Dutch term related to farm.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "broeikas",
+    "answer": "greenhouse",
+    "options": [
+      "broeikas",
+      "schuur",
+      "kraal",
+      "kalf"
+    ],
+    "exampleSentence": "Kun je het woord ‘broeikas’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘greenhouse’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_farm.pdf, page 3; original example written for this app.",
+    "sourceTerm": "broeikas",
+    "sourceLocations": [
+      "Dutch_farm.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.broeikas",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-farm-varken-a83339",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Farm",
+    "objective": "Recognize and use a Dutch term related to farm.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "varken",
+    "answer": "pig",
+    "options": [
+      "varken",
+      "schuur",
+      "kraal",
+      "kalf"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘varken’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘pig’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_farm.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "varken",
+    "sourceLocations": [
+      "Dutch_farm.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.varken",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795286503.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795286503.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Het varken op de boerderij wordt goed verzorgd door de boer om ervoor te zorgen dat het gezond blijft.",
+        "translation": "The pig on the farm is well cared for by the farmer to ensure it stays healthy.",
+        "sourceNoteId": "1722795286503",
+        "meaning": "(livestock) (even-toed ungulates) domesticated pig, kept for its fat and meat, belonging to the family Suidae",
+        "imageUrl": "assets/nederlanki/note-1722795286503.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795286503.mp3"
+      },
+      {
+        "sentence": "Hij gedraagt zich als een varken door nooit zijn rommel op te ruimen.",
+        "translation": "He behaves like a pig by never cleaning up his mess.",
+        "sourceNoteId": "1722795286535",
+        "imageUrl": "assets/nederlanki/note-1722795286535.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795286535.mp3",
+        "meaning": "(insult) someone who behaves in an unrefined, dirty or lazy manner"
+      },
+      {
+        "sentence": "Het kind stopte zijn zakgeld in het varken om te sparen voor een nieuwe fiets.",
+        "translation": "The child put his allowance in the piggy bank to save for a new bicycle.",
+        "sourceNoteId": "1722795286557",
+        "imageUrl": "assets/nederlanki/note-1722795286557.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795286557.mp3",
+        "meaning": "(financial) piggy bank in the shape of a pig"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795286503",
+      "1722795286535",
+      "1722795286557"
+    ],
+    "additionalMeanings": [
+      "(livestock) (even-toed ungulates) domesticated pig, kept for its fat and meat, belonging to the family Suidae",
+      "(insult) someone who behaves in an unrefined, dirty or lazy manner",
+      "(financial) piggy bank in the shape of a pig"
+    ]
+  },
+  {
+    "id": "dutchpod-farm-hooi-c6fb3b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Farm",
+    "objective": "Recognize and use a Dutch term related to farm.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "hooi",
+    "answer": "hay",
+    "options": [
+      "hooi",
+      "schuur",
+      "kraal",
+      "kalf"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘hooi’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘hay’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_farm.pdf, page 3; original example written for this app.",
+    "sourceTerm": "hooi",
+    "sourceLocations": [
+      "Dutch_farm.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.hooi",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-farm-big-95c4be",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Farm",
+    "objective": "Recognize and use a Dutch term related to farm.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "big",
+    "answer": "piglet",
+    "options": [
+      "big",
+      "schuur",
+      "kraal",
+      "kalf"
+    ],
+    "exampleSentence": "Kun je het woord ‘big’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘piglet’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_farm.pdf, page 3; original example written for this app.",
+    "sourceTerm": "big",
+    "sourceLocations": [
+      "Dutch_farm.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.big",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-farm-paard-a093fe",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Farm",
+    "objective": "Recognize and use a Dutch term related to farm.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "paard",
+    "answer": "horse",
+    "options": [
+      "paard",
+      "schuur",
+      "kraal",
+      "kalf"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘paard’.",
+    "exampleTranslation": "Today I practise the word ‘horse’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_farm.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "paard",
+    "sourceLocations": [
+      "Dutch_farm.pdf, page 3",
+      "Dutch_gymnasium.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.paard",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795335275.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795335275.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Het jonge meisje leerde rijden op een rustig oud paard op de boerderij.",
+        "translation": "The young girl learned to ride on a calm old horse at the farm.",
+        "sourceNoteId": "1722795335275",
+        "meaning": "(odd-toed ungulates) a domesticated hoofed mammal from the Equidae family of horses, with flowing manes, a long-haired tail, and relatively short, upright ears, used as a riding and draft animal.",
+        "imageUrl": "assets/nederlanki/note-1722795335275.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795335275.mp3"
+      },
+      {
+        "sentence": "Tijdens de gymnastiekles oefenden de studenten intensief op het paard om hun techniek te verbeteren.",
+        "translation": "During the gymnastics class, the students practiced intensively on the pommel horse to improve their technique.",
+        "sourceNoteId": "1722795335307",
+        "imageUrl": "assets/nederlanki/note-1722795335307.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795335307.mp3",
+        "meaning": "(sport) gymnastics apparatus with four legs and two handles for vaulting on, or without handles to jump over"
+      },
+      {
+        "sentence": "Tijdens de schaakwedstrijd gebruikte de grootmeester zijn paard om een verrassende zet te doen.",
+        "translation": "During the chess match, the grandmaster used his knight to make a surprising move.",
+        "sourceNoteId": "1722795335329",
+        "imageUrl": "assets/nederlanki/note-1722795335329.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795335329.mp3",
+        "meaning": "(chess) a chess piece that can move over other pieces"
+      },
+      {
+        "sentence": "De molenaar controleerde het paard om ervoor te zorgen dat het graan gelijkmatig werd gemalen.",
+        "translation": "The miller checked the mechanism to ensure that the grain was ground evenly.",
+        "sourceNoteId": "1722795335357",
+        "imageUrl": "assets/nederlanki/note-1722795335357.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795335357.mp3",
+        "meaning": "(technology) the part of the mechanism of a grain mill that regulates the distance between the millstones"
+      },
+      {
+        "sentence": "Dit jaar is het jaar van het paard volgens de Chinese dierenriem.",
+        "translation": "This year is the year of the horse according to the Chinese zodiac.",
+        "sourceNoteId": "1722795335374",
+        "imageUrl": "assets/nederlanki/note-1722795335374.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795335374.mp3",
+        "meaning": "(astrology) one of the signs of the Chinese zodiac"
+      },
+      {
+        "sentence": "De matroos klom op het paard om de zeilen te verstellen.",
+        "translation": "The sailor climbed on the rope footrope to adjust the sails.",
+        "sourceNoteId": "1722795335407",
+        "imageUrl": "assets/nederlanki/note-1722795335407.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795335407.mp3",
+        "meaning": "(nautical) a rope used for standing on, below the yardarm of a square-rigged sailing ship"
+      },
+      {
+        "sentence": "Hij plaatste het houten balk op het paard om het door te zagen.",
+        "translation": "He placed the wooden beam on the sawhorse to saw through it.",
+        "sourceNoteId": "1722795335426",
+        "imageUrl": "assets/nederlanki/note-1722795335426.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795335426.mp3",
+        "meaning": "(tool) sawhorse to saw wood on"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795335275",
+      "1722795335307",
+      "1722795335329",
+      "1722795335357",
+      "1722795335374",
+      "1722795335407",
+      "1722795335426"
+    ],
+    "additionalMeanings": [
+      "(odd-toed ungulates) a domesticated hoofed mammal from the Equidae family of horses, with flowing manes, a long-haired tail, and relatively short, upright ears, used as a riding and draft animal.",
+      "(sport) gymnastics apparatus with four legs and two handles for vaulting on, or without handles to jump over",
+      "(chess) a chess piece that can move over other pieces",
+      "(technology) the part of the mechanism of a grain mill that regulates the distance between the millstones",
+      "(astrology) one of the signs of the Chinese zodiac",
+      "(nautical) a rope used for standing on, below the yardarm of a square-rigged sailing ship",
+      "(tool) sawhorse to saw wood on"
+    ]
+  },
+  {
+    "id": "dutchpod-farm-vijver-792da9",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Farm",
+    "objective": "Recognize and use a Dutch term related to farm.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "vijver",
+    "answer": "pond",
+    "options": [
+      "vijver",
+      "schuur",
+      "kraal",
+      "kalf"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘vijver’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘pond’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_farm.pdf, page 3; original example written for this app.",
+    "sourceTerm": "vijver",
+    "sourceLocations": [
+      "Dutch_farm.pdf, page 3",
+      "Dutch_golfcourse.pdf, page 3",
+      "Dutch_park.pdf, page 3",
+      "Dutch_subdivision.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.vijver",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-farm-lam-1280b2",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Farm",
+    "objective": "Recognize and use a Dutch term related to farm.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "lam",
+    "answer": "lamb",
+    "options": [
+      "lam",
+      "schuur",
+      "kraal",
+      "kalf"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘lam’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘lamb’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_farm.pdf, page 3; original example written for this app.",
+    "sourceTerm": "lam",
+    "sourceLocations": [
+      "Dutch_farm.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.lam",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-farm-silo-86611f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Farm",
+    "objective": "Recognize and use a Dutch term related to farm.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "silo",
+    "answer": "silo",
+    "options": [
+      "silo",
+      "schuur",
+      "kraal",
+      "kalf"
+    ],
+    "exampleSentence": "Kun je het woord ‘silo’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘silo’?",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_farm.pdf, page 5; original example written for this app.",
+    "sourceTerm": "silo",
+    "sourceLocations": [
+      "Dutch_farm.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.silo",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-farm-tuinsproeier-520ccc",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Farm",
+    "objective": "Recognize and use a Dutch term related to farm.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "tuinsproeier",
+    "answer": "sprinkler",
+    "options": [
+      "tuinsproeier",
+      "schuur",
+      "kraal",
+      "kalf"
+    ],
+    "exampleSentence": "De docent legt het woord ‘tuinsproeier’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘sprinkler’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_farm.pdf, page 5; original example written for this app.",
+    "sourceTerm": "tuinsproeier",
+    "sourceLocations": [
+      "Dutch_farm.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.tuinsproeier",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-farm-stal-8254dc",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Farm",
+    "objective": "Recognize and use a Dutch term related to farm.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "stal",
+    "answer": "stable",
+    "options": [
+      "stal",
+      "schuur",
+      "kraal",
+      "kalf"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘stal’.",
+    "exampleTranslation": "Today I practise the word ‘stable’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_farm.pdf, page 5; original example written for this app.",
+    "sourceTerm": "stal",
+    "sourceLocations": [
+      "Dutch_farm.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.stal",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-farm-groentetuin-22a3e5",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Farm",
+    "objective": "Recognize and use a Dutch term related to farm.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "groentetuin",
+    "answer": "vegetable garden",
+    "options": [
+      "groentetuin",
+      "schuur",
+      "kraal",
+      "kalf"
+    ],
+    "exampleSentence": "Kun je het woord ‘groentetuin’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘vegetable garden’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_farm.pdf, page 5; original example written for this app.",
+    "sourceTerm": "groentetuin",
+    "sourceLocations": [
+      "Dutch_farm.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.groentetuin",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-farm-tarwe-c759f1",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Farm",
+    "objective": "Recognize and use a Dutch term related to farm.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "tarwe",
+    "answer": "wheat",
+    "options": [
+      "tarwe",
+      "schuur",
+      "kraal",
+      "kalf"
+    ],
+    "exampleSentence": "Kun je het woord ‘tarwe’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘wheat’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_farm.pdf, page 5; original example written for this app.",
+    "sourceTerm": "tarwe",
+    "sourceLocations": [
+      "Dutch_farm.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.tarwe",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

@@ -1,0 +1,376 @@
+[
+  {
+    "id": "dutchpod-school-tekenzaal-87d43a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "School",
+    "objective": "Recognize and use a Dutch term related to school.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "tekenzaal",
+    "answer": "art room",
+    "options": [
+      "tekenzaal",
+      "drinkfontein",
+      "cafetaria",
+      "brandblusser"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘tekenzaal’.",
+    "exampleTranslation": "Today I practise the word ‘art room’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_school.pdf, page 1; original example written for this app.",
+    "sourceTerm": "tekenzaal",
+    "sourceLocations": [
+      "Dutch_school.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.tekenzaal",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-school-brandblusser-2509e3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "School",
+    "objective": "Recognize and use a Dutch term related to school.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "brandblusser",
+    "answer": "fire extinguisher",
+    "options": [
+      "brandblusser",
+      "tekenzaal",
+      "drinkfontein",
+      "cafetaria"
+    ],
+    "exampleSentence": "De docent legt het woord ‘brandblusser’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘fire extinguisher’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_school.pdf, page 1; original example written for this app.",
+    "sourceTerm": "brandblusser",
+    "sourceLocations": [
+      "Dutch_school.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.brandblusser",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-school-klaslokaal-cdb924",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "School",
+    "objective": "Recognize and use a Dutch term related to school.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "klaslokaal",
+    "answer": "classroom",
+    "options": [
+      "klaslokaal",
+      "tekenzaal",
+      "drinkfontein",
+      "cafetaria"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘klaslokaal’.",
+    "exampleTranslation": "Today I practise the word ‘classroom’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_school.pdf, page 1; original example written for this app.",
+    "sourceTerm": "klaslokaal",
+    "sourceLocations": [
+      "Dutch_school.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.klaslokaal",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-school-computer-lab-9647e2",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "School",
+    "objective": "Recognize and use a Dutch term related to school.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "computerlokaal",
+    "answer": "computer lab",
+    "options": [
+      "computerlokaal",
+      "tekenzaal",
+      "drinkfontein",
+      "cafetaria"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘computerlokaal’.",
+    "exampleTranslation": "Today I practise the word ‘computer lab’.",
+    "grammarNote": "",
+    "note": "The source gives the English term on both sides; computerlokaal is the Dutch equivalent.",
+    "sourceReference": "Dutch_school.pdf, page 1; original example written for this app.",
+    "sourceTerm": "computer lab",
+    "sourceLocations": [
+      "Dutch_school.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.computerlokaal",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-school-counseling-kamer-0ee8b2",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "School",
+    "objective": "Recognize and use a Dutch term related to school.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "counseling-kamer",
+    "answer": "counseling room",
+    "options": [
+      "counseling-kamer",
+      "tekenzaal",
+      "drinkfontein",
+      "cafetaria"
+    ],
+    "exampleSentence": "Kun je het woord ‘counseling-kamer’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘counseling room’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_school.pdf, page 1; original example written for this app.",
+    "sourceTerm": "counseling-kamer",
+    "sourceLocations": [
+      "Dutch_school.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.counseling-kamer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-school-lunchtafel-5046b2",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "School",
+    "objective": "Recognize and use a Dutch term related to school.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "lunchtafel",
+    "answer": "lunch table",
+    "options": [
+      "lunchtafel",
+      "tekenzaal",
+      "drinkfontein",
+      "cafetaria"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘lunchtafel’.",
+    "exampleTranslation": "Today I practise the word ‘lunch table’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_school.pdf, page 1; original example written for this app.",
+    "sourceTerm": "lunchtafel",
+    "sourceLocations": [
+      "Dutch_school.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.lunchtafel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-school-verkoopautomaat-9caa68",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "School",
+    "objective": "Recognize and use a Dutch term related to school.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "verkoopautomaat",
+    "answer": "vending machine",
+    "options": [
+      "verkoopautomaat",
+      "tekenzaal",
+      "drinkfontein",
+      "cafetaria"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘verkoopautomaat’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘vending machine’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_school.pdf, page 3; original example written for this app.",
+    "sourceTerm": "verkoopautomaat",
+    "sourceLocations": [
+      "Dutch_school.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.verkoopautomaat",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-school-muziekruimte-28dde9",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "School",
+    "objective": "Recognize and use a Dutch term related to school.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "muziekruimte",
+    "answer": "music room",
+    "options": [
+      "muziekruimte",
+      "tekenzaal",
+      "drinkfontein",
+      "cafetaria"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘muziekruimte’.",
+    "exampleTranslation": "Today I practise the word ‘music room’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_school.pdf, page 3; original example written for this app.",
+    "sourceTerm": "muziekruimte",
+    "sourceLocations": [
+      "Dutch_school.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.muziekruimte",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-school-kantoor-schooldirecteur-9664a0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "School",
+    "objective": "Recognize and use a Dutch term related to school.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "kantoor schooldirecteur",
+    "answer": "principal's office",
+    "options": [
+      "kantoor schooldirecteur",
+      "tekenzaal",
+      "drinkfontein",
+      "cafetaria"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘kantoor schooldirecteur’.",
+    "exampleTranslation": "Today I practise the word ‘principal's office’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_school.pdf, page 3; original example written for this app.",
+    "sourceTerm": "kantoor schooldirecteur",
+    "sourceLocations": [
+      "Dutch_school.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.kantoor-schooldirecteur",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-school-wetenschapskamer-67e258",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "School",
+    "objective": "Recognize and use a Dutch term related to school.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "wetenschapskamer",
+    "answer": "science room",
+    "options": [
+      "wetenschapskamer",
+      "tekenzaal",
+      "drinkfontein",
+      "cafetaria"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘wetenschapskamer’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘science room’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_school.pdf, page 3; original example written for this app.",
+    "sourceTerm": "wetenschapskamer",
+    "sourceLocations": [
+      "Dutch_school.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.wetenschapskamer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-school-lerarenkamer-d99045",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "School",
+    "objective": "Recognize and use a Dutch term related to school.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "lerarenkamer",
+    "answer": "teacher's lounge",
+    "options": [
+      "lerarenkamer",
+      "tekenzaal",
+      "drinkfontein",
+      "cafetaria"
+    ],
+    "exampleSentence": "De docent legt het woord ‘lerarenkamer’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘teacher's lounge’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_school.pdf, page 3; original example written for this app.",
+    "sourceTerm": "lerarenkamer",
+    "sourceLocations": [
+      "Dutch_school.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.lerarenkamer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

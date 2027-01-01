@@ -1,0 +1,1072 @@
+[
+  {
+    "id": "dutchpod-classroom-appel-9964fc",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Classroom",
+    "objective": "Recognize and use a Dutch term related to classroom.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "appel",
+    "answer": "apple",
+    "options": [
+      "appel",
+      "stoel",
+      "rugzak",
+      "krijt"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘appel’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘apple’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_classroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "appel",
+    "sourceLocations": [
+      "Dutch_classroom.pdf, page 1",
+      "Dutch_producesection.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.appel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-classroom-stoel-cbbb4b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Classroom",
+    "objective": "Recognize and use a Dutch term related to classroom.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "stoel",
+    "answer": "chair",
+    "options": [
+      "stoel",
+      "appel",
+      "rugzak",
+      "krijt"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘stoel’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘chair’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_classroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "stoel",
+    "sourceLocations": [
+      "Dutch_classroom.pdf, page 1",
+      "Dutch_classroom.pdf, page 5",
+      "Dutch_hotel.pdf, page 1",
+      "Dutch_library.pdf, page 1",
+      "Dutch_subway.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.stoel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-classroom-rugzak-9e0ce0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Classroom",
+    "objective": "Recognize and use a Dutch term related to classroom.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "rugzak",
+    "answer": "backpack",
+    "options": [
+      "rugzak",
+      "appel",
+      "stoel",
+      "krijt"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘rugzak’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘backpack’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_classroom.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "rugzak",
+    "sourceLocations": [
+      "Dutch_classroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.rugzak",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795265960.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795265960.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Ik neem mijn rugzak mee als ik ga wandelen in de bergen.",
+        "translation": "I take my backpack with me when I go hiking in the mountains.",
+        "sourceNoteId": "1722795265960",
+        "meaning": "a bag that is carried on the back with the help of shoulder straps",
+        "imageUrl": "assets/nederlanki/note-1722795265960.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795265960.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795265960"
+    ],
+    "additionalMeanings": [
+      "a bag that is carried on the back with the help of shoulder straps"
+    ]
+  },
+  {
+    "id": "dutchpod-classroom-krijt-36f5a0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Classroom",
+    "objective": "Recognize and use a Dutch term related to classroom.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "krijt",
+    "answer": "chalk",
+    "options": [
+      "krijt",
+      "appel",
+      "stoel",
+      "rugzak"
+    ],
+    "exampleSentence": "Kun je het woord ‘krijt’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘chalk’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_classroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "krijt",
+    "sourceLocations": [
+      "Dutch_classroom.pdf, page 1",
+      "Dutch_kidsroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.krijt",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-classroom-schoolbord-f7e470",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Classroom",
+    "objective": "Recognize and use a Dutch term related to classroom.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "schoolbord",
+    "answer": "blackboard",
+    "options": [
+      "schoolbord",
+      "appel",
+      "stoel",
+      "rugzak"
+    ],
+    "exampleSentence": "De docent legt het woord ‘schoolbord’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘blackboard’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_classroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "schoolbord",
+    "sourceLocations": [
+      "Dutch_classroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.schoolbord",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-classroom-schoolbank-685a07",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Classroom",
+    "objective": "Recognize and use a Dutch term related to classroom.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "schoolbank",
+    "answer": "classroom desk",
+    "options": [
+      "schoolbank",
+      "appel",
+      "stoel",
+      "rugzak"
+    ],
+    "exampleSentence": "Kun je het woord ‘schoolbank’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘classroom desk’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_classroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "schoolbank",
+    "sourceLocations": [
+      "Dutch_classroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.schoolbank",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-classroom-bordenwisser-a7de98",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Classroom",
+    "objective": "Recognize and use a Dutch term related to classroom.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "bordenwisser",
+    "answer": "blackboard eraser",
+    "options": [
+      "bordenwisser",
+      "appel",
+      "stoel",
+      "rugzak"
+    ],
+    "exampleSentence": "De docent legt het woord ‘bordenwisser’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘blackboard eraser’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_classroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "bordenwisser",
+    "sourceLocations": [
+      "Dutch_classroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bordenwisser",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-classroom-rekenmachine-6954cd",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Classroom",
+    "objective": "Recognize and use a Dutch term related to classroom.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "rekenmachine",
+    "answer": "calculator",
+    "options": [
+      "rekenmachine",
+      "appel",
+      "stoel",
+      "rugzak"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘rekenmachine’.",
+    "exampleTranslation": "Today I practise the word ‘calculator’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_classroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "rekenmachine",
+    "sourceLocations": [
+      "Dutch_classroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.rekenmachine",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-classroom-computer-c60266",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Classroom",
+    "objective": "Recognize and use a Dutch term related to classroom.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "computer",
+    "answer": "computer",
+    "options": [
+      "computer",
+      "appel",
+      "stoel",
+      "rugzak"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘computer’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘computer’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_classroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "computer",
+    "sourceLocations": [
+      "Dutch_classroom.pdf, page 1",
+      "Dutch_library.pdf, page 1",
+      "Dutch_office.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.computer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-classroom-viltstift-7f57d0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Classroom",
+    "objective": "Recognize and use a Dutch term related to classroom.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "viltstift",
+    "answer": "marker",
+    "options": [
+      "viltstift",
+      "appel",
+      "stoel",
+      "rugzak"
+    ],
+    "exampleSentence": "De docent legt het woord ‘viltstift’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘marker’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_classroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "viltstift",
+    "sourceLocations": [
+      "Dutch_classroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.viltstift",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-classroom-rookmelder-3ecd3d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Classroom",
+    "objective": "Recognize and use a Dutch term related to classroom.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "rookmelder",
+    "answer": "fire alarm",
+    "options": [
+      "rookmelder",
+      "appel",
+      "stoel",
+      "rugzak"
+    ],
+    "exampleSentence": "De docent legt het woord ‘rookmelder’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘fire alarm’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_classroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "rookmelder",
+    "sourceLocations": [
+      "Dutch_classroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.rookmelder",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-classroom-koerierstas-439d10",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Classroom",
+    "objective": "Recognize and use a Dutch term related to classroom.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "koerierstas",
+    "answer": "messenger bag",
+    "options": [
+      "koerierstas",
+      "appel",
+      "stoel",
+      "rugzak"
+    ],
+    "exampleSentence": "De docent legt het woord ‘koerierstas’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘messenger bag’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_classroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "koerierstas",
+    "sourceLocations": [
+      "Dutch_classroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.koerierstas",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-classroom-cijferlijst-855bb4",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Classroom",
+    "objective": "Recognize and use a Dutch term related to classroom.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "cijferlijst",
+    "answer": "gradebook",
+    "options": [
+      "cijferlijst",
+      "appel",
+      "stoel",
+      "rugzak"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘cijferlijst’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘gradebook’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_classroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "cijferlijst",
+    "sourceLocations": [
+      "Dutch_classroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.cijferlijst",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-classroom-schrift-213cf6",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Classroom",
+    "objective": "Recognize and use a Dutch term related to classroom.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "schrift",
+    "answer": "notebook",
+    "options": [
+      "schrift",
+      "appel",
+      "stoel",
+      "rugzak"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘schrift’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘notebook’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_classroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "schrift",
+    "sourceLocations": [
+      "Dutch_classroom.pdf, page 3",
+      "Dutch_kidsroom.pdf, page 3",
+      "Dutch_library.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.schrift",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-classroom-grafische-rekenmachine-06f0ab",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Classroom",
+    "objective": "Recognize and use a Dutch term related to classroom.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "grafische rekenmachine",
+    "answer": "graphing calculator",
+    "options": [
+      "grafische rekenmachine",
+      "appel",
+      "stoel",
+      "rugzak"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘grafische rekenmachine’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘graphing calculator’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_classroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "grafische rekenmachine",
+    "sourceLocations": [
+      "Dutch_classroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.grafische-rekenmachine",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-classroom-pen-31a841",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Classroom",
+    "objective": "Recognize and use a Dutch term related to classroom.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "pen",
+    "answer": "pen",
+    "options": [
+      "pen",
+      "appel",
+      "stoel",
+      "rugzak"
+    ],
+    "exampleSentence": "Kun je het woord ‘pen’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘pen’?",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_classroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "pen",
+    "sourceLocations": [
+      "Dutch_classroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.pen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-classroom-intercom-23957f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Classroom",
+    "objective": "Recognize and use a Dutch term related to classroom.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "intercom",
+    "answer": "intercom",
+    "options": [
+      "intercom",
+      "appel",
+      "stoel",
+      "rugzak"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘intercom’.",
+    "exampleTranslation": "Today I practise the word ‘intercom’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_classroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "intercom",
+    "sourceLocations": [
+      "Dutch_classroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.intercom",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-classroom-potlood-dc65af",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Classroom",
+    "objective": "Recognize and use a Dutch term related to classroom.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "potlood",
+    "answer": "pencil",
+    "options": [
+      "potlood",
+      "appel",
+      "stoel",
+      "rugzak"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘potlood’.",
+    "exampleTranslation": "Today I practise the word ‘pencil’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_classroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "potlood",
+    "sourceLocations": [
+      "Dutch_classroom.pdf, page 3",
+      "Dutch_kidsroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.potlood",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-classroom-puntenslijper-6754b2",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Classroom",
+    "objective": "Recognize and use a Dutch term related to classroom.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "puntenslijper",
+    "answer": "pencil sharpener",
+    "options": [
+      "puntenslijper",
+      "appel",
+      "stoel",
+      "rugzak"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘puntenslijper’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘pencil sharpener’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_classroom.pdf, page 5; original example written for this app.",
+    "sourceTerm": "puntenslijper",
+    "sourceLocations": [
+      "Dutch_classroom.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.puntenslijper",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-classroom-scherm-58a503",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Classroom",
+    "objective": "Recognize and use a Dutch term related to classroom.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "scherm",
+    "answer": "screen",
+    "options": [
+      "scherm",
+      "appel",
+      "stoel",
+      "rugzak"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘scherm’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘screen’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_classroom.pdf, page 5; original example written for this app.",
+    "sourceTerm": "scherm",
+    "sourceLocations": [
+      "Dutch_classroom.pdf, page 5",
+      "Dutch_movietheater.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.scherm",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-classroom-podium-0524fc",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Classroom",
+    "objective": "Recognize and use a Dutch term related to classroom.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "podium",
+    "answer": "podium",
+    "options": [
+      "podium",
+      "appel",
+      "stoel",
+      "rugzak"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘podium’.",
+    "exampleTranslation": "Today I practise the word ‘podium’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_classroom.pdf, page 5; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "podium",
+    "sourceLocations": [
+      "Dutch_classroom.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.podium",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795328351.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795328351.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De violist stapte op het podium om zijn solo te spelen voor het enthousiaste publiek.",
+        "translation": "The violinist stepped onto the podium to play his solo for the enthusiastic audience.",
+        "sourceNoteId": "1722795328351",
+        "meaning": "a usually elevated open space where something can be made discernible to an audience",
+        "imageUrl": "assets/nederlanki/note-1722795328351.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795328351.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795328351"
+    ],
+    "additionalMeanings": [
+      "a usually elevated open space where something can be made discernible to an audience"
+    ]
+  },
+  {
+    "id": "dutchpod-classroom-lerarenbureau-057cff",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Classroom",
+    "objective": "Recognize and use a Dutch term related to classroom.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "lerarenbureau",
+    "answer": "teacher's desk",
+    "options": [
+      "lerarenbureau",
+      "appel",
+      "stoel",
+      "rugzak"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘lerarenbureau’.",
+    "exampleTranslation": "Today I practise the word ‘teacher's desk’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_classroom.pdf, page 5; original example written for this app.",
+    "sourceTerm": "lerarenbureau",
+    "sourceLocations": [
+      "Dutch_classroom.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.lerarenbureau",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-classroom-projector-d6064a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Classroom",
+    "objective": "Recognize and use a Dutch term related to classroom.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "projector",
+    "answer": "projector",
+    "options": [
+      "projector",
+      "appel",
+      "stoel",
+      "rugzak"
+    ],
+    "exampleSentence": "Kun je het woord ‘projector’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘projector’?",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_classroom.pdf, page 5; original example written for this app.",
+    "sourceTerm": "projector",
+    "sourceLocations": [
+      "Dutch_classroom.pdf, page 5",
+      "Dutch_movietheater.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.projector",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-classroom-toets-78595d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Classroom",
+    "objective": "Recognize and use a Dutch term related to classroom.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "toets",
+    "answer": "test",
+    "options": [
+      "toets",
+      "appel",
+      "stoel",
+      "rugzak"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘toets’.",
+    "exampleTranslation": "Today I practise the word ‘test’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_classroom.pdf, page 5; original example written for this app.",
+    "sourceTerm": "toets",
+    "sourceLocations": [
+      "Dutch_classroom.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.toets",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-classroom-quiz-d501d3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Classroom",
+    "objective": "Recognize and use a Dutch term related to classroom.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "quiz",
+    "answer": "quiz",
+    "options": [
+      "quiz",
+      "appel",
+      "stoel",
+      "rugzak"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘quiz’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘quiz’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_classroom.pdf, page 5; original example written for this app.",
+    "sourceTerm": "quiz",
+    "sourceLocations": [
+      "Dutch_classroom.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.quiz",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-classroom-studieboek-222919",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Classroom",
+    "objective": "Recognize and use a Dutch term related to classroom.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "studieboek",
+    "answer": "textbook",
+    "options": [
+      "studieboek",
+      "appel",
+      "stoel",
+      "rugzak"
+    ],
+    "exampleSentence": "Kun je het woord ‘studieboek’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘textbook’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_classroom.pdf, page 5; original example written for this app.",
+    "sourceTerm": "studieboek",
+    "sourceLocations": [
+      "Dutch_classroom.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.studieboek",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-classroom-tissues-ae8c1d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Classroom",
+    "objective": "Recognize and use a Dutch term related to classroom.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "tissues",
+    "answer": "tissues",
+    "options": [
+      "tissues",
+      "appel",
+      "stoel",
+      "rugzak"
+    ],
+    "exampleSentence": "Kun je het woord ‘tissues’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘tissues’?",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_classroom.pdf, page 5; original example written for this app.",
+    "sourceTerm": "tissues",
+    "sourceLocations": [
+      "Dutch_classroom.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.tissues",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-classroom-whiteboard-d70ea5",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Classroom",
+    "objective": "Recognize and use a Dutch term related to classroom.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "whiteboard",
+    "answer": "whiteboard",
+    "options": [
+      "whiteboard",
+      "appel",
+      "stoel",
+      "rugzak"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘whiteboard’.",
+    "exampleTranslation": "Today I practise the word ‘whiteboard’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_classroom.pdf, page 7; original example written for this app.",
+    "sourceTerm": "whiteboard",
+    "sourceLocations": [
+      "Dutch_classroom.pdf, page 7",
+      "Dutch_office.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.whiteboard",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-classroom-werkblad-f3ab37",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Classroom",
+    "objective": "Recognize and use a Dutch term related to classroom.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "werkblad",
+    "answer": "worksheet",
+    "options": [
+      "werkblad",
+      "appel",
+      "stoel",
+      "rugzak"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘werkblad’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘worksheet’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_classroom.pdf, page 7; original example written for this app.",
+    "sourceTerm": "werkblad",
+    "sourceLocations": [
+      "Dutch_classroom.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.werkblad",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-classroom-wereldkaart-705131",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "Classroom",
+    "objective": "Recognize and use a Dutch term related to classroom.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "wereldkaart",
+    "answer": "world map",
+    "options": [
+      "wereldkaart",
+      "appel",
+      "stoel",
+      "rugzak"
+    ],
+    "exampleSentence": "De docent legt het woord ‘wereldkaart’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘world map’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_classroom.pdf, page 7; original example written for this app.",
+    "sourceTerm": "wereldkaart",
+    "sourceLocations": [
+      "Dutch_classroom.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.wereldkaart",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

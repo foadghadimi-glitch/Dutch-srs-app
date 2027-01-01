@@ -1,0 +1,754 @@
+[
+  {
+    "id": "dutchpod-subdivision-basketbalring-b26d13",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Residential streets",
+    "objective": "Recognize and use a Dutch term related to residential streets.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "basketbalring",
+    "answer": "basketball hoop",
+    "options": [
+      "basketbalring",
+      "cul-de-sac",
+      "kei",
+      "duikplank"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘basketbalring’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘basketball hoop’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_subdivision.pdf, page 1; original example written for this app.",
+    "sourceTerm": "basketbalring",
+    "sourceLocations": [
+      "Dutch_subdivision.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.basketbalring",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-subdivision-cul-de-sac-c81811",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Residential streets",
+    "objective": "Recognize and use a Dutch term related to residential streets.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "cul-de-sac",
+    "answer": "cul de sac",
+    "options": [
+      "cul-de-sac",
+      "basketbalring",
+      "kei",
+      "duikplank"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘cul-de-sac’.",
+    "exampleTranslation": "Today I practise the word ‘cul de sac’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_subdivision.pdf, page 1; original example written for this app.",
+    "sourceTerm": "cul-de-sac",
+    "sourceLocations": [
+      "Dutch_subdivision.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.cul-de-sac",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-subdivision-luchtkasteel-9d4ff6",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Residential streets",
+    "objective": "Recognize and use a Dutch term related to residential streets.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "luchtkasteel",
+    "answer": "bouncy castle",
+    "options": [
+      "luchtkasteel",
+      "basketbalring",
+      "cul-de-sac",
+      "kei"
+    ],
+    "exampleSentence": "De docent legt het woord ‘luchtkasteel’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘bouncy castle’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_subdivision.pdf, page 1; original example written for this app.",
+    "sourceTerm": "luchtkasteel",
+    "sourceLocations": [
+      "Dutch_subdivision.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.luchtkasteel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-subdivision-keienweg-b22c3e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Residential streets",
+    "objective": "Recognize and use a Dutch term related to residential streets.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "keienweg",
+    "answer": "cobblestone path",
+    "options": [
+      "keienweg",
+      "basketbalring",
+      "cul-de-sac",
+      "kei"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘keienweg’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘cobblestone path’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_subdivision.pdf, page 1; original example written for this app.",
+    "sourceTerm": "keienweg",
+    "sourceLocations": [
+      "Dutch_subdivision.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.keienweg",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-subdivision-duplex-1096a0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Residential streets",
+    "objective": "Recognize and use a Dutch term related to residential streets.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "duplex",
+    "answer": "duplex",
+    "options": [
+      "duplex",
+      "basketbalring",
+      "cul-de-sac",
+      "kei"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘duplex’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘duplex’ in my notebook.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_subdivision.pdf, page 1; original example written for this app.",
+    "sourceTerm": "duplex",
+    "sourceLocations": [
+      "Dutch_subdivision.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.duplex",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-subdivision-te-koop-bord-fd0483",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Residential streets",
+    "objective": "Recognize and use a Dutch term related to residential streets.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "te koop-bord",
+    "answer": "for sale sign",
+    "options": [
+      "te koop-bord",
+      "basketbalring",
+      "cul-de-sac",
+      "kei"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘te koop-bord’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘for sale sign’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_subdivision.pdf, page 3; original example written for this app.",
+    "sourceTerm": "te koop-bord",
+    "sourceLocations": [
+      "Dutch_subdivision.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.te-koop-bord",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-subdivision-brievenbus-1bf285",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Residential streets",
+    "objective": "Recognize and use a Dutch term related to residential streets.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "brievenbus",
+    "answer": "mailbox",
+    "options": [
+      "brievenbus",
+      "basketbalring",
+      "cul-de-sac",
+      "kei"
+    ],
+    "exampleSentence": "De docent legt het woord ‘brievenbus’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘mailbox’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_subdivision.pdf, page 3; original example written for this app.",
+    "sourceTerm": "brievenbus",
+    "sourceLocations": [
+      "Dutch_subdivision.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.brievenbus",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-subdivision-huis-4b0892",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Residential streets",
+    "objective": "Recognize and use a Dutch term related to residential streets.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "huis",
+    "answer": "house",
+    "options": [
+      "huis",
+      "basketbalring",
+      "cul-de-sac",
+      "kei"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘huis’.",
+    "exampleTranslation": "Today I practise the word ‘house’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_subdivision.pdf, page 3; original example written for this app.",
+    "sourceTerm": "huis",
+    "sourceLocations": [
+      "Dutch_subdivision.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.huis",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-subdivision-monument-sign-88a601",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Residential streets",
+    "objective": "Recognize and use a Dutch term related to residential streets.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "monument sign",
+    "answer": "monument sign",
+    "options": [
+      "monument sign",
+      "basketbalring",
+      "cul-de-sac",
+      "kei"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘monument sign’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘monument sign’ in my notebook.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_subdivision.pdf, page 3; original example written for this app.",
+    "sourceTerm": "monument sign",
+    "sourceLocations": [
+      "Dutch_subdivision.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.monument-sign",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-subdivision-ijscotruck-2bea78",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Residential streets",
+    "objective": "Recognize and use a Dutch term related to residential streets.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "ijscotruck",
+    "answer": "ice cream truck",
+    "options": [
+      "ijscotruck",
+      "basketbalring",
+      "cul-de-sac",
+      "kei"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘ijscotruck’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘ice cream truck’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_subdivision.pdf, page 3; original example written for this app.",
+    "sourceTerm": "ijscotruck",
+    "sourceLocations": [
+      "Dutch_subdivision.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.ijscotruck",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-subdivision-klimrek-bdb052",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Residential streets",
+    "objective": "Recognize and use a Dutch term related to residential streets.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "klimrek",
+    "answer": "jungle gym",
+    "options": [
+      "klimrek",
+      "basketbalring",
+      "cul-de-sac",
+      "kei"
+    ],
+    "exampleSentence": "Kun je het woord ‘klimrek’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘jungle gym’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_subdivision.pdf, page 3; original example written for this app.",
+    "sourceTerm": "klimrek",
+    "sourceLocations": [
+      "Dutch_subdivision.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.klimrek",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-subdivision-tuinstoel-e87905",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Residential streets",
+    "objective": "Recognize and use a Dutch term related to residential streets.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "tuinstoel",
+    "answer": "lawn chair",
+    "options": [
+      "tuinstoel",
+      "basketbalring",
+      "cul-de-sac",
+      "kei"
+    ],
+    "exampleSentence": "De docent legt het woord ‘tuinstoel’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘lawn chair’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_subdivision.pdf, page 3; original example written for this app.",
+    "sourceTerm": "tuinstoel",
+    "sourceLocations": [
+      "Dutch_subdivision.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.tuinstoel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-subdivision-zandbak-6dd978",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Residential streets",
+    "objective": "Recognize and use a Dutch term related to residential streets.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "zandbak",
+    "answer": "sand box",
+    "options": [
+      "zandbak",
+      "basketbalring",
+      "cul-de-sac",
+      "kei"
+    ],
+    "exampleSentence": "Kun je het woord ‘zandbak’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘sand box’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_subdivision.pdf, page 3; original example written for this app.",
+    "sourceTerm": "zandbak",
+    "sourceLocations": [
+      "Dutch_subdivision.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.zandbak",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-subdivision-wip-6db60d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Residential streets",
+    "objective": "Recognize and use a Dutch term related to residential streets.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "wip",
+    "answer": "seesaw",
+    "options": [
+      "wip",
+      "basketbalring",
+      "cul-de-sac",
+      "kei"
+    ],
+    "exampleSentence": "Kun je het woord ‘wip’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘seesaw’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_subdivision.pdf, page 5; original example written for this app.",
+    "sourceTerm": "wip",
+    "sourceLocations": [
+      "Dutch_subdivision.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.wip",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-subdivision-glijbaan-79b538",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Residential streets",
+    "objective": "Recognize and use a Dutch term related to residential streets.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "glijbaan",
+    "answer": "slide",
+    "options": [
+      "glijbaan",
+      "basketbalring",
+      "cul-de-sac",
+      "kei"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘glijbaan’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘slide’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_subdivision.pdf, page 5; original example written for this app.",
+    "sourceTerm": "glijbaan",
+    "sourceLocations": [
+      "Dutch_subdivision.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.glijbaan",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-subdivision-schommel-a75fdd",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Residential streets",
+    "objective": "Recognize and use a Dutch term related to residential streets.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "schommel",
+    "answer": "swing set",
+    "options": [
+      "schommel",
+      "basketbalring",
+      "cul-de-sac",
+      "kei"
+    ],
+    "exampleSentence": "De docent legt het woord ‘schommel’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘swing set’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_subdivision.pdf, page 5; original example written for this app.",
+    "sourceTerm": "schommel",
+    "sourceLocations": [
+      "Dutch_subdivision.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.schommel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-subdivision-snelheidsbord-9a3568",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Residential streets",
+    "objective": "Recognize and use a Dutch term related to residential streets.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "snelheidsbord",
+    "answer": "speed limit sign",
+    "options": [
+      "snelheidsbord",
+      "basketbalring",
+      "cul-de-sac",
+      "kei"
+    ],
+    "exampleSentence": "Kun je het woord ‘snelheidsbord’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘speed limit sign’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_subdivision.pdf, page 5; original example written for this app.",
+    "sourceTerm": "snelheidsbord",
+    "sourceLocations": [
+      "Dutch_subdivision.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.snelheidsbord",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-subdivision-straat-e7fed6",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Residential streets",
+    "objective": "Recognize and use a Dutch term related to residential streets.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "straat",
+    "answer": "street",
+    "options": [
+      "straat",
+      "basketbalring",
+      "cul-de-sac",
+      "kei"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘straat’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘street’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_subdivision.pdf, page 5; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "straat",
+    "sourceLocations": [
+      "Dutch_subdivision.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.straat",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795372023.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795372023.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De kinderen speelden voetbal op de straat voor hun huis.",
+        "translation": "The children were playing soccer on the street in front of their house.",
+        "sourceNoteId": "1722795372023",
+        "meaning": "a road between houses in an inhabited area",
+        "imageUrl": "assets/nederlanki/note-1722795372023.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795372023.mp3"
+      },
+      {
+        "sentence": "De Straat van Gibraltar is een belangrijke straat die de Atlantische Oceaan met de Middellandse Zee verbindt.",
+        "translation": "The Strait of Gibraltar is an important strait that connects the Atlantic Ocean with the Mediterranean Sea.",
+        "sourceNoteId": "1722795372059",
+        "imageUrl": "assets/nederlanki/note-1722795372059.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795372059.mp3",
+        "meaning": "narrow passage between two seas, a strait, sea strait"
+      },
+      {
+        "sentence": "In moderne fabrieken wordt vaak gebruik gemaakt van een geautomatiseerde straat om de efficiëntie te verhogen.",
+        "translation": "In modern factories, an automated production street is often used to increase efficiency.",
+        "sourceNoteId": "1722795372104",
+        "imageUrl": "assets/nederlanki/note-1722795372104.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795372104.mp3",
+        "meaning": "a series of machines or workplaces in a production line, a production street"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795372023",
+      "1722795372059",
+      "1722795372104"
+    ],
+    "additionalMeanings": [
+      "a road between houses in an inhabited area",
+      "narrow passage between two seas, a strait, sea strait",
+      "a series of machines or workplaces in a production line, a production street"
+    ]
+  },
+  {
+    "id": "dutchpod-subdivision-boomhut-ed9677",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Residential streets",
+    "objective": "Recognize and use a Dutch term related to residential streets.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "boomhut",
+    "answer": "treehouse",
+    "options": [
+      "boomhut",
+      "basketbalring",
+      "cul-de-sac",
+      "kei"
+    ],
+    "exampleSentence": "De docent legt het woord ‘boomhut’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘treehouse’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_subdivision.pdf, page 7; original example written for this app.",
+    "sourceTerm": "boomhut",
+    "sourceLocations": [
+      "Dutch_subdivision.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.boomhut",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-subdivision-wit-hekje-237546",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Residential streets",
+    "objective": "Recognize and use a Dutch term related to residential streets.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "wit hekje",
+    "answer": "white picket fence",
+    "options": [
+      "wit hekje",
+      "basketbalring",
+      "cul-de-sac",
+      "kei"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘wit hekje’.",
+    "exampleTranslation": "Today I practise the word ‘white picket fence’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_subdivision.pdf, page 7; original example written for this app.",
+    "sourceTerm": "wit hekje",
+    "sourceLocations": [
+      "Dutch_subdivision.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.wit-hekje",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-subdivision-voorrangsbord-b14989",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Residential streets",
+    "objective": "Recognize and use a Dutch term related to residential streets.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "voorrangsbord",
+    "answer": "yield sign",
+    "options": [
+      "voorrangsbord",
+      "basketbalring",
+      "cul-de-sac",
+      "kei"
+    ],
+    "exampleSentence": "De docent legt het woord ‘voorrangsbord’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘yield sign’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_subdivision.pdf, page 7; original example written for this app.",
+    "sourceTerm": "voorrangsbord",
+    "sourceLocations": [
+      "Dutch_subdivision.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.voorrangsbord",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

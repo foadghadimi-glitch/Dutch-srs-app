@@ -1,0 +1,655 @@
+[
+  {
+    "id": "dutchpod-factory-fauteuil-f43a60",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Factory",
+    "objective": "Recognize and use a Dutch term related to factory.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "fauteuil",
+    "answer": "armchair",
+    "options": [
+      "fauteuil",
+      "snijmes",
+      "verzamelstation",
+      "boor"
+    ],
+    "exampleSentence": "Kun je het woord ‘fauteuil’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘armchair’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_factory.pdf, page 1; original example written for this app.",
+    "sourceTerm": "fauteuil",
+    "sourceLocations": [
+      "Dutch_factory.pdf, page 1",
+      "Dutch_hotel.pdf, page 1",
+      "Dutch_library.pdf, page 1",
+      "Dutch_office.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.fauteuil",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-factory-snijmes-ec6ea3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Factory",
+    "objective": "Recognize and use a Dutch term related to factory.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "snijmes",
+    "answer": "cutter",
+    "options": [
+      "snijmes",
+      "fauteuil",
+      "verzamelstation",
+      "boor"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘snijmes’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘cutter’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_factory.pdf, page 1; original example written for this app.",
+    "sourceTerm": "snijmes",
+    "sourceLocations": [
+      "Dutch_factory.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.snijmes",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-factory-verzamelstation-cf27cf",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Factory",
+    "objective": "Recognize and use a Dutch term related to factory.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "verzamelstation",
+    "answer": "assembly station",
+    "options": [
+      "verzamelstation",
+      "fauteuil",
+      "snijmes",
+      "boor"
+    ],
+    "exampleSentence": "De docent legt het woord ‘verzamelstation’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘assembly station’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_factory.pdf, page 1; original example written for this app.",
+    "sourceTerm": "verzamelstation",
+    "sourceLocations": [
+      "Dutch_factory.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.verzamelstation",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-factory-boor-85b998",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Factory",
+    "objective": "Recognize and use a Dutch term related to factory.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "boor",
+    "answer": "drill",
+    "options": [
+      "boor",
+      "fauteuil",
+      "snijmes",
+      "verzamelstation"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘boor’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘drill’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_factory.pdf, page 1; original example written for this app.",
+    "sourceTerm": "boor",
+    "sourceLocations": [
+      "Dutch_factory.pdf, page 1",
+      "Dutch_homeimprovementcenter.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.boor",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-factory-handkar-f6ffd7",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Factory",
+    "objective": "Recognize and use a Dutch term related to factory.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "handkar",
+    "answer": "cart",
+    "options": [
+      "handkar",
+      "fauteuil",
+      "snijmes",
+      "verzamelstation"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘handkar’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘cart’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_factory.pdf, page 1; original example written for this app.",
+    "sourceTerm": "handkar",
+    "sourceLocations": [
+      "Dutch_factory.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.handkar",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-factory-afvalcontainer-90280e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Factory",
+    "objective": "Recognize and use a Dutch term related to factory.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "afvalcontainer",
+    "answer": "dumpster",
+    "options": [
+      "afvalcontainer",
+      "fauteuil",
+      "snijmes",
+      "verzamelstation"
+    ],
+    "exampleSentence": "Kun je het woord ‘afvalcontainer’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘dumpster’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_factory.pdf, page 1; original example written for this app.",
+    "sourceTerm": "afvalcontainer",
+    "sourceLocations": [
+      "Dutch_factory.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.afvalcontainer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-factory-bedieningspaneel-2097d5",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Factory",
+    "objective": "Recognize and use a Dutch term related to factory.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "bedieningspaneel",
+    "answer": "control panel",
+    "options": [
+      "bedieningspaneel",
+      "fauteuil",
+      "snijmes",
+      "verzamelstation"
+    ],
+    "exampleSentence": "De docent legt het woord ‘bedieningspaneel’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘control panel’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_factory.pdf, page 1; original example written for this app.",
+    "sourceTerm": "bedieningspaneel",
+    "sourceLocations": [
+      "Dutch_factory.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.bedieningspaneel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-factory-stof-bdfc83",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Factory",
+    "objective": "Recognize and use a Dutch term related to factory.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "stof",
+    "answer": "fabric",
+    "options": [
+      "stof",
+      "fauteuil",
+      "snijmes",
+      "verzamelstation"
+    ],
+    "exampleSentence": "Kun je het woord ‘stof’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘fabric’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_factory.pdf, page 1; original example written for this app.",
+    "sourceTerm": "stof",
+    "sourceLocations": [
+      "Dutch_factory.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.stof",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-factory-heftruck-d13320",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Factory",
+    "objective": "Recognize and use a Dutch term related to factory.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "heftruck",
+    "answer": "forklift",
+    "options": [
+      "heftruck",
+      "fauteuil",
+      "snijmes",
+      "verzamelstation"
+    ],
+    "exampleSentence": "Kun je het woord ‘heftruck’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘forklift’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_factory.pdf, page 1; original example written for this app.",
+    "sourceTerm": "heftruck",
+    "sourceLocations": [
+      "Dutch_factory.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.heftruck",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-factory-hamer-067e5d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Factory",
+    "objective": "Recognize and use a Dutch term related to factory.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "hamer",
+    "answer": "hammer",
+    "options": [
+      "hamer",
+      "fauteuil",
+      "snijmes",
+      "verzamelstation"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘hamer’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘hammer’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_factory.pdf, page 3; original example written for this app.",
+    "sourceTerm": "hamer",
+    "sourceLocations": [
+      "Dutch_factory.pdf, page 3",
+      "Dutch_homeimprovementcenter.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.hamer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-factory-pallet-e17a86",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Factory",
+    "objective": "Recognize and use a Dutch term related to factory.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "pallet",
+    "answer": "pallet",
+    "options": [
+      "pallet",
+      "fauteuil",
+      "snijmes",
+      "verzamelstation"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘pallet’.",
+    "exampleTranslation": "Today I practise the word ‘pallet’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_factory.pdf, page 3; original example written for this app.",
+    "sourceTerm": "pallet",
+    "sourceLocations": [
+      "Dutch_factory.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.pallet",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-factory-steekwagen-34e669",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Factory",
+    "objective": "Recognize and use a Dutch term related to factory.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "steekwagen",
+    "answer": "handtruck",
+    "options": [
+      "steekwagen",
+      "fauteuil",
+      "snijmes",
+      "verzamelstation"
+    ],
+    "exampleSentence": "De docent legt het woord ‘steekwagen’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘handtruck’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_factory.pdf, page 3; original example written for this app.",
+    "sourceTerm": "steekwagen",
+    "sourceLocations": [
+      "Dutch_factory.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.steekwagen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-factory-schroot-0dcf29",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Factory",
+    "objective": "Recognize and use a Dutch term related to factory.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "schroot",
+    "answer": "scrap",
+    "options": [
+      "schroot",
+      "fauteuil",
+      "snijmes",
+      "verzamelstation"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘schroot’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘scrap’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_factory.pdf, page 3; original example written for this app.",
+    "sourceTerm": "schroot",
+    "sourceLocations": [
+      "Dutch_factory.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.schroot",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-factory-machine-7817c5",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Factory",
+    "objective": "Recognize and use a Dutch term related to factory.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "machine",
+    "answer": "machine",
+    "options": [
+      "machine",
+      "fauteuil",
+      "snijmes",
+      "verzamelstation"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘machine’.",
+    "exampleTranslation": "Today I practise the word ‘machine’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_factory.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "machine",
+    "sourceLocations": [
+      "Dutch_factory.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.machine",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795327308.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795327308.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De elektrische generator is een machine die mechanische energie omzet in elektrische energie.",
+        "translation": "The electric generator is a machine that converts mechanical energy into electrical energy.",
+        "sourceNoteId": "1722795327308",
+        "meaning": "(mechanical engineering) a mechanism that can convert one form of motion or energy into another form of motion or energy",
+        "imageUrl": "assets/nederlanki/note-1722795327308.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795327308.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795327308"
+    ],
+    "additionalMeanings": [
+      "(mechanical engineering) a mechanism that can convert one form of motion or energy into another form of motion or energy"
+    ]
+  },
+  {
+    "id": "dutchpod-factory-schroevendraaier-1b01be",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Factory",
+    "objective": "Recognize and use a Dutch term related to factory.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "schroevendraaier",
+    "answer": "screwdriver",
+    "options": [
+      "schroevendraaier",
+      "fauteuil",
+      "snijmes",
+      "verzamelstation"
+    ],
+    "exampleSentence": "De docent legt het woord ‘schroevendraaier’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘screwdriver’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_factory.pdf, page 3; original example written for this app.",
+    "sourceTerm": "schroevendraaier",
+    "sourceLocations": [
+      "Dutch_factory.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.schroevendraaier",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-factory-materialen-6917fa",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Factory",
+    "objective": "Recognize and use a Dutch term related to factory.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "materialen",
+    "answer": "materials",
+    "options": [
+      "materialen",
+      "fauteuil",
+      "snijmes",
+      "verzamelstation"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘materialen’.",
+    "exampleTranslation": "Today I practise the word ‘materials’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_factory.pdf, page 3; original example written for this app.",
+    "sourceTerm": "materialen",
+    "sourceLocations": [
+      "Dutch_factory.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.materialen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-factory-nagelpistool-9497a3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Factory",
+    "objective": "Recognize and use a Dutch term related to factory.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "nagelpistool",
+    "answer": "nail gun",
+    "options": [
+      "nagelpistool",
+      "fauteuil",
+      "snijmes",
+      "verzamelstation"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘nagelpistool’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘nail gun’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_factory.pdf, page 3; original example written for this app.",
+    "sourceTerm": "nagelpistool",
+    "sourceLocations": [
+      "Dutch_factory.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.nagelpistool",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-factory-hout-a42d5b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "work",
+    "topic": "Factory",
+    "objective": "Recognize and use a Dutch term related to factory.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "hout",
+    "answer": "wood",
+    "options": [
+      "hout",
+      "fauteuil",
+      "snijmes",
+      "verzamelstation"
+    ],
+    "exampleSentence": "Kun je het woord ‘hout’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘wood’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_factory.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "hout",
+    "sourceLocations": [
+      "Dutch_factory.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.hout",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795213655.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795213655.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De meubelmaker koos het beste hout uit om een prachtige kast te maken.",
+        "translation": "The carpenter chose the best wood to craft a beautiful cabinet.",
+        "sourceNoteId": "1722795213655",
+        "meaning": "material inside woody plants (trees, shrubs, etc.)",
+        "imageUrl": "assets/nederlanki/note-1722795213655.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795213655.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795213655"
+    ],
+    "additionalMeanings": [
+      "material inside woody plants (trees, shrubs, etc.)"
+    ]
+  }
+]

@@ -1,0 +1,704 @@
+[
+  {
+    "id": "dutchpod-worldmap-afrika-54b5b4",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "World map",
+    "objective": "Recognize and use a Dutch term related to world map.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "Afrika",
+    "answer": "Africa",
+    "options": [
+      "Afrika",
+      "evenaar",
+      "Antartica",
+      "Europa"
+    ],
+    "exampleSentence": "Kun je het woord ‘Afrika’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘Africa’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_worldmap.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "Afrika",
+    "sourceLocations": [
+      "Dutch_worldmap.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.afrika",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795300684.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795300684.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Afrika wordt vaak geprezen om zijn diverse culturen en rijke geschiedenis.",
+        "translation": "Africa is often praised for its diverse cultures and rich history.",
+        "sourceNoteId": "1722795300684",
+        "meaning": "(toponym), (continent) the continent south of Europe, between the Indian and the Atlantic Ocean",
+        "imageUrl": "assets/nederlanki/note-1722795300684.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795300684.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795300684"
+    ],
+    "additionalMeanings": [
+      "(toponym), (continent) the continent south of Europe, between the Indian and the Atlantic Ocean"
+    ]
+  },
+  {
+    "id": "dutchpod-worldmap-evenaar-d114b8",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "World map",
+    "objective": "Recognize and use a Dutch term related to world map.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "evenaar",
+    "answer": "Equator",
+    "options": [
+      "evenaar",
+      "Afrika",
+      "Antartica",
+      "Europa"
+    ],
+    "exampleSentence": "Kun je het woord ‘evenaar’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘Equator’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_worldmap.pdf, page 1; original example written for this app.",
+    "sourceTerm": "evenaar",
+    "sourceLocations": [
+      "Dutch_worldmap.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.evenaar",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-worldmap-antartica-cb4666",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "World map",
+    "objective": "Recognize and use a Dutch term related to world map.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "Antarctica",
+    "answer": "Antarctica",
+    "options": [
+      "Antarctica",
+      "Afrika",
+      "evenaar",
+      "Europa"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘Antarctica’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘Antarctica’.",
+    "grammarNote": "",
+    "note": "The source spelling appears to be a typo; the correct name is Antarctica.",
+    "sourceReference": "Dutch_worldmap.pdf, page 1; original example written for this app.",
+    "sourceTerm": "Antartica",
+    "sourceLocations": [
+      "Dutch_worldmap.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.antarctica",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-worldmap-europa-dec7dc",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "World map",
+    "objective": "Recognize and use a Dutch term related to world map.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "Europa",
+    "answer": "Europe",
+    "options": [
+      "Europa",
+      "Afrika",
+      "evenaar",
+      "Antartica"
+    ],
+    "exampleSentence": "De docent legt het woord ‘Europa’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘Europe’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_worldmap.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "Europa",
+    "sourceLocations": [
+      "Dutch_worldmap.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.europa",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795244754.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795244754.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Europa is beroemd om zijn rijke geschiedenis en diverse culturen.",
+        "translation": "Europe is famous for its rich history and diverse cultures.",
+        "sourceNoteId": "1722795244754",
+        "meaning": "(toponym), (continent) a continent in the northern hemisphere, located north of Africa and west of Asia",
+        "imageUrl": "assets/nederlanki/note-1722795244754.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795244754.mp3"
+      },
+      {
+        "sentence": "De lidstaten van Europa werken samen om uitdagingen zoals klimaatverandering aan te pakken.",
+        "translation": "The member states of Europe cooperate to tackle challenges such as climate change.",
+        "sourceNoteId": "1722795244781",
+        "imageUrl": "assets/nederlanki/note-1722795244781.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795244781.mp3",
+        "meaning": "(metonymically), (geopolitically) the European Union (EU)"
+      },
+      {
+        "sentence": "Europa is een van de interessantste manen van Jupiter vanwege zijn ijzige oppervlak en mogelijke oceaan eronder.",
+        "translation": "Europa is one of the most intriguing moons of Jupiter because of its icy surface and potential ocean beneath it.",
+        "sourceNoteId": "1722795244803",
+        "imageUrl": "assets/nederlanki/note-1722795244803.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795244803.mp3",
+        "meaning": "(astronomy) one of the four large moons of the planet Jupiter"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795244754",
+      "1722795244781",
+      "1722795244803"
+    ],
+    "additionalMeanings": [
+      "(toponym), (continent) a continent in the northern hemisphere, located north of Africa and west of Asia",
+      "(metonymically), (geopolitically) the European Union (EU)",
+      "(astronomy) one of the four large moons of the planet Jupiter"
+    ]
+  },
+  {
+    "id": "dutchpod-worldmap-arctische-oceaan-dbc14d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "World map",
+    "objective": "Recognize and use a Dutch term related to world map.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "Arctische Oceaan",
+    "answer": "Arctic Ocean",
+    "options": [
+      "Arctische Oceaan",
+      "Afrika",
+      "evenaar",
+      "Antartica"
+    ],
+    "exampleSentence": "Kun je het woord ‘Arctische Oceaan’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘Arctic Ocean’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_worldmap.pdf, page 1; original example written for this app.",
+    "sourceTerm": "Arctische Oceaan",
+    "sourceLocations": [
+      "Dutch_worldmap.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.arctische-oceaan",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-worldmap-indische-oceaan-7b1a2d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "World map",
+    "objective": "Recognize and use a Dutch term related to world map.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "Indische Oceaan",
+    "answer": "Indian Ocean",
+    "options": [
+      "Indische Oceaan",
+      "Afrika",
+      "evenaar",
+      "Antartica"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘Indische Oceaan’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘Indian Ocean’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_worldmap.pdf, page 1; original example written for this app.",
+    "sourceTerm": "Indische Oceaan",
+    "sourceLocations": [
+      "Dutch_worldmap.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.indische-oceaan",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-worldmap-azie-56671c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "World map",
+    "objective": "Recognize and use a Dutch term related to world map.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "Azië",
+    "answer": "Asia",
+    "options": [
+      "Azië",
+      "Afrika",
+      "evenaar",
+      "Antartica"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘Azië’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘Asia’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_worldmap.pdf, page 1; original example written for this app.",
+    "sourceTerm": "Azië",
+    "sourceLocations": [
+      "Dutch_worldmap.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.azië",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-worldmap-middellandse-zee-cb5804",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "World map",
+    "objective": "Recognize and use a Dutch term related to world map.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "Middellandse Zee",
+    "answer": "Mediterranean Sea",
+    "options": [
+      "Middellandse Zee",
+      "Afrika",
+      "evenaar",
+      "Antartica"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘Middellandse Zee’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘Mediterranean Sea’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_worldmap.pdf, page 1; original example written for this app.",
+    "sourceTerm": "Middellandse Zee",
+    "sourceLocations": [
+      "Dutch_worldmap.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.middellandse-zee",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-worldmap-atlantische-oceaan-b49779",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "World map",
+    "objective": "Recognize and use a Dutch term related to world map.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "Atlantische Oceaan",
+    "answer": "Atlantic Ocean",
+    "options": [
+      "Atlantische Oceaan",
+      "Afrika",
+      "evenaar",
+      "Antartica"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘Atlantische Oceaan’.",
+    "exampleTranslation": "Today I practise the word ‘Atlantic Ocean’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_worldmap.pdf, page 1; original example written for this app.",
+    "sourceTerm": "Atlantische Oceaan",
+    "sourceLocations": [
+      "Dutch_worldmap.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.atlantische-oceaan",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-worldmap-noord-amerika-201cf0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "World map",
+    "objective": "Recognize and use a Dutch term related to world map.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "Noord-Amerika",
+    "answer": "North America",
+    "options": [
+      "Noord-Amerika",
+      "Afrika",
+      "evenaar",
+      "Antartica"
+    ],
+    "exampleSentence": "De docent legt het woord ‘Noord-Amerika’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘North America’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_worldmap.pdf, page 1; original example written for this app.",
+    "sourceTerm": "Noord-Amerika",
+    "sourceLocations": [
+      "Dutch_worldmap.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.noord-amerika",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-worldmap-noordpool-792a86",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "World map",
+    "objective": "Recognize and use a Dutch term related to world map.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "noordpool",
+    "answer": "North Pole",
+    "options": [
+      "noordpool",
+      "Afrika",
+      "evenaar",
+      "Antartica"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘noordpool’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘North Pole’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_worldmap.pdf, page 3; original example written for this app.",
+    "sourceTerm": "noordpool",
+    "sourceLocations": [
+      "Dutch_worldmap.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.noordpool",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-worldmap-zuidpool-292688",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "World map",
+    "objective": "Recognize and use a Dutch term related to world map.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "zuidpool",
+    "answer": "South Pole",
+    "options": [
+      "zuidpool",
+      "Afrika",
+      "evenaar",
+      "Antartica"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘zuidpool’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘South Pole’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_worldmap.pdf, page 3; original example written for this app.",
+    "sourceTerm": "zuidpool",
+    "sourceLocations": [
+      "Dutch_worldmap.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.zuidpool",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-worldmap-noordelijk-halfrond-d61bd3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "World map",
+    "objective": "Recognize and use a Dutch term related to world map.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "noordelijk halfrond",
+    "answer": "Northern Hemisphere",
+    "options": [
+      "noordelijk halfrond",
+      "Afrika",
+      "evenaar",
+      "Antartica"
+    ],
+    "exampleSentence": "Kun je het woord ‘noordelijk halfrond’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘Northern Hemisphere’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_worldmap.pdf, page 3; original example written for this app.",
+    "sourceTerm": "noordelijk halfrond",
+    "sourceLocations": [
+      "Dutch_worldmap.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.noordelijk-halfrond",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-worldmap-zuidelijk-halfrond-d570d7",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "World map",
+    "objective": "Recognize and use a Dutch term related to world map.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "zuidelijk halfrond",
+    "answer": "Southern Hemisphere",
+    "options": [
+      "zuidelijk halfrond",
+      "Afrika",
+      "evenaar",
+      "Antartica"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘zuidelijk halfrond’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘Southern Hemisphere’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_worldmap.pdf, page 3; original example written for this app.",
+    "sourceTerm": "zuidelijk halfrond",
+    "sourceLocations": [
+      "Dutch_worldmap.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.zuidelijk-halfrond",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-worldmap-oceanie-41bf0e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "World map",
+    "objective": "Recognize and use a Dutch term related to world map.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "Oceanië",
+    "answer": "Oceania",
+    "options": [
+      "Oceanië",
+      "Afrika",
+      "evenaar",
+      "Antartica"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘Oceanië’.",
+    "exampleTranslation": "Today I practise the word ‘Oceania’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_worldmap.pdf, page 3; original example written for this app.",
+    "sourceTerm": "Oceanië",
+    "sourceLocations": [
+      "Dutch_worldmap.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.oceanië",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-worldmap-kreeftskeerkring-ddb267",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "World map",
+    "objective": "Recognize and use a Dutch term related to world map.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "Kreeftskeerkring",
+    "answer": "Tropic of Cancer",
+    "options": [
+      "Kreeftskeerkring",
+      "Afrika",
+      "evenaar",
+      "Antartica"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘Kreeftskeerkring’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘Tropic of Cancer’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_worldmap.pdf, page 3; original example written for this app.",
+    "sourceTerm": "Kreeftskeerkring",
+    "sourceLocations": [
+      "Dutch_worldmap.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.kreeftskeerkring",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-worldmap-stille-oceaan-a784a5",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "World map",
+    "objective": "Recognize and use a Dutch term related to world map.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "Stille Oceaan",
+    "answer": "Pacific Ocean",
+    "options": [
+      "Stille Oceaan",
+      "Afrika",
+      "evenaar",
+      "Antartica"
+    ],
+    "exampleSentence": "De docent legt het woord ‘Stille Oceaan’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘Pacific Ocean’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_worldmap.pdf, page 3; original example written for this app.",
+    "sourceTerm": "Stille Oceaan",
+    "sourceLocations": [
+      "Dutch_worldmap.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.stille-oceaan",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-worldmap-steenbokskeerkring-0948a8",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "World map",
+    "objective": "Recognize and use a Dutch term related to world map.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "Steenbokskeerkring",
+    "answer": "Tropic of Capricorn",
+    "options": [
+      "Steenbokskeerkring",
+      "Afrika",
+      "evenaar",
+      "Antartica"
+    ],
+    "exampleSentence": "Kun je het woord ‘Steenbokskeerkring’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘Tropic of Capricorn’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_worldmap.pdf, page 3; original example written for this app.",
+    "sourceTerm": "Steenbokskeerkring",
+    "sourceLocations": [
+      "Dutch_worldmap.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.steenbokskeerkring",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-worldmap-zuid-amerika-6e432e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "World map",
+    "objective": "Recognize and use a Dutch term related to world map.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "Zuid-Amerika",
+    "answer": "South America",
+    "options": [
+      "Zuid-Amerika",
+      "Afrika",
+      "evenaar",
+      "Antartica"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘Zuid-Amerika’.",
+    "exampleTranslation": "Today I practise the word ‘South America’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_worldmap.pdf, page 3; original example written for this app.",
+    "sourceTerm": "Zuid-Amerika",
+    "sourceLocations": [
+      "Dutch_worldmap.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.zuid-amerika",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

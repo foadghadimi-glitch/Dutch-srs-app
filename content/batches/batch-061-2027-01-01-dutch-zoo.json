@@ -1,0 +1,1198 @@
+[
+  {
+    "id": "dutchpod-zoo-kamelenveulen-7c442e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Zoo",
+    "objective": "Recognize and use a Dutch term related to zoo.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "kamelenveulen",
+    "answer": "camel calf",
+    "options": [
+      "kamelenveulen",
+      "aquarium",
+      "vogelhuis",
+      "olifant"
+    ],
+    "exampleSentence": "Kun je het woord ‘kamelenveulen’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘camel calf’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_zoo.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kamelenveulen",
+    "sourceLocations": [
+      "Dutch_zoo.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kamelenveulen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-zoo-vogelhuis-d112eb",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Zoo",
+    "objective": "Recognize and use a Dutch term related to zoo.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "vogelhuis",
+    "answer": "aviary",
+    "options": [
+      "vogelhuis",
+      "aquarium",
+      "kamelenveulen",
+      "olifant"
+    ],
+    "exampleSentence": "Kun je het woord ‘vogelhuis’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘aviary’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_zoo.pdf, page 1; original example written for this app.",
+    "sourceTerm": "vogelhuis",
+    "sourceLocations": [
+      "Dutch_zoo.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.vogelhuis",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-zoo-olifant-e141e8",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Zoo",
+    "objective": "Recognize and use a Dutch term related to zoo.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "olifant",
+    "answer": "elephant",
+    "options": [
+      "olifant",
+      "aquarium",
+      "kamelenveulen",
+      "vogelhuis"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘olifant’.",
+    "exampleTranslation": "Today I practise the word ‘elephant’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_zoo.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "olifant",
+    "sourceLocations": [
+      "Dutch_zoo.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.olifant",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795304102.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795304102.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De olifant gebruikte zijn lange slurf om water uit de rivier te drinken.",
+        "translation": "The elephant used its long trunk to drink water from the river.",
+        "sourceNoteId": "1722795304102",
+        "meaning": "(proboscids) large thick-skinned and multi-toed mammal with a long trunk from the family Elephantidae",
+        "imageUrl": "assets/nederlanki/note-1722795304102.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795304102.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795304102"
+    ],
+    "additionalMeanings": [
+      "(proboscids) large thick-skinned and multi-toed mammal with a long trunk from the family Elephantidae"
+    ]
+  },
+  {
+    "id": "dutchpod-zoo-olifantenjong-10f18c",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Zoo",
+    "objective": "Recognize and use a Dutch term related to zoo.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "olifantenjong",
+    "answer": "elephant calf",
+    "options": [
+      "olifantenjong",
+      "aquarium",
+      "kamelenveulen",
+      "vogelhuis"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘olifantenjong’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘elephant calf’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_zoo.pdf, page 1; original example written for this app.",
+    "sourceTerm": "olifantenjong",
+    "sourceLocations": [
+      "Dutch_zoo.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.olifantenjong",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-zoo-vos-9386ab",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Zoo",
+    "objective": "Recognize and use a Dutch term related to zoo.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "vos",
+    "answer": "fox",
+    "options": [
+      "vos",
+      "aquarium",
+      "kamelenveulen",
+      "vogelhuis"
+    ],
+    "exampleSentence": "De docent legt het woord ‘vos’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘fox’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_zoo.pdf, page 1; original example written for this app.",
+    "sourceTerm": "vos",
+    "sourceLocations": [
+      "Dutch_zoo.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.vos",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-zoo-kameel-5bff26",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Zoo",
+    "objective": "Recognize and use a Dutch term related to zoo.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "kameel",
+    "answer": "camel",
+    "options": [
+      "kameel",
+      "aquarium",
+      "kamelenveulen",
+      "vogelhuis"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘kameel’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘camel’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_zoo.pdf, page 1; original example written for this app.",
+    "sourceTerm": "kameel",
+    "sourceLocations": [
+      "Dutch_zoo.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.kameel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-zoo-vossenjong-35f384",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Zoo",
+    "objective": "Recognize and use a Dutch term related to zoo.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "vossenjong",
+    "answer": "fox cub",
+    "options": [
+      "vossenjong",
+      "aquarium",
+      "kamelenveulen",
+      "vogelhuis"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘vossenjong’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘fox cub’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_zoo.pdf, page 1; original example written for this app.",
+    "sourceTerm": "vossenjong",
+    "sourceLocations": [
+      "Dutch_zoo.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.vossenjong",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-zoo-souvenirshop-bef0ef",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Zoo",
+    "objective": "Recognize and use a Dutch term related to zoo.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "souvenirshop",
+    "answer": "gift shop",
+    "options": [
+      "souvenirshop",
+      "aquarium",
+      "kamelenveulen",
+      "vogelhuis"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘souvenirshop’.",
+    "exampleTranslation": "Today I practise the word ‘gift shop’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_zoo.pdf, page 3; original example written for this app.",
+    "sourceTerm": "souvenirshop",
+    "sourceLocations": [
+      "Dutch_zoo.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.souvenirshop",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-zoo-baby-aap-9cc544",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Zoo",
+    "objective": "Recognize and use a Dutch term related to zoo.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "baby aap",
+    "answer": "infant monkey",
+    "options": [
+      "baby aap",
+      "aquarium",
+      "kamelenveulen",
+      "vogelhuis"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘baby aap’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘infant monkey’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_zoo.pdf, page 3; original example written for this app.",
+    "sourceTerm": "baby aap",
+    "sourceLocations": [
+      "Dutch_zoo.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.baby-aap",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-zoo-giraffe-fac8f1",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Zoo",
+    "objective": "Recognize and use a Dutch term related to zoo.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "giraffe",
+    "answer": "giraffe",
+    "options": [
+      "giraffe",
+      "aquarium",
+      "kamelenveulen",
+      "vogelhuis"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘giraffe’.",
+    "exampleTranslation": "Today I practise the word ‘giraffe’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_zoo.pdf, page 3; original example written for this app.",
+    "sourceTerm": "giraffe",
+    "sourceLocations": [
+      "Dutch_zoo.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.giraffe",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-zoo-kangoeroe-01f51f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Zoo",
+    "objective": "Recognize and use a Dutch term related to zoo.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "kangoeroe",
+    "answer": "kangaroo",
+    "options": [
+      "kangoeroe",
+      "aquarium",
+      "kamelenveulen",
+      "vogelhuis"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘kangoeroe’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘kangaroo’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_zoo.pdf, page 3; original example written for this app.",
+    "sourceTerm": "kangoeroe",
+    "sourceLocations": [
+      "Dutch_zoo.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.kangoeroe",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-zoo-giraffejong-4484dc",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Zoo",
+    "objective": "Recognize and use a Dutch term related to zoo.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "giraffejong",
+    "answer": "giraffe calf",
+    "options": [
+      "giraffejong",
+      "aquarium",
+      "kamelenveulen",
+      "vogelhuis"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘giraffejong’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘giraffe calf’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_zoo.pdf, page 3; original example written for this app.",
+    "sourceTerm": "giraffejong",
+    "sourceLocations": [
+      "Dutch_zoo.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.giraffejong",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-zoo-kangoeroejong-a41e42",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Zoo",
+    "objective": "Recognize and use a Dutch term related to zoo.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "kangoeroejong",
+    "answer": "kangaroo joey",
+    "options": [
+      "kangoeroejong",
+      "aquarium",
+      "kamelenveulen",
+      "vogelhuis"
+    ],
+    "exampleSentence": "Kun je het woord ‘kangoeroejong’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘kangaroo joey’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_zoo.pdf, page 3; original example written for this app.",
+    "sourceTerm": "kangoeroejong",
+    "sourceLocations": [
+      "Dutch_zoo.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.kangoeroejong",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-zoo-gorilla-a48853",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Zoo",
+    "objective": "Recognize and use a Dutch term related to zoo.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "gorilla",
+    "answer": "gorilla",
+    "options": [
+      "gorilla",
+      "aquarium",
+      "kamelenveulen",
+      "vogelhuis"
+    ],
+    "exampleSentence": "Kun je het woord ‘gorilla’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘gorilla’?",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_zoo.pdf, page 3; original example written for this app.",
+    "sourceTerm": "gorilla",
+    "sourceLocations": [
+      "Dutch_zoo.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.gorilla",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-zoo-koala-7a7363",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Zoo",
+    "objective": "Recognize and use a Dutch term related to zoo.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "koala",
+    "answer": "koala",
+    "options": [
+      "koala",
+      "aquarium",
+      "kamelenveulen",
+      "vogelhuis"
+    ],
+    "exampleSentence": "De docent legt het woord ‘koala’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘koala’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_zoo.pdf, page 3; original example written for this app.",
+    "sourceTerm": "koala",
+    "sourceLocations": [
+      "Dutch_zoo.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.koala",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-zoo-baby-gorilla-3c5f5e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Zoo",
+    "objective": "Recognize and use a Dutch term related to zoo.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "baby gorilla",
+    "answer": "infant gorilla",
+    "options": [
+      "baby gorilla",
+      "aquarium",
+      "kamelenveulen",
+      "vogelhuis"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘baby gorilla’.",
+    "exampleTranslation": "Today I practise the word ‘infant gorilla’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_zoo.pdf, page 3; original example written for this app.",
+    "sourceTerm": "baby gorilla",
+    "sourceLocations": [
+      "Dutch_zoo.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.baby-gorilla",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-zoo-koalajong-57ee9a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Zoo",
+    "objective": "Recognize and use a Dutch term related to zoo.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "koalajong",
+    "answer": "koala joey",
+    "options": [
+      "koalajong",
+      "aquarium",
+      "kamelenveulen",
+      "vogelhuis"
+    ],
+    "exampleSentence": "De docent legt het woord ‘koalajong’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘koala joey’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_zoo.pdf, page 3; original example written for this app.",
+    "sourceTerm": "koalajong",
+    "sourceLocations": [
+      "Dutch_zoo.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.koalajong",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-zoo-leeuw-8f3d2b",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Zoo",
+    "objective": "Recognize and use a Dutch term related to zoo.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "leeuw",
+    "answer": "lion",
+    "options": [
+      "leeuw",
+      "aquarium",
+      "kamelenveulen",
+      "vogelhuis"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘leeuw’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘lion’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_zoo.pdf, page 5; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "leeuw",
+    "sourceLocations": [
+      "Dutch_zoo.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.leeuw",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795333151.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795333151.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "In de natuurdocumentaire observeerden ze een leeuw die rustig in de schaduw lag te slapen.",
+        "translation": "In the nature documentary, they observed a lion lying quietly in the shade sleeping.",
+        "sourceNoteId": "1722795333151",
+        "meaning": "(predator) a certain type of mammal, Panthera leo, a large feline of which the male has long manes",
+        "imageUrl": "assets/nederlanki/note-1722795333151.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795333151.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795333151"
+    ],
+    "additionalMeanings": [
+      "(predator) a certain type of mammal, Panthera leo, a large feline of which the male has long manes"
+    ]
+  },
+  {
+    "id": "dutchpod-zoo-panda-f91a8e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Zoo",
+    "objective": "Recognize and use a Dutch term related to zoo.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "panda",
+    "answer": "panda",
+    "options": [
+      "panda",
+      "aquarium",
+      "kamelenveulen",
+      "vogelhuis"
+    ],
+    "exampleSentence": "Kun je het woord ‘panda’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘panda’?",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_zoo.pdf, page 5; original example written for this app.",
+    "sourceTerm": "panda",
+    "sourceLocations": [
+      "Dutch_zoo.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.panda",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-zoo-welp-791894",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Zoo",
+    "objective": "Recognize and use a Dutch term related to zoo.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "welp",
+    "answer": "lion cub",
+    "options": [
+      "welp",
+      "aquarium",
+      "kamelenveulen",
+      "vogelhuis"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘welp’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘lion cub’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_zoo.pdf, page 5; original example written for this app.",
+    "sourceTerm": "welp",
+    "sourceLocations": [
+      "Dutch_zoo.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.welp",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-zoo-pandajong-07b3bd",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Zoo",
+    "objective": "Recognize and use a Dutch term related to zoo.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "pandajong",
+    "answer": "panda cub",
+    "options": [
+      "pandajong",
+      "aquarium",
+      "kamelenveulen",
+      "vogelhuis"
+    ],
+    "exampleSentence": "De docent legt het woord ‘pandajong’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘panda cub’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_zoo.pdf, page 5; original example written for this app.",
+    "sourceTerm": "pandajong",
+    "sourceLocations": [
+      "Dutch_zoo.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.pandajong",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-zoo-lama-7fe3c0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Zoo",
+    "objective": "Recognize and use a Dutch term related to zoo.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "lama",
+    "answer": "llama",
+    "options": [
+      "lama",
+      "aquarium",
+      "kamelenveulen",
+      "vogelhuis"
+    ],
+    "exampleSentence": "De docent legt het woord ‘lama’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘llama’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_zoo.pdf, page 5; original example written for this app.",
+    "sourceTerm": "lama",
+    "sourceLocations": [
+      "Dutch_zoo.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.lama",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-zoo-openbaar-toilet-f1bb77",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Zoo",
+    "objective": "Recognize and use a Dutch term related to zoo.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "openbaar toilet",
+    "answer": "public bathroom",
+    "options": [
+      "openbaar toilet",
+      "aquarium",
+      "kamelenveulen",
+      "vogelhuis"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘openbaar toilet’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘public bathroom’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_zoo.pdf, page 5; original example written for this app.",
+    "sourceTerm": "openbaar toilet",
+    "sourceLocations": [
+      "Dutch_zoo.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.openbaar-toilet",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-zoo-lama-veulen-1c5df9",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Zoo",
+    "objective": "Recognize and use a Dutch term related to zoo.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "lama veulen",
+    "answer": "llama cria",
+    "options": [
+      "lama veulen",
+      "aquarium",
+      "kamelenveulen",
+      "vogelhuis"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘lama veulen’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘llama cria’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_zoo.pdf, page 5; original example written for this app.",
+    "sourceTerm": "lama veulen",
+    "sourceLocations": [
+      "Dutch_zoo.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.lama-veulen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-zoo-reptielenhuis-3e3c79",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Zoo",
+    "objective": "Recognize and use a Dutch term related to zoo.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "reptielenhuis",
+    "answer": "reptile house",
+    "options": [
+      "reptielenhuis",
+      "aquarium",
+      "kamelenveulen",
+      "vogelhuis"
+    ],
+    "exampleSentence": "De docent legt het woord ‘reptielenhuis’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘reptile house’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_zoo.pdf, page 5; original example written for this app.",
+    "sourceTerm": "reptielenhuis",
+    "sourceLocations": [
+      "Dutch_zoo.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.reptielenhuis",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-zoo-aap-e183ab",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Zoo",
+    "objective": "Recognize and use a Dutch term related to zoo.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "aap",
+    "answer": "monkey",
+    "options": [
+      "aap",
+      "aquarium",
+      "kamelenveulen",
+      "vogelhuis"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘aap’.",
+    "exampleTranslation": "Today I practise the word ‘monkey’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_zoo.pdf, page 5; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "aap",
+    "sourceLocations": [
+      "Dutch_zoo.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.aap",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795289680.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795289680.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "In de dierentuin zagen de kinderen een aap die vrolijk aan de takken slingerde.",
+        "translation": "In the zoo, the children saw a monkey happily swinging from the branches.",
+        "sourceNoteId": "1722795289680",
+        "meaning": "term for species from the order primates (Primates) to which humans also belong",
+        "imageUrl": "assets/nederlanki/note-1722795289680.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795289680.mp3"
+      },
+      {
+        "sentence": "Jan is echt een aap; hij zet altijd iedereen voor de gek met zijn grappen.",
+        "translation": "Jan is truly a rascal; he always fools everyone with his jokes.",
+        "sourceNoteId": "1722795289702",
+        "imageUrl": "assets/nederlanki/note-1722795289702.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795289702.mp3",
+        "meaning": "A rascal, mischievous person (jokingly)"
+      },
+      {
+        "sentence": "De schipper gaf bevel om de aap te hijsen, zodat het schip sneller de haven kon bereiken.",
+        "translation": "The captain ordered to hoist the aap so that the ship could reach the port faster.",
+        "sourceNoteId": "1722795289734",
+        "imageUrl": "assets/nederlanki/note-1722795289734.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795289734.mp3",
+        "meaning": "(nautical) a more or less square sail used on old sailing ships to add more sail"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795289680",
+      "1722795289702",
+      "1722795289734"
+    ],
+    "additionalMeanings": [
+      "term for species from the order primates (Primates) to which humans also belong",
+      "A rascal, mischievous person (jokingly)",
+      "(nautical) a more or less square sail used on old sailing ships to add more sail"
+    ]
+  },
+  {
+    "id": "dutchpod-zoo-neushoorn-67dd05",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Zoo",
+    "objective": "Recognize and use a Dutch term related to zoo.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "neushoorn",
+    "answer": "rhinoceros",
+    "options": [
+      "neushoorn",
+      "aquarium",
+      "kamelenveulen",
+      "vogelhuis"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘neushoorn’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘rhinoceros’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_zoo.pdf, page 5; original example written for this app.",
+    "sourceTerm": "neushoorn",
+    "sourceLocations": [
+      "Dutch_zoo.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.neushoorn",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-zoo-neushoornkalf-564e18",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Zoo",
+    "objective": "Recognize and use a Dutch term related to zoo.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "neushoornkalf",
+    "answer": "rhinoceros calf",
+    "options": [
+      "neushoornkalf",
+      "aquarium",
+      "kamelenveulen",
+      "vogelhuis"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘neushoornkalf’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘rhinoceros calf’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_zoo.pdf, page 7; original example written for this app.",
+    "sourceTerm": "neushoornkalf",
+    "sourceLocations": [
+      "Dutch_zoo.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.neushoornkalf",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-zoo-zebraveulen-3fd502",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Zoo",
+    "objective": "Recognize and use a Dutch term related to zoo.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "zebraveulen",
+    "answer": "zebra foal",
+    "options": [
+      "zebraveulen",
+      "aquarium",
+      "kamelenveulen",
+      "vogelhuis"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘zebraveulen’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘zebra foal’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_zoo.pdf, page 7; original example written for this app.",
+    "sourceTerm": "zebraveulen",
+    "sourceLocations": [
+      "Dutch_zoo.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.zebraveulen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-zoo-ticketgate-3383b3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Zoo",
+    "objective": "Recognize and use a Dutch term related to zoo.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "ticketgate",
+    "answer": "ticket gate",
+    "options": [
+      "ticketgate",
+      "aquarium",
+      "kamelenveulen",
+      "vogelhuis"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘ticketgate’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘ticket gate’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_zoo.pdf, page 7; original example written for this app.",
+    "sourceTerm": "ticketgate",
+    "sourceLocations": [
+      "Dutch_zoo.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.ticketgate",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-zoo-tijger-77c905",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Zoo",
+    "objective": "Recognize and use a Dutch term related to zoo.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "tijger",
+    "answer": "tiger",
+    "options": [
+      "tijger",
+      "aquarium",
+      "kamelenveulen",
+      "vogelhuis"
+    ],
+    "exampleSentence": "Kun je het woord ‘tijger’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘tiger’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_zoo.pdf, page 7; original example written for this app.",
+    "sourceTerm": "tijger",
+    "sourceLocations": [
+      "Dutch_zoo.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.tijger",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-zoo-tijger-welp-1600e7",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Zoo",
+    "objective": "Recognize and use a Dutch term related to zoo.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "tijger welp",
+    "answer": "tiger cub",
+    "options": [
+      "tijger welp",
+      "aquarium",
+      "kamelenveulen",
+      "vogelhuis"
+    ],
+    "exampleSentence": "De docent legt het woord ‘tijger welp’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘tiger cub’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_zoo.pdf, page 7; original example written for this app.",
+    "sourceTerm": "tijger welp",
+    "sourceLocations": [
+      "Dutch_zoo.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.tijger-welp",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-zoo-zebra-38aa53",
+    "level": "A2",
+    "type": "vocab",
+    "category": "animals",
+    "topic": "Zoo",
+    "objective": "Recognize and use a Dutch term related to zoo.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "zebra",
+    "answer": "zebra",
+    "options": [
+      "zebra",
+      "aquarium",
+      "kamelenveulen",
+      "vogelhuis"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘zebra’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘zebra’ in my notebook.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_zoo.pdf, page 7; original example written for this app.",
+    "sourceTerm": "zebra",
+    "sourceLocations": [
+      "Dutch_zoo.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.zebra",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]

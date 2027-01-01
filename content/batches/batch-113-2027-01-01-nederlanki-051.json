@@ -1,0 +1,2443 @@
+[
+  {
+    "id": "nederlanki-8279c13c45d1",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "We moeten de beste foto\"s ___ voor het jubileumboek.",
+    "targetDutch": "uitzoeken",
+    "answer": "transitive to make a selection from a larger collection",
+    "options": [
+      "uitzoeken",
+      "klaren",
+      "weinig",
+      "liter"
+    ],
+    "exampleSentence": "We moeten de beste foto\"s uitzoeken voor het jubileumboek.",
+    "exampleTranslation": "We need to select the best photos for the anniversary book.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "uitzoeken",
+    "targetKey": "b1.vocab.nederlanki.8279c13c45d1",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795361505.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795361505.mp3",
+    "sourceNoteIds": [
+      "1722795361505",
+      "1722795361528"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "De ingenieur gaat het defecte mechanisme uitzoeken om de oorzaak van de storing te achterhalen.",
+        "translation": "The engineer will investigate the defective mechanism to determine the cause of the malfunction.",
+        "imageUrl": "assets/nederlanki/note-1722795361528.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795361528.mp3",
+        "sourceNoteId": "1722795361528",
+        "meaning": "transitive to investigate a problem until clarity is achieved"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "transitive to investigate a problem until clarity is achieved"
+    ]
+  },
+  {
+    "id": "nederlanki-b4db66198c4e",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Op de regel dat huisdieren verboden zijn in het gebouw, is een ___ voor geleidehonden.",
+    "targetDutch": "uitzondering",
+    "answer": "a case in which something is not subject to a rule",
+    "options": [
+      "uitzondering",
+      "vergiftigen",
+      "jongen",
+      "vrijgezel"
+    ],
+    "exampleSentence": "Op de regel dat huisdieren verboden zijn in het gebouw, is een uitzondering voor geleidehonden.",
+    "exampleTranslation": "There is an exception to the rule that pets are prohibited in the building for guide dogs.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "uitzondering",
+    "targetKey": "b1.vocab.nederlanki.b4db66198c4e",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795347081.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795347081.mp3",
+    "sourceNoteIds": [
+      "1722795347081"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-19e72fa65fc4",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De agent werkte ___ om infiltratie in de criminele bende mogelijk te maken.",
+    "targetDutch": "undercover",
+    "answer": "a concealed identity",
+    "options": [
+      "undercover",
+      "achtergrond",
+      "muizen",
+      "belangrijks"
+    ],
+    "exampleSentence": "De agent werkte undercover om infiltratie in de criminele bende mogelijk te maken.",
+    "exampleTranslation": "The officer worked undercover to allow infiltration into the criminal gang.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "undercover",
+    "targetKey": "a2.vocab.nederlanki.19e72fa65fc4",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795335256.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795335256.mp3",
+    "sourceNoteIds": [
+      "1722795335256"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-cb541a396066",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijvoeglijk naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Deze verzameling van middeleeuwse munten is echt ___ en onvervangbaar.",
+    "targetDutch": "uniek",
+    "answer": "only one of its kind",
+    "options": [
+      "uniek",
+      "vanavond",
+      "India",
+      "voeden"
+    ],
+    "exampleSentence": "Deze verzameling van middeleeuwse munten is echt uniek en onvervangbaar.",
+    "exampleTranslation": "This collection of medieval coins is truly unique and irreplaceable.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "uniek",
+    "targetKey": "a2.vocab.nederlanki.cb541a396066",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795338550.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795338550.mp3",
+    "sourceNoteIds": [
+      "1722795338550"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-ef379363dd0c",
+    "level": "B1",
+    "type": "vocab",
+    "category": "clothing",
+    "topic": "clothing · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Alle leerlingen in die school dragen een ___ zoals voorgeschreven door de schoolreglementen.",
+    "targetDutch": "uniform",
+    "answer": "uniform, often prescribed clothing",
+    "options": [
+      "uniform",
+      "dame",
+      "Rusland",
+      "egoïstisch"
+    ],
+    "exampleSentence": "Alle leerlingen in die school dragen een uniform zoals voorgeschreven door de schoolreglementen.",
+    "exampleTranslation": "All students at that school wear a uniform as prescribed by the school regulations.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "uniform",
+    "targetKey": "b1.vocab.nederlanki.ef379363dd0c",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795332729.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795332729.mp3",
+    "sourceNoteIds": [
+      "1722795332729",
+      "1722795332752",
+      "1722795332785"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Als je de letter U via de radio moet spellen, gebruik je het woord 'uniform'.",
+        "translation": "If you need to spell the letter U over the radio, use the word 'uniform'.",
+        "imageUrl": "assets/nederlanki/note-1722795332752.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795332752.mp3",
+        "sourceNoteId": "1722795332752",
+        "meaning": "(spelling alphabet) code word from the ITU/NATO spelling alphabet for the letter U"
+      },
+      {
+        "sentence": "De uniforme kleding van het personeel zorgt voor een professionele uitstraling.",
+        "translation": "The uniform clothing of the staff provides a professional appearance.",
+        "imageUrl": "assets/nederlanki/note-1722795332785.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795332785.mp3",
+        "sourceNoteId": "1722795332785",
+        "meaning": "uniform, conforming"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "medium",
+    "additionalMeanings": [
+      "(spelling alphabet) code word from the ITU/NATO spelling alphabet for the letter U",
+      "uniform, conforming"
+    ]
+  },
+  {
+    "id": "nederlanki-690e2e12cb95",
+    "level": "B1",
+    "type": "vocab",
+    "category": "education",
+    "topic": "education · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De ___ staat bekend om haar baanbrekende onderzoek op het gebied van geneeskunde.",
+    "targetDutch": "universiteit",
+    "answer": "an institution for higher education, scientific research, and service",
+    "options": [
+      "universiteit",
+      "verzekering",
+      "kleiner",
+      "welnee"
+    ],
+    "exampleSentence": "De universiteit staat bekend om haar baanbrekende onderzoek op het gebied van geneeskunde.",
+    "exampleTranslation": "The university is renowned for its groundbreaking research in the field of medicine.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "universiteit",
+    "targetKey": "b1.vocab.nederlanki.690e2e12cb95",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795298403.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795298403.mp3",
+    "sourceNoteIds": [
+      "1722795298403"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "medium"
+  },
+  {
+    "id": "nederlanki-510a1fa3c661",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Wetenschappers blijven de mysterieuze aspecten van het ___ onderzoeken om ons begrip van het heelal te vergroten.",
+    "targetDutch": "universum",
+    "answer": "(astronomy) the entire space-time continuum in which we exist, along with all matter and energy",
+    "options": [
+      "universum",
+      "scheppen",
+      "Engeland",
+      "stevigen"
+    ],
+    "exampleSentence": "Wetenschappers blijven de mysterieuze aspecten van het universum onderzoeken om ons begrip van het heelal te vergroten.",
+    "exampleTranslation": "Scientists continue to investigate the mysterious aspects of the universe to enhance our understanding of the cosmos.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "universum",
+    "targetKey": "b1.vocab.nederlanki.510a1fa3c661",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795355783.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795355783.mp3",
+    "sourceNoteIds": [
+      "1722795355783",
+      "1722795355800"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "In haar eigen universum, omringd door boeken en muziek, voelde ze zich volkomen veilig.",
+        "translation": "In her own universe, surrounded by books and music, she felt completely safe.",
+        "imageUrl": "assets/nederlanki/note-1722795355800.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795355800.mp3",
+        "sourceNoteId": "1722795355800",
+        "meaning": "(figuratively) a secluded world"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "(figuratively) a secluded world"
+    ]
+  },
+  {
+    "id": "nederlanki-a043c4e4e93f",
+    "level": "A1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Ik heb de afgelopen ___ besteed aan het lezen van een interessant boek.",
+    "targetDutch": "uur",
+    "answer": "A unit of time that consists of 60 minutes, represented by the abbreviation u or h",
+    "options": [
+      "uur",
+      "Moskou",
+      "belangen",
+      "opa"
+    ],
+    "exampleSentence": "Ik heb de afgelopen uur besteed aan het lezen van een interessant boek.",
+    "exampleTranslation": "I have spent the past hour reading an interesting book.",
+    "grammarNote": "",
+    "note": "Provisional A1 estimate (core-word-list); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "uur",
+    "targetKey": "a1.vocab.nederlanki.a043c4e4e93f",
+    "moduleRefs": [
+      "zg-1.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795284502.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795284502.mp3",
+    "sourceNoteIds": [
+      "1722795284502",
+      "1722795284525"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "We moeten om acht uur vertrekken om op tijd te zijn.",
+        "translation": "We need to leave at eight o'clock to be on time.",
+        "imageUrl": "assets/nederlanki/note-1722795284525.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795284525.mp3",
+        "sourceNoteId": "1722795284525",
+        "meaning": "time, moment"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "core-word-list",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "time, moment"
+    ]
+  },
+  {
+    "id": "nederlanki-76ec38c80622",
+    "level": "B1",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "daily routine · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Na een drukke werkdag besloot hij een ___ te ontspannen in de tuin.",
+    "targetDutch": "uurtje",
+    "answer": "diminutive singular form of the noun \"uur\" (hour)",
+    "options": [
+      "uurtje",
+      "jager",
+      "voorzichtig",
+      "kwaliteit"
+    ],
+    "exampleSentence": "Na een drukke werkdag besloot hij een uurtje te ontspannen in de tuin.",
+    "exampleTranslation": "After a busy workday, he decided to relax for an hour in the garden.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "uurtje",
+    "targetKey": "b1.vocab.nederlanki.76ec38c80622",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795264909.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795264909.mp3",
+    "sourceNoteIds": [
+      "1722795264909"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "medium"
+  },
+  {
+    "id": "nederlanki-7f12af295a69",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Deze jas is ___, niet de mijne.",
+    "targetDutch": "uwe",
+    "answer": "independently used possessive pronoun: the person who belongs to you",
+    "options": [
+      "uwe",
+      "verbieden",
+      "jack",
+      "voorwaarts"
+    ],
+    "exampleSentence": "Deze jas is uwe, niet de mijne.",
+    "exampleTranslation": "This coat is yours, not mine.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "uwe",
+    "targetKey": "b1.vocab.nederlanki.7f12af295a69",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795237855.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795237855.mp3",
+    "sourceNoteIds": [
+      "1722795237855"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-ca906b097508",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Persoonlijk voornaamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Zorg goed voor ___ tijdens deze drukke periode.",
+    "targetDutch": "uzelf",
+    "answer": "the strengthened form of you (formal)",
+    "options": [
+      "uzelf",
+      "eerlijke",
+      "sporten",
+      "gekke"
+    ],
+    "exampleSentence": "Zorg goed voor uzelf tijdens deze drukke periode.",
+    "exampleTranslation": "Take good care of yourself during this busy period.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "uzelf",
+    "targetKey": "a2.vocab.nederlanki.ca906b097508",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795231357.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795231357.mp3",
+    "sourceNoteIds": [
+      "1722795231357"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-ec4578cc1738",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Na een lange werkdag voel ik me ___ erg moe en heb ik veel behoefte aan slaap.",
+    "targetDutch": "vaak",
+    "answer": "Need for sleep",
+    "options": [
+      "vaak",
+      "overleven",
+      "cocaïne",
+      "reek"
+    ],
+    "exampleSentence": "Na een lange werkdag voel ik me vaak erg moe en heb ik veel behoefte aan slaap.",
+    "exampleTranslation": "After a long day at work, I often feel very tired and have a great need for sleep.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vaak",
+    "targetKey": "b1.vocab.nederlanki.ec4578cc1738",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795271702.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795271702.mp3",
+    "sourceNoteIds": [
+      "1722795271702",
+      "1722795271734",
+      "1722795271751"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Hij komt vaak naar dit café om te werken.",
+        "translation": "He comes to this café often to work.",
+        "imageUrl": "assets/nederlanki/note-1722795271734.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795271734.mp3",
+        "sourceNoteId": "1722795271734",
+        "meaning": "many times"
+      },
+      {
+        "sentence": "Hij gaat vaak naar de sportschool om fit te blijven.",
+        "translation": "He goes to the gym often to stay fit.",
+        "imageUrl": "assets/nederlanki/note-1722795271751.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795271751.mp3",
+        "sourceNoteId": "1722795271751",
+        "meaning": "many times"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "many times"
+    ]
+  },
+  {
+    "id": "nederlanki-01c0e84bbe67",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De ___ van de chirurg was cruciaal tijdens de complexe operatie.",
+    "targetDutch": "vaardigheid",
+    "answer": "the ability to perform an action skillfully or to solve a problem correctly",
+    "options": [
+      "vaardigheid",
+      "Italiaanse",
+      "voortaan",
+      "kunne"
+    ],
+    "exampleSentence": "De vaardigheid van de chirurg was cruciaal tijdens de complexe operatie.",
+    "exampleTranslation": "The skill of the surgeon was crucial during the complex surgery.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vaardigheid",
+    "targetKey": "b1.vocab.nederlanki.01c0e84bbe67",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795360425.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795360425.mp3",
+    "sourceNoteIds": [
+      "1722795360425"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-8e395e869c3f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "social",
+    "topic": "social · Tussenwerpsel",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Met tranen in haar ogen zei ze ___ tegen haar oude huis, vol herinneringen.",
+    "targetDutch": "vaarwel",
+    "answer": "a greeting for a (typically final) goodbye",
+    "options": [
+      "vaarwel",
+      "moeilijker",
+      "bedoeling",
+      "ons"
+    ],
+    "exampleSentence": "Met tranen in haar ogen zei ze vaarwel tegen haar oude huis, vol herinneringen.",
+    "exampleTranslation": "With tears in her eyes, she said farewell to her old house, full of memories.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vaarwel",
+    "targetKey": "a2.vocab.nederlanki.8e395e869c3f",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795291005.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795291005.mp3",
+    "sourceNoteIds": [
+      "1722795291005"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "medium"
+  },
+  {
+    "id": "nederlanki-735cea0e27ff",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Hij is vastbesloten om meer te gaan ___, zodat hij een stabiele basis voor zijn kinderen kan creëren.",
+    "targetDutch": "vaderen",
+    "answer": "to actively behave as a father",
+    "options": [
+      "vaderen",
+      "oliën",
+      "bijzonders",
+      "Pentagon"
+    ],
+    "exampleSentence": "Hij is vastbesloten om meer te gaan vaderen, zodat hij een stabiele basis voor zijn kinderen kan creëren.",
+    "exampleTranslation": "He is determined to father more, so he can create a stable foundation for his children.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vaderen",
+    "targetKey": "a2.vocab.nederlanki.735cea0e27ff",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795334083.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795334083.mp3",
+    "sourceNoteIds": [
+      "1722795334083"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-0d563256b074",
+    "level": "B1",
+    "type": "vocab",
+    "category": "work",
+    "topic": "work · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Na jaren hard studeren heeft Mark eindelijk zijn ___ als accountant gevonden.",
+    "targetDutch": "vak",
+    "answer": "(economics) profession",
+    "options": [
+      "vak",
+      "eerlijke",
+      "sporten",
+      "gekke"
+    ],
+    "exampleSentence": "Na jaren hard studeren heeft Mark eindelijk zijn vak als accountant gevonden.",
+    "exampleTranslation": "After years of hard studying, Mark has finally found his profession as an accountant.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vak",
+    "targetKey": "b1.vocab.nederlanki.0d563256b074",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795308376.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795308376.mp3",
+    "sourceNoteIds": [
+      "1722795308376",
+      "1722795308407",
+      "1722795308436"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Het winkelvak was gevuld met allerlei verse groenten en fruit.",
+        "translation": "The store shelf was filled with all kinds of fresh vegetables and fruits.",
+        "imageUrl": "assets/nederlanki/note-1722795308407.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795308407.mp3",
+        "sourceNoteId": "1722795308407",
+        "meaning": "subdivided section, e.g. shelf, lane section, supporter section"
+      },
+      {
+        "sentence": "Het vak wiskunde is essentieel voor studenten die een carrière in de ingenieurswetenschappen ambiëren.",
+        "translation": "The subject of mathematics is essential for students who aspire to a career in engineering.",
+        "imageUrl": "assets/nederlanki/note-1722795308436.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795308436.mp3",
+        "sourceNoteId": "1722795308436",
+        "meaning": "(education), (science) specific branch within science, discipline"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "medium",
+    "additionalMeanings": [
+      "subdivided section, e.g. shelf, lane section, supporter section",
+      "(education), (science) specific branch within science, discipline"
+    ]
+  },
+  {
+    "id": "nederlanki-a293237b80ee",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Ik oefen vandaag het woord ‘___’.",
+    "targetDutch": "vakantie",
+    "answer": "annual recurring period in which students and individuals in various professions have time off",
+    "options": [
+      "vakantie",
+      "belangrijks",
+      "openbaren",
+      "bruid"
+    ],
+    "exampleSentence": "Tijdens de zomervakantie gaan veel Nederlandse gezinnen naar het strand om te ontspannen en van het mooie weer te genieten.",
+    "exampleTranslation": "During the summer holiday, many Dutch families go to the beach to relax and enjoy the beautiful weather.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vakantie",
+    "targetKey": "b1.vocab.nederlanki.a293237b80ee",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795313851.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795313851.mp3",
+    "sourceNoteIds": [
+      "1722795313851",
+      "1722795313879"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Elk jaar gaan we met het gezin op vakantie naar Spanje om te ontspannen en nieuwe plekken te ontdekken.",
+        "translation": "Every year we go on vacation to Spain with the family to relax and discover new places.",
+        "imageUrl": "assets/nederlanki/note-1722795313879.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795313879.mp3",
+        "sourceNoteId": "1722795313879",
+        "meaning": "trip during an annual period in which you have time off"
+      }
+    ],
+    "promptKind": "meaning",
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "trip during an annual period in which you have time off"
+    ]
+  },
+  {
+    "id": "nederlanki-f95de8ca8d07",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Hij gaat ___ naar de bioscoop dan zij.",
+    "targetDutch": "vaker",
+    "answer": "comparative form of often",
+    "options": [
+      "vaker",
+      "daarin",
+      "Ronnie",
+      "eens"
+    ],
+    "exampleSentence": "Hij gaat vaker naar de bioscoop dan zij.",
+    "exampleTranslation": "He goes to the cinema more often than she does.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vaker",
+    "targetKey": "b1.vocab.nederlanki.f95de8ca8d07",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795324905.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795324905.mp3",
+    "sourceNoteIds": [
+      "1722795324905",
+      "1722795324926"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Ik ga vaker naar de bibliotheek dan voorheen om meer te leren.",
+        "translation": "I go to the library more often than before to learn more.",
+        "imageUrl": "assets/nederlanki/note-1722795324926.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795324926.mp3",
+        "sourceNoteId": "1722795324926",
+        "meaning": "uninflected form of the comparative degree of \"often\""
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "uninflected form of the comparative degree of \"often\""
+    ]
+  },
+  {
+    "id": "nederlanki-bc6b5b8ac43f",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Hij heeft veel expertise in zijn ___ en wordt vaak gevraagd om lezingen te geven.",
+    "targetDutch": "vakgebied",
+    "answer": "a specific set of knowledge, skills, and experience that enables professional-level performance",
+    "options": [
+      "vakgebied",
+      "tante",
+      "Grant",
+      "uniform"
+    ],
+    "exampleSentence": "Hij heeft veel expertise in zijn vakgebied en wordt vaak gevraagd om lezingen te geven.",
+    "exampleTranslation": "He has a lot of expertise in his field and is often invited to give lectures.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vakgebied",
+    "targetKey": "b1.vocab.nederlanki.bc6b5b8ac43f",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795284577.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795284577.mp3",
+    "sourceNoteIds": [
+      "1722795284577"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-e950378824fc",
+    "level": "B1",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "nature · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De appel begon te ___ zodra hij loskwam van de boomtak.",
+    "targetDutch": "vallen",
+    "answer": "ergative: to freely move towards the earth under the influence of gravity",
+    "options": [
+      "vallen",
+      "behoren",
+      "onzin",
+      "briefje"
+    ],
+    "exampleSentence": "De appel begon te vallen zodra hij loskwam van de boomtak.",
+    "exampleTranslation": "The apple started to fall as soon as it detached from the tree branch.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vallen",
+    "targetKey": "b1.vocab.nederlanki.e950378824fc",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795243154.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795243154.mp3",
+    "sourceNoteIds": [
+      "1722795243154",
+      "1722795243178",
+      "1722795243203",
+      "1722795243229",
+      "1722795243253"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "De gordijnen vallen elegant langs de ramen.",
+        "translation": "The curtains hang elegantly down along the windows.",
+        "imageUrl": "assets/nederlanki/note-1722795243178.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795243178.mp3",
+        "sourceNoteId": "1722795243178",
+        "meaning": "to hang freely down"
+      },
+      {
+        "sentence": "De stad viel na een maandenlange belegering eindelijk in vijandelijke handen.",
+        "translation": "The city finally fell into enemy hands after months of siege.",
+        "imageUrl": "assets/nederlanki/note-1722795243203.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795243203.mp3",
+        "sourceNoteId": "1722795243203",
+        "meaning": "ergative, (military) to fall into enemy hands despite resistance"
+      },
+      {
+        "sentence": "Veel soldaten zijn gevallen tijdens de zware strijd om de stad te verdedigen.",
+        "translation": "Many soldiers have fallen during the intense battle to defend the city.",
+        "imageUrl": "assets/nederlanki/note-1722795243229.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795243229.mp3",
+        "sourceNoteId": "1722795243229",
+        "meaning": "ergative, (military) to die in battle"
+      },
+      {
+        "sentence": "Het viel de leraar op dat de student hard had gewerkt aan zijn project.",
+        "translation": "The teacher noticed that the student had worked hard on his project.",
+        "imageUrl": "assets/nederlanki/note-1722795243253.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795243253.mp3",
+        "sourceNoteId": "1722795243253",
+        "meaning": "copula verb ~ + indirect object to be perceived in a certain way"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "medium",
+    "additionalMeanings": [
+      "to hang freely down",
+      "ergative, (military) to fall into enemy hands despite resistance",
+      "ergative, (military) to die in battle",
+      "copula verb ~ + indirect object to be perceived in a certain way"
+    ]
+  },
+  {
+    "id": "nederlanki-162103694fa3",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijvoeglijk naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Hij verkocht een ___ schilderij voor een hoge prijs.",
+    "targetDutch": "vals",
+    "answer": "not real, not legitimate, not honest, fabricated to pass as genuine",
+    "options": [
+      "vals",
+      "Sydney",
+      "goeds",
+      "uitstappen"
+    ],
+    "exampleSentence": "Hij verkocht een vals schilderij voor een hoge prijs.",
+    "exampleTranslation": "He sold a fake painting for a high price.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vals",
+    "targetKey": "b1.vocab.nederlanki.162103694fa3",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795253155.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795253155.mp3",
+    "sourceNoteIds": [
+      "1722795253155",
+      "1722795253180",
+      "1722795253204",
+      "1722795253230"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Zijn opmerking over mijn kledingstijl was vals, maar allemaal lachten we erom.",
+        "translation": "His remark about my clothing style was meanly teasing, but we all laughed about it.",
+        "imageUrl": "assets/nederlanki/note-1722795253180.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795253180.mp3",
+        "sourceNoteId": "1722795253180",
+        "meaning": "funny with a mean, teasing undertone"
+      },
+      {
+        "sentence": "Onze kat Tigger is soms erg vals en bijt onverwachts als je hem aait.",
+        "translation": "Our cat Tigger is sometimes very aggressive and bites unexpectedly when you pet him.",
+        "imageUrl": "assets/nederlanki/note-1722795253204.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795253204.mp3",
+        "sourceNoteId": "1722795253204",
+        "meaning": "in pets: inclined to misbehavior, such as biting unexpectedly"
+      },
+      {
+        "sentence": "De vioolklanken klonken vals tijdens het concert, wat het moeilijk maakte om te genieten van de muziek.",
+        "translation": "The violin sounds were out of tune during the concert, making it difficult to enjoy the music.",
+        "imageUrl": "assets/nederlanki/note-1722795253230.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795253230.mp3",
+        "sourceNoteId": "1722795253230",
+        "meaning": "music with impure/false tones"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "funny with a mean, teasing undertone",
+      "in pets: inclined to misbehavior, such as biting unexpectedly",
+      "music with impure/false tones"
+    ]
+  },
+  {
+    "id": "nederlanki-52fdd9040a05",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijvoeglijk naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De zangeres werd beschuldigd van ___ noten tijdens haar optreden.",
+    "targetDutch": "valse",
+    "answer": "Inflected form of the positive degree of false",
+    "options": [
+      "valse",
+      "afwachten",
+      "netjes",
+      "besturen"
+    ],
+    "exampleSentence": "De zangeres werd beschuldigd van valse noten tijdens haar optreden.",
+    "exampleTranslation": "The singer was accused of false notes during her performance.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "valse",
+    "targetKey": "b1.vocab.nederlanki.52fdd9040a05",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795244905.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795244905.mp3",
+    "sourceNoteIds": [
+      "1722795244905"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-fac7eb832c51",
+    "level": "B1",
+    "type": "vocab",
+    "category": "healthcare",
+    "topic": "healthcare · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "In de duistere nacht zag ik een ___ die zijn honger naar bloed leek te stillen door een argeloze voorbijganger aan te vallen.",
+    "targetDutch": "vampier",
+    "answer": "(mythology) a being that rises from apparent death, bites its victims with its distinctive fangs in the neck and then feeds on human blood, and can only be stopped with garlic, holy water, or a wooden stake through the heart",
+    "options": [
+      "vampier",
+      "chocolade",
+      "rechterhand",
+      "doorzoeken"
+    ],
+    "exampleSentence": "In de duistere nacht zag ik een vampier die zijn honger naar bloed leek te stillen door een argeloze voorbijganger aan te vallen.",
+    "exampleTranslation": "In the dark night, I saw a vampire appearing to satisfy his hunger for blood by attacking an unsuspecting passerby.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vampier",
+    "targetKey": "b1.vocab.nederlanki.fac7eb832c51",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795353807.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795353807.mp3",
+    "sourceNoteIds": [
+      "1722795353807",
+      "1722795353826",
+      "1722795353856"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "De vampier, een lid van de Desmodontinae, is berucht vanwege zijn dieet van bloed.",
+        "translation": "The vampire, a member of the Desmodontinae, is infamous for its diet of blood.",
+        "imageUrl": "assets/nederlanki/note-1722795353826.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795353826.mp3",
+        "sourceNoteId": "1722795353826",
+        "meaning": "(bats) a type of bloodsucking, South American bat, Desmodontinae"
+      },
+      {
+        "sentence": "De werknemers beschreven hun baas als een vampier die hun energie en motivatie leegzoog.",
+        "translation": "The employees described their boss as a vampire who drained their energy and motivation.",
+        "imageUrl": "assets/nederlanki/note-1722795353856.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795353856.mp3",
+        "sourceNoteId": "1722795353856",
+        "meaning": "(figuratively) exploiter, leech"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "medium",
+    "additionalMeanings": [
+      "(bats) a type of bloodsucking, South American bat, Desmodontinae",
+      "(figuratively) exploiter, leech"
+    ]
+  },
+  {
+    "id": "nederlanki-970b1897af0a",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Voorzetsel",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De sleutel ___ het huis ligt op de tafel.",
+    "targetDutch": "van",
+    "answer": "indicates possession",
+    "options": [
+      "van",
+      "uitzending",
+      "humor",
+      "verzorgen"
+    ],
+    "exampleSentence": "De sleutel van het huis ligt op de tafel.",
+    "exampleTranslation": "The key to the house is on the table.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "van",
+    "targetKey": "b1.vocab.nederlanki.970b1897af0a",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795334202.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795334202.mp3",
+    "sourceNoteIds": [
+      "1722795334202",
+      "1722795334232",
+      "1722795334251",
+      "1722795334284",
+      "1722795334301",
+      "1722795334331",
+      "1722795334361"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Hij komt van Nederland.",
+        "translation": "He is from the Netherlands.",
+        "imageUrl": "assets/nederlanki/note-1722795334232.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795334232.mp3",
+        "sourceNoteId": "1722795334232",
+        "meaning": "indicates origin"
+      },
+      {
+        "sentence": "De vertraging van de trein was vanwege het slechte weer.",
+        "translation": "The delay of the train was due to the bad weather.",
+        "imageUrl": "assets/nederlanki/note-1722795334251.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795334251.mp3",
+        "sourceNoteId": "1722795334251",
+        "meaning": "indicates cause"
+      },
+      {
+        "sentence": "De naam Vincent van Gogh is bekend over de hele wereld.",
+        "translation": "The name Vincent van Gogh is known all over the world.",
+        "imageUrl": "assets/nederlanki/note-1722795334284.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795334284.mp3",
+        "sourceNoteId": "1722795334284",
+        "meaning": "particle in family names"
+      },
+      {
+        "sentence": "De geur van versgebakken brood maakt iedereen hongerig.",
+        "translation": "The smell of freshly baked bread makes everyone hungry.",
+        "imageUrl": "assets/nederlanki/note-1722795334301.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795334301.mp3",
+        "sourceNoteId": "1722795334301",
+        "meaning": "indicates a property"
+      },
+      {
+        "sentence": "De cursus loopt van januari tot maart.",
+        "translation": "The course runs from January to March.",
+        "imageUrl": "assets/nederlanki/note-1722795334331.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795334331.mp3",
+        "sourceNoteId": "1722795334331",
+        "meaning": "indicates the time frame within which something happens"
+      },
+      {
+        "sentence": "Ik werk hier vanaf 2010.",
+        "translation": "I have been working here since 2010.",
+        "imageUrl": "assets/nederlanki/note-1722795334361.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795334361.mp3",
+        "sourceNoteId": "1722795334361",
+        "meaning": "also: from ... on: (Belgian Dutch) indicates the beginning of a period of time, since"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "indicates origin",
+      "indicates cause",
+      "particle in family names",
+      "indicates a property",
+      "indicates the time frame within which something happens",
+      "also: from ... on: (Belgian Dutch) indicates the beginning of a period of time, since"
+    ]
+  },
+  {
+    "id": "nederlanki-fd5b04ba7341",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Voorzetsel",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "___ morgen zijn de nieuwe kantooruren van 9 tot 5.",
+    "targetDutch": "vanaf",
+    "answer": "indicates a point in time from (and on) which something applies",
+    "options": [
+      "vanaf",
+      "liefst",
+      "zwemmen",
+      "mobiele"
+    ],
+    "exampleSentence": "Vanaf morgen zijn de nieuwe kantooruren van 9 tot 5.",
+    "exampleTranslation": "Starting tomorrow, the new office hours are from 9 to 5.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vanaf",
+    "targetKey": "b1.vocab.nederlanki.fd5b04ba7341",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795363078.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795363078.mp3",
+    "sourceNoteIds": [
+      "1722795363078",
+      "1722795363106",
+      "1722795363123"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Vanaf het station kun je de bus naar het centrum nemen.",
+        "translation": "From the station, you can take the bus to the center.",
+        "imageUrl": "assets/nederlanki/note-1722795363106.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795363106.mp3",
+        "sourceNoteId": "1722795363106",
+        "meaning": "indicates a starting point (place)"
+      },
+      {
+        "sentence": "Vanaf het station kunnen we de bus nemen naar het museum.",
+        "translation": "From the station, we can take the bus to the museum.",
+        "imageUrl": "assets/nederlanki/note-1722795363123.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795363123.mp3",
+        "sourceNoteId": "1722795363123",
+        "meaning": "from a place or starting point"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "indicates a starting point (place)",
+      "from a place or starting point"
+    ]
+  },
+  {
+    "id": "nederlanki-98eec676912c",
+    "level": "B1",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "daily routine · Bijwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Heb je gezien wat er ___ allemaal is gebeurd?",
+    "targetDutch": "vanavond",
+    "answer": "during the past evening",
+    "options": [
+      "vanavond",
+      "officiële",
+      "bijeen",
+      "patiënte"
+    ],
+    "exampleSentence": "Heb je gezien wat er vanavond allemaal is gebeurd?",
+    "exampleTranslation": "Did you see what all happened this past evening?",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vanavond",
+    "targetKey": "b1.vocab.nederlanki.98eec676912c",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795373601.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795373601.mp3",
+    "sourceNoteIds": [
+      "1722795373601",
+      "1722795373630"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "We gaan vanavond naar de nieuwe film kijken.",
+        "translation": "We are going to watch the new movie tonight.",
+        "imageUrl": "assets/nederlanki/note-1722795373630.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795373630.mp3",
+        "sourceNoteId": "1722795373630",
+        "meaning": "during the coming evening"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "medium",
+    "additionalMeanings": [
+      "during the coming evening"
+    ]
+  },
+  {
+    "id": "nederlanki-d4241b86330a",
+    "level": "A1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "___ gaan we naar het park voor een picknick.",
+    "targetDutch": "vandaag",
+    "answer": "on this day",
+    "options": [
+      "vandaag",
+      "erbij",
+      "stonde",
+      "gewinnen"
+    ],
+    "exampleSentence": "Vandaag gaan we naar het park voor een picknick.",
+    "exampleTranslation": "Today we are going to the park for a picnic.",
+    "grammarNote": "",
+    "note": "Provisional A1 estimate (core-word-list); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vandaag",
+    "targetKey": "a1.vocab.nederlanki.d4241b86330a",
+    "moduleRefs": [
+      "zg-1.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795215456.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795215456.mp3",
+    "sourceNoteIds": [
+      "1722795215456"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "core-word-list",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-3dc6957b763f",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Voornaamwoordelijk bijwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Waar kom je ___?",
+    "targetDutch": "vandaan",
+    "answer": "prepositional adverb: away from",
+    "options": [
+      "vandaan",
+      "stoer",
+      "gevolg",
+      "trippen"
+    ],
+    "exampleSentence": "Waar kom je vandaan?",
+    "exampleTranslation": "Where do you come from?",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vandaan",
+    "targetKey": "b1.vocab.nederlanki.3dc6957b763f",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795321674.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795321674.mp3",
+    "sourceNoteIds": [
+      "1722795321674",
+      "1722795321707"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Waar komt deze informatie vandaan?",
+        "translation": "Where does this information come from?",
+        "imageUrl": "assets/nederlanki/note-1722795321707.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795321707.mp3",
+        "sourceNoteId": "1722795321707",
+        "meaning": "prepositional part of a pronominal adverb"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "prepositional part of a pronominal adverb"
+    ]
+  },
+  {
+    "id": "nederlanki-643b8569ecd5",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Wij zagen de rook opstijgen en begrepen ___ dat er ergens brand moest zijn.",
+    "targetDutch": "vandaar",
+    "answer": "from that place",
+    "options": [
+      "vandaar",
+      "zaken",
+      "mammie",
+      "afsluiten"
+    ],
+    "exampleSentence": "Wij zagen de rook opstijgen en begrepen vandaar dat er ergens brand moest zijn.",
+    "exampleTranslation": "We saw smoke rising and understood from that place that there must be a fire somewhere.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vandaar",
+    "targetKey": "b1.vocab.nederlanki.643b8569ecd5",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795373755.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795373755.mp3",
+    "sourceNoteIds": [
+      "1722795373755",
+      "1722795373785"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Het was erg glad, vandaar dat de bus vertraging had.",
+        "translation": "It was very slippery, hence the bus was delayed.",
+        "imageUrl": "assets/nederlanki/note-1722795373785.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795373785.mp3",
+        "sourceNoteId": "1722795373785",
+        "meaning": "indicates a causal relationship with a preceding phrase"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "indicates a causal relationship with a preceding phrase"
+    ]
+  },
+  {
+    "id": "nederlanki-8300d878522e",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De jagers moesten verschillende technieken gebruiken om de wilde dieren te ___.",
+    "targetDutch": "vangen",
+    "answer": "transitive to capture wild animals or people",
+    "options": [
+      "vangen",
+      "waard",
+      "leider",
+      "zoiets"
+    ],
+    "exampleSentence": "De jagers moesten verschillende technieken gebruiken om de wilde dieren te vangen.",
+    "exampleTranslation": "The hunters had to use different techniques to capture the wild animals.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vangen",
+    "targetKey": "b1.vocab.nederlanki.8300d878522e",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795236980.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795236980.mp3",
+    "sourceNoteIds": [
+      "1722795236980",
+      "1722795237005",
+      "1722795237032"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Hij werkt hard om genoeg geld te vangen voor zijn vakantie.",
+        "translation": "He works hard to earn enough money for his vacation.",
+        "imageUrl": "assets/nederlanki/note-1722795237005.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795237005.mp3",
+        "sourceNoteId": "1722795237005",
+        "meaning": "(informal) earning money"
+      },
+      {
+        "sentence": "Hij probeerde het idee van samenwerking te vangen in één krachtige uitspraak.",
+        "translation": "He tried to summarize the idea of collaboration in one powerful statement.",
+        "imageUrl": "assets/nederlanki/note-1722795237032.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795237032.mp3",
+        "sourceNoteId": "1722795237032",
+        "meaning": "to summarize in one term"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "(informal) earning money",
+      "to summarize in one term"
+    ]
+  },
+  {
+    "id": "nederlanki-480ecd5f7ec1",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Ik ga ___ naar de bibliotheek om te studeren.",
+    "targetDutch": "vanmiddag",
+    "answer": "during the afternoon of the current day",
+    "options": [
+      "vanmiddag",
+      "verwoesten",
+      "kleden",
+      "welken"
+    ],
+    "exampleSentence": "Ik ga vanmiddag naar de bibliotheek om te studeren.",
+    "exampleTranslation": "This afternoon, I am going to the library to study.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vanmiddag",
+    "targetKey": "b1.vocab.nederlanki.480ecd5f7ec1",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795304132.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795304132.mp3",
+    "sourceNoteIds": [
+      "1722795304132"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-80fa33a62ee1",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "daily routine · Bijwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "___ hielden we een wandeling in het park voordat de regen begon.",
+    "targetDutch": "vanmorgen",
+    "answer": "the past morning",
+    "options": [
+      "vanmorgen",
+      "verplaatsen",
+      "kapitein",
+      "wachten"
+    ],
+    "exampleSentence": "Vanmorgen hielden we een wandeling in het park voordat de regen begon.",
+    "exampleTranslation": "This morning, we took a walk in the park before the rain started.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vanmorgen",
+    "targetKey": "a2.vocab.nederlanki.80fa33a62ee1",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795214653.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795214653.mp3",
+    "sourceNoteIds": [
+      "1722795214653"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "medium"
+  },
+  {
+    "id": "nederlanki-bccfa1f405ce",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "___ gaan we sterren kijken buiten in de tuin.",
+    "targetDutch": "vannacht",
+    "answer": "the coming night",
+    "options": [
+      "vannacht",
+      "egoïstisch",
+      "stabiel",
+      "gelukken"
+    ],
+    "exampleSentence": "Vannacht gaan we sterren kijken buiten in de tuin.",
+    "exampleTranslation": "Tonight we are going to stargaze in the garden.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vannacht",
+    "targetKey": "a2.vocab.nederlanki.bccfa1f405ce",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795222180.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795222180.mp3",
+    "sourceNoteIds": [
+      "1722795222180",
+      "1722795222204"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Vannacht heb ik eindelijk een goede nachtrust gehad.",
+        "translation": "Last night, I finally had a good night’s sleep.",
+        "imageUrl": "assets/nederlanki/note-1722795222204.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795222204.mp3",
+        "sourceNoteId": "1722795222204",
+        "meaning": "last night"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "last night"
+    ]
+  },
+  {
+    "id": "nederlanki-2d4fabd3f5ae",
+    "level": "A2",
+    "type": "vocab",
+    "category": "daily routine",
+    "topic": "daily routine · Bijwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "___ zag ik een prachtige zonsopgang boven de stad.",
+    "targetDutch": "vanochtend",
+    "answer": "this morning",
+    "options": [
+      "vanochtend",
+      "goedendag",
+      "uitputten",
+      "hufter"
+    ],
+    "exampleSentence": "Vanochtend zag ik een prachtige zonsopgang boven de stad.",
+    "exampleTranslation": "This morning, I saw a beautiful sunrise over the city.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vanochtend",
+    "targetKey": "a2.vocab.nederlanki.2d4fabd3f5ae",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795291177.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795291177.mp3",
+    "sourceNoteIds": [
+      "1722795291177"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "medium"
+  },
+  {
+    "id": "nederlanki-86cec9603c75",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Voorzetsel",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "___ het raam kon hij de hele stad zien.",
+    "targetDutch": "vanuit",
+    "answer": "indicating a place that serves as an origin",
+    "options": [
+      "vanuit",
+      "vakantie",
+      "ijzen",
+      "vlakbij"
+    ],
+    "exampleSentence": "Vanuit het raam kon hij de hele stad zien.",
+    "exampleTranslation": "From the window, he could see the entire city.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vanuit",
+    "targetKey": "b1.vocab.nederlanki.86cec9603c75",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795298135.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795298135.mp3",
+    "sourceNoteIds": [
+      "1722795298135"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-5365b2002b10",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "___ deze plotselinge interesse in kunst?",
+    "targetDutch": "vanwaar",
+    "answer": "for what reason",
+    "options": [
+      "vanwaar",
+      "staren",
+      "generaal",
+      "tonen"
+    ],
+    "exampleSentence": "Vanwaar deze plotselinge interesse in kunst?",
+    "exampleTranslation": "From where comes this sudden interest in art?",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vanwaar",
+    "targetKey": "b1.vocab.nederlanki.5365b2002b10",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795336125.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795336125.mp3",
+    "sourceNoteIds": [
+      "1722795336125",
+      "1722795336156",
+      "1722795336178"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Vanwaar komt die trein?",
+        "translation": "From where does that train come?",
+        "imageUrl": "assets/nederlanki/note-1722795336156.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795336156.mp3",
+        "sourceNoteId": "1722795336156",
+        "meaning": "from which place"
+      },
+      {
+        "sentence": "Vanwaar komt jouw interesse voor oude talen?",
+        "translation": "From what origin does your interest in ancient languages come?",
+        "imageUrl": "assets/nederlanki/note-1722795336178.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795336178.mp3",
+        "sourceNoteId": "1722795336178",
+        "meaning": "from what origin"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "from which place",
+      "from what origin"
+    ]
+  },
+  {
+    "id": "nederlanki-6a3393d99321",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Voorzetsel",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De school was gesloten ___ hevige sneeuwval.",
+    "targetDutch": "vanwege",
+    "answer": "for a particular reason",
+    "options": [
+      "vanwege",
+      "jammeren",
+      "voren",
+      "kwestie"
+    ],
+    "exampleSentence": "De school was gesloten vanwege hevige sneeuwval.",
+    "exampleTranslation": "The school was closed due to heavy snowfall.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vanwege",
+    "targetKey": "a2.vocab.nederlanki.6a3393d99321",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795317875.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795317875.mp3",
+    "sourceNoteIds": [
+      "1722795317875"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-56199d1b43f0",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De deur ging ___ open omdat deze was voorzien van een bewegingssensor.",
+    "targetDutch": "vanzelf",
+    "answer": "without the intervention of others",
+    "options": [
+      "vanzelf",
+      "opgroeien",
+      "buitenlandse",
+      "professioneel"
+    ],
+    "exampleSentence": "De deur ging vanzelf open omdat deze was voorzien van een bewegingssensor.",
+    "exampleTranslation": "The door opened automatically because it was equipped with a motion sensor.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vanzelf",
+    "targetKey": "a2.vocab.nederlanki.56199d1b43f0",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795350456.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795350456.mp3",
+    "sourceNoteIds": [
+      "1722795350456"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-fd9be68b9f31",
+    "level": "A2",
+    "type": "vocab",
+    "category": "nature",
+    "topic": "nature · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "In het bos groeiden veel verschillende soorten ___ langs de rivier.",
+    "targetDutch": "varen",
+    "answer": "Pteridophyta a spore-bearing plant",
+    "options": [
+      "varen",
+      "discussie",
+      "script",
+      "ervoor"
+    ],
+    "exampleSentence": "In het bos groeiden veel verschillende soorten varen langs de rivier.",
+    "exampleTranslation": "In the forest, many different types of ferns grew along the river.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "varen",
+    "targetKey": "a2.vocab.nederlanki.fd9be68b9f31",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795216906.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795216906.mp3",
+    "sourceNoteIds": [
+      "1722795216906"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "medium"
+  },
+  {
+    "id": "nederlanki-dcc98b54c874",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De wandelaars moesten hun schoenveters goed ___ voordat ze de berg op gingen.",
+    "targetDutch": "vastbinden",
+    "answer": "to tie up, fasten with laces or rope",
+    "options": [
+      "vastbinden",
+      "geheim",
+      "tijdens",
+      "heer"
+    ],
+    "exampleSentence": "De wandelaars moesten hun schoenveters goed vastbinden voordat ze de berg op gingen.",
+    "exampleTranslation": "The hikers had to tie their shoelaces properly before going up the mountain.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vastbinden",
+    "targetKey": "b1.vocab.nederlanki.dcc98b54c874",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795329108.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795329108.mp3",
+    "sourceNoteIds": [
+      "1722795329108"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-5f664eccebcb",
+    "level": "B1",
+    "type": "vocab",
+    "category": "food",
+    "topic": "food · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Ik oefen vandaag het woord ‘___’.",
+    "targetDutch": "vasten",
+    "answer": "a time in which one abstains from certain things, mostly food, often for religious reasons",
+    "options": [
+      "vasten",
+      "wanneer",
+      "leveren",
+      "zuster"
+    ],
+    "exampleSentence": "Tijdens de vastenperiode onthield ze zich van het eten van vlees en snoep.",
+    "exampleTranslation": "During the fasting period, she refrained from eating meat and sweets.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vasten",
+    "targetKey": "b1.vocab.nederlanki.5f664eccebcb",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795295757.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795295757.mp3",
+    "sourceNoteIds": [
+      "1722795295757",
+      "1722795295783"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Tijdens de Ramadan besluiten veel moslims wereldwijd te vasten van zonsopgang tot zonsondergang.",
+        "translation": "During Ramadan, many Muslims around the world decide to fast from sunrise to sunset.",
+        "imageUrl": "assets/nederlanki/note-1722795295783.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795295783.mp3",
+        "sourceNoteId": "1722795295783",
+        "meaning": "inergative to abstain from food"
+      }
+    ],
+    "promptKind": "meaning",
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "medium",
+    "additionalMeanings": [
+      "inergative to abstain from food"
+    ]
+  },
+  {
+    "id": "nederlanki-837baa6909eb",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Hij moest de stevige tak ___ om niet uit de boom te vallen.",
+    "targetDutch": "vasthouden",
+    "answer": "transitive to prevent something from coming loose",
+    "options": [
+      "vasthouden",
+      "technologie",
+      "grenzen",
+      "vaardigheid"
+    ],
+    "exampleSentence": "Hij moest de stevige tak vasthouden om niet uit de boom te vallen.",
+    "exampleTranslation": "He had to hold onto the sturdy branch to prevent falling out of the tree.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vasthouden",
+    "targetKey": "b1.vocab.nederlanki.837baa6909eb",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795350256.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795350256.mp3",
+    "sourceNoteIds": [
+      "1722795350256"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-595114847f80",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De politie kon de dief eindelijk ___ na een lange achtervolging.",
+    "targetDutch": "vatten",
+    "answer": "transitive to grasp, to capture",
+    "options": [
+      "vatten",
+      "inbraak",
+      "vliegveld",
+      "koken"
+    ],
+    "exampleSentence": "De politie kon de dief eindelijk vatten na een lange achtervolging.",
+    "exampleTranslation": "The police were finally able to capture the thief after a long chase.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vatten",
+    "targetKey": "b1.vocab.nederlanki.595114847f80",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795257931.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795257931.mp3",
+    "sourceNoteIds": [
+      "1722795257931",
+      "1722795257953",
+      "1722795257980"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Het is niet gemakkelijk om de complexiteit van het probleem te vatten.",
+        "translation": "It is not easy to understand the complexity of the problem.",
+        "imageUrl": "assets/nederlanki/note-1722795257953.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795257953.mp3",
+        "sourceNoteId": "1722795257953",
+        "meaning": "to understand comprehensively"
+      },
+      {
+        "sentence": "Hij kon de concepten van de theorie niet vatten tijdens de les.",
+        "translation": "He could not grasp the concepts of the theory during the class.",
+        "imageUrl": "assets/nederlanki/note-1722795257980.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795257980.mp3",
+        "sourceNoteId": "1722795257980",
+        "meaning": "to acquire something, to get something"
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "to understand comprehensively",
+      "to acquire something, to get something"
+    ]
+  },
+  {
+    "id": "nederlanki-f4a160660e9f",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Werkwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De jongens begonnen te ___ na een heftige discussie op het speelplein.",
+    "targetDutch": "vechten",
+    "answer": "to engage in a non-reflexive struggle or fight",
+    "options": [
+      "vechten",
+      "waarschuwen",
+      "Lets",
+      "zouten"
+    ],
+    "exampleSentence": "De jongens begonnen te vechten na een heftige discussie op het speelplein.",
+    "exampleTranslation": "The boys started to fight after a heated argument on the playground.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "vechten",
+    "targetKey": "b1.vocab.nederlanki.f4a160660e9f",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795294477.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795294477.mp3",
+    "sourceNoteIds": [
+      "1722795294477"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-3dac07159e0b",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Hoofdtelwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Mijn broer wordt volgende week ___ jaar oud.",
+    "targetDutch": "veertien",
+    "answer": "14, the number between thirteen and fifteen, ten plus four",
+    "options": [
+      "veertien",
+      "midden",
+      "apparatuur",
+      "ofwel"
+    ],
+    "exampleSentence": "Mijn broer wordt volgende week veertien jaar oud.",
+    "exampleTranslation": "My brother will turn fourteen years old next week.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "veertien",
+    "targetKey": "b1.vocab.nederlanki.3dac07159e0b",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795279282.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795279282.mp3",
+    "sourceNoteIds": [
+      "1722795279282",
+      "1722795279304"
+    ],
+    "additionalExamples": [
+      {
+        "sentence": "Veertien spelers hebben deelgenomen aan de voetbalwedstrijd.",
+        "translation": "Fourteen players participated in the soccer match.",
+        "imageUrl": "assets/nederlanki/note-1722795279304.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795279304.mp3",
+        "sourceNoteId": "1722795279304",
+        "meaning": "The word fourteen is listed in the Word List of the Dutch Language of the Dutch Language Union."
+      }
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low",
+    "additionalMeanings": [
+      "The word fourteen is listed in the Word List of the Dutch Language of the Dutch Language Union."
+    ]
+  },
+  {
+    "id": "nederlanki-aed1afd783a1",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Ik oefen vandaag het woord ‘___’.",
+    "targetDutch": "veertig",
+    "answer": "that which is indicated as 40 in a (rank) ordering",
+    "options": [
+      "veertig",
+      "heleboel",
+      "verdrietig",
+      "Jessica"
+    ],
+    "exampleSentence": "De club vierde zijn veertigjarig jubileum met een groot feest.",
+    "exampleTranslation": "The club celebrated its fortieth anniversary with a big party.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "veertig",
+    "targetKey": "b1.vocab.nederlanki.aed1afd783a1",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795265480.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795265480.mp3",
+    "sourceNoteIds": [
+      "1722795265480"
+    ],
+    "promptKind": "meaning",
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-91fdb4ca702a",
+    "level": "A2",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijvoeglijk naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Ik oefen vandaag het woord ‘___’.",
+    "targetDutch": "veilig",
+    "answer": "not exposed to danger",
+    "options": [
+      "veilig",
+      "olifant",
+      "bijzondere",
+      "pensioen"
+    ],
+    "exampleSentence": "Het is belangrijk om een ​​veilige omgeving voor kinderen te creëren.",
+    "exampleTranslation": "It is important to create a safe environment for children.",
+    "grammarNote": "",
+    "note": "Provisional A2 estimate (short-unmarked-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "veilig",
+    "targetKey": "a2.vocab.nederlanki.91fdb4ca702a",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795243730.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795243730.mp3",
+    "sourceNoteIds": [
+      "1722795243730"
+    ],
+    "promptKind": "meaning",
+    "levelConfidence": "low",
+    "levelBasis": "short-unmarked-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-5f5a41d9384b",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijvoeglijk naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Het is belangrijk om een ___ plek te creëren voor kinderen om te spelen.",
+    "targetDutch": "veilige",
+    "answer": "inflected form of the positive degree of safe",
+    "options": [
+      "veilige",
+      "punten",
+      "doctor",
+      "sectie"
+    ],
+    "exampleSentence": "Het is belangrijk om een veilige plek te creëren voor kinderen om te spelen.",
+    "exampleTranslation": "It is important to create a safe place for children to play.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "veilige",
+    "targetKey": "b1.vocab.nederlanki.5f5a41d9384b",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795297028.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795297028.mp3",
+    "sourceNoteIds": [
+      "1722795297028"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-6a23f64d58d9",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Bijvoeglijk naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "Met de nieuwe veiligheidsmaatregelen voelen mensen zich veel ___ in de stad.",
+    "targetDutch": "veiliger",
+    "answer": "uninflected form of the comparative degree of safe",
+    "options": [
+      "veiliger",
+      "wegwezen",
+      "linker",
+      "aankomen"
+    ],
+    "exampleSentence": "Met de nieuwe veiligheidsmaatregelen voelen mensen zich veel veiliger in de stad.",
+    "exampleTranslation": "With the new safety measures, people feel much safer in the city.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "veiliger",
+    "targetKey": "b1.vocab.nederlanki.6a23f64d58d9",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795232831.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795232831.mp3",
+    "sourceNoteIds": [
+      "1722795232831"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  },
+  {
+    "id": "nederlanki-473fc90bc4ca",
+    "level": "B1",
+    "type": "vocab",
+    "category": "general vocabulary",
+    "topic": "general vocabulary · Zelfstandig naamwoord",
+    "objective": "Recognize and use a Dutch vocabulary item in context.",
+    "prompt": "De ___ van de nieuwe brug werd door ingenieurs uitgebreid getest om ongelukken te voorkomen.",
+    "targetDutch": "veiligheid",
+    "answer": "a situation where a certain danger cannot cause any harm",
+    "options": [
+      "veiligheid",
+      "asjeblieft",
+      "omheen",
+      "bitchen"
+    ],
+    "exampleSentence": "De veiligheid van de nieuwe brug werd door ingenieurs uitgebreid getest om ongelukken te voorkomen.",
+    "exampleTranslation": "The safety of the new bridge was extensively tested by engineers to prevent accidents.",
+    "grammarNote": "",
+    "note": "Provisional B1 estimate (complex-or-abstract-definition); source deck provides no CEFR level. Category inferred from the source word/definition.",
+    "sourceReference": "Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg; Dutch and English source fields with original image and pronunciation media.",
+    "sourceTerm": "veiligheid",
+    "targetKey": "b1.vocab.nederlanki.473fc90bc4ca",
+    "moduleRefs": [
+      "zg-2.1"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795266478.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795266478.mp3",
+    "sourceNoteIds": [
+      "1722795266478"
+    ],
+    "levelConfidence": "low",
+    "levelBasis": "complex-or-abstract-definition",
+    "categoryConfidence": "low"
+  }
+]

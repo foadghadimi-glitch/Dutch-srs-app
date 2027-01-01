@@ -1,0 +1,885 @@
+[
+  {
+    "id": "dutchpod-bathroom-badmat-3816e2",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bathroom",
+    "objective": "Recognize and use a Dutch term related to bathroom.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "badmat",
+    "answer": "bath mat",
+    "options": [
+      "badmat",
+      "houten vloer",
+      "weegschaal",
+      "lichtknop"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘badmat’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘bath mat’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bathroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "badmat",
+    "sourceLocations": [
+      "Dutch_bathroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.badmat",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bathroom-houten-vloer-7e498e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bathroom",
+    "objective": "Recognize and use a Dutch term related to bathroom.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "houten vloer",
+    "answer": "hardwood floor",
+    "options": [
+      "houten vloer",
+      "badmat",
+      "weegschaal",
+      "lichtknop"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘houten vloer’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘hardwood floor’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bathroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "houten vloer",
+    "sourceLocations": [
+      "Dutch_bathroom.pdf, page 1",
+      "Dutch_bedroom.pdf, page 1",
+      "Dutch_kidsroom.pdf, page 1",
+      "Dutch_kitchen.pdf, page 3",
+      "Dutch_livingroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.houten-vloer",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bathroom-weegschaal-3df0c7",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bathroom",
+    "objective": "Recognize and use a Dutch term related to bathroom.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "weegschaal",
+    "answer": "bathroom scale",
+    "options": [
+      "weegschaal",
+      "badmat",
+      "houten vloer",
+      "lichtknop"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘weegschaal’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘bathroom scale’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bathroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "weegschaal",
+    "sourceLocations": [
+      "Dutch_bathroom.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.weegschaal",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bathroom-lichtknop-ea60d9",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bathroom",
+    "objective": "Recognize and use a Dutch term related to bathroom.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "lichtknop",
+    "answer": "light switch",
+    "options": [
+      "lichtknop",
+      "badmat",
+      "houten vloer",
+      "weegschaal"
+    ],
+    "exampleSentence": "Kun je het woord ‘lichtknop’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘light switch’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bathroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "lichtknop",
+    "sourceLocations": [
+      "Dutch_bathroom.pdf, page 1",
+      "Dutch_bedroom.pdf, page 3",
+      "Dutch_kitchen.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.lichtknop",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bathroom-badkuip-cdba96",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bathroom",
+    "objective": "Recognize and use a Dutch term related to bathroom.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "badkuip",
+    "answer": "bathtub",
+    "options": [
+      "badkuip",
+      "badmat",
+      "houten vloer",
+      "weegschaal"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘badkuip’.",
+    "exampleTranslation": "Today I practise the word ‘bathtub’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bathroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "badkuip",
+    "sourceLocations": [
+      "Dutch_bathroom.pdf, page 1",
+      "Dutch_hotel.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.badkuip",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bathroom-spiegel-3a2246",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bathroom",
+    "objective": "Recognize and use a Dutch term related to bathroom.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "spiegel",
+    "answer": "mirror",
+    "options": [
+      "spiegel",
+      "badmat",
+      "houten vloer",
+      "weegschaal"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘spiegel’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘mirror’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bathroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "spiegel",
+    "sourceLocations": [
+      "Dutch_bathroom.pdf, page 1",
+      "Dutch_clothingstore.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.spiegel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bathroom-conditioner-f3d668",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bathroom",
+    "objective": "Recognize and use a Dutch term related to bathroom.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "conditioner",
+    "answer": "conditioner",
+    "options": [
+      "conditioner",
+      "badmat",
+      "houten vloer",
+      "weegschaal"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘conditioner’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘conditioner’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_bathroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "conditioner",
+    "sourceLocations": [
+      "Dutch_bathroom.pdf, page 1",
+      "Dutch_hotel.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.conditioner",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bathroom-shampoo-3906b3",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bathroom",
+    "objective": "Recognize and use a Dutch term related to bathroom.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "shampoo",
+    "answer": "shampoo",
+    "options": [
+      "shampoo",
+      "badmat",
+      "houten vloer",
+      "weegschaal"
+    ],
+    "exampleSentence": "De docent legt het woord ‘shampoo’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘shampoo’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_bathroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "shampoo",
+    "sourceLocations": [
+      "Dutch_bathroom.pdf, page 1",
+      "Dutch_hotel.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.shampoo",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bathroom-deur-78090e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bathroom",
+    "objective": "Recognize and use a Dutch term related to bathroom.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "deur",
+    "answer": "door",
+    "options": [
+      "deur",
+      "badmat",
+      "houten vloer",
+      "weegschaal"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘deur’.",
+    "exampleTranslation": "Today I practise the word ‘door’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bathroom.pdf, page 1; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "deur",
+    "sourceLocations": [
+      "Dutch_bathroom.pdf, page 1",
+      "Dutch_bedroom.pdf, page 1",
+      "Dutch_classroom.pdf, page 3",
+      "Dutch_hotel.pdf, page 3",
+      "Dutch_house.pdf, page 1"
+    ],
+    "targetKey": "a2.vocab.source.deur",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795322152.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795322152.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "De houten deur van het oude huis piepte elke keer als hij geopend werd.",
+        "translation": "The wooden door of the old house creaked every time it was opened.",
+        "sourceNoteId": "1722795322152",
+        "meaning": "(architecture) a closure for an entrance to a space, made of wood, metal, or plastic",
+        "imageUrl": "assets/nederlanki/note-1722795322152.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795322152.mp3"
+      },
+      {
+        "sentence": "De deur van de kast zat vast en ik kon mijn gereedschap niet pakken.",
+        "translation": "The door of the cabinet was stuck and I couldn’t grab my tools.",
+        "sourceNoteId": "1722795322184",
+        "imageUrl": "assets/nederlanki/note-1722795322184.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795322184.mp3",
+        "meaning": "a closure for an access to a cabinet"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795322152",
+      "1722795322184"
+    ],
+    "additionalMeanings": [
+      "(architecture) a closure for an entrance to a space, made of wood, metal, or plastic",
+      "a closure for an access to a cabinet"
+    ]
+  },
+  {
+    "id": "dutchpod-bathroom-douche-379e0f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bathroom",
+    "objective": "Recognize and use a Dutch term related to bathroom.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "douche",
+    "answer": "shower",
+    "options": [
+      "douche",
+      "badmat",
+      "houten vloer",
+      "weegschaal"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘douche’.",
+    "exampleTranslation": "Today I practise the word ‘shower’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bathroom.pdf, page 1; original example written for this app.",
+    "sourceTerm": "douche",
+    "sourceLocations": [
+      "Dutch_bathroom.pdf, page 1",
+      "Dutch_hotel.pdf, page 7"
+    ],
+    "targetKey": "a2.vocab.source.douche",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bathroom-gootsteen-cd7aac",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bathroom",
+    "objective": "Recognize and use a Dutch term related to bathroom.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "gootsteen",
+    "answer": "sink",
+    "options": [
+      "gootsteen",
+      "badmat",
+      "houten vloer",
+      "weegschaal"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘gootsteen’.",
+    "exampleTranslation": "Today I practise the word ‘sink’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bathroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "gootsteen",
+    "sourceLocations": [
+      "Dutch_bathroom.pdf, page 3",
+      "Dutch_hotel.pdf, page 7",
+      "Dutch_kitchen.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.gootsteen",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bathroom-toiletpapier-6f90df",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bathroom",
+    "objective": "Recognize and use a Dutch term related to bathroom.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "toiletpapier",
+    "answer": "toilet paper",
+    "options": [
+      "toiletpapier",
+      "badmat",
+      "houten vloer",
+      "weegschaal"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘toiletpapier’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘toilet paper’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bathroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "toiletpapier",
+    "sourceLocations": [
+      "Dutch_bathroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.toiletpapier",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bathroom-zeep-8a59a1",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bathroom",
+    "objective": "Recognize and use a Dutch term related to bathroom.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "zeep",
+    "answer": "soap",
+    "options": [
+      "zeep",
+      "badmat",
+      "houten vloer",
+      "weegschaal"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘zeep’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘soap’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bathroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "zeep",
+    "sourceLocations": [
+      "Dutch_bathroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.zeep",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bathroom-tandenborstel-1a8d29",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bathroom",
+    "objective": "Recognize and use a Dutch term related to bathroom.",
+    "prompt": "Ik schrijf het woord ‘___’ in mijn notitieboek.",
+    "targetDutch": "tandenborstel",
+    "answer": "toothbrush",
+    "options": [
+      "tandenborstel",
+      "badmat",
+      "houten vloer",
+      "weegschaal"
+    ],
+    "exampleSentence": "Ik schrijf het woord ‘tandenborstel’ in mijn notitieboek.",
+    "exampleTranslation": "I write the word ‘toothbrush’ in my notebook.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bathroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "tandenborstel",
+    "sourceLocations": [
+      "Dutch_bathroom.pdf, page 3",
+      "Dutch_hotel.pdf, page 9"
+    ],
+    "targetKey": "a2.vocab.source.tandenborstel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bathroom-tissue-bb8eb1",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bathroom",
+    "objective": "Recognize and use a Dutch term related to bathroom.",
+    "prompt": "De docent legt het woord ‘___’ uit.",
+    "targetDutch": "tissue",
+    "answer": "tissue",
+    "options": [
+      "tissue",
+      "badmat",
+      "houten vloer",
+      "weegschaal"
+    ],
+    "exampleSentence": "De docent legt het woord ‘tissue’ uit.",
+    "exampleTranslation": "The teacher explains the word ‘tissue’.",
+    "grammarNote": "",
+    "note": "The source PDF gives the same spelling for the Dutch term and English gloss; verify the loanword or source entry before approval.",
+    "sourceReference": "Dutch_bathroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "tissue",
+    "sourceLocations": [
+      "Dutch_bathroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.tissue",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bathroom-tandpasta-bdbf1e",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bathroom",
+    "objective": "Recognize and use a Dutch term related to bathroom.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "tandpasta",
+    "answer": "toothpaste",
+    "options": [
+      "tandpasta",
+      "badmat",
+      "houten vloer",
+      "weegschaal"
+    ],
+    "exampleSentence": "Kun je het woord ‘tandpasta’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘toothpaste’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bathroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "tandpasta",
+    "sourceLocations": [
+      "Dutch_bathroom.pdf, page 3",
+      "Dutch_hotel.pdf, page 9"
+    ],
+    "targetKey": "a2.vocab.source.tandpasta",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bathroom-handdoek-5d45e7",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bathroom",
+    "objective": "Recognize and use a Dutch term related to bathroom.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "handdoek",
+    "answer": "towel",
+    "options": [
+      "handdoek",
+      "badmat",
+      "houten vloer",
+      "weegschaal"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘handdoek’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘towel’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bathroom.pdf, page 3; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "handdoek",
+    "sourceLocations": [
+      "Dutch_bathroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.handdoek",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795348032.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795348032.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Na een lange douche gebruikte hij zijn nieuwe blauwe handdoek om snel droog te worden.",
+        "translation": "After a long shower, he used his new blue towel to dry off quickly.",
+        "sourceNoteId": "1722795348032",
+        "meaning": "(textile) a cloth with which one dries oneself",
+        "imageUrl": "assets/nederlanki/note-1722795348032.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795348032.mp3"
+      },
+      {
+        "sentence": "In België gebruik ik altijd een handdoek om de vaat af te drogen na het koken.",
+        "translation": "In Belgium, I always use a dish towel to dry the dishes after cooking.",
+        "sourceNoteId": "1722795348050",
+        "imageUrl": "assets/nederlanki/note-1722795348050.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795348050.mp3",
+        "meaning": "(Belgium) a dish towel"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795348032",
+      "1722795348050"
+    ],
+    "additionalMeanings": [
+      "(textile) a cloth with which one dries oneself",
+      "(Belgium) a dish towel"
+    ]
+  },
+  {
+    "id": "dutchpod-bathroom-toiletborstel-264d7d",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bathroom",
+    "objective": "Recognize and use a Dutch term related to bathroom.",
+    "prompt": "In deze les leer ik het woord ‘___’.",
+    "targetDutch": "toiletborstel",
+    "answer": "toilet brush",
+    "options": [
+      "toiletborstel",
+      "badmat",
+      "houten vloer",
+      "weegschaal"
+    ],
+    "exampleSentence": "In deze les leer ik het woord ‘toiletborstel’.",
+    "exampleTranslation": "In this lesson, I learn the word ‘toilet brush’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bathroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "toiletborstel",
+    "sourceLocations": [
+      "Dutch_bathroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.toiletborstel",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bathroom-handdoekenrek-9ff444",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bathroom",
+    "objective": "Recognize and use a Dutch term related to bathroom.",
+    "prompt": "Kun je het woord ‘___’ spellen?",
+    "targetDutch": "handdoekenrek",
+    "answer": "towel rack",
+    "options": [
+      "handdoekenrek",
+      "badmat",
+      "houten vloer",
+      "weegschaal"
+    ],
+    "exampleSentence": "Kun je het woord ‘handdoekenrek’ spellen?",
+    "exampleTranslation": "Can you spell the word ‘towel rack’?",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bathroom.pdf, page 3; original example written for this app.",
+    "sourceTerm": "handdoekenrek",
+    "sourceLocations": [
+      "Dutch_bathroom.pdf, page 3"
+    ],
+    "targetKey": "a2.vocab.source.handdoekenrek",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bathroom-muur-0a9e97",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bathroom",
+    "objective": "Recognize and use a Dutch term related to bathroom.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "muur",
+    "answer": "wall",
+    "options": [
+      "muur",
+      "badmat",
+      "houten vloer",
+      "weegschaal"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘muur’.",
+    "exampleTranslation": "Today I practise the word ‘wall’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bathroom.pdf, page 5; original example written for this app.; enriched from Nederlanki_EN_-_NL_Learn_Dutch__Nederlands_Leren_v1.apkg (source examples, images, and pronunciation)",
+    "sourceTerm": "muur",
+    "sourceLocations": [
+      "Dutch_bathroom.pdf, page 5",
+      "Dutch_house.pdf, page 5",
+      "Dutch_kitchen.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.muur",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02",
+    "imageUrl": "assets/nederlanki/note-1722795363180.jpg",
+    "audioUrl": "assets/nederlanki/note-1722795363180.mp3",
+    "additionalExamples": [
+      {
+        "sentence": "Tijdens een wandeling in het bos kwamen we vele soorten van het geslacht muur tegen, herkenbaar aan hun delicate, witte bloemen.",
+        "translation": "While walking through the forest, we encountered many species of the genus muur, recognizable by their delicate, white flowers.",
+        "sourceNoteId": "1722795363180",
+        "meaning": "(flowering plants) a genus Stellaria consisting of herbaceous plants from the carnation family (Caryophyllaceae). The type species is Stellaria graminea. This genus is found worldwide with about 175 species. Most species have pentamerous, white petals.",
+        "imageUrl": "assets/nederlanki/note-1722795363180.jpg",
+        "audioUrl": "assets/nederlanki/note-1722795363180.mp3"
+      }
+    ],
+    "sourceNoteIds": [
+      "1722795363180"
+    ],
+    "additionalMeanings": [
+      "(flowering plants) a genus Stellaria consisting of herbaceous plants from the carnation family (Caryophyllaceae). The type species is Stellaria graminea. This genus is found worldwide with about 175 species. Most species have pentamerous, white petals."
+    ]
+  },
+  {
+    "id": "dutchpod-bathroom-washand-6e067f",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bathroom",
+    "objective": "Recognize and use a Dutch term related to bathroom.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "washand",
+    "answer": "washcloth",
+    "options": [
+      "washand",
+      "badmat",
+      "houten vloer",
+      "weegschaal"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘washand’.",
+    "exampleTranslation": "Today I practise the word ‘washcloth’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bathroom.pdf, page 5; original example written for this app.",
+    "sourceTerm": "washand",
+    "sourceLocations": [
+      "Dutch_bathroom.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.washand",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bathroom-afvalbak-d72ba2",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bathroom",
+    "objective": "Recognize and use a Dutch term related to bathroom.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "afvalbak",
+    "answer": "wastebasket",
+    "options": [
+      "afvalbak",
+      "badmat",
+      "houten vloer",
+      "weegschaal"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘afvalbak’.",
+    "exampleTranslation": "Today I practise the word ‘wastebasket’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bathroom.pdf, page 5; original example written for this app.",
+    "sourceTerm": "afvalbak",
+    "sourceLocations": [
+      "Dutch_bathroom.pdf, page 5",
+      "Dutch_museum.pdf, page 3",
+      "Dutch_park.pdf, page 3",
+      "Dutch_subdivision.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.afvalbak",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  },
+  {
+    "id": "dutchpod-bathroom-raam-82ba96",
+    "level": "A2",
+    "type": "vocab",
+    "category": "housing",
+    "topic": "Bathroom",
+    "objective": "Recognize and use a Dutch term related to bathroom.",
+    "prompt": "Vandaag oefen ik het woord ‘___’.",
+    "targetDutch": "raam",
+    "answer": "window",
+    "options": [
+      "raam",
+      "badmat",
+      "houten vloer",
+      "weegschaal"
+    ],
+    "exampleSentence": "Vandaag oefen ik het woord ‘raam’.",
+    "exampleTranslation": "Today I practise the word ‘window’.",
+    "grammarNote": "",
+    "note": "",
+    "sourceReference": "Dutch_bathroom.pdf, page 5; original example written for this app.",
+    "sourceTerm": "raam",
+    "sourceLocations": [
+      "Dutch_bathroom.pdf, page 5",
+      "Dutch_house.pdf, page 5",
+      "Dutch_kitchen.pdf, page 5",
+      "Dutch_livingroom.pdf, page 5"
+    ],
+    "targetKey": "a2.vocab.source.raam",
+    "moduleRefs": [
+      "zg-1.2"
+    ],
+    "interval": 0,
+    "easeFactor": 2.5,
+    "repetitions": 0,
+    "dueDate": "2027-01-02"
+  }
+]
